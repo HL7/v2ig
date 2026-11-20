@@ -18,182 +18,186 @@ Everything else relevant to picking up work — paths, build commands, architect
 
 ---
 
-## ACTIVE — 2026-11-13 (session 13: the clean build succeeded; remote builds dropped)
+## ACTIVE — 2026-11-20 (session 13: build fixed, open items audited, tooling-group decisions applied)
 
 **Branch: `dev/v291-vocabulary-ig`. All vocabulary work is on this branch and
 nowhere else;** `dev/framework` carries only the structural-review workstream.
-**Do not commit vocabulary work to `dev/framework`.**
+**Everything through `9c44a0cd` is pushed** (2026-11-20). Check
+`git status -sb` for anything after that, and ask the user before pushing.
 
-**Everything through `7dc18af0` is pushed** (2026-11-13). Commits after that
-may be local; check `git status -sb`, and ask the user before pushing.
+### First thing next session
 
-### Status 2026-11-13: the build is fixed and runs locally
+**The user will add more entries to `docs/issue_resolutions.md`.** Read the
+diff (`git diff docs/issue_resolutions.md`), ask about anything ambiguous,
+then apply each through the writer's ruling mechanisms and record it as an
+answered register item. Today's entries are under "decisions from November
+20, 2026" at the end of that file and are all applied, except the 191-concepts
+entry (below).
 
-**Run 6 (2026-11-13), the clean `--publish`, succeeded** on the resized
-container (32 GB): publisher 15.4 min, heap peak 3 GB, "Checking Output HTML"
-scanned 9,684 html files in 1 min 30 s (down from 95+ min), `qa.html` written
-at 7,247,496 bytes, **broken links 0** (from 56,515), exit 0. The
-`version-comparison` suppression is confirmed. `vocab-ig/output-snapshot/` is
-now this build; September's control case was replaced automatically.
+**Also pending the user:**
 
-`qa.html` reports 3,294 errors, but 3,267 are the known
-`designation.language` / `urn:ietf:bcp:47` errors (3 x 1,089 designations),
-matched by `ignoreWarnings.txt` (3,284 uses) yet still counted in the summary.
-About 27 content-level errors remain (16 tx.fhir.org cache errors, 4 URL
-resolves, UCUM/LOINC, 1 narrative). 5 of 7 suppression entries have 0 uses
-and may be stale.
+1. **Their review of `v291-extracted/deprecated-concepts-review-2026-11-20.html`**
+   (local, gitignored; regenerate with the script logic in the session 13
+   entry if lost). It holds the one decision from 2026-11-20 not yet applied,
+   `esc-deprecation-flag-contradicts-status`, split in two:
+   - **Part A, 24 concepts listed in Chapter 2C as current** (22 `N` in 0396:
+     German ICD-10-GM/OPS/Alpha-ID/GMDC 2009-2016; 0396 ISO; 0916 FNA) that THO
+     flags `v2-table-deprecated` 2.9. Deprecated or active?
+   - **Part B, 201 concepts in 35 tables that are not in Chapter 2C at all**
+     (167 active, 34 already deprecated), all carrying THO's 2.9 deprecation
+     flag: the table 0006 single-letter pattern. The user's direction is
+     `inactive = true` (concept property from
+     hl7.org/fhir/codesystem-concept-properties.html); **the status to pair
+     with it is still to be decided** (recommended: `retired`).
+   - Part C lists the example codes added to concept domains, for review.
+   - 10 concepts absent from Chapter 2C carry **no** deprecation flag (0201
+     DSM; 0203 ETIN, IRISTEM, L&I, NIIH, PAYERID, UCID, UMB; 0396 CMSHCC,
+     NCIT). They look like post-2.9.1 THO additions; left alone.
+2. **A rebuild** (`--publish`, ~17 min) when the user asks. The built IG is
+   run 8, which predates the 0963 ruling's page text. No resource differs.
+3. **Waiting on outside replies:** the 0725 EXP email (moot for the build:
+   0725 is now withheld); the Financial Management WG co-chairs email on
+   0466/0468/0469/0470, where the user expects **0470's codes genuinely
+   originated in HL7** and so to stay as is; Frank on the 15 truncated
+   descriptions (J1); TSMG on PHIN VADS homes (J6) and OIDs (J2).
 
-**Remote builds: dropped (user, 2026-11-13).** The goal is to finish this IG
-soon, and it builds fast enough locally. Do not propose updating
-`apptainer/remote-build.sh vocab`. It remains out of date (one step of seven,
-stale remote `temp/`, fetches to `output-vocab/`, tx access from NIST
-unknown) and must not be used as is.
+### The stance (from the user, emphatically)
 
-**Upstream reports: on hold (user, 2026-11-13).** Both are complete, and the
-int-overflow blank is filled ("latent scaling defect"). Filing would mean
-writing a reproduction procedure, which is not a priority. Do not file or
-propose filing until the user asks.
+- **We care about what goes into THO, not Chapter 2C as a document.** A defect
+  only in Chapter 2C's text, changing no published resource, is not an open
+  item. The IG is a best effort to put as much of Ch2C into THO as possible;
+  where we change something in THO it must be consistent with Ch2C; an
+  intractable table may simply be left out of this IG (0725 was).
+- **Never drop THO content because Chapter 2C doesn't align with it.** Saved as
+  a memory.
+- **Keep records current.** The open-items page had drifted badly: items stayed
+  open "against the chapter" after their THO outcome was applied. When a
+  ruling is applied, record the `resolution` on the register item in the same
+  change.
 
-**Container memory:** `--publish` refuses below 12 GB available
-(`PUBLISHER_HEAP_GB`). That threshold was set when the heap peaked near 7 GB
-with comparison pages. Run 6 peaked at 3 GB, so it could be lowered if a
-small container ever blocks a build. Left at 12 for now.
+### Applied 2026-11-20 (commits `752e5606`, `9c44a0cd`)
 
-### What session 11 found, in one paragraph
+| Decision | Mechanism | Effect |
+|---|---|---|
+| 0725 | `RULED_SUPPRESSIONS` | Not written; THO's v2-0725 3.0.0 stands, EXP dropped |
+| 0347 | `RULED_CANONICALS` (new `replaces_tho`, `withhold_oid` fields) + `RULED_RECLASSIFICATIONS` | New `ValueSet/v2-0347` 1.0.0, all codes of `urn:iso:std:iso:3166:-2` (THO's `NamingSystem/ISO3166Part2`), no OID; THO's v2-notAllCodes-0347 retired by UP-901 |
+| 0929-0932 | new `UCUM_DIMENSION_FILTERS` in `chapter_compose` | UCUM `canonical` filter = g / L / Cel / s; IG shows "No Expansion", which is expected |
+| Status B | `STATUS_MAP` | `deprecated` (0003 O57; 0357 204-206) |
+| Example codes | `generate_concept_domains.py` | Appended to definitions as `**Examples:**` bullets (ReleaseInformation, ProcedureCodeModifier, SubstanceIdentifier) |
+| 0963 | `RULED_SUPPRESSIONS` + new `esc-0963-served-by-fhir-core` | Served by FHIR core `ValueSet/device-safety`; v2+ bindings to 0963 bind to it |
+| Date default, truncated descriptions | none | Kept as is, knowingly |
+| 0821, UCUM full name | register only | Answered: Ch2C-only defects |
 
-The build had not produced a `qa.html` since 2026-09-23 and three runs failed
-three different ways. **None of it was ours.** The publisher was never
-upgraded — `input-cache/publisher.jar` is core 2.1.1, built 2026-02-19. THO
-released 7.4.0 and 7.5.0, which arrived on 2026-11-05, and because this IG's
-canonical is under `terminology.hl7.org` the publisher generates one
-comparison directory per THO release. September had one; November had three.
-Every one of those pages is malformed — ~4,300 unclosed `<a>` tags, from two
-genuine bugs in `org.hl7.fhir.r5.comparison` — which makes them quadratic
-work for anything walking their DOM and nearly overflows the stack. Fixed by
-suppressing them: `version-comparison` = `n/a` in `vocab-ig/input/vocabulary.xml`.
+**Future Jira list** now exists: top section of
+`v291-extracted/vocabulary-future-corrections.md`, entries J1-J6 (truncated
+descriptions; OID requests to TSMG for new artifacts with no usable OID,
+incl. 0347 and a question on the PHIN VADS / VSAC OIDs of 0955/0958/0823;
+UP-901; 0567/0568 retirement; OCE records; PHIN VADS moves). Keep statuses
+current.
 
-### Things that will bite
+### What is really still open (audit of 2026-11-20)
 
-- **`version-comparison` = `n/a` suppresses by being EMPTY, not absent.**
-  Delete the parameter and the publisher inserts a `{last}` default and the
-  whole problem returns. The reasoning is written beside it in
-  `vocabulary.xml`; do not "tidy" it away.
-- **`vocab-ig/temp/` is cumulative and Jekyll copies all of it into
-  `output/`.** This is now cleared automatically before each `--publish`
-  (`clear_stale_temp()`, three tests). It is the reason Run 4 looked like
-  the fix had failed: 18,942 files of comparison directories reappeared in
-  `output/` having been *copied* from September's `temp/`, not generated.
-  **If output ever contains something no step produced, suspect `temp/`
-  before suspecting the fix.**
-- **Directory mtimes in `output/` are copy times, not generation times.**
-  A conclusion was drawn from them this session and was wrong.
-- **"Publisher exited -9" is a SIGKILL, and in this container that means the
-  OOM killer.** It leaves no Java stack trace and no OutOfMemoryError. Check
-  `grep oom /sys/fs/cgroup/memory.events` before suspecting anything else.
-  The memory check should now prevent it; it cannot catch memory taken by
-  something else after the publisher starts.
-- **A background `cmd > log; echo exit=$? >> log` reports exit 0 to the
-  harness regardless.** Read the `exit=` line in the log, not the
-  notification.
-- **`jstack` truncates at `MaxJavaStackTraceDepth` = 1024.** A depth reading
-  of ~1,020 means "deeper than the tool reports", not "1,020 deep".
-- **`git add -A tooling/scripts/` sweeps in three structural-workstream
-  files.** Stage vocabulary files explicitly. Bit again, twice.
-- Everything in the previous ACTIVE still applies: the enforced build order,
-  `kill` on the shell wrapper not stopping the JVM, authored anchors over
-  generated heading slugs, never interpolating a count into a heading, every
-  page starting at `###`.
+The audit page `v291-extracted/real-issues-2026-11-20.html` (local) is now
+partly superseded by the applied decisions. Remaining real items:
+the 191/225 deprecated concepts (above); 0956 (PHIN VADS home, TSMG);
+the FM WG tables; the OCE code system records. Of the 23 open register items,
+most are Chapter 2C-only or out of scope (v2-tables, table OIDs) per the audit
+and could be closed with a resolution if the user agrees; **0292** is published
+under a tentative override that only needs confirming.
 
 ### Where the corpus is
 
 | | |
 |---|---|
 | Tables | 798 |
-| CodeSystems / ValueSets | 397 / 424 |
-| Needs-decision | **2** — `0956`, `0963`, both waiting on other people |
-| Register | 57 items, 23 answered |
-| Tests | **615 pass**, 1 skips (the low-memory refusal test, on a big machine) |
+| CodeSystems / ValueSets | 397 / 423 |
+| Needs-decision | **1**: `0956` |
+| Withheld on a ruling | 16 |
+| Register | 58 items: 23 open, 35 answered |
+| Tests | **615 pass**, 1 skips (the low-memory refusal test) |
+| Last build | run 8, 2026-11-20: 17.5 min, 0 broken links, 3,290 errors (all but ~25 are the suppressed `designation.language` errors) |
 
-Unchanged in sessions 11 and 12. No ruling was implemented and no artifact
-moved.
+### Things that will bite
 
-### Session 11: three records were wrong
+- **`version-comparison` = `n/a` suppresses by being EMPTY, not absent.** Do
+  not "tidy" it out of `vocabulary.xml`.
+- **`vocab-ig/temp/` is cumulative;** `clear_stale_temp()` clears it before
+  each `--publish`. If output contains something no step produced, suspect
+  `temp/`.
+- **"Publisher exited -9" is the OOM killer.** The build refuses below 12 GB
+  available; the container is now 32 GB. Peak heap in run 8 was 3 GB.
+- **Hand-stated counts are guarded by tests and drift with every ruling:**
+  `index.md` route table, `known-issues.md` blocked list, the V2 Management
+  briefing's numbers. Update them when a ruling moves a table.
+- **`render_defect_review.py` CLASSIFICATION must not contain answered items**
+  (test). Remove an item there when it gets a resolution.
+- **The vocabulary register markdown and defect-review list are not
+  regenerated by the build chain**: run `vocabulary_escalations.py` and
+  `render_defect_review.py` after register changes.
+- **`render_v2mgmt_briefing.py` prose is stale** (still says the
+  reproduce-or-correct ruling is outstanding); only its counts were updated.
+- **`git add -A tooling/scripts/` sweeps in structural-workstream files.**
+  Stage vocabulary files explicitly.
+- A background `cmd > log; echo exit=$? >> log` reports exit 0 regardless;
+  read the log's `exit=` line.
 
-Each was believed, written down, and acted on before being caught:
+### On hold, by the user
 
-1. **`readiness-action-items.md` said only `comparison-v7.5.0` was
-   malformed** and that 7.3.0 and 7.4.0 were well-formed with "10,213 and
-   10,225 anchors, every one closed". Every comparison page is malformed;
-   7.3.0 has 4,294 unclosed. The document had it *right* in an earlier
-   entry and a later "correction" overturned it with bad figures.
-2. **B5 was listed as blocking and "open since August".** V2 Management
-   answered it on **2026-10-08**. The replacement artifact
-   (`defect-review.md`, 33 findings in seven classes) already existed. The
-   document whose job is to say what blocks submission overstated its
-   third-ranked item for a month.
-3. **"Checking Output HTML took 3.5 seconds"** — an announce line, not a
-   duration. See above.
-
-**The pattern worth carrying forward:** all three survived because a number
-was read off a document rather than re-measured, and in two of the three the
-*correct* value had been recorded earlier and was overwritten. When a figure
-matters, re-measure it; `vocab-ig/output-snapshot/` holds September's
-successful build and is the control case that settled the first one.
-
-### Waiting on other people — unchanged
-
-Four THO external code system records (`0458`, `0459`, `0460`, `0467`),
-waived by table in `EXPECTED_UNRESOLVED_SYSTEMS`. The Financial Management
-WG on `0466`, `0468`, `0469`, `0470`. `0956` needs somewhere durable for its
-codes post-PHIN VADS; `0963` needs HTA approval.
-
-### Ready to file, not filed
-
-`v291-extracted/upstream-reports/` — tracked via a `.gitignore` allowlist
-entry, since the evidence was measured against `org.hl7.fhir.r5-6.8.1` inside
-publisher 2.1.1 and will not be reproducible once either moves.
-
-- **`core-unclosed-anchors.md`** → `hapifhir/org.hl7.fhir.core`. **Ready to
-  file as is.** Cites both bugs, with a 50-of-50 stack-sample profile
-  showing where the hours go.
-- **`publisher-qa-int-overflow.md`** → `HL7/fhir-ig-publisher`. **Has one
-  blank**, filled by the clean run's outcome. Its "Before filing" section
-  says what each outcome means. Do not file it unresolved.
-
-Neither was found in either tracker, but chat.fhir.org is Zulip and could not
-be searched, so "unreported" is not established.
-
-### THO version
-
-**Staying on 7.3.0.** 7.5.0 is released and the pinned snapshot is two
-behind. **B4** in the readiness list; still its own piece of work with its
-own rebuild and diff.
+- **Remote builds** (`apptainer/remote-build.sh vocab`): dropped; it is out of
+  date and must not be used as is.
+- **Upstream reports** in `v291-extracted/upstream-reports/`: complete, not to
+  be filed until the user asks (filing needs a reproduction procedure).
+- **THO version:** staying on 7.3.0 (B4).
 
 ### Build
 
 ```
-python3 tooling/scripts/build_vocab_ig.py            # preprocessing, ~11 s
-python3 tooling/scripts/build_vocab_ig.py --publish  # + publisher
+python3 tooling/scripts/build_vocab_ig.py            # preprocessing, ~25 s
+python3 tooling/scripts/build_vocab_ig.py --publish  # + publisher, ~17 min
 ```
-
-Seven preprocessing steps, then `clear_stale_temp()`, then the publisher.
-Four `unresolved code system` warnings are expected — the OCE four. Check
-liveness with `ps -eo pid,etime,comm | awk '$3=="java"'`, and if the log
-looks frozen check CPU time is climbing before assuming a hang — the scan
-emits progress dots without newlines and can be silent for an hour while
-working.
 
 ### Not ours — leave alone
 
-Six untracked files belong to the **structural** workstream (`dev/framework`):
-`tooling/scripts/render_message_structures_html.py`,
-`render_three_way_html.py`, `render_metrics_summary.py`,
-`v291-extracted/message-structures-decision-report.html`,
-`v291-review/three-way-comparison-report.html`,
-`vocabulary-comparison-report.html`. **`render_metrics_summary.py` is still
-undecided, eight sessions on** — adopt it or delete it.
+Six untracked files belong to the **structural** workstream: three
+`render_*` scripts in `tooling/scripts/`, two decision/comparison report HTMLs,
+and `vocabulary-comparison-report.html`. **`render_metrics_summary.py` is
+still undecided.**
 
 ## Session History
+
+## 2026-11-13 → 2026-11-20 — Session 13: the build is fixed, the open items were audited, and the tooling group's decisions are applied
+
+**The clean build worked** (run 6, after the user resized the container to
+32 GB): 15 min, 0 broken links (from 56,515), `qa.html` 7.2 MB. The
+comparison-page suppression is confirmed. A test reading the broken-link
+count was fixed: it had taken `info = 89,` as the count. The int-overflow
+report's blank was filled; both upstream reports are on hold. Remote builds
+were dropped.
+
+**The open-items page was wrong, and the user caught it** before a V2+
+tooling-group meeting: 0821 and the UCUM full name showed as open when their
+THO outcome had been settled for weeks. Root cause: items were deliberately
+kept open "against the chapter" after the THO side was applied, and the
+2026-10-08 policy ruling had never been recorded (fixed first, `a8d6a773`).
+**A five-agent audit** checked all 33 register items and 16 other questions
+against the published resources: 4 needed a fix, 5 a decision, 4 were waiting,
+the rest were settled, Ch2C-only or out of scope. **It found a defect nobody
+had registered:** the "all codes" rule widened 0931, 0932 and 0347 to their
+entire external code system where THO enumerates. Also 0725's EXP.
+
+**The meeting's decisions** (in `docs/issue_resolutions.md`) were applied the
+same day; see ACTIVE for the table. Worth knowing about two of them:
+- UCUM's `canonical` filter (documented on THO's UCUM page) defines a value
+  set by dimension; it cannot be expanded, and the publisher says so politely.
+- The "191 deprecated but active" item turned out to be **167 concepts Chapter
+  2C does not list at all**, carried in from THO with its 2.9 deprecation flag,
+  plus 24 it does list. The user asked to see them before deciding; that review
+  page is the open thread.
+
+The review page was built by a throwaway script (`/tmp/build_review.py`): for
+each `cs-v2-*.xml`, concepts with a `v2-table-deprecated` property, split by
+whether the code appears in `v291-extracted/vocabulary/NNNN.json`
+`codedContent`.
 
 ## 2026-11-12 — Session 12: the container was too small to build, and now the build says so
 
