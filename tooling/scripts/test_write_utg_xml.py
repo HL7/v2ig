@@ -1194,20 +1194,53 @@ def test_an_ordinary_value_set_is_still_active():
         assert '<status value="active"/>' in document
 
 
-def test_the_only_override_is_table_0292():
+def test_there_are_no_tentative_overrides():
     """A guard on the mechanism's scope rather than on its behaviour. It is
     for deviations awaiting a ruling, not a general licence to special-case a
-    table, so a new entry should be a deliberate edit to this test too."""
-    assert sorted(writer.TENTATIVE_OVERRIDES) == ["0292"]
+    table, so a new entry should be a deliberate edit to this test too.
+
+    Empty since 0292 was confirmed on 2026-11-24 and became a ruled
+    reclassification."""
+    assert sorted(writer.TENTATIVE_OVERRIDES) == []
 
 
-def test_the_override_skips_the_concept_domain_only_gate():
+def test_0292_is_a_ruled_reclassification_over_cvx():
+    """The confirmed reading: value set only, over the CDC's URI."""
+    plan = writer.classify(domain_only_record("0292"), CVX_OID_INDEX)
+    assert plan["action"] == "value-set-only"
+    assert plan["systemUrl"] == CVX
+    assert plan["ruledReclassification"]["registerItem"] == (
+        "esc-0292-cdo-contradiction")
+    assert "tentativeOverride" not in plan
+
+
+# The mechanism has no entries today, so the tests below install the
+# override 0292 carried until 2026-11-24, and take 0292's reclassification
+# out of the way, to keep the mechanism itself covered.
+SAMPLE_OVERRIDE = writer.TentativeOverride(
+    gate="concept-domain-only",
+    chapter_says="Flagged concept domain only.",
+    guide_publishes="Treated as a real table.",
+    register_item="esc-0292-cdo-contradiction",
+    evidence=("The chapter prints a code system canonical.",),
+)
+
+
+@pytest.fixture
+def sample_override(monkeypatch):
+    """Install SAMPLE_OVERRIDE for 0292 for the length of one test."""
+    monkeypatch.setitem(writer.TENTATIVE_OVERRIDES, "0292", SAMPLE_OVERRIDE)
+    monkeypatch.delitem(writer.RULED_RECLASSIFICATIONS, "0292")
+
+
+def test_the_override_skips_the_concept_domain_only_gate(sample_override):
     """Without it, 0292 stops at the gate and nothing is written."""
     plan = writer.classify(domain_only_record("0292"), CVX_OID_INDEX)
     assert plan["action"] != "concept-domain-only"
 
 
-def test_the_override_lets_the_table_oid_resolve_the_code_system():
+def test_the_override_lets_the_table_oid_resolve_the_code_system(
+        sample_override):
     """The override skips a gate and asserts nothing else. Where the table
     routes to is still worked out from the chapter's content and THO's index
     -- here, through the NamingSystem registered against the table's OID."""
@@ -1218,7 +1251,7 @@ def test_the_override_lets_the_table_oid_resolve_the_code_system():
         "THO NamingSystem for table OID 2.16.840.1.113883.12.292")
 
 
-def test_the_override_is_stamped_into_the_report():
+def test_the_override_is_stamped_into_the_report(sample_override):
     record = domain_only_record("0292")
     _files, report = writer.process([record], empty_repo(), CVX_OID_INDEX)
     block = report[0]["tentativeOverride"]
@@ -1233,12 +1266,14 @@ def test_a_table_with_no_override_still_stops_at_the_gate():
     assert "tentativeOverride" not in plan
 
 
-def test_an_override_only_matches_the_gate_it_was_written_for():
+def test_an_override_only_matches_the_gate_it_was_written_for(
+        sample_override):
     assert writer.tentative_override("0292", "concept-domain-only") is not None
     assert writer.tentative_override("0292", "noObject-placeholder") is None
 
 
-def test_nothing_is_stamped_where_the_gate_would_not_have_fired():
+def test_nothing_is_stamped_where_the_gate_would_not_have_fired(
+        sample_override):
     """If the chapter stopped flagging 0292 domain-only, the entry would have
     overridden nothing, and claiming a deviation we did not make is worse than
     making none."""
@@ -1248,7 +1283,7 @@ def test_nothing_is_stamped_where_the_gate_would_not_have_fired():
     assert "tentativeOverride" not in plan
 
 
-def test_the_un_ruled_deviation_count_is_computed_every_run():
+def test_the_un_ruled_deviation_count_is_computed_every_run(sample_override):
     """The debt has to be visible, so it is computed rather than remembered."""
     _files, report = writer.process([domain_only_record("0292")],
                                     empty_repo(), CVX_OID_INDEX)
@@ -1258,7 +1293,7 @@ def test_the_un_ruled_deviation_count_is_computed_every_run():
     assert summary["registerItems"] == ["esc-0292-cdo-contradiction"]
 
 
-def test_the_count_stands_even_when_a_run_applies_nothing():
+def test_the_count_stands_even_when_a_run_applies_nothing(sample_override):
     """A run filtered to other tables must not make the debt look paid."""
     summary = writer.tentative_override_summary([])
     assert summary["count"] == 1
@@ -1310,3 +1345,142 @@ def test_a_missing_vendored_copy_is_reported_rather_than_assumed(monkeypatch):
     assert writer.fhir_core_provenance() == {
         "present": False, "path": "/nonexistent"}
     assert writer.code_system_directories() == [writer.THO_DIR]
+
+
+# --------------------------------------------------------------------------
+# Concept status by ruling (RULED_CONCEPT_STATUSES)
+# --------------------------------------------------------------------------
+
+def test_every_concept_ruling_names_a_register_item_in_the_right_state():
+    """The same invariant as the table-level mechanisms, both ways round. A
+    settled ruling must rest on an answered item; a tentative one deviates
+    while a question is out, so its item must still be open."""
+    import vocabulary_escalations
+
+    by_id = {item["id"]: item for item in vocabulary_escalations.ESCALATIONS}
+    problems = {}
+    for key, ruling in writer.RULED_CONCEPT_STATUSES.items():
+        item = by_id.get(ruling.register_item)
+        if item is None:
+            problems[key] = f"{ruling.register_item} does not exist"
+        elif ruling.tentative and item.get("resolution"):
+            problems[key] = f"tentative, but {ruling.register_item} is answered"
+        elif not ruling.tentative and not item.get("resolution"):
+            problems[key] = f"settled, but {ruling.register_item} is open"
+    assert not problems, problems
+
+
+def test_inactive_is_only_ever_paired_with_retired():
+    """Deprecated does not mean inactive (project lead, 2026-11-24). A
+    deprecated or active concept marked inactive would be a contradiction of
+    exactly the kind the review was meant to remove."""
+    wrong = {key: ruling.status
+             for key, ruling in writer.RULED_CONCEPT_STATUSES.items()
+             if ruling.inactive != (ruling.status == "retired")}
+    assert not wrong, wrong
+
+
+def test_concept_rulings_use_only_legal_status_values():
+    legal = {"active", "experimental", "deprecated", "retired"}
+    bad = {key: ruling.status
+           for key, ruling in writer.RULED_CONCEPT_STATUSES.items()
+           if ruling.status not in legal}
+    assert not bad, bad
+
+
+def tho_with_flagged_concept(status):
+    """THO's 0001 with one extra code `X` the chapter does not list, flagged
+    deprecated in 2.9, the shape of the 2026-11-20 review."""
+    tho = tho_code_system()
+    tho["property"].append({
+        "code": "v2-table-deprecated",
+        "uri": "http://terminology.hl7.org/CodeSystem/"
+               "utg-concept-properties#v2-table-deprecated",
+        "description": "Version of HL7 in which the code was deprecated",
+        "type": "code"})
+    tho["concept"].append({
+        "id": "101", "code": "X", "display": "Extra",
+        "property": [{"code": "v2-table-deprecated", "valueCode": "2.9"},
+                     {"code": "status", "valueCode": status}]})
+    return tho
+
+
+def concept_properties(root, code):
+    """A concept's properties as {code: value}, read from rendered XML."""
+    for concept in root.findall(f"{FHIR}concept"):
+        if concept.find(f"{FHIR}code").get("value") == code:
+            values = {}
+            for prop in concept.findall(f"{FHIR}property"):
+                name = prop.find(f"{FHIR}code").get("value")
+                value = [child for child in prop
+                         if child.tag.replace(FHIR, "").startswith("value")]
+                values[name] = value[0].get("value")
+            return values
+    raise AssertionError(f"no concept {code}")
+
+
+def test_a_retired_ruling_writes_status_and_inactive(monkeypatch):
+    monkeypatch.setattr(writer, "RULED_CONCEPT_STATUSES", {
+        ("0001", "X"): writer.ConceptRuling(
+            "retired", True, False, "esc-test", False)})
+    root, resolved = build_with_tho(
+        snapshot=FakeSnapshot({"0001": tho_with_flagged_concept("active")}))
+
+    props = concept_properties(root, "X")
+    assert props["status"] == "retired"
+    assert props["inactive"] == "true"
+    assert props["v2-table-deprecated"] == "2.9", (
+        "a retirement keeps the record of when it was deprecated")
+    declared = [d["code"] for d in resolved["propertyDeclarations"]]
+    assert "inactive" in declared, "an undeclared property is invalid FHIR"
+    assert resolved["unmatchedConceptRulings"] == []
+
+
+def test_a_deprecated_ruling_is_not_inactive(monkeypatch):
+    monkeypatch.setattr(writer, "RULED_CONCEPT_STATUSES", {
+        ("0001", "X"): writer.ConceptRuling(
+            "deprecated", False, False, "esc-test", True)})
+    root, resolved = build_with_tho(
+        snapshot=FakeSnapshot({"0001": tho_with_flagged_concept("active")}))
+
+    props = concept_properties(root, "X")
+    assert props["status"] == "deprecated"
+    assert "inactive" not in props
+    declared = [d["code"] for d in resolved["propertyDeclarations"]]
+    assert "inactive" not in declared
+
+
+def test_a_never_deprecated_ruling_drops_thos_marker(monkeypatch):
+    monkeypatch.setattr(writer, "RULED_CONCEPT_STATUSES", {
+        ("0001", "X"): writer.ConceptRuling(
+            "active", False, True, "esc-test", False)})
+    root, _ = build_with_tho(
+        snapshot=FakeSnapshot({"0001": tho_with_flagged_concept("deprecated")}))
+
+    props = concept_properties(root, "X")
+    assert props == {"status": "active"}
+
+
+def test_a_ruling_for_a_missing_code_is_reported(monkeypatch):
+    """A ruling that matches nothing must say so, not silently do nothing."""
+    monkeypatch.setattr(writer, "RULED_CONCEPT_STATUSES", {
+        ("0001", "GONE"): writer.ConceptRuling(
+            "retired", True, False, "esc-test", False)})
+    _root, resolved = build_with_tho(
+        snapshot=FakeSnapshot({"0001": tho_with_flagged_concept("active")}))
+    assert resolved["unmatchedConceptRulings"] == ["GONE"]
+
+
+def test_every_concept_ruling_matches_a_code_tho_publishes():
+    """Against the real THO snapshot, where present: each ruled code must
+    exist in THO's code system for its table, or the ruling has gone stale."""
+    snapshot = tho_merge_module.ThoSnapshot()
+    if not snapshot.available:
+        pytest.skip("no THO snapshot on disk")
+    missing = []
+    for table, code in writer.RULED_CONCEPT_STATUSES:
+        resource = snapshot.code_system(table) or {}
+        codes = {c.get("code") for c in resource.get("concept") or []}
+        if code not in codes:
+            missing.append((table, code))
+    assert not missing, missing

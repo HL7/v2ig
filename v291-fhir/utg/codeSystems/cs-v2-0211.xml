@@ -349,7 +349,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="2143">
@@ -362,7 +362,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="2165">
@@ -383,7 +383,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="2166">
@@ -404,7 +404,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
 </CodeSystem>

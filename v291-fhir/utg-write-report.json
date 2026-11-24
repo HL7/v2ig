@@ -9,16 +9,10 @@
     "needs-decision": 1
   },
   "tentativeOverrides": {
-    "count": 1,
-    "tables": [
-      "0292"
-    ],
-    "registerItems": [
-      "esc-0292-cdo-contradiction"
-    ],
-    "appliedThisRun": [
-      "0292"
-    ]
+    "count": 0,
+    "tables": [],
+    "registerItems": [],
+    "appliedThisRun": []
   },
   "ruledSuppressions": {
     "count": 16,
@@ -52,8 +46,9 @@
     ]
   },
   "ruledReclassifications": {
-    "count": 10,
+    "count": 11,
     "tables": [
+      "0292",
       "0347",
       "0350",
       "0351",
@@ -66,6 +61,7 @@
       "0895"
     ],
     "registerItems": [
+      "esc-0292-cdo-contradiction",
       "esc-0347-iso3166",
       "esc-0350-0351-not-domain-only",
       "esc-0459-unresolvable-oid",
@@ -82,6 +78,7 @@
       "0467"
     ],
     "appliedThisRun": [
+      "0292",
       "0347",
       "0350",
       "0351",
@@ -251,10 +248,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0006",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -699,10 +698,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0065",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -727,10 +728,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0066",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -804,10 +807,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0074",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -1568,10 +1573,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0131",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -2417,10 +2424,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0175",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -2755,10 +2764,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0191",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -3357,10 +3368,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0223",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -4948,25 +4961,23 @@
       "table": "0292",
       "name": "Vaccines Administered",
       "action": "value-set-only",
-      "reason": "The chapter declares no code system, but the table's own OID is registered in THO as a NamingSystem for an external one.",
+      "reason": "0292 is a real table, routed value set only over http://hl7.org/fhir/sid/cvx, consistent with 0227. The chapter's `Concept Domain Only: yes` flag is the error. No CodeSystem/v2-0292 is minted.",
       "written": [
         "valueSets/vs-v2-0292.xml"
       ],
       "systemUrl": "http://hl7.org/fhir/sid/cvx",
-      "resolvedBy": "THO NamingSystem for table OID 2.16.840.1.113883.12.292",
-      "tentativeOverride": {
+      "resolvedBy": "committee ruling, esc-0292-cdo-contradiction",
+      "ruledReclassification": {
         "table": "0292",
-        "gate": "concept-domain-only",
         "registerItem": "esc-0292-cdo-contradiction",
-        "chapterSays": "The table is flagged `Concept Domain Only: yes`, which stops classification at that gate, so nothing is written for the table at all.",
-        "guidePublishes": "The table is treated as a real one whose code system belongs to the CDC. The concept-domain-only gate is skipped and classification carries on, which reaches the table's own OID and resolves it through THO.",
-        "evidence": [
+        "ruling": "0292 is a real table, routed value set only over http://hl7.org/fhir/sid/cvx, consistent with 0227. The chapter's `Concept Domain Only: yes` flag is the error. No CodeSystem/v2-0292 is minted.",
+        "rationale": [
           "The chapter's own table-metadata grid for 0292 names the code system -- Full Name \"Vaccines Administered Code System\" -- and prints its canonical, http://hl7.org/fhir/sid/cvx, in the same section that declares the table domain-only.",
           "THO publishes a live ValueSet/v2-0292 composing from that same URI.",
           "THO's NamingSystem/CVX registers this table's own OID, 2.16.840.1.113883.12.292, against that URI.",
-          "Sibling table 0227 (MVX) is the same shape -- an external code system reached through a NamingSystem on the table's own OID -- is flagged `Concept Domain Only: no`, and is published.",
-          "None of the 14 tables typed `External` routes to code-system-and-value-set, so reading this one as external is the ordinary treatment rather than a new one."
-        ]
+          "Sibling table 0227 (MVX) is the same shape and is flagged `Concept Domain Only: no`, and is published."
+        ],
+        "unresolvedSystem": null
       },
       "valueSetVersion": {
         "version": "3.0.0",
@@ -13578,9 +13589,10 @@
       "resolvedBy": "published URI",
       "codeSystemVersion": {
         "version": "4.0.0",
-        "reason": "Changed: purpose.",
+        "reason": "Changed: concept, purpose.",
         "incremented": true,
         "triggers": [
+          "concept",
           "purpose"
         ],
         "judgement": [],

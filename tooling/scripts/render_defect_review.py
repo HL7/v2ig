@@ -164,31 +164,6 @@ CLASSES = OrderedDict([
 # `esc-retain-known-errors` is absent deliberately: it is the blanket policy
 # question this list replaces. See SUPERSEDED below.
 CLASSIFICATION = {
-    "esc-heading-styles": (
-        "presentation",
-        "Two headings styled Normal instead of Heading 3. Affects navigation "
-        "of the document and nothing else."),
-    "esc-full-name-copy-paste": (
-        "presentation",
-        "The same copy-paste beyond the UCUM tables. Separating genuine "
-        "exceptions from errors needs somebody who knows the tables."),
-    "esc-placeholder-metadata": (
-        "presentation",
-        "Literal noObject and noDescription placeholder text reaching print. "
-        "The 0560 half of it is a content error and is listed there."),
-    "esc-conflicting-descriptions": (
-        "presentation",
-        "Five concept domains given two different descriptions within the "
-        "chapter. Reconcilable at source without deciding anything."),
-    "esc-oid-conflicts": (
-        "wrong-identifier",
-        "One OID on two artifacts, for 0001 and 0719. An identifier that "
-        "identifies two things identifies neither. The third conflict, "
-        "0078, was removed rather than adjudicated."),
-    "esc-table-oid-unpublished": (
-        "wrong-identifier",
-        "The Table OID arc is published nowhere. A default rather than a "
-        "decision, which is why it is worth making one."),
     "esc-gp2-oce-siblings": (
         "wrong-identifier",
         "Four GP2 tables publishing CMS I/OCE content, if that is what it "
@@ -200,65 +175,11 @@ CLASSIFICATION = {
         "FHIR 3.3 ballot draft and a PHIN VADS entry the CDC is "
         "decommissioning. Neither is a location anything should be bound "
         "to, so the table has no usable value set identity at all."),
-    "esc-0292-cdo-contradiction": (
-        "self-contradiction",
-        "Flagged concept-domain-only in the same section that names its code "
-        "system and prints its canonical. The guide deviates tentatively "
-        "under ADR-0011."),
-    "esc-0340-code-grid-misuse": (
-        "self-contradiction",
-        "The code grid lists code systems rather than codes, so the grid "
-        "does not mean what a grid means elsewhere."),
-    "esc-0954-cld-exclude": (
-        "self-contradiction",
-        "The logical definition would include an abstract concept THO's "
-        "equivalent excludes. Either an omitted clause or a deliberate "
-        "divergence; the chapter does not say which."),
-    "esc-0823-not-in-tho": (
-        "self-contradiction",
-        "The chapter publishes a table THO has nothing for, and the guide "
-        "cannot settle it mechanically."),
-    "esc-deprecation-flag-contradicts-status": (
-        "self-contradiction",
-        "191 concepts say they are active and deprecated at once. The "
-        "largest single class by concept count."),
-    "esc-0460-user-defined-mint": (
-        "representation",
-        "Whether a user-defined table gets a minted code system. Sharper "
-        "since 0411 was ruled concept-domain-only: 0460 is now the only "
-        "minted canonical in the corpus."),
-    "esc-punctuation-codes": (
-        "representation",
-        "Twenty-three concepts whose code is nothing but punctuation. Part "
-        "placeholder, part real symbol; the split needs review per code."),
-    "esc-0560-content": (
-        "content-error",
-        "A table named Quantity Units publishing four time units out of five "
-        "codes. THO carries the same error, so a unilateral fix forks them."),
-    "esc-duplicate-tables": (
-        "content-error",
-        "Two pairs of tables duplicating each other. The 0567/0568 half is "
-        "now settled; 0929 and 0930 remain."),
-    "esc-tho-definition-differences": (
+    "esc-concepts-absent-from-chapter": (
         "tho-divergence",
-        "Five concept domain definitions where the two bodies disagree about "
-        "what a domain means."),
-    "esc-tho-descriptions-say-more": (
-        "tho-divergence",
-        "THO's descriptions carry content the chapter's do not."),
-    "esc-v2tables-domain-gaps": (
-        "tho-divergence",
-        "Gaps in CodeSystem/v2-tables' concept domain coverage."),
-    "esc-v2tables-siteadministered": (
-        "tho-divergence",
-        "A misspelled concept domain name in THO's own index."),
-    "esc-v2tables-retirement": (
-        "tho-divergence",
-        "Whether CodeSystem/v2-tables should be retired at all."),
-    "esc-description-editorial-carveout": (
-        "tho-divergence",
-        "Which description differences count as editorial. The carve-out "
-        "this guide applies is its own reading of the policy."),
+        "Codes THO carries that Chapter 2C does not list, in nine tables. "
+        "Whether they are retired decides what both bodies publish; the "
+        "guide applies an interim status meanwhile."),
 }
 
 # The blanket question this list replaces, and what was said about it. Kept

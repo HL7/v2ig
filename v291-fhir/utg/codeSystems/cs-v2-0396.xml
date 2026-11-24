@@ -173,16 +173,12 @@
       <valueString value="ID of the alphabetical Index ICD-10-GM-2010"/>
     </property>
     <property>
-      <code value="status"/>
-      <valueCode value="active"/>
-    </property>
-    <property>
       <code value="v2-concCommentAsPub"/>
       <valueString value="ID of the alphabetical Index ICD-10-GM-2010. Alpha-ID."/>
     </property>
     <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
+      <code value="status"/>
+      <valueCode value="active"/>
     </property>
   </concept>
   <concept id="4049">
@@ -194,16 +190,12 @@
       <valueString value="ID of the alphabetical Index ICD-10-GM-2011"/>
     </property>
     <property>
-      <code value="status"/>
-      <valueCode value="active"/>
-    </property>
-    <property>
       <code value="v2-concCommentAsPub"/>
       <valueString value="ID of the alphabetical Index ICD-10-GM-2011. Alpha-ID."/>
     </property>
     <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
+      <code value="status"/>
+      <valueCode value="active"/>
     </property>
   </concept>
   <concept id="4024">
@@ -218,10 +210,6 @@
       <code value="status"/>
       <valueCode value="active"/>
     </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
-    </property>
   </concept>
   <concept id="4025">
     <code value="ALPHAID2013"/>
@@ -234,10 +222,6 @@
     <property>
       <code value="status"/>
       <valueCode value="active"/>
-    </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
     </property>
   </concept>
   <concept id="4026">
@@ -252,10 +236,6 @@
       <code value="status"/>
       <valueCode value="active"/>
     </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
-    </property>
   </concept>
   <concept id="4027">
     <code value="ALPHAID2015"/>
@@ -269,10 +249,6 @@
       <code value="status"/>
       <valueCode value="active"/>
     </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
-    </property>
   </concept>
   <concept id="4028">
     <code value="ALPHAID2016"/>
@@ -285,10 +261,6 @@
     <property>
       <code value="status"/>
       <valueCode value="active"/>
-    </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
     </property>
   </concept>
   <concept id="55008">
@@ -1273,16 +1245,12 @@
       <valueString value="German Major Diagnostic Codes v2009"/>
     </property>
     <property>
-      <code value="status"/>
-      <valueCode value="active"/>
-    </property>
-    <property>
       <code value="v2-concCommentAsPub"/>
       <valueString value="German Major Diagnostic Codes version 2009."/>
     </property>
     <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
+      <code value="status"/>
+      <valueCode value="active"/>
     </property>
   </concept>
   <concept id="55015">
@@ -1870,16 +1838,12 @@
       <valueString value="ICD German modification for 2010"/>
     </property>
     <property>
-      <code value="status"/>
-      <valueCode value="active"/>
-    </property>
-    <property>
       <code value="v2-concCommentAsPub"/>
       <valueString value="ICD German modification for 2010"/>
     </property>
     <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
+      <code value="status"/>
+      <valueCode value="active"/>
     </property>
   </concept>
   <concept id="4137">
@@ -1891,16 +1855,12 @@
       <valueString value="ICD German modification for 2011"/>
     </property>
     <property>
-      <code value="status"/>
-      <valueCode value="active"/>
-    </property>
-    <property>
       <code value="v2-concCommentAsPub"/>
       <valueString value="ICD German modification for 2011"/>
     </property>
     <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
+      <code value="status"/>
+      <valueCode value="active"/>
     </property>
   </concept>
   <concept id="4029">
@@ -1915,10 +1875,6 @@
       <code value="status"/>
       <valueCode value="active"/>
     </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
-    </property>
   </concept>
   <concept id="4030">
     <code value="ICD10GM2013"/>
@@ -1931,10 +1887,6 @@
     <property>
       <code value="status"/>
       <valueCode value="active"/>
-    </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
     </property>
   </concept>
   <concept id="4031">
@@ -1949,10 +1901,6 @@
       <code value="status"/>
       <valueCode value="active"/>
     </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
-    </property>
   </concept>
   <concept id="4032">
     <code value="ICD10GM2015"/>
@@ -1966,10 +1914,6 @@
       <code value="status"/>
       <valueCode value="active"/>
     </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
-    </property>
   </concept>
   <concept id="4033">
     <code value="ICD10GM2016"/>
@@ -1982,10 +1926,6 @@
     <property>
       <code value="status"/>
       <valueCode value="active"/>
-    </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
     </property>
   </concept>
   <concept id="55030">
@@ -2904,16 +2844,12 @@
       <valueString value="Source: OPS Operationen- und Prozedurenschlussel 2010"/>
     </property>
     <property>
-      <code value="status"/>
-      <valueCode value="active"/>
-    </property>
-    <property>
       <code value="v2-concCommentAsPub"/>
       <valueString value="Source: OPS Operationen- und Prozedurenschluessel 2010."/>
     </property>
     <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
+      <code value="status"/>
+      <valueCode value="active"/>
     </property>
   </concept>
   <concept id="4198">
@@ -2925,16 +2861,12 @@
       <valueString value="Source: OPS Operationen- und Prozedurenschlussel 2011"/>
     </property>
     <property>
-      <code value="status"/>
-      <valueCode value="active"/>
-    </property>
-    <property>
       <code value="v2-concCommentAsPub"/>
       <valueString value="Source: OPS Operationen- und Prozedurenschluessel 2011."/>
     </property>
     <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
+      <code value="status"/>
+      <valueCode value="active"/>
     </property>
   </concept>
   <concept id="4034">
@@ -2949,10 +2881,6 @@
       <code value="status"/>
       <valueCode value="active"/>
     </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
-    </property>
   </concept>
   <concept id="4035">
     <code value="OPS2013"/>
@@ -2965,10 +2893,6 @@
     <property>
       <code value="status"/>
       <valueCode value="active"/>
-    </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
     </property>
   </concept>
   <concept id="4036">
@@ -2983,10 +2907,6 @@
       <code value="status"/>
       <valueCode value="active"/>
     </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
-    </property>
   </concept>
   <concept id="4037">
     <code value="OPS2015"/>
@@ -3000,10 +2920,6 @@
       <code value="status"/>
       <valueCode value="active"/>
     </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
-    </property>
   </concept>
   <concept id="4038">
     <code value="OPS2016"/>
@@ -3016,10 +2932,6 @@
     <property>
       <code value="status"/>
       <valueCode value="active"/>
-    </property>
-    <property>
-      <code value="v2-table-deprecated"/>
-      <valueCode value="2.9"/>
     </property>
   </concept>
   <concept id="55037">

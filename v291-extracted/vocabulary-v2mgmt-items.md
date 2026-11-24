@@ -19,138 +19,15 @@ this file.
 
 ## Contents
 
-1. [Table 0560 _Quantity Units_ publishes time units, and THO carries the same error](#1) — 0560
-2. [The copy-pasted Full Name is not confined to the UCUM tables](#2) — 0001, 0125, 0180, 0203, 0458, 0820 and others
-3. [Two tables publish literal placeholder text — `noObject` and `noDescription`](#3) — 0560, 0910
-4. [Two pairs of tables are duplicates of each other](#4) — 0567 / 0929, 0568 / 0930
-5. [Five concept domains are given two different descriptions within Chapter 2C](#5) — 5 concept domains
-6. [Five concept domain definitions differ between Chapter 2C and THO](#6) — 0952, 0967, 0675, 0066, 0626
-7. [Twenty-three concepts have a code that is nothing but punctuation](#7) — 0005, 0066, 0093, 0200, 0255, 0291, 0359, 0365, 0366, 0367, 0418, 0466, 0487, 0492, 0505, 0523, 0544
-8. [Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned](#8) — 0956
-9. [Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them](#9) — 0466, 0468, 0469, 0470
-10. [Table 0954's logical definition would include an abstract concept THO's equivalent excludes](#10) — 0954, 0957
-11. [Table 0292 _Vaccines Administered_ is flagged concept domain only and names a code system in the same section](#11) — 0292
-12. [Table 0823 _Sexual Orientation_ draws on three code systems and has no value set in THO](#12) — 0823
-13. [What should a user-defined table produce? Three of them were treated three different ways](#13) — 0093
-14. [Table 0340's code grid lists code systems, not codes](#14) — 0340
-15. [Two table headings are styled `Normal` instead of `Heading 3`](#15) — 0685, 0767
-16. [THO's `v2-tables` names 35 concept domains that `conceptdomains` does not define](#16) — 35 tables in v2-tables, none of them in Chapter 2C 2.9.1
-17. [`v2-tables` misspells the concept domain for table 0034 as `SiteAdminstered`](#17) — 0034
-18. [Should `CodeSystem/v2-tables` be retired?](#18) — v2-tables, all 628 entries
-19. [Three artifacts where one OID would end up naming two things, which versioning cannot reconcile](#19) — 0001, 0719
-20. [Chapter 2C gives every table its own OID, and this guide publishes it nowhere](#20) — 798 tables
-21. [191 concepts say they are active and deprecated as of 2.9 at the same time](#21) — 0003, 0006, 0065, 0066, 0074, 0076, 0104, 0131, 0163, 0175, 0191, 0200, 0207, 0211, 0223, 0272, 0277, 0278, 0279, 0281, 0291, 0294, 0354, 0359, 0365, 0366, 0367, 0391, 0396, 0418, 0440, 0474, 0487, 0492, 0544, 0916
-22. [How far does the description “editorial corrections” carve-out reach?](#22) — policy; 12 descriptions, 25 concepts
-23. [Two THO descriptions carry text the chapter's do not, including THO documenting its own error](#23) — 0227, 0719
+1. [Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned](#1) — 0956
+2. [Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them](#2) — 0466, 0468, 0469, 0470
+3. [Codes THO carries that Chapter 2C does not list: should they be retired?](#3) — 0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223
 
 ---
 
 <a id="1"></a>
 
-## 1. Table 0560 _Quantity Units_ publishes time units, and THO carries the same error
-
-**Tables:** 0560  
-**Goes to:** V2 Management + TSMG
-
-The table is named Quantity Units, its concept domain is “the domain of possible values that specify the adjustment quantity”, and it is bound to `ADJ-6`. The five codes it publishes are `FL` Units, `HS` Hours, `DY` Days, `MN` Month and `YY` Years. Four of the five are units of _time_. This is not a difference between the chapter and THO: `CodeSystem/v2-0560` in `hl7.terminology.r5` v3.0.0 publishes those same five concepts. Both are wrong in the same way, so correcting one without the other would fork them. The chapter also contradicts itself here — the table metadata says `Type: User` and “No suggested values”, and then lists five values. **There is a second, sharper problem.** Chapter 2C's code system block for 0560 is the `noObject` / `noDescription` placeholder — the chapter does not declare a code system for this table at all. THO nevertheless publishes both `CodeSystem/v2-0560` and `ValueSet/v2-0560`, and so does the UTG repository. So THO has minted a code system for a table whose source declares none. Of the tables this project treats as concept domain only, **0560 is the only one where THO carries resources**; 0910 carries the identical placeholder and THO has nothing for it, which is the treatment that looks correct.
-
-**The ask:** Is this table salvageable, or is it a concept domain with no usable code system? If it is to be fixed, the fix has to be coordinated with TSMG so Chapter 2C and THO move together. **This project's working decision changed on 2026-09-17 (ADR-0010): it now publishes both the CodeSystem and the ValueSet**, carrying the chapter's five codes. The earlier decision was concept domain only, and it was reversed because the `noObject` marker is contradicted by everything around it — the chapter's own five codes, the value set OID it prints, its `all codes` content logical definition, and THO's existing pair. Treating the marker as authoritative was losing published content _and_ putting us in conflict with THO rather than agreement with it. **The naming problem this item is really about is untouched by that change**: four of the five codes are still units of time under a table called Quantity Units, in our output and in THO's alike. That still needs V2 Management and TSMG together, and **we are not proposing to alter THO's existing records unilaterally.** The contradiction is stated in the guide itself, on the General questions page, so a reader meets it rather than having to find this register.
-
-<a id="2"></a>
-
-## 2. The copy-pasted Full Name is not confined to the UCUM tables
-
-**Tables:** 0001, 0125, 0180, 0203, 0458, 0820 and others  
-**Goes to:** V2 Management
-
-Checking the UCUM finding against the whole chapter turned up the same defect elsewhere. **412 of the 444 Code System Identification blocks follow the pattern `<Table Name> Code System` exactly**, which makes the exceptions easy to see. Some are legitimate — a table pointing at SNOMED CT or ISO 3166 should name that system, not itself. Others are the UCUM defect again, a name carried over from a different table: 0001 _Administrative Sex_ is named “Jurisdiction Gender Code System”, 0125 _Value Type_ is “Data Types”, 0180 _Masterfile Action Code_ is “Record-level Event Code”, 0203 _Identifier Type_ is “Practitioner ID Number Type”, 0458 _OCE Edit Code_ is “Reimbursement Action Code”, 0820 _Gender Harmony Concepts_ is “Personal Pronouns”. One more, 0232, begins with a stray hyphen: `- Insurance Company Contact Reason Code System`. Like the UCUM case, none of this reaches a generated resource; the emitted name and title come from the symbolic name.
-
-**The ask:** If the UCUM correction is approved as a technical correction, the same reasoning covers these. Someone who knows the tables needs to separate the genuine exceptions from the copy-paste errors — this project can produce the candidate list but cannot make that call.
-
-<a id="3"></a>
-
-## 3. Two tables publish literal placeholder text — `noObject` and `noDescription`
-
-**Tables:** 0560, 0910  
-**Goes to:** V2 Management
-
-Tables 0560 (Quantity Units) and 0910 (Acquisition Modality) each carry a Code System Identification block reading OID `-`, symbolic name `noObject`, description `noDescription`, and — again copy-pasted from somewhere else — `Full Name: Name Representation Code System`. These are not values; they are a tool's way of saying the field was left blank, and they were published. Worth noting that this placeholder appears in exactly these two sections and nowhere else in Chapter 2C, and that both are tables with no genuine code system. The placeholder is a reliable marker of the condition, not random noise. **The two tables have then been treated completely differently downstream, and that is the finding.** They present identically in the chapter: same placeholder block, same absence of a code system, both declaring a concept domain and a value set. **For 0910, THO has nothing** — no CodeSystem, no ValueSet, and neither does the UTG repository. The chapter declares no code system, so none was minted. That is the treatment that follows from the source. **For 0560, THO publishes both** `CodeSystem/v2-0560` and `ValueSet/v2-0560` at version 3.0.0, and so does UTG. The CodeSystem is `content: complete` and carries five concepts — `FL` Units, `DY` Days, `HS` Hours, `MN` Month, `YY` Years — under the title _Quantity Units_ and the description “HL7-defined code system of concepts specifying the adjustment quantity”. Four of the five are units of time. So a code system was minted at an HL7 canonical for a table whose source declares none, and the content it was filled with is the same content flagged as wrong elsewhere on this list. **Since 2026-09-17 this project publishes both 0560 resources (ADR-0010) and still writes nothing for 0910.** The two are separated on evidence rather than by name: the placeholder is overridden only where the chapter lists codes under it, THO publishes a code system at the table's own canonical, and the chapter declares a value set. 0560 is the only table in the corpus that meets all three; 0910 meets none. The placeholders themselves remain a defect in the published chapter either way.
-
-**The ask:** Two questions, and the second is the one that needs both groups. First, should the placeholder blocks be removed from the published chapter, and should a table with no code system simply have no Code System Identification block? Second: **0560 and 0910 present identically in the chapter and have been handled in opposite ways downstream.** Either 0910 is missing resources or 0560 has resources it should never have had. This project now follows THO on both — publishing 0560's pair and nothing for 0910 — which removes the divergence from published THO content but does not answer the question. Confirm whether that split is correct, or whether both tables should be treated the same way. **Nothing will be altered in THO's existing records on this project's initiative.**
-
-<a id="4"></a>
-
-## 4. Two pairs of tables are duplicates of each other
-
-**Tables:** 0567 / 0929, 0568 / 0930  
-**Goes to:** V2 Management
-
-Table 0567 and table 0929 are both named Weight Units, declare the concept domain `WeightUnits`, and publish the same four UCUM codes. Table 0568 and table 0930 are both Volume Units with the same three codes. In both pairs the older table's value set URI already points at the newer table's value set (`ValueSet/v2-0929`, `ValueSet/v2-0930`), so the chapter appears to know they are the same thing.
-
-**The ask:** Confirm the older numbers are deprecated in favour of the newer ones, and say so in the chapter. This IG needs to know whether to publish two resources or one with an alias.
-
-<a id="5"></a>
-
-## 5. Five concept domains are given two different descriptions within Chapter 2C
-
-**Tables:** 5 concept domains  
-**Goes to:** V2 Management
-
-A concept domain has one description by definition, so a domain described two different ways in the same chapter is a source defect rather than something this project can adjudicate. The generator emits the first description in document order, which keeps the output deterministic; the alternatives are recorded in the concept domain section of this report.
-
-**The ask:** Reconcile the five at source and say which description is correct.
-
-<a id="6"></a>
-
-## 6. Five concept domain definitions differ between Chapter 2C and THO
-
-**Tables:** 0952, 0967, 0675, 0066, 0626  
-**Goes to:** V2 Management + TSMG
-
-For 577 of the 582 shared concept domains, Chapter 2C and THO agree word for word. These five do not. Only 0952 is close enough for a word-level comparison to be meaningful — it differs by formatting and a stray space. The other four are wholly different texts, which usually means the two bodies have attached different meanings to the same domain rather than phrasing one meaning two ways. Under ADR-0008 D1 THO's wording is currently the one published.
-
-**The ask:** Reconcile the five between the two bodies. The four unrelated definitions matter more than the near-match: if Chapter 2C and THO genuinely disagree about what a domain means, choosing a wording does not fix that.
-
-<a id="7"></a>
-
-## 7. Twenty-three concepts have a code that is nothing but punctuation
-
-**Tables:** 0005, 0066, 0093, 0200, 0255, 0291, 0359, 0365, 0366, 0367, 0418, 0466, 0487, 0492, 0505, 0523, 0544  
-**Goes to:** V2 Management + TSMG
-
-Noticed in table 0291, whose code system carries a concept whose code is a single ellipsis character. Sweeping both Chapter 2C and THO's v2 code systems for the same shape — a code with no letter and no digit anywhere in it — found **23 concepts across 17 tables**. They are not one problem but three, and only the first is defensible. **Four are genuine codes and should be left alone.** `*` in 0255 and 0505, `#` in 0505 and `%` in 0523 all carry real definitions — _Indicates a percent change_, _The first service request in a cyclic group_. A single-character symbol is an awkward code but it is a code, and all four are in both sources. **Eighteen are an ellipsis placeholder masquerading as a concept** — 13 written as three full stops and 5 as the single ellipsis character. Their display text gives them away: _No suggested values defined_, _user-defined codes_, _see chapter 3_. These are rows that said “nothing to see here” in a printed table and were then loaded as though they were content. Nobody can send `...` in a message and mean anything by it. **Five tables carry the same placeholder twice.** 0291, 0365, 0366, 0367 and 0418 each have `...` (three full stops) _and_ `…` (one ellipsis character) as two separate concepts, with identical display text where they have any. That is one placeholder encoded two ways and minted as two codes. In 0418 the ellipsis concept has **no display text at all**. **This is overwhelmingly a THO problem rather than a chapter problem.** Sixteen of the 23 exist only in THO, six are in both, and one — 0093's `...` — is only in Chapter 2C. Every duplicate pair is THO-only. So the chapter has largely stopped publishing these and THO has gone on carrying them, which is the pattern this whole baseline exercise exists to correct. One further oddity: 0492's code is `??`, displayed _Inappropriate due to ..._ — a display that is itself truncated, beside a code that looks like a data-entry artefact.
-
-**The ask:** **Review all 23 and say which are real.** The recommendation is: keep the four symbol codes; retire the ellipsis placeholders, which were never concepts; and for the five duplicate pairs retire at least the redundant spelling even if the placeholder itself is kept. Nothing is proposed for this release — the chapter is reproduced as published, so 0093's placeholder is currently emitted as a concept and the THO-only ones are untouched. But these codes are in published code systems today, so retiring them is a change to content in the field and needs a decision from the owners rather than from this project. Listed in full below.
-
-| Table | Name | Code | Display | Appears in |
-|---|---|---|---|---|
-| 0005 | Race | ... | see chapter 3 | THO only |
-| 0066 | Employment Status | ... | see chapter 6 | THO only |
-| 0093 | Release Information | ... | user-defined codes | Chapter 2C only |
-| 0200 | Name Type | ... | No suggested values defined | THO only |
-| 0255 | Duration Categories | * | (asterisk) Life of the "unit" | Chapter 2C and THO |
-| 0291 | Subtype of Referenced Data | ... | Source RFC 2046 | THO only |
-| 0291 | Subtype of Referenced Data | … | Source RFC 2046 | THO only |
-| 0359 | Diagnosis Priority | ... | No suggested values defined | THO only |
-| 0365 | Equipment State | ... | (null) No state change | THO only |
-| 0365 | Equipment State | … | (null) No state change | THO only |
-| 0366 | Local/Remote Control State | ... | (null) No state change | THO only |
-| 0366 | Local/Remote Control State | … | (null) No state change | THO only |
-| 0367 | Alert Level | ... | (null) No level change | THO only |
-| 0367 | Alert Level | … | (null) No level change | THO only |
-| 0418 | Procedure Priority | ... | No suggested values defined | Chapter 2C and THO |
-| 0418 | Procedure Priority | … | (none) | THO only |
-| 0466 | Ambulatory Payment Classification Code | ... | No suggested values defined | Chapter 2C and THO |
-| 0487 | Specimen Type | ... | No suggested values | THO only |
-| 0492 | Specimen Appropriateness | ?? | Inappropriate due to ... | THO only |
-| 0505 | Cyclic Entry/Exit Indicator | # | The last service request in a cyclic group. | Chapter 2C and THO |
-| 0505 | Cyclic Entry/Exit Indicator | * | The first service request in a cyclic group | Chapter 2C and THO |
-| 0523 | Computation Type | % | Indicates a percent change | Chapter 2C and THO |
-| 0544 | Container Condition | ... | No suggested values | THO only |
-
-<a id="8"></a>
-
-## 8. Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned
+## 1. Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned
 
 **Tables:** 0956  
 **Goes to:** V2 Management + TSMG
@@ -159,9 +36,9 @@ Noticed in table 0291, whose code system carries a concept whose code is a singl
 
 **The ask:** **Something needs to happen for 0956 and nobody yet knows what.** This item exists to keep that fact from being lost, which is the whole of its present purpose. The question for V2 Management and TSMG is where the supervisory level / pay grade codes should live once PHIN VADS is gone: a THO value set created for the purpose, an external code system record pointing at whatever the CDC designates as the successor, or a decision that the table is not viable and should become concept domain only. **In the meantime this guide publishes no CodeSystem and no ValueSet for 0956**, by decision rather than by omission. Its concept domain `JobSupervisoryLevelorPayGrade` is published in `CodeSystem/conceptdomains` and is unaffected, so a binding to the domain remains expressible while the terminology question is settled.
 
-<a id="9"></a>
+<a id="2"></a>
 
-## 9. Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them
+## 2. Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them
 
 **Tables:** 0466, 0468, 0469, 0470  
 **Goes to:** Financial Management WG
@@ -170,159 +47,16 @@ Between 2026-11-05 and 2026-11-06 four tables in the GP1/GP2 pair were realigned
 
 **The ask:** **This is a question for the Financial Management Work Group**, which stewards both this vocabulary and the GP1/GP2 segments that use it, rather than for V2 Management. For each of the four: are the codes CMS's, published in the I/OCE specification, in the way 0458, 0459, 0460 and 0467's are? If so each needs an external code system record in THO and a value set composing over it, and this guide should stop publishing a CodeSystem for it — the same treatment the other four just received. If the codes are genuinely HL7's, nothing changes and this item closes with that on the record. **Nothing is being changed for these four in the meantime.** They continue to publish a CodeSystem and a ValueSet at their existing canonicals exactly as before, so no answer is urgent and no artifact is at risk while the question is open.
 
-<a id="10"></a>
+<a id="3"></a>
 
-## 10. Table 0954's logical definition would include an abstract concept THO's equivalent excludes
+## 3. Codes THO carries that Chapter 2C does not list: should they be retired?
 
-**Tables:** 0954, 0957  
-**Goes to:** V2 Management + TSMG
-
-Both tables define their value set as a subtree of `v3-ObservationValue`. 0957 _Employment Status_ says it in two clauses — _Include codes … where concept is-a `_EmploymentStatus`_, then _Exclude codes where code = `_EmploymentStatus`_. That second clause matters: in FHIR, an `is-a` filter includes the concept it is rooted at, and `_EmploymentStatus` is an abstract grouper that should never be sent in a message. The exclusion is what makes the value set mean “the actual statuses”. **0954 _Work Schedule_ has the include clause and no exclude clause**, so read literally its value set contains the abstract `_WorkSchedule` grouper. THO's own `ValueSet/v3-WorkScheduleODH` **does** exclude it, and is otherwise identical to 0957's shape. So either the chapter dropped a clause from 0954, or the two tables genuinely differ — and nothing in the text says which. This project builds what the chapter says, so **the generated `ValueSet/v2-0954` currently has no exclude** and differs from THO on exactly this point. **There is a second line of defence, and it is the reason this is worth stating carefully rather than simply fixing.** Both groupers carry `notSelectable = true` as a concept property in THO's `CodeSystem/v3-ObservationValue` — verified on both `_WorkSchedule` and `_EmploymentStatus`. A terminology server that honours that property will keep the abstract concept out of the expansion whether or not the value set excludes it, which makes the exclude clause _optional_ rather than load-bearing. But `notSelectable` is an advisory property, and honouring it in expansion is a matter of server implementation rather than something the value set can require. An explicit exclude does not depend on any server behaviour; relying on the property does.
-
-**The ask:** Confirm that 0954 is missing an _Exclude codes where code = `_WorkSchedule`_ clause, in which case it is a technical correction and one line to apply. If the omission is deliberate, say so, because the value set then diverges from THO's and somebody will raise it again. The recommendation is to add it regardless of the `notSelectable` safety net: the clause costs nothing, it makes 0954 consistent with its sibling 0957 and with THO, and it removes a dependency on how a given expansion engine treats an advisory property.
-
-<a id="11"></a>
-
-## 11. Table 0292 _Vaccines Administered_ is flagged concept domain only and names a code system in the same section
-
-**Tables:** 0292  
+**Tables:** 0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223  
 **Goes to:** V2 Management
 
-The concept domain block sets `Concept Domain Only: yes`. The table metadata grid a few lines further down gives `Full Name: Vaccines Administered Code System` and `URI: http://hl7.org/fhir/sid/cvx`. Both are in the published section and they cannot both be acted on: a concept domain has no code system and no value set, and a table that prints a code system canonical is not a concept domain. **Four independent signals say the grid is right and the flag is wrong** — and that the code system belongs to the CDC rather than to HL7. **One:** THO publishes `ValueSet/v2-0292`, `status: active`, and its entire compose is a single bare include of `http://hl7.org/fhir/sid/cvx` — exactly the canonical the chapter prints. **Two:** `NamingSystem/CVX` registers table 0292's own table OID, `2.16.840.1.113883.12.292`, against that URI, and calls the URI the “official canonical URL going forward”. THO's own registry ties the table OID and the CDC code system together. **Three: the sibling table is answered the other way.** `0227` _Manufacturers of Vaccines (MVX)_ is the other half of the same CDC vaccine pair — same steward (OO), the same PHIN VADS prose in its description, the same `Full Name`-plus-`URI` shape in its table grid — and it is flagged `Concept Domain Only: no`. It is published, as a value set over `http://hl7.org/fhir/sid/mvx` resolved through `NamingSystem/MVX`, which is ADR-0008 D8. Two halves of one pair should not be classified differently. (The chapter also types 0227 _Imported_ and 0292 _External_, which is a further inconsistency between them rather than a reason for the difference.) **Four:** of the 14 tables Chapter 2C types `External`, **not one** resolves to a code system of its own. Setting 0292 aside, six are concept domain only, three cannot be settled mechanically, and every one of the four this guide writes a resource for — 0820, 0952, 0955, 0958 — is value set only over somebody else's system. 0292 fits that shape exactly.
+Each of these nine tables has codes in THO, flagged `v2-table-deprecated` 2.9, that Chapter 2C does not list at all. It is hard to believe that, for example, `0074`'s IMG, PAR, PAT and URN really should be missing. Table `0191` raises a larger question: its text says it was replaced by IANA MIME types after v2.6, so the whole code system and value set may be candidates for retirement. In `0223`, D _Spouse dependent_ duplicates S _Spouse Dependent_ apart from capitalisation. The question has been sent to V2 Management with the attachment `v291-extracted/absent-concepts-v2mgmt-2026-11-24.html`.
 
-**The ask:** Confirm that 0292 should be routed **value set only**, its value set composing over `http://hl7.org/fhir/sid/cvx`, consistent with 0227 and with the external-code-system rule in ADR-0008 Batch A — and that the `Concept Domain Only: yes` flag is the error. **Minting a `CodeSystem/v2-0292` would be the wrong answer**, and it is worth saying so explicitly because it is the shape most of the corpus takes. The chapter publishes zero codes for this table, so there would be nothing to put in it; THO deliberately carries no CodeSystem for CVX, only the NamingSystem; and a `v2-0292` code system would claim the table OID that `NamingSystem/CVX` has already bound to the CDC's URI. **This guide tentatively publishes 0292 as a real table** on that reading rather than writing nothing for it, because writing nothing discards the one thing the chapter states unambiguously: which code system the table draws on. It is flagged in the guide as needing attention, so the tentative reading is visible rather than silent, and it is reverted if the ruling goes the other way.
-
-<a id="12"></a>
-
-## 12. Table 0823 _Sexual Orientation_ draws on three code systems and has no value set in THO
-
-**Tables:** 0823  
-**Goes to:** V2 Management + TSMG
-
-The table is `Type: HL7-EXT`, stewarded by PA, and declares three code systems — SNOMED CT, `DataAbsentReason` and `NullFlavor`. Drawing a value set from three code systems is perfectly normal, and the table does print its five codes. **What is missing is the value set itself: THO publishes no `ValueSet/v2-0823`.** The writer cannot proceed because the chapter does not state which of the three declared systems each code belongs to, so it emits nothing. The pattern is worth noting: this is the sister table to `0821` _Gender Identity_, built the same way and recorded above for having its grid emptied in publication. Both are Gender Harmony Project material. The plausible reading is that both were entered into Chapter 2C in anticipation of a V2 implementation that was subsequently not carried through — which would explain why one lost its codes and the other never got a value set in THO.
-
-**The ask:** Confirm whether tables 0821 and 0823 are live commitments or abandoned ones. If live, the per-code system assignments are needed before a value set can be generated, and a `ValueSet/v2-0823` needs to exist in THO. If they were dropped, say so and this project will record them as published-but-unimplemented rather than as blockers.
-
-<a id="13"></a>
-
-## 13. What should a user-defined table produce? Three of them were treated three different ways
-
-**Tables:** 0093  
-**Goes to:** V2 Management
-
-`0460` _Denial or Rejection Code_ and `0411` _Supplemental Service Information Values_ are the **only two tables in the whole chapter** for which this project mints a new CodeSystem canonical — every other code-bearing table either reuses a THO canonical or draws on another authority's code system. Both are `Type: User`. A user-defined table is by definition a set of suggested values that an implementation is expected to replace, so minting `CodeSystem/v2-0460` publishes suggestions with the authority of a standard code system. **The chapter is not consistent about this.** Compare `0093` _Release Information_, also `Type: User`, which is declared concept-domain-only and so produces no code system and no value set at all — even though it lists `Y` and `N` in its grid. Three user tables, three outcomes: 0460 and 0411 get minted resources, 0093 gets nothing. Nothing in the chapter explains the difference. 0411 additionally has the defect already recorded above — the chapter prints a canonical for a resource that does not exist — and is a mess independent of this question.
-
-**The ask:** **Both of the minted canonicals this item was about are gone, and the question underneath them is still open.** 0411 was ruled concept-domain-only in October (`esc-0411-concept-domain-only`). 0460 was realigned in November as CMS I/OCE content (`esc-0460-oce-realignment`), which withdrew its minted CodeSystem for a reason specific to that table rather than as an answer to this one. **This guide now mints no CodeSystem canonical anywhere in the corpus.** What remains unanswered is the principle, and `0093` _Release Information_ is where it still bites: a `Type: User` table, declared concept-domain-only, listing `Y` and `N` in a grid that reaches no artifact. Decide what a user-defined table should produce — a CodeSystem and ValueSet like any other, a concept domain only, or a ValueSet whose codes are marked as examples — so that the next such table is handled by a rule rather than case by case. The answer no longer changes any published artifact; it decides what happens to 0093's codes and sets the precedent.
-
-<a id="14"></a>
-
-## 14. Table 0340's code grid lists code systems, not codes
-
-**Tables:** 0340  
-**Goes to:** V2 Management
-
-`0340` _Procedure Code Modifier_ is declared concept-domain-only, so this project writes nothing for it and nothing is blocked. But its code grid is not empty: it holds two rows, `CPTM` “CPT Modifier Code” and `HPC` “CMS (formerly HCFA) Procedure Codes (HCPCS)”, both with long comments citing the publishing body. **These are identifiers of external code systems, not concepts in a code system of the table's own.** The chapter is using the code grid for two incompatible purposes without distinguishing them, which is a trap for anyone generating resources from it mechanically — a naive reading mints a code system whose concepts are the names of other code systems. If the intent is that a procedure code modifier is drawn from CPT or HCPCS, those are external code systems that may warrant external code system records in THO.
-
-**The ask:** Confirm that 0340 is correctly concept-domain-only and that the two rows are documentation of candidate external code systems rather than codes. If they are meant to be usable, they need to be expressed as external code system references rather than as grid rows.
-
-<a id="15"></a>
-
-## 15. Two table headings are styled `Normal` instead of `Heading 3`
-
-**Tables:** 0685, 0767  
-**Goes to:** V2 Management
-
-Both tables are consequently absent from the document's own table of contents, and both were invisible to extraction until they were special-cased. Their content is complete and is extracted in full; the defect is in the styling of the published document. Recorded here for completeness — it is the smallest item on this list and needs nothing from this project.
-
-**The ask:** Fix the styles in a future publication.
-
-<a id="16"></a>
-
-## 16. THO's `v2-tables` names 35 concept domains that `conceptdomains` does not define
-
-**Tables:** 35 tables in v2-tables, none of them in Chapter 2C 2.9.1  
-**Goes to:** TSMG / UTG
-
-`CodeSystem/v2-tables` is THO's own index of V2 tables — 628 entries, each carrying properties including `vocab-domain`, the concept domain the table names. 624 entries carry a domain, and **37 of those name a concept that THO's own `conceptdomains` 3.0.0 does not contain**. This project's proposed additions happen to cover two of them (`DangerCode`, `Location`), leaving 35. **The gap is confined to tables the chapter has dropped.** All 35 sit among the 39 `v2-tables` entries that Chapter 2C 2.9.1 no longer carries at all, so no row of this guide is affected and nothing here is blocked. That also suggests the cause: when a table left the chapter its concept domain stopped being maintained, but its `vocab-domain` property stayed behind. Only three of the 39 are typed _no longer used_; the rest are still typed _HL7_ or _User_, so the index does not mark them as retired. **One caveat on how hard to push this.** `vocab-domain` is declared as type `string` rather than `code`, so it is not formally a reference into `conceptdomains` and nothing validates it. But 587 of 624 values do resolve, which makes the 37 look like drift rather than design.
-
-**The ask:** Confirm that `vocab-domain` is meant to resolve into `conceptdomains`. If it is, either the 35 missing domains should be restored, or the entries that name them should be marked as no longer used, or the property should be cleared for tables that have left the standard. If it is genuinely a free string with no such contract, that is worth stating, because readers will assume otherwise. Retyping it as `code` would let validation catch the next occurrence.
-
-<a id="17"></a>
-
-## 17. `v2-tables` misspells the concept domain for table 0034 as `SiteAdminstered`
-
-**Tables:** 0034  
-**Goes to:** TSMG / UTG
-
-`CodeSystem/v2-tables` gives table 0034 the `vocab-domain` `SiteAdminstered`, missing the second _i_ of _Administered_. The same entry's display is **SITE ADMINISTERED**, spelled correctly, which settles that this is a typo rather than a deliberate name. Neither `SiteAdminstered` nor a correctly spelled `SiteAdministered` exists in `conceptdomains`, so the property also resolves to nothing — it is one of the 35 gaps in `esc-v2tables-domain-gaps`. **This one is cheaper to fix than it looks, and it is worth being precise about why.** `v2-tables` is a convenience index that makes V2 table metadata available in THO. Nobody sends `SiteAdminstered` in a message and no instance data binds to it, so correcting the string breaks no implementation. That makes it a technical correction rather than a substantive change. **A typo in a real code, in a real code system, is a different problem entirely** — there the code is an identifier that implementations have already sent and stored, and the remedy is deprecation plus a correctly spelled replacement, not an edit. Nothing in that harder category has been found in the v2 tables so far; this item is deliberately not making that claim.
-
-**The ask:** Correct the `vocab-domain` value for table 0034 to `SiteAdministered` as a technical correction. The change should still be traceable — recorded in the UTG change history like any other edit — but it does not need the deprecate-and-replace treatment that a published code would. Separately, whether the corrected domain should then be _defined_ in `conceptdomains`, or the property cleared because table 0034 has left the standard, is part of `esc-v2tables-domain-gaps`.
-
-<a id="18"></a>
-
-## 18. Should `CodeSystem/v2-tables` be retired?
-
-**Tables:** v2-tables, all 628 entries  
-**Goes to:** V2 Management + TSMG
-
-`CodeSystem/v2-tables` is not a code system in the sense the rest of THO uses the term. Its 628 concepts are _table numbers_: the code is the number, the display is the table's name, and the content is a dozen properties carrying the table's OIDs, type, steward, binding strength and concept domain. Nobody sends `0005` in a V2 message meaning “table 5”. It is an index of metadata that was given a code system's shape because that was the container available. **THO's own description concedes that the index does not work.** Under the title line it reads: _“Please note that V2 Code System and Value Set URIs are present, but the URIs do not resolve. The addition of the appropriate THO artifacts for these are in progress.”_ The index's substance is pointers, and the description says the pointers are broken. Two items above are instances of exactly that: the `vocab-domain` property names 35 concept domains `conceptdomains` does not define, and one of those names is a typo. **Nothing depends on it definitionally.** Checked across all 4,177 files in the `hl7.terminology.r5` snapshot: **no ValueSet composes from it, no CodeSystem supplements it, and nothing binds to it.** Outside its own file the only references are three packaging entries — the `hl7.terminology` ImplementationGuide manifest, `List/v2-Publishing` and `List/v2-rendering` — and the UTG change-history bundles, which record edits made to it rather than use it. **The one real coupling argues for retirement rather than against it.** Fourteen properties in `CodeSystem/utg-concept-properties` carry the comment _“used only in v2-tables.xml”_: `v2-table-oid`, `v2-cs-oid`, `v2-cs-uri`, `v2-vs-oid`, `v2-vs-uri`, `v2-cs-version`, `v2-table-type`, `v2-table-deprecated`, `v2TblStatus`, `v2-binding`, `v2-where-used`, `v2-version-tbl-introduced`, `v2-version-csvs-introduced` and `vocab-domain`. Retiring `v2-tables` orphans all fourteen — which is another way of saying that fourteen property definitions exist to serve one artifact that nothing else reads. (`v2-table-deprecated` is the exception, and it is a problem in its own right; see the item below.) The case for keeping it is that a machine-readable index of V2 table metadata is genuinely useful — this guide had to rebuild most of the same information from the chapter. That is an argument for the index existing, not for it being a CodeSystem.
-
-**The ask:** Decide whether `CodeSystem/v2-tables` should be retired, and if so what takes its place. It carries no codes anyone sends, it has no definitional dependents, and its own description says its pointers do not resolve. **The reasoning is already in this register.** `esc-v2tables-siteadministered` argues that correcting a misspelled `vocab-domain` is a technical correction _because_ nobody sends that value in a message and no instance data binds to it. This item is the same observation taken one step further. If the index is worth keeping, the question is what shape it should have, because a CodeSystem whose concepts are not concepts will keep attracting the defects recorded above, and a reader who finds a code system in THO is entitled to assume its codes turn up in instances. If it is retired, the 14 properties that exist only to serve it should go with it, and this guide's per-table pages become where that information lives. Either way the answer needs both groups: V2 Management owns what the tables are, TSMG owns what THO publishes about them.
-
-<a id="19"></a>
-
-## 19. Three artifacts where one OID would end up naming two things, which versioning cannot reconcile
-
-**Tables:** 0001, 0719  
-**Goes to:** V2 Management + TSMG
-
-Two artifacts carry a different `identifier` OID in Chapter 2C than the one THO publishes at the same canonical URL, and a third would create the same breach from the other direction. **`CodeSystem/v2-0001` _Administrative Sex_:** the chapter gives `2.16.840.1.113883.18.458`, THO publishes `2.16.840.1.113883.18.2`. Both sit in the HL7 v2 code system arc, so neither is obviously a stray. This is the most widely implemented table in V2. The chapter's block is titled _Jurisdiction Gender Code System_, not _Administrative Sex_, and `...18.458` resolves to nothing anywhere in THO — so this may be a disagreement about _which code system_ the table points at rather than a mistyped digit. **`ValueSet/v2-0719`:** the chapter gives `2.16.840.1.113883.1.11.20429`, THO publishes `...20428`. These are adjacent but they are not near-misses: both are **v3** value set OIDs and both are in use, `...20428` for `ActInformationSensitivityPolicy`'s parent `InformationSensitivityPolicy` and `...20429` for `ActInformationSensitivityPolicy` itself. THO's `ValueSet/v2-0719` **shares** `...20428` with THO's own `v3-InformationSensitivityPolicy` — one OID on two artifacts — which fits THO's own description of 0719, that it “was created in THO in error due to an oversight in the import processing”. So the question is which v3 value set table 0719 corresponds to, not which digit is a typo. **`ValueSet/v2-0078` _Interpretation Codes_ is different in kind, and the difference is the point: _we_ create this one, THO does not.** Chapter 2C prints the canonical `http://terminology.hl7.org/ValueSet/v2-0078` for the table and the value set OID `2.16.840.1.113883.1.11.78`. THO publishes nothing at that canonical, so this is a first publication rather than a disagreement with an existing artifact. But `…1.11.78` is not free. THO's `ValueSet/v3-ObservationInterpretation` already carries it, on a value set whose content logical definition is _byte-identical_ to the one we would write: a single bare include of `CodeSystem/v3-ObservationInterpretation`, no filter, no enumerated concepts. It is the only ValueSet in the snapshot with either that OID or that compose. So publishing `v2-0078` at the chapter's canonical with the chapter's identifier puts **one OID on two artifacts** — the same policy breach this item already records for 0719. **Why this is not a versioning question.** The THO artifact versioning policy treats every other divergence found in this comparison as something a version increment covers. Identifiers are the exception: the policy states that an identifier cannot be changed or removed, that adding one makes it immutable, and that an identifier change requires a _new_ artifact rather than a new version — “extreme care must be taken with identifiers”. Publishing our OID at THO's canonical would therefore be a policy violation, not a bump. Every other artifact agrees. Counting the tables where Chapter 2C and THO _both_ give an OID for the same resource type: **395 of 396** code systems and **411 of 412** value sets carry identical identifiers. (0078 is not in that count: THO publishes no artifact at that canonical to compare against.)
-
-**The ask:** Adjudicate each OID. For 0001, establish which of `...18.458` and `...18.2` is the registered identifier for the Administrative Sex code system, and correct the other source. For 0719, establish whether `...20429` or `...20428` is right. Until both are settled this project publishes THO's identifier rather than the chapter's, because the policy forbids changing a published identifier and the canonical URL is THO's. **That is now enforced in the pipeline** rather than left as a recommendation: the identifier is the one element where the chapter does not win a disagreement, because an identifier is identity rather than content. Both conflicts are recomputed on every run, so neither can drift out of view. **A third option has been raised and needs ruling on: publish _both_ OIDs as identifiers.** `identifier` is 0..* on both CodeSystem and ValueSet, so it is mechanically available, and it would avoid choosing before the committees have. It is not obviously right: two identifiers on one artifact asserts that both OIDs name it, which for 0719 is demonstrably false — `...20429` names a different v3 value set, which THO also publishes. Carrying both would be defensible for 0001, where the two may be the same code system under two registrations, and misleading for 0719. **Please rule per artifact rather than as a blanket policy.** **0078 was the third conflict here and has been answered** — see `esc-0078-alias-of-v3`. V2 Management ruled on 2026-10-14 that the existing `v3-ObservationInterpretation` serves and no second artifact is created, which removed that collision rather than adjudicating it. **It is not a precedent for these two:** 0078's collision existed only because this guide was about to create the second artifact, and 0001 and 0719 are conflicts between artifacts that already exist.
-
-<a id="20"></a>
-
-## 20. Chapter 2C gives every table its own OID, and this guide publishes it nowhere
-
-**Tables:** 798 tables  
-**Goes to:** V2 Management + TSMG
-
-Chapter 2C carries **three** OIDs per table, in three separate metadata blocks, and they identify three different things: a **Table OID** in the `2.16.840.1.113883.12.*` arc (798 of 799 tables), a **Code System OID** in `...113883.18.*` (435 tables), and a **Value Set OID** in `...113883.21.*` (438 tables). THO uses the same two latter arcs for the same two resource types, so the code system and value set OIDs have an obvious home and are written to `CodeSystem.identifier` and `ValueSet.identifier`. **The table OID has no home.** In V2 the table is the thing with an identity; in FHIR that table becomes a code system _and_ a value set, and neither of them _is_ the table. So the `.12` OID is carried by no resource this guide publishes. That is not a decision anyone took — it is what happens by default when a one-to-one identifier meets a one-to-two split, and it means 798 published identifiers from the chapter appear in no output. Worth knowing before ruling: 50 of the 798 are not identifiers at all but the bare arc root `2.16.840.1.113883.1` with no leaf, on the 50 tables the chapter types _undefined_; and the table OID is not dead elsewhere — THO's own description of table 0227 cites PHIN VADS by the `.12.227` table OID, so implementers do resolve these.
-
-**The ask:** Decide where a V2 table OID belongs in a FHIR representation of that table, and whether this guide should start writing it. The options each say something different and none is free. Putting it on the **CodeSystem** says the code system is the table, which is wrong for the 24 value-set-only tables whose codes belong to another authority. Putting it on **both** resources asserts one identifier for two artifacts, which is the same shape as the defect registered at `esc-oid-conflicts`. Putting it on the **concept domain** concept has no `identifier` element to hold it. Putting it **nowhere** is the current behaviour and may well be right — but it should be a ruling rather than an accident, because the identifier is in the published chapter and its absence from the FHIR artifacts is silent.
-
-<a id="21"></a>
-
-## 21. 191 concepts say they are active and deprecated as of 2.9 at the same time
-
-**Tables:** 0003, 0006, 0065, 0066, 0074, 0076, 0104, 0131, 0163, 0175, 0191, 0200, 0207, 0211, 0223, 0272, 0277, 0278, 0279, 0281, 0291, 0294, 0354, 0359, 0365, 0366, 0367, 0391, 0396, 0418, 0440, 0474, 0487, 0492, 0544, 0916  
-**Goes to:** V2 Management
-
-**The contradiction.** **241 concepts across 36 code systems** carry the concept property `v2-table-deprecated` with the value `2.9`. Of those, **191 carry a concept `status` that is neither `deprecated` nor `retired`** — 169 say `active` and 22 say `N`. (`N` is now mapped to `active`, per the item above, so all 191 read `active`.) The other 50 do say `deprecated`, which is what the flag implies. So the two properties agree on 50 concepts and contradict each other on 191, and both values are the chapter's, reproduced faithfully. **The property is defined twice, at one URI, to mean two different things.** `CodeSystem/utg-concept-properties` defines `v2-table-deprecated` as a _table-level_ assertion — “Indicates that although still being published in the V2 international standard, **the table** has been deprecated in favor of alternative codes, and will be withdrawn in the future” — with the comment “used only in v2-tables.xml”. THO's individual v2 CodeSystems declare the same code at that same URI, `…utg-concept-properties#v2-table-deprecated`, describe it as “**Version of HL7** in which **the code** was deprecated”, and use it on concepts. Two definitions, one identifier. **The data settles which definition the values follow.** All 241 values are the string `2.9`, which is a version and not a yes. And `v2-tables` itself — the file the first definition says is the property's only user — carries it on **zero** of its 628 entries. The concept-level reading is the one in use; the table-level definition is the stale one. **What this does not say, because it bounds the ask.** **None of the 36 code systems has all of its concepts flagged.** It is 241 concepts out of the 2,230 those 36 contain, or 10.8%; the most affected is `0272` _Document Confidentiality Status_ at 6 of 9, the least `0487` _Specimen Type_ at 2 of 315. So this is a claim about individual codes, and `CodeSystem.status = active` is correct on all 36. Nothing here generalises to 0567 and 0568, where the whole table is deprecated and a different mechanism is needed.
-
-**The ask:** Confirm that a concept whose `v2-table-deprecated` is `2.9` should carry `status: deprecated`. One ruling resolves all 191, because there is nothing case-by-case about it: the flag says the code was deprecated in 2.9, and 2.9 has shipped. **This guide has not applied that, and is surfacing it for decision rather than fixing it.** Both the status and the flag are published values and both are reproduced, contradiction included. Changing 191 concept statuses is a content change to published normative material — which is the question the first item in this register asks in general terms — and it is not something to do on inference. Two smaller things should be settled alongside it. Give `v2-table-deprecated` a **single** definition, the concept-level one, since that is what the values are; or split it into two properties with two URIs, because at present one identifier means “this table is deprecated” in one place and “the version this code was deprecated in” in another. And decide whether the flag is still wanted once `status` says the same thing, or whether it becomes the record of _when_, which `status` cannot carry.
-
-<a id="22"></a>
-
-## 22. How far does the description “editorial corrections” carve-out reach?
-
-**Tables:** policy; 12 descriptions, 25 concepts  
-**Goes to:** TSMG
-
-The Code Systems versioning policy qualifies exactly one element: `CodeSystem.description` is “major unless only change is improved clarity or perform editorial corrections”. This project applies that where it can do so honestly — where our description and THO's contain exactly the same words in the same order, so that only punctuation or spacing moved. **12 descriptions across 7 tables** are waived on that basis, every one of them our `e.g.,` against THO's `e.g.`, or our `code system.` against THO's `code system .`. Three things about this need confirming. **First, the rule itself:** is a punctuation-only difference an editorial correction? **Second, the asymmetry it creates.** The carve-out is written against `description` alone, while `CodeSystem.concept (and all subelements)` is listed unqualified. So **4 concept definitions and 21 concept displays that differ from THO only in punctuation do increment**. A comma in a description is free; the same comma in a display costs a major version. This project has not smoothed that over, because guessing at an unwritten carve-out is how a pipeline quietly stops matching the rules it claims to follow — but it looks more like an oversight than a decision. **Third, the Value Sets policy has no equivalent carve-out at all**, so read literally it makes every description difference a major increment however trivial. This project treats `ValueSet.description` exactly as it treats `CodeSystem.description`, rather than encode an asymmetry believed to be a drafting slip.
-
-**The ask:** Confirm the punctuation waiver, say whether it should extend to concept definitions and displays, and confirm whether the missing ValueSet carve-out is deliberate. Each answer is a located change in this project; none of them is a rewrite.
-
-<a id="23"></a>
-
-## 23. Two THO descriptions carry text the chapter's do not, including THO documenting its own error
-
-**Tables:** 0227, 0719  
-**Goes to:** V2 Management + TSMG
-
-Of the description differences between this project's output and THO, all but two are punctuation. These two are not, and in both THO's text carries something the chapter's does not. **`ValueSet/v2-0227`:** THO's description ends with a link to the code system on PHIN VADS. The chapter's stops before it, so publishing the chapter's drops a working source reference for a code system HL7 does not itself maintain. **`ValueSet/v2-0719`:** THO's description ends “Note that this resource was created in THO in error due to an oversight in the import processing.” That is THO documenting its own mistake in the artifact's description. It is not something Chapter 2C should inherit, but it does say the artifact needs attention rather than a redraft — and 0719 is also one of the two artifacts with an OID conflict. This project publishes the chapter's description in both cases and increments the version. The merge fills an absent value from THO but never splices two pieces of prose together, because concatenating them would publish text neither source wrote.
-
-**The ask:** For 0227, decide whether the source reference should be carried into the chapter's description or dropped. For 0719, decide what should happen to a THO artifact whose own description says it was created in error — and settle that together with its OID conflict, since the two are likely the same story.
+**The ask:** For each code: should it really be missing from Chapter 2C, and if so, is it retired and inactive in THO? For 0191: should the code system and value set be retired? **What this guide publishes meanwhile** (the project lead's interim rule, 2026-11-20): where THO says `active`, the guide publishes `deprecated`, which is still active; where THO already says `deprecated`, the guide publishes `retired` with `inactive` true. Leaving them deprecated is the easy path, but retiring them is not hard and is a viable option.
 
 ---
 
@@ -347,6 +81,19 @@ came back.
 **Effect here:** No blanket rule is applied. The defects this question covered are listed individually, grouped into seven classes, in `defect-review.md`, each with its own decision to take; every one remains an open item on this guide's “What needs an answer” page. Until a class or instance is decided, this guide continues to reproduce the chapter and record the defect.
 
 The governing requirement for this IG is fidelity: it carries exactly what Chapter 2C publishes. That is easy to hold while the divergences are typographic. It becomes a real question when the published content is not merely untidy but wrong — and two of the items below are exactly that. Table 0560 publishes time units under the name Quantity Units, and table 0931 publishes an invalid UCUM code alongside a valid one that means the same thing. There is already a precedent pointing the other way: for 0931, **THO chose to correct rather than reproduce**. Its `ValueSet/v2-0931` drops the bad code and records the history in the display text of the good one. So the two bodies have, at least once, answered this question differently. **HL7's own errata guidance gives a usable test.** A technical correction is defined there as “a non-controversial change that alters a document so that it says what the WG intended to say”, typically repairing changes to normative content “that were not made, were incorrectly made, or were inconsistently made during the editing process”. That cleanly separates the items on this list into two kinds. The editing-process defects — table 0821's grid emptied in publication, table 0411's canonical printed for a resource that does not exist, the links to rendered pages where canonical URLs belong, the missing spaces after a period — are technical corrections on that definition. The content defects — 0931's invalid UCUM code, 0560's time units — change what the standard _means_, and for normative content the same guidance requires any substantive change to be balloted.
+
+<a id="esc-0560-content"></a>
+
+### Table 0560 _Quantity Units_ publishes time units, and THO carries the same error
+
+**Tables:** 0560  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: settled. This guide publishes THO's 0560 CodeSystem and ValueSet, carrying the chapter's five codes (ADR-0010). Whether the table's content is right is a question for a later Jira ticket, not this load.
+
+**Effect here:** None. The published pair already matches THO.
+
+The table is named Quantity Units, its concept domain is “the domain of possible values that specify the adjustment quantity”, and it is bound to `ADJ-6`. The five codes it publishes are `FL` Units, `HS` Hours, `DY` Days, `MN` Month and `YY` Years. Four of the five are units of _time_. This is not a difference between the chapter and THO: `CodeSystem/v2-0560` in `hl7.terminology.r5` v3.0.0 publishes those same five concepts. Both are wrong in the same way, so correcting one without the other would fork them. The chapter also contradicts itself here — the table metadata says `Type: User` and “No suggested values”, and then lists five values. **There is a second, sharper problem.** Chapter 2C's code system block for 0560 is the `noObject` / `noDescription` placeholder — the chapter does not declare a code system for this table at all. THO nevertheless publishes both `CodeSystem/v2-0560` and `ValueSet/v2-0560`, and so does the UTG repository. So THO has minted a code system for a table whose source declares none. Of the tables this project treats as concept domain only, **0560 is the only one where THO carries resources**; 0910 carries the identical placeholder and THO has nothing for it, which is the treatment that looks correct.
 
 <a id="esc-0821-blank-grid"></a>
 
@@ -387,6 +134,32 @@ The three codes are `degF` (status `D`, comment “typo”), `[degF]`, and `Cel`
 
 Every table in Chapter 2C backed by UCUM carries the same Code System Identification block — OID `2.16.840.1.113883.6.8`, symbolic name `ucum`, URI `http://unitsofmeasure.org` — with `Full Name: Donation Duration Units Code System`. Only 0932 is about donation duration; the name was copy-pasted across Weight Units, Volume Units and Temperature Units, twice over, since 0567/0568 duplicate 0929/0930. The name is wrong even on 0932. The code system being identified is UCUM, so its full name is the Unified Code for Units of Measure, not the name of whichever table happens to point at it.
 
+<a id="esc-full-name-copy-paste"></a>
+
+### The copy-pasted Full Name is not confined to the UCUM tables
+
+**Tables:** 0001, 0125, 0180, 0203, 0458, 0820 and others  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).
+
+**Effect here:** None. Resource names and titles come from symbolic names, not the chapter's Full Name, so no published resource carries the copied text.
+
+Checking the UCUM finding against the whole chapter turned up the same defect elsewhere. **412 of the 444 Code System Identification blocks follow the pattern `<Table Name> Code System` exactly**, which makes the exceptions easy to see. Some are legitimate — a table pointing at SNOMED CT or ISO 3166 should name that system, not itself. Others are the UCUM defect again, a name carried over from a different table: 0001 _Administrative Sex_ is named “Jurisdiction Gender Code System”, 0125 _Value Type_ is “Data Types”, 0180 _Masterfile Action Code_ is “Record-level Event Code”, 0203 _Identifier Type_ is “Practitioner ID Number Type”, 0458 _OCE Edit Code_ is “Reimbursement Action Code”, 0820 _Gender Harmony Concepts_ is “Personal Pronouns”. One more, 0232, begins with a stray hyphen: `- Insurance Company Contact Reason Code System`. Like the UCUM case, none of this reaches a generated resource; the emitted name and title come from the symbolic name.
+
+<a id="esc-placeholder-metadata"></a>
+
+### Two tables publish literal placeholder text — `noObject` and `noDescription`
+
+**Tables:** 0560, 0910  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: settled. This guide follows THO on both tables, publishing 0560's pair and nothing for 0910. The placeholder text itself reaches no resource.
+
+**Effect here:** None.
+
+Tables 0560 (Quantity Units) and 0910 (Acquisition Modality) each carry a Code System Identification block reading OID `-`, symbolic name `noObject`, description `noDescription`, and — again copy-pasted from somewhere else — `Full Name: Name Representation Code System`. These are not values; they are a tool's way of saying the field was left blank, and they were published. Worth noting that this placeholder appears in exactly these two sections and nowhere else in Chapter 2C, and that both are tables with no genuine code system. The placeholder is a reliable marker of the condition, not random noise. **The two tables have then been treated completely differently downstream, and that is the finding.** They present identically in the chapter: same placeholder block, same absence of a code system, both declaring a concept domain and a value set. **For 0910, THO has nothing** — no CodeSystem, no ValueSet, and neither does the UTG repository. The chapter declares no code system, so none was minted. That is the treatment that follows from the source. **For 0560, THO publishes both** `CodeSystem/v2-0560` and `ValueSet/v2-0560` at version 3.0.0, and so does UTG. The CodeSystem is `content: complete` and carries five concepts — `FL` Units, `DY` Days, `HS` Hours, `MN` Month, `YY` Years — under the title _Quantity Units_ and the description “HL7-defined code system of concepts specifying the adjustment quantity”. Four of the five are units of time. So a code system was minted at an HL7 canonical for a table whose source declares none, and the content it was filled with is the same content flagged as wrong elsewhere on this list. **Since 2026-09-17 this project publishes both 0560 resources (ADR-0010) and still writes nothing for 0910.** The two are separated on evidence rather than by name: the placeholder is overridden only where the chapter lists codes under it, THO publishes a code system at the table's own canonical, and the chapter declares a value set. 0560 is the only table in the corpus that meets all three; 0910 meets none. The placeholders themselves remain a defect in the published chapter either way.
+
 <a id="esc-0347-iso3166"></a>
 
 ### Table 0347 _State/Province_ gives ISO 3166 part 1's URI for a part 2 code system, and calls a partial value set “all codes”
@@ -413,6 +186,45 @@ The Code System Identification block correctly identifies ISO 3166-2 — OID `1.
 
 Tables 0929 and 0930 give their Content Logical Definition as “enumerated per table content”, which is accurate. Tables 0931 and 0932 say “all codes” while doing exactly the same thing — listing two or three UCUM codes. Read literally, “all codes” against UCUM would be every unit of measure in existence. THO reads all four the same way and enumerates in every case.
 
+<a id="esc-duplicate-tables"></a>
+
+### Two pairs of tables are duplicates of each other
+
+**Tables:** 0567 / 0929, 0568 / 0930  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: settled by `esc-0567-0568-deprecation` (2026-09-23). 0567 and 0568 should never have been created; THO retires their value sets by a separate Jira ticket, and this guide does nothing with them.
+
+**Effect here:** None beyond that ruling: 0567 and 0568 are withheld.
+
+Table 0567 and table 0929 are both named Weight Units, declare the concept domain `WeightUnits`, and publish the same four UCUM codes. Table 0568 and table 0930 are both Volume Units with the same three codes. In both pairs the older table's value set URI already points at the newer table's value set (`ValueSet/v2-0929`, `ValueSet/v2-0930`), so the chapter appears to know they are the same thing.
+
+<a id="esc-conflicting-descriptions"></a>
+
+### Five concept domains are given two different descriptions within Chapter 2C
+
+**Tables:** 5 concept domains  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).
+
+**Effect here:** None. THO's wording is published for all five concept domains.
+
+A concept domain has one description by definition, so a domain described two different ways in the same chapter is a source defect rather than something this project can adjudicate. The generator emits the first description in document order, which keeps the output deterministic; the alternatives are recorded in the concept domain section of this report.
+
+<a id="esc-tho-definition-differences"></a>
+
+### Five concept domain definitions differ between Chapter 2C and THO
+
+**Tables:** 0952, 0967, 0675, 0066, 0626  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).
+
+**Effect here:** None. THO's wording is published for all five concept domains.
+
+For 577 of the 582 shared concept domains, Chapter 2C and THO agree word for word. These five do not. Only 0952 is close enough for a word-level comparison to be meaningful — it differs by formatting and a stray space. The other four are wholly different texts, which usually means the two bodies have attached different meanings to the same domain rather than phrasing one meaning two ways. Under ADR-0008 D1 THO's wording is currently the one published.
+
 <a id="esc-truncated-value-set-descriptions"></a>
 
 ### Sixteen Value Set descriptions stop mid-word, all at about 250 characters
@@ -425,6 +237,19 @@ Tables 0929 and 0930 give their Content Logical Definition as “enumerated per 
 **Effect here:** No change to the published descriptions, which match THO. Added to the future Jira list in vocabulary-future-corrections.md.
 
 Found while checking a generated resource rather than by looking for it. Table 0227's value set description ends “… the code system may be acce”. Sweeping the corpus for the same shape found **sixteen Value Set descriptions that end without terminal punctuation, every one of them between 242 and 252 characters long**. Nothing else in the chapter behaves this way: Code System descriptions run to 500 and 800 characters and end in complete sentences, and the same tables' own table-level descriptions are complete — 0227's runs to 582 characters and finishes cleanly. So this is not extraction loss and not an authoring habit; it is **a length cap of roughly 250 characters applied to one field** somewhere in the publication toolchain. **This one does reach the output.** Unlike the Full Name defects, the Value Set Description becomes `ValueSet.description`, so sixteen generated ValueSets currently carry a sentence that stops mid-word. **THO was checked as a recovery source and is not one.** All sixteen tables have a ValueSet in `hl7.terminology.r5`, all sixteen carry a description, and **fifteen of them are truncated at exactly the same point** — identical text once whitespace and this project's own text policy are normalized on both sides. So the defect did not originate in this extraction and it did not originate in the chapter's rendering: the same clipped field fed both documents, and the truncated text is already published in THO. **The single exception is table 0227, and it is the proof.** THO's `ValueSet/v2-0227` continues past the cut with 171 more characters, completing the very word the chapter stops in the middle of — “may be acce” becomes “may be accessed via” followed by the PHIN VADS link for the MVX code system. One table's full text therefore survives somewhere, which is good evidence the other fifteen do too.
+
+<a id="esc-punctuation-codes"></a>
+
+### Twenty-three concepts have a code that is nothing but punctuation
+
+**Tables:** 0005, 0066, 0093, 0200, 0255, 0291, 0359, 0365, 0366, 0367, 0418, 0466, 0487, 0492, 0505, 0523, 0544  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.
+
+**Effect here:** None beyond those rulings.
+
+Noticed in table 0291, whose code system carries a concept whose code is a single ellipsis character. Sweeping both Chapter 2C and THO's v2 code systems for the same shape — a code with no letter and no digit anywhere in it — found **23 concepts across 17 tables**. They are not one problem but three, and only the first is defensible. **Four are genuine codes and should be left alone.** `*` in 0255 and 0505, `#` in 0505 and `%` in 0523 all carry real definitions — _Indicates a percent change_, _The first service request in a cyclic group_. A single-character symbol is an awkward code but it is a code, and all four are in both sources. **Eighteen are an ellipsis placeholder masquerading as a concept** — 13 written as three full stops and 5 as the single ellipsis character. Their display text gives them away: _No suggested values defined_, _user-defined codes_, _see chapter 3_. These are rows that said “nothing to see here” in a printed table and were then loaded as though they were content. Nobody can send `...` in a message and mean anything by it. **Five tables carry the same placeholder twice.** 0291, 0365, 0366, 0367 and 0418 each have `...` (three full stops) _and_ `…` (one ellipsis character) as two separate concepts, with identical display text where they have any. That is one placeholder encoded two ways and minted as two codes. In 0418 the ellipsis concept has **no display text at all**. **This is overwhelmingly a THO problem rather than a chapter problem.** Sixteen of the 23 exist only in THO, six are in both, and one — 0093's `...` — is only in Chapter 2C. Every duplicate pair is THO-only. So the chapter has largely stopped publishing these and THO has gone on carrying them, which is the pattern this whole baseline exercise exists to correct. One further oddity: 0492's code is `??`, displayed _Inappropriate due to ..._ — a display that is itself truncated, beside a code that looks like a data-entry artefact.
 
 <a id="esc-0954-0957-duplicate-of-v3"></a>
 
@@ -582,6 +407,19 @@ Each of these seven tables names, in its own Value Set URI field or its content 
 
 Chapter 2C gives table 0960's Value Set URI as `http://hl7.org/fhir/ValueSet/data-absent-reason` — FHIR core's own value set, not a v2 canonical. This guide was nonetheless writing `ValueSet/v2-0960` as a first publication at 1.0.0, composing over `CodeSystem/data-absent-reason`: the same code system the core value set draws on, at a canonical the chapter never asks for. **Unlike 0954 and 0957 there is no identifier collision forcing the issue** — nothing in the THO snapshot carries 0960's value set OID `2.16.840.1.113883.4.642.3.5`. The reason not to publish is simply that the chapter names the right value set and a second one would compete with it.
 
+<a id="esc-0954-cld-exclude"></a>
+
+### Table 0954's logical definition would include an abstract concept THO's equivalent excludes
+
+**Tables:** 0954, 0957  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: settled by `esc-0954-0957-duplicate-of-v3` (2026-10-15). THO's `v3-WorkScheduleODH` is used, so this guide writes no 0954 value set whose definition could lack the exclusion.
+
+**Effect here:** None. No 0954 value set is written.
+
+Both tables define their value set as a subtree of `v3-ObservationValue`. 0957 _Employment Status_ says it in two clauses — _Include codes … where concept is-a `_EmploymentStatus`_, then _Exclude codes where code = `_EmploymentStatus`_. That second clause matters: in FHIR, an `is-a` filter includes the concept it is rooted at, and `_EmploymentStatus` is an abstract grouper that should never be sent in a message. The exclusion is what makes the value set mean “the actual statuses”. **0954 _Work Schedule_ has the include clause and no exclude clause**, so read literally its value set contains the abstract `_WorkSchedule` grouper. THO's own `ValueSet/v3-WorkScheduleODH` **does** exclude it, and is otherwise identical to 0957's shape. So either the chapter dropped a clause from 0954, or the two tables genuinely differ — and nothing in the text says which. This project builds what the chapter says, so **the generated `ValueSet/v2-0954` currently has no exclude** and differs from THO on exactly this point. **There is a second line of defence, and it is the reason this is worth stating carefully rather than simply fixing.** Both groupers carry `notSelectable = true` as a concept property in THO's `CodeSystem/v3-ObservationValue` — verified on both `_WorkSchedule` and `_EmploymentStatus`. A terminology server that honours that property will keep the abstract concept out of the expansion whether or not the value set excludes it, which makes the exclude clause _optional_ rather than load-bearing. But `notSelectable` is an advisory property, and honouring it in expansion is a matter of server implementation rather than something the value set can require. An explicit exclude does not depend on any server behaviour; relying on the property does.
+
 <a id="esc-domain-example-codes"></a>
 
 ### Where should a concept domain’s example codes live?
@@ -634,6 +472,19 @@ Table 0010 is one of three sections in Chapter 2C that declare no concept domain
 
 The companion of `esc-0010-withdrawn`, and ruled on the same way. 0188 is one of three sections in Chapter 2C that declare no concept domain, no code system, no value set and no codes. It is a `User` table whose description ends “No suggested values” — a site-defined identifier that was arguably never a code table. The omission is an outlier rather than house style: of the 149 tables whose description says “No suggested values”, **147 carry a concept domain block**. The two that do not are 0010 and 0188. Neither THO nor the UTG repository has a CodeSystem or a ValueSet for it, so nothing was ever minted and nothing needs withdrawing from THO. **As with 0010, what it does have is bindings** that name the table in the source of truth and will point at a table that no longer exists.
 
+<a id="esc-0292-cdo-contradiction"></a>
+
+### Table 0292 _Vaccines Administered_ is flagged concept domain only and names a code system in the same section
+
+**Tables:** 0292  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Confirmed. 0292 is a real table, routed value set only, its value set composing over `http://hl7.org/fhir/sid/cvx`, consistent with 0227. The `Concept Domain Only: yes` flag is the error. No `CodeSystem/v2-0292` is minted.
+
+**Effect here:** The tentative override (ADR-0011) becomes a ruled reclassification: 0292 moves from `TENTATIVE_OVERRIDES` to `RULED_RECLASSIFICATIONS`. The published value set does not change. This guide no longer has any un-ruled deviations.
+
+The concept domain block sets `Concept Domain Only: yes`. The table metadata grid a few lines further down gives `Full Name: Vaccines Administered Code System` and `URI: http://hl7.org/fhir/sid/cvx`. Both are in the published section and they cannot both be acted on: a concept domain has no code system and no value set, and a table that prints a code system canonical is not a concept domain. **Four independent signals say the grid is right and the flag is wrong** — and that the code system belongs to the CDC rather than to HL7. **One:** THO publishes `ValueSet/v2-0292`, `status: active`, and its entire compose is a single bare include of `http://hl7.org/fhir/sid/cvx` — exactly the canonical the chapter prints. **Two:** `NamingSystem/CVX` registers table 0292's own table OID, `2.16.840.1.113883.12.292`, against that URI, and calls the URI the “official canonical URL going forward”. THO's own registry ties the table OID and the CDC code system together. **Three: the sibling table is answered the other way.** `0227` _Manufacturers of Vaccines (MVX)_ is the other half of the same CDC vaccine pair — same steward (OO), the same PHIN VADS prose in its description, the same `Full Name`-plus-`URI` shape in its table grid — and it is flagged `Concept Domain Only: no`. It is published, as a value set over `http://hl7.org/fhir/sid/mvx` resolved through `NamingSystem/MVX`, which is ADR-0008 D8. Two halves of one pair should not be classified differently. (The chapter also types 0227 _Imported_ and 0292 _External_, which is a further inconsistency between them rather than a reason for the difference.) **Four:** of the 14 tables Chapter 2C types `External`, **not one** resolves to a code system of its own. Setting 0292 aside, six are concept domain only, three cannot be settled mechanically, and every one of the four this guide writes a resource for — 0820, 0952, 0955, 0958 — is value set only over somebody else's system. 0292 fits that shape exactly.
+
 <a id="esc-0567-0568-deprecation"></a>
 
 ### Chapter 2C deprecates tables 0567 and 0568 — does anything in THO get deprecated with them?
@@ -673,6 +524,19 @@ The item above asks whether THO should deprecate the two tables Chapter 2C depre
 
 This is the half of the 0567/0568 question that the 2026-09-23 ruling did not reach. That ruling retires 0567 and 0568, which removes them from this guide — but it leaves the same question standing against their live replacements, which this guide does publish. **The replacements carry byte-identical code lists to the tables being retired.** 0929 enumerates the same four codes as 0567 — `[lb_av]`, `[oz_av]`, `kg`, `g` — and 0930 the same three as 0568: `l`, `[pt_us]`, `ml`. So retiring the old pair does not retire the question; it moves it. **The description promises more than the value set delivers.** 0930's concept domain is “the domain of possible values of units of measure that are used to specify volume” and its code system is UCUM, which has a great many volume units. Three are enumerated. A sender needing centilitres, fluid ounces or cubic centimetres finds them absent from a value set whose description says it covers the quantity. Whether that is a deliberate interoperability constraint — a short list implementers can actually support — or an accident of how the table was first populated is not something this project can determine from the chapter.
 
+<a id="esc-0823-not-in-tho"></a>
+
+### Table 0823 _Sexual Orientation_ draws on three code systems and has no value set in THO
+
+**Tables:** 0823  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: settled by `esc-0823-multi-system-compose` (2026-11-05). 0823 is a live commitment, and its value set is published as a first publication composing from its three code systems.
+
+**Effect here:** None beyond that ruling.
+
+The table is `Type: HL7-EXT`, stewarded by PA, and declares three code systems — SNOMED CT, `DataAbsentReason` and `NullFlavor`. Drawing a value set from three code systems is perfectly normal, and the table does print its five codes. **What is missing is the value set itself: THO publishes no `ValueSet/v2-0823`.** The writer cannot proceed because the chapter does not state which of the three declared systems each code belongs to, so it emits nothing. The pattern is worth noting: this is the sister table to `0821` _Gender Identity_, built the same way and recorded above for having its grid emptied in publication. Both are Gender Harmony Project material. The plausible reading is that both were entered into Chapter 2C in anticipation of a V2 implementation that was subsequently not carried through — which would explain why one lost its codes and the other never got a value set in THO.
+
 <a id="esc-0459-unresolvable-oid"></a>
 
 ### Tables 0458 and 0459 name a CMS code system by an OID that THO does not yet register
@@ -685,6 +549,19 @@ This is the half of the 0567/0568 question that the 2026-09-23 ruling did not re
 **Effect here:** Both tables stop routing `needs-decision` and publish `ValueSet/v2-0458` and `ValueSet/v2-0459` as first publications at 1.0.0, each composing over all codes from its own external canonical. Both carry a description supplied with the ruling rather than the chapter's, naming the I/OCE table the codes come from — a stated deviation from fidelity, because a value set that enumerates nothing has only its description to tell a reader what is in it. **Both compose over canonicals that do not resolve yet**, which is recorded on each entry and waived in a test that has to be deleted when the THO records land. The four codes Chapter 2C lists for 0459 are not written into the compose: 'all codes' of an external system is the whole system.
 
 `0458` _OCE Edit Code_ and `0459` _Reimbursement Action Code_ both declare the code system `cms-OCEEditCode-cs`, identified solely by OID `2.16.840.1.113883.6.301.9` with no URI. 0459 is an External table stewarded by FM and prints four codes; 0458 prints none. **Neither THO nor the FHIR core packages resolve that OID to a canonical URL**, so there is no way to say what code system the four codes belong to. The writer therefore emits nothing for either table — not a CodeSystem, not a ValueSet. Note the reviewer's separate reading that this table may be better modelled as a concept domain, which would dissolve the question rather than answer it.
+
+<a id="esc-0460-user-defined-mint"></a>
+
+### What should a user-defined table produce? Three of them were treated three different ways
+
+**Tables:** 0093  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: settled. Both minted canonicals are gone (0411 by `esc-0411-concept-domain-only`, 0460 by `esc-0460-oce-realignment`), and the remaining case, 0093's Y and N, is covered by `esc-domain-example-codes` (2026-11-20): they are carried as examples in the ReleaseInformation concept domain.
+
+**Effect here:** None. This guide mints no CodeSystem canonical anywhere.
+
+`0460` _Denial or Rejection Code_ and `0411` _Supplemental Service Information Values_ are the **only two tables in the whole chapter** for which this project mints a new CodeSystem canonical — every other code-bearing table either reuses a THO canonical or draws on another authority's code system. Both are `Type: User`. A user-defined table is by definition a set of suggested values that an implementation is expected to replace, so minting `CodeSystem/v2-0460` publishes suggestions with the authority of a standard code system. **The chapter is not consistent about this.** Compare `0093` _Release Information_, also `Type: User`, which is declared concept-domain-only and so produces no code system and no value set at all — even though it lists `Y` and `N` in its grid. Three user tables, three outcomes: 0460 and 0411 get minted resources, 0093 gets nothing. Nothing in the chapter explains the difference. 0411 additionally has the defect already recorded above — the chapter prints a canonical for a resource that does not exist — and is a mess independent of this question.
 
 <a id="esc-0411-concept-domain-only"></a>
 
@@ -712,6 +589,32 @@ Split from `esc-0460-user-defined-mint`, which asks what a user-defined table sh
 
 The table's code system block gives a symbolic name `actMood`, a description of `tbd`, and OID `2.16.840.1.113883.5.1001` — and **no URI field at all**. The codes are v3 ActMood codes, not v2 codes; THO's own `ValueSet/v2-0725` draws them from `http://terminology.hl7.org/CodeSystem/v3-ActMood`. **The output is already correct**, because the OID the chapter does print resolves through THO to exactly that URL, so the writer emits a value set only and points it at the v3 code system. Recorded because the defect is in the published chapter and will mislead anyone reading it directly: a reader sees a code system with no URI and a description of `tbd`, with nothing to indicate the codes are v3. It also means the correct result here depends entirely on OID resolution succeeding.
 
+<a id="esc-0340-code-grid-misuse"></a>
+
+### Table 0340's code grid lists code systems, not codes
+
+**Tables:** 0340  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).
+
+**Effect here:** None. 0340 is concept-domain-only; its two rows are carried as examples in the ProcedureCodeModifier concept domain under `esc-domain-example-codes`.
+
+`0340` _Procedure Code Modifier_ is declared concept-domain-only, so this project writes nothing for it and nothing is blocked. But its code grid is not empty: it holds two rows, `CPTM` “CPT Modifier Code” and `HPC` “CMS (formerly HCFA) Procedure Codes (HCPCS)”, both with long comments citing the publishing body. **These are identifiers of external code systems, not concepts in a code system of the table's own.** The chapter is using the code grid for two incompatible purposes without distinguishing them, which is a trap for anyone generating resources from it mechanically — a naive reading mints a code system whose concepts are the names of other code systems. If the intent is that a procedure code modifier is drawn from CPT or HCPCS, those are external code systems that may warrant external code system records in THO.
+
+<a id="esc-heading-styles"></a>
+
+### Two table headings are styled `Normal` instead of `Heading 3`
+
+**Tables:** 0685, 0767  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).
+
+**Effect here:** None.
+
+Both tables are consequently absent from the document's own table of contents, and both were invisible to extraction until they were special-cased. Their content is complete and is extracted in full; the defect is in the styling of the published document. Recorded here for completeness — it is the smallest item on this list and needs nothing from this project.
+
 <a id="esc-tho-dangling-value-sets"></a>
 
 ### Withdrawn — the “dangling” value sets are not dangling
@@ -737,6 +640,45 @@ The table's code system block gives a symbolic name `actMood`, a description of 
 **Effect here:** Both tables are reclassified `value-set-only` and this guide now publishes `ValueSet/v2-0350` and `ValueSet/v2-0351` where it previously wrote nothing. They carry THO's identity, description, compose and version unchanged, so neither increments. Recorded in `write_utg_xml.py`'s `RULED_RECLASSIFICATIONS` — a third mechanism beside the tentative overrides and the suppressions, because a reclassification adds output and so has to say what to publish and over what. **The content logical definitions needed no repair.** The ruling anticipated fixing them, on the assumption that composing over `CodeSystem/v2-0350` was a dangling pointer. It is not: that is the HL7-endorsed URI for the NUBC code system, and THO deliberately publishes no content at it. Both value sets already compose over exactly the right identity.
 
 Split from `esc-tho-dangling-value-sets`, which has since been withdrawn as a mistaken finding — see below. **The chapter and THO disagree about what these tables are.** Chapter 2C flags both `Concept Domain Only: yes` and prints no code system block, no value set block and no codes. THO's own `CodeSystem/v2-tables` types both `Externally defined` and records a code system OID, a value set OID and a content-logical-definition flag for each — none of which a concept-domain-only table carries. The chapter contradicts itself in the same section: its table descriptions name the National Uniform Billing Committee and print the code system OIDs `2.16.840.1.113883.6.301.7` and `….301.8`. **THO publishes both value sets as active resources**, composing over `http://terminology.hl7.org/CodeSystem/v2-0350` and `…/v2-0351`. Those are the HL7-endorsed URIs for the two NUBC code systems, registered as `NamingSystem/v2-0350` and `NamingSystem/v2-0351` with `responsible: NUBC` and listed on THO's _external code systems_ page. **THO mints a canonical under its own hostname for a code system whose content belongs to somebody else, and publishes no content at it.** The value sets are correct as they stand.
+
+<a id="esc-v2tables-domain-gaps"></a>
+
+### THO's `v2-tables` names 35 concept domains that `conceptdomains` does not define
+
+**Tables:** 35 tables in v2-tables, none of them in Chapter 2C 2.9.1  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed as out of scope: this guide does not publish `CodeSystem/v2-tables`, so nothing it publishes can change the answer.
+
+**Effect here:** None.
+
+`CodeSystem/v2-tables` is THO's own index of V2 tables — 628 entries, each carrying properties including `vocab-domain`, the concept domain the table names. 624 entries carry a domain, and **37 of those name a concept that THO's own `conceptdomains` 3.0.0 does not contain**. This project's proposed additions happen to cover two of them (`DangerCode`, `Location`), leaving 35. **The gap is confined to tables the chapter has dropped.** All 35 sit among the 39 `v2-tables` entries that Chapter 2C 2.9.1 no longer carries at all, so no row of this guide is affected and nothing here is blocked. That also suggests the cause: when a table left the chapter its concept domain stopped being maintained, but its `vocab-domain` property stayed behind. Only three of the 39 are typed _no longer used_; the rest are still typed _HL7_ or _User_, so the index does not mark them as retired. **One caveat on how hard to push this.** `vocab-domain` is declared as type `string` rather than `code`, so it is not formally a reference into `conceptdomains` and nothing validates it. But 587 of 624 values do resolve, which makes the 37 look like drift rather than design.
+
+<a id="esc-v2tables-siteadministered"></a>
+
+### `v2-tables` misspells the concept domain for table 0034 as `SiteAdminstered`
+
+**Tables:** 0034  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed as out of scope: this guide does not publish `CodeSystem/v2-tables`, so nothing it publishes can change the answer.
+
+**Effect here:** None.
+
+`CodeSystem/v2-tables` gives table 0034 the `vocab-domain` `SiteAdminstered`, missing the second _i_ of _Administered_. The same entry's display is **SITE ADMINISTERED**, spelled correctly, which settles that this is a typo rather than a deliberate name. Neither `SiteAdminstered` nor a correctly spelled `SiteAdministered` exists in `conceptdomains`, so the property also resolves to nothing — it is one of the 35 gaps in `esc-v2tables-domain-gaps`. **This one is cheaper to fix than it looks, and it is worth being precise about why.** `v2-tables` is a convenience index that makes V2 table metadata available in THO. Nobody sends `SiteAdminstered` in a message and no instance data binds to it, so correcting the string breaks no implementation. That makes it a technical correction rather than a substantive change. **A typo in a real code, in a real code system, is a different problem entirely** — there the code is an identifier that implementations have already sent and stored, and the remedy is deprecation plus a correctly spelled replacement, not an edit. Nothing in that harder category has been found in the v2 tables so far; this item is deliberately not making that claim.
+
+<a id="esc-v2tables-retirement"></a>
+
+### Should `CodeSystem/v2-tables` be retired?
+
+**Tables:** v2-tables, all 628 entries  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed as out of scope: this guide does not publish `CodeSystem/v2-tables`, so nothing it publishes can change the answer.
+
+**Effect here:** None.
+
+`CodeSystem/v2-tables` is not a code system in the sense the rest of THO uses the term. Its 628 concepts are _table numbers_: the code is the number, the display is the table's name, and the content is a dozen properties carrying the table's OIDs, type, steward, binding strength and concept domain. Nobody sends `0005` in a V2 message meaning “table 5”. It is an index of metadata that was given a code system's shape because that was the container available. **THO's own description concedes that the index does not work.** Under the title line it reads: _“Please note that V2 Code System and Value Set URIs are present, but the URIs do not resolve. The addition of the appropriate THO artifacts for these are in progress.”_ The index's substance is pointers, and the description says the pointers are broken. Two items above are instances of exactly that: the `vocab-domain` property names 35 concept domains `conceptdomains` does not define, and one of those names is a typo. **Nothing depends on it definitionally.** Checked across all 4,177 files in the `hl7.terminology.r5` snapshot: **no ValueSet composes from it, no CodeSystem supplements it, and nothing binds to it.** Outside its own file the only references are three packaging entries — the `hl7.terminology` ImplementationGuide manifest, `List/v2-Publishing` and `List/v2-rendering` — and the UTG change-history bundles, which record edits made to it rather than use it. **The one real coupling argues for retirement rather than against it.** Fourteen properties in `CodeSystem/utg-concept-properties` carry the comment _“used only in v2-tables.xml”_: `v2-table-oid`, `v2-cs-oid`, `v2-cs-uri`, `v2-vs-oid`, `v2-vs-uri`, `v2-cs-version`, `v2-table-type`, `v2-table-deprecated`, `v2TblStatus`, `v2-binding`, `v2-where-used`, `v2-version-tbl-introduced`, `v2-version-csvs-introduced` and `vocab-domain`. Retiring `v2-tables` orphans all fourteen — which is another way of saying that fourteen property definitions exist to serve one artifact that nothing else reads. (`v2-table-deprecated` is the exception, and it is a problem in its own right; see the item below.) The case for keeping it is that a machine-readable index of V2 table metadata is genuinely useful — this guide had to rebuild most of the same information from the chapter. That is an argument for the index existing, not for it being a CodeSystem.
 
 <a id="esc-0133-contradictory"></a>
 
@@ -764,6 +706,32 @@ Table 0133 _Procedure practitioner identifier code type_ carries three statement
 
 Split from `esc-oid-conflicts`, which asked about three OIDs; this third of it has been answered and the other two are still open. Chapter 2C prints the canonical `http://terminology.hl7.org/ValueSet/v2-0078` and the value set OID `2.16.840.1.113883.1.11.78`. THO publishes nothing at that canonical, so writing it would be a first publication rather than a disagreement — but the OID is not free. THO's `ValueSet/v3-ObservationInterpretation` already carries it, on a value set whose content logical definition is _byte-identical_ to the one this guide would write: a single bare include of `CodeSystem/v3-ObservationInterpretation`, no filter, no enumerated concepts. It is the only ValueSet in the snapshot with either that OID or that compose. Publishing `v2-0078` would therefore put **one OID on two artifacts** — the policy breach `esc-oid-conflicts` records for 0719.
 
+<a id="esc-oid-conflicts"></a>
+
+### Three artifacts where one OID would end up naming two things, which versioning cannot reconcile
+
+**Tables:** 0001, 0719  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: settled. 0001 publishes THO's OID, since an identifier is identity and the canonical is THO's. 0719 is retired and pointed at `v3-ActInformationSensitivityPolicy` (`esc-0719-superseded-by-v3`), and 0078 is no longer written (`esc-0078-alias-of-v3`). Which OID is registered for 0001 is a Chapter 2C question.
+
+**Effect here:** None. The published identifiers already match THO.
+
+Two artifacts carry a different `identifier` OID in Chapter 2C than the one THO publishes at the same canonical URL, and a third would create the same breach from the other direction. **`CodeSystem/v2-0001` _Administrative Sex_:** the chapter gives `2.16.840.1.113883.18.458`, THO publishes `2.16.840.1.113883.18.2`. Both sit in the HL7 v2 code system arc, so neither is obviously a stray. This is the most widely implemented table in V2. The chapter's block is titled _Jurisdiction Gender Code System_, not _Administrative Sex_, and `...18.458` resolves to nothing anywhere in THO — so this may be a disagreement about _which code system_ the table points at rather than a mistyped digit. **`ValueSet/v2-0719`:** the chapter gives `2.16.840.1.113883.1.11.20429`, THO publishes `...20428`. These are adjacent but they are not near-misses: both are **v3** value set OIDs and both are in use, `...20428` for `ActInformationSensitivityPolicy`'s parent `InformationSensitivityPolicy` and `...20429` for `ActInformationSensitivityPolicy` itself. THO's `ValueSet/v2-0719` **shares** `...20428` with THO's own `v3-InformationSensitivityPolicy` — one OID on two artifacts — which fits THO's own description of 0719, that it “was created in THO in error due to an oversight in the import processing”. So the question is which v3 value set table 0719 corresponds to, not which digit is a typo. **`ValueSet/v2-0078` _Interpretation Codes_ is different in kind, and the difference is the point: _we_ create this one, THO does not.** Chapter 2C prints the canonical `http://terminology.hl7.org/ValueSet/v2-0078` for the table and the value set OID `2.16.840.1.113883.1.11.78`. THO publishes nothing at that canonical, so this is a first publication rather than a disagreement with an existing artifact. But `…1.11.78` is not free. THO's `ValueSet/v3-ObservationInterpretation` already carries it, on a value set whose content logical definition is _byte-identical_ to the one we would write: a single bare include of `CodeSystem/v3-ObservationInterpretation`, no filter, no enumerated concepts. It is the only ValueSet in the snapshot with either that OID or that compose. So publishing `v2-0078` at the chapter's canonical with the chapter's identifier puts **one OID on two artifacts** — the same policy breach this item already records for 0719. **Why this is not a versioning question.** The THO artifact versioning policy treats every other divergence found in this comparison as something a version increment covers. Identifiers are the exception: the policy states that an identifier cannot be changed or removed, that adding one makes it immutable, and that an identifier change requires a _new_ artifact rather than a new version — “extreme care must be taken with identifiers”. Publishing our OID at THO's canonical would therefore be a policy violation, not a bump. Every other artifact agrees. Counting the tables where Chapter 2C and THO _both_ give an OID for the same resource type: **395 of 396** code systems and **411 of 412** value sets carry identical identifiers. (0078 is not in that count: THO publishes no artifact at that canonical to compare against.)
+
+<a id="esc-table-oid-unpublished"></a>
+
+### Chapter 2C gives every table its own OID, and this guide publishes it nowhere
+
+**Tables:** 798 tables  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed as out of scope: THO itself puts no table OID on v2 resources, and this guide does not publish `CodeSystem/v2-tables`.
+
+**Effect here:** None. Table OIDs stay unpublished, now as a decision.
+
+Chapter 2C carries **three** OIDs per table, in three separate metadata blocks, and they identify three different things: a **Table OID** in the `2.16.840.1.113883.12.*` arc (798 of 799 tables), a **Code System OID** in `...113883.18.*` (435 tables), and a **Value Set OID** in `...113883.21.*` (438 tables). THO uses the same two latter arcs for the same two resource types, so the code system and value set OIDs have an obvious home and are written to `CodeSystem.identifier` and `ValueSet.identifier`. **The table OID has no home.** In V2 the table is the thing with an identity; in FHIR that table becomes a code system _and_ a value set, and neither of them _is_ the table. So the `.12` OID is carried by no resource this guide publishes. That is not a decision anyone took — it is what happens by default when a one-to-one identifier meets a one-to-two split, and it means 798 published identifiers from the chapter appear in no output. Worth knowing before ruling: 50 of the 798 are not identifiers at all but the bare arc root `2.16.840.1.113883.1` with no leaf, on the 50 tables the chapter types _undefined_; and the table OID is not dead elsewhere — THO's own description of table 0227 cites PHIN VADS by the `.12.227` table OID, so implementers do resolve these.
+
 <a id="esc-status-n-b-undefined"></a>
 
 ### The concept statuses `N` and `B` are defined nowhere; `N` is now mapped, `B` is not
@@ -777,6 +745,19 @@ Split from `esc-oid-conflicts`, which asked about three OIDs; this third of it h
 
 Chapter 2C carries its own legend for the status column: blank means an active code, `B` means “backwards-compatible use only”, `D` means “deprecated or inactive”, `R` means “retired”, and `N` means **“new in this release”**. Blank, `D` and `R` have unambiguous FHIR equivalents and are written as `active`, `deprecated` and `retired`. `N` and `B` do not. **Neither is defined anywhere.** The property they are written to is `status`, defined by FHIR at `http://hl7.org/fhir/concept-properties#status`, whose own definition reads “a code that indicates the status of the concept. Typical values are active, experimental, deprecated, and retired.” Neither `N` nor `B` is among them. They are not in `utg-concept-properties` either, and no value set enumerates them. Across the whole of `hl7.terminology.r5` they appear _only_ in v2 code systems — 210 concepts carry `N` and 6 carry `B`. **`N` is worse than undefined, because it decays.** “New in this release” was a statement about whichever release first printed it, and nothing updates it afterwards. That is visible in the data: THO still marks 210 concepts `N` from past releases while the 2.9.1 chapter marks only 70, and **205 of the 261 status disagreements between the chapter and THO are exactly this** — THO saying `N` where the current chapter says nothing, so this project publishes `active`. **`N` is now mapped to `active`, as a technical correction.** The reviewer ruled on this half on 2026-09-19, and the three findings above are the grounds taken together: “new in this release” is not a status but a provenance note; it expires with nothing to update it, so a value printed in 2.9.1 is already a claim about some earlier release; and it is not a legal value of the standard FHIR property this guide writes it into, whose own definition enumerates active, experimental, deprecated and retired. A code marked `N` is in every case an active code, so writing `active` says what the chapter means and says it in the same vocabulary `D` and `R` already use. On the errata test in the first item of this register that is a change that makes the document say what the work group intended, not a change to what the standard means. **`B` is deferred, deliberately.** “Backwards-compatible use only” is a real statement about a code and it has no obvious FHIR equivalent: not `deprecated`, because the code is still correct for existing senders; not `retired`; and not plainly `active` either, because the restriction is real. It is also small enough to take one at a time — **five concepts in three tables**: `0003` _Event_ code `O57` (OMQ — General Order Message with Document Payload), `0125` _Value Type_ code `IS` (Coded value for user-defined tables), and `0357` _Message Error Condition Codes_ `204`, `205` and `206` (Unknown key identifier, Duplicate key identifier, Application record locked). Five concepts is a review, not a policy.
 
+<a id="esc-deprecation-flag-contradicts-status"></a>
+
+### 191 concepts say they are active and deprecated as of 2.9 at the same time
+
+**Tables:** 0003, 0006, 0065, 0066, 0074, 0076, 0104, 0131, 0163, 0175, 0191, 0200, 0207, 0211, 0223, 0272, 0277, 0278, 0279, 0281, 0291, 0294, 0354, 0359, 0365, 0366, 0367, 0391, 0396, 0418, 0440, 0474, 0487, 0492, 0544, 0916  
+**Answered by:** V2 Management (V2+ tooling group); project lead — V2+ tooling group meeting (2026-11-20); project lead's review of the deprecated-concepts list (2026-11-24), 2026-11-24
+
+**Ruling:** In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.
+
+**Effect here:** New mechanism `RULED_CONCEPT_STATUSES` in `write_utg_xml.py`, applied after the THO merge. 0396's 22 codes and 0916 FNA publish `active` with THO's `v2-table-deprecated` removed. 0003 varies, 0006 (10 codes) and 0200 ... publish `retired` plus the FHIR `inactive` property set to true. 0104 2.3.2 and 0200 O move from active to `deprecated`; 0163 LNB/LV were already deprecated. ISO is unchanged. THO declares no `deprecated` concept property on any v2 code system, so the instruction to replace it with `status` had nothing to act on. Future Jira entries added for ISO/ISO+, 0104, 0163, 0200 O, 0359 `2 ...` and 0175 OM1-OM6.
+
+**The contradiction.** **241 concepts across 36 code systems** carry the concept property `v2-table-deprecated` with the value `2.9`. Of those, **191 carry a concept `status` that is neither `deprecated` nor `retired`** — 169 say `active` and 22 say `N`. (`N` is now mapped to `active`, per the item above, so all 191 read `active`.) The other 50 do say `deprecated`, which is what the flag implies. So the two properties agree on 50 concepts and contradict each other on 191, and both values are the chapter's, reproduced faithfully. **The property is defined twice, at one URI, to mean two different things.** `CodeSystem/utg-concept-properties` defines `v2-table-deprecated` as a _table-level_ assertion — “Indicates that although still being published in the V2 international standard, **the table** has been deprecated in favor of alternative codes, and will be withdrawn in the future” — with the comment “used only in v2-tables.xml”. THO's individual v2 CodeSystems declare the same code at that same URI, `…utg-concept-properties#v2-table-deprecated`, describe it as “**Version of HL7** in which **the code** was deprecated”, and use it on concepts. Two definitions, one identifier. **The data settles which definition the values follow.** All 241 values are the string `2.9`, which is a version and not a yes. And `v2-tables` itself — the file the first definition says is the property's only user — carries it on **zero** of its 628 entries. The concept-level reading is the one in use; the table-level definition is the stale one. **What this does not say, because it bounds the ask.** **None of the 36 code systems has all of its concepts flagged.** It is 241 concepts out of the 2,230 those 36 contain, or 10.8%; the most affected is `0272` _Document Confidentiality Status_ at 6 of 9, the least `0487` _Specimen Type_ at 2 of 315. So this is a claim about individual codes, and `CodeSystem.status = active` is correct on all 36. Nothing here generalises to 0567 and 0568, where the whole table is deprecated and a different mechanism is needed.
+
 <a id="esc-concept-ordering"></a>
 
 ### Does reordering a code system's concepts count as a change for versioning?
@@ -789,3 +770,29 @@ Chapter 2C carries its own legend for the status column: blank means an active c
 **Effect here:** None. The comparison already compared concepts as a set keyed by code, so no artifact moved and no version number changed. The 32 tables carrying exactly THO's codes in a different order keep THO's version on the policy owner's authority rather than on this project's reading of the policy.
 
 This project compares its concepts against THO's as a set keyed by code, so a code system whose codes are identical to THO's but listed in a different order is treated as unchanged and keeps THO's version. The reasoning is that order is not information in a flat code system: a `CodeSystem` with `hierarchyMeaning` of `is-a` and no nesting says nothing by putting one code before another. **32 tables carry exactly THO's codes in a different order.** If order is a change under the artifact versioning policy, those 32 all increment — and they increment again every time the chapter is re-laid-out, which is a version number spent on typesetting.
+
+<a id="esc-description-editorial-carveout"></a>
+
+### How far does the description “editorial corrections” carve-out reach?
+
+**Tables:** policy; 12 descriptions, 25 concepts  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: settled by TSMG. There is no editorial exemption: any changed description is a major version increment, on CodeSystem and ValueSet alike (see `tho_versioning_policy.py`).
+
+**Effect here:** Already applied: the artifacts whose description changed publish at an incremented version.
+
+The Code Systems versioning policy qualifies exactly one element: `CodeSystem.description` is “major unless only change is improved clarity or perform editorial corrections”. This project applies that where it can do so honestly — where our description and THO's contain exactly the same words in the same order, so that only punctuation or spacing moved. **12 descriptions across 7 tables** are waived on that basis, every one of them our `e.g.,` against THO's `e.g.`, or our `code system.` against THO's `code system .`. Three things about this need confirming. **First, the rule itself:** is a punctuation-only difference an editorial correction? **Second, the asymmetry it creates.** The carve-out is written against `description` alone, while `CodeSystem.concept (and all subelements)` is listed unqualified. So **4 concept definitions and 21 concept displays that differ from THO only in punctuation do increment**. A comma in a description is free; the same comma in a display costs a major version. This project has not smoothed that over, because guessing at an unwritten carve-out is how a pipeline quietly stops matching the rules it claims to follow — but it looks more like an oversight than a decision. **Third, the Value Sets policy has no equivalent carve-out at all**, so read literally it makes every description difference a major increment however trivial. This project treats `ValueSet.description` exactly as it treats `CodeSystem.description`, rather than encode an asymmetry believed to be a drafting slip.
+
+<a id="esc-tho-descriptions-say-more"></a>
+
+### Two THO descriptions carry text the chapter's do not, including THO documenting its own error
+
+**Tables:** 0227, 0719  
+**Answered by:** Project lead — Review of the open-items list, 2026-11-24
+
+**Ruling:** Closed: settled. 0227 publishes THO 4.0.0's full description. 0719 is retired and points at `v3-ActInformationSensitivityPolicy` (`esc-0719-superseded-by-v3`).
+
+**Effect here:** None beyond those rulings.
+
+Of the description differences between this project's output and THO, all but two are punctuation. These two are not, and in both THO's text carries something the chapter's does not. **`ValueSet/v2-0227`:** THO's description ends with a link to the code system on PHIN VADS. The chapter's stops before it, so publishing the chapter's drops a working source reference for a code system HL7 does not itself maintain. **`ValueSet/v2-0719`:** THO's description ends “Note that this resource was created in THO in error due to an oversight in the import processing.” That is THO documenting its own mistake in the artifact's description. It is not something Chapter 2C should inherit, but it does say the artifact needs attention rather than a redraft — and 0719 is also one of the two artifacts with an OID conflict. This project publishes the chapter's description in both cases and increments the version. The merge fills an absent value from THO but never splices two pieces of prose together, because concatenating them would publish text neither source wrote.

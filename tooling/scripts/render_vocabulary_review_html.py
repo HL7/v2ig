@@ -107,6 +107,12 @@ CONCEPT_DOMAIN_PRESENTATION = {
         "informational",
         "THO marks these as v2-sourced but no Chapter 2C table declares them.",
     ),
+    "example_codes_added": (
+        "resolved",
+        "Codes printed by a concept-domain-only table, appended to the "
+        "domain's definition as examples. Ruled 2026-11-20 "
+        "(esc-domain-example-codes). Listed so the added text is visible.",
+    ),
     "inherited_narrative_link_absolutized": (
         "resolved",
         "THO's narrative links to sibling code systems by page filename, which "
@@ -487,6 +493,8 @@ DEVIATION_DECISION = {
     "nbsp_before_punctuation": "D10",
     "manual_correction": "D14",
     "missing_space_correction": "D17",
+    # Not an ADR-0008 decision: V2 Management's 2026-10-14 ruling on 0133.
+    "emphasis_added": "esc-0133-contradictory",
 }
 
 
@@ -549,6 +557,8 @@ DEVIATION_DECISION = {
     "nbsp_before_punctuation": "D10",
     "manual_correction": "D14",
     "missing_space_correction": "D17",
+    # Not an ADR-0008 decision: V2 Management's 2026-10-14 ruling on 0133.
+    "emphasis_added": "esc-0133-contradictory",
 }
 
 
@@ -618,6 +628,8 @@ DEVIATION_DECISION = {
     "nbsp_before_punctuation": "D10",
     "manual_correction": "D14",
     "missing_space_correction": "D17",
+    # Not an ADR-0008 decision: V2 Management's 2026-10-14 ruling on 0133.
+    "emphasis_added": "esc-0133-contradictory",
 }
 
 
@@ -1295,17 +1307,18 @@ BATCH_A_DEFAULTS = [
         "<code>active</code> and <code>false</code> for everything.",
         "Unanimous in UTG: all 416 CodeSystems and all 439 ValueSets carry "
         "exactly these two values.",
-        "Defensible to adopt without further thought for content that mirrors "
-        "UTG. Worth a moment's thought for the two genuinely new CodeSystems "
-        "(0411, 0460), which have never been published anywhere and are "
-        "arguably <code>draft</code> until they have.",
+        "<b>Settled (2026-11-24, project lead's review of the open items):</b> "
+        "adopted, as for content that mirrors UTG. The two genuinely new "
+        "CodeSystems that made it worth a thought (0411, 0460) are no longer "
+        "published: this guide mints no CodeSystem anywhere.",
     ),
     (
         "<code>publisher</code>, <code>contact</code>",
         "&ldquo;Health Level Seven International&rdquo;, with "
         "<code>http://hl7.org</code> and <code>hq@HL7.org</code>.",
         "Unanimous across all 855 UTG files.",
-        "No reason to diverge. The one thing to know is that the IG Publisher "
+        "<b>Settled (2026-11-24):</b> no reason to diverge. The one thing to "
+        "know is that the IG Publisher "
         "will <b>overwrite these</b> from the IG's own values unless "
         "<code>apply-publisher</code> and <code>apply-contact</code> are set "
         "false &mdash; along with <code>apply-version</code>, "
@@ -1335,13 +1348,14 @@ def build_batch_a_section():
     """
     rows = [[name,
              f"<p><b>{emitted}</b></p><p>{evidence}</p>"
-             f'<p class="ask"><b>To decide:</b> {decision}</p>']
+             f'<p class="ask"><b>Decision:</b> {decision}</p>']
             for name, emitted, evidence, decision in BATCH_A_DEFAULTS]
     return [{
         "id": "batch-a-defaults",
         "group": "For the editor",
         "title": "Publication metadata Chapter 2C does not carry",
-        "action": "decide",
+        # Every row is decided; the last, `date`, was ruled 2026-11-20.
+        "action": "resolved",
         "blurb":
             "Every generated resource needs a version, a date, a status and a "
             "publisher, and the chapter supplies none of them. Each value "

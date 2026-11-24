@@ -10,7 +10,7 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.16.840.1.113883.18.91"/>
   </identifier>
-  <version value="3.0.0"/>
+  <version value="4.0.0"/>
   <name value="MasterFileIdentifierCodes"/>
   <title value="masterFileIdentifierCodes"/>
   <status value="active"/>
@@ -262,7 +262,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="1828">
@@ -275,7 +275,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="1829">
@@ -288,7 +288,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="1830">
@@ -301,7 +301,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="1831">
@@ -314,7 +314,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="1832">
@@ -327,7 +327,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="1833">
@@ -340,7 +340,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="1834">
@@ -353,7 +353,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="1835">
@@ -366,7 +366,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="1836">

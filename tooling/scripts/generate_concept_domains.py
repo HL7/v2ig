@@ -340,9 +340,11 @@ def build(tho_resource, tho_index, chapter_domains):
             record("example_codes_added", symbolic_name,
                    "Codes printed by a concept-domain-only table, added to the "
                    "domain's definition as examples (esc-domain-example-codes).",
+                   # Code and display only, exactly as the definition
+                   # carries them. The table is already on the record; a
+                   # table number in front of a code reads as part of it.
                    chapter_value=[
-                       f"{e['table']} {e['code']}"
-                       + (f": {e['display']}" if e["display"] else "")
+                       e["code"] + (f": {e['display']}" if e["display"] else "")
                        for e in examples],
                    tables=tables)
             if symbolic_name in resource_concepts:

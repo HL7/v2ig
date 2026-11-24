@@ -10,7 +10,7 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.16.840.1.113883.18.29"/>
   </identifier>
-  <version value="3.0.0"/>
+  <version value="4.0.0"/>
   <name value="DiagnosticServiceSectionId"/>
   <title value="diagnosticServiceSectionId"/>
   <status value="active"/>
@@ -739,7 +739,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="1063">
@@ -760,7 +760,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="1065">
@@ -781,7 +781,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="1079">
@@ -802,7 +802,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
 </CodeSystem>

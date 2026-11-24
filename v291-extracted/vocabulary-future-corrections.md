@@ -36,6 +36,12 @@ entry's status current: *to file*, *filed* (with the ticket), or *done*.
 | J4 | **Retire THO's `ValueSet/v2-0567` and `v2-0568`.** The tables should never have been created; their CodeSystems are already retired. This IG does nothing with them. | to file | esc-0567-0568-deprecation, 2026-09-23 |
 | J5 | **External code system records for the CMS I/OCE code systems** used by 0458, 0459, 0460 (and the HCPCS system for 0467), so their value sets resolve. | raised (ticket number not recorded here) | esc-0459-unresolvable-oid |
 | J6 | **Move PHIN VADS-hosted vocabulary to its new home(s)** once TSMG has settled where that is. Affected: 0956 (excluded from this IG for now, nothing published; esc-0956-no-stable-home stays open); 0955 and 0958 (published, carrying PHIN VADS OIDs; see J2); 0227 (its description links to PHIN VADS, as THO's does). Until then the existing, likely-to-break PHIN VADS references stay as they are. | to file, after TSMG | Issue resolutions, PHIN VADS entry, 2026-11-20 |
+| J7 | **Deprecate `ISO` and `ISO+` in 0396.** Chapter 2C lists both as current, with the same display and comment ("ISO 2955.83 (units of measure) with HL7 extensions"). Both almost certainly should be deprecated. THO already flags `ISO` deprecated in 2.9 while its status says active; this IG leaves that as it is. | to file | esc-deprecation-flag-contradicts-status, 2026-11-24 |
+| J8 | **Retire `2.3.2` in 0104.** Not in Chapter 2C; this IG publishes it as deprecated. | to file | esc-deprecation-flag-contradicts-status, 2026-11-24 |
+| J9 | **Retire `LNB` and `LV` in 0163.** Not in Chapter 2C, but they look like they belong in THO; this IG keeps them deprecated. | to file | esc-deprecation-flag-contradicts-status, 2026-11-24 |
+| J10 | **Possibly retire `O` (Other) in 0200.** Not in Chapter 2C; this IG publishes it deprecated and still active, the safer choice. | to file (possible) | esc-deprecation-flag-contradicts-status, 2026-11-24 |
+| J11 | **Retire `2 ...` in 0359.** An obvious candidate for retirement. Not yet decided for this IG (THO: active, deprecated in 2.9). | to file | Issue resolutions, 2026-11-24 |
+| J12 | **Make `OM1-OM6` in 0175 inactive.** THO already says deprecated. | to file | Issue resolutions, 2026-11-24 |
 
 If the UCUM dimension filters on 0929–0932 (`canonical` = g, L, Cel, s)
 turn out not to be usable in practice, the fallback agreed on 2026-11-20 is to

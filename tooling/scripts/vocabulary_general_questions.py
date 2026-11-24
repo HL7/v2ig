@@ -252,6 +252,13 @@ ADR-0009.
 **What we would like:** the chapter's 0560 section corrected — the placeholder
 block replaced with the real code system, the "No suggested values" note
 removed, and the copied-in code system name fixed.""",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Settled: this guide publishes THO's 0560 CodeSystem and ValueSet with the chapter's five codes (ADR-0010). Whether the content is right is for a later Jira ticket, not this load.",
+            "effect": "None. The published pair already matches THO. Register item esc-0560-content is closed the same way.",
+        },
     },
     {
         "id": "gq-three-oids-where-one-number",
@@ -333,6 +340,13 @@ demonstrably false for 0719, where `...20429` names a different v3 value set
 that THO also publishes. It may be right for 0001, where the two could be one
 code system under two registrations. Please rule per artifact rather than as a
 blanket policy.""",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Settled: 0001 publishes THO's OID, because an identifier is identity and the canonical is THO's. 0719 is retired and points at v3-ActInformationSensitivityPolicy (esc-0719-superseded-by-v3). 0078 is no longer written (esc-0078-alias-of-v3). Which OID is registered for 0001 is a Chapter 2C question.",
+            "effect": "None. The published identifiers already match THO.",
+        },
     },
     {
         "id": "gq-two-descriptions-where-tho-says",
@@ -369,6 +383,13 @@ also shares its identifier with `v3-InformationSensitivityPolicy`, which is one
 of the cases in question 4. The question is whether the artifact should be
 **retired in THO altogether**, and it should be settled together with the
 identifier rather than as a matter of which sentence to publish.""",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Settled: 0227 publishes THO 4.0.0's full description, and 0719 is retired and points at v3-ActInformationSensitivityPolicy.",
+            "effect": "None beyond those rulings.",
+        },
     },
     {
         "id": "gq-chapter-2c-gives-every-table",
@@ -421,6 +442,13 @@ implementers do resolve these.
 preserved in the FHIR resources at all? If it does, the extension is the shape
 we would use, and the question of who defines it follows. If it does not, the
 current behaviour becomes a ruling rather than a default.""",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Out of scope: THO itself puts no table OID on v2 resources, and this guide does not publish CodeSystem/v2-tables.",
+            "effect": "None. Table OIDs stay unpublished, now as a decision.",
+        },
     },
     {
         "id": "gq-table-0292-published-against-the",
@@ -474,5 +502,12 @@ the deviation is withdrawn and 0292 reverts to concept domain only, with no
 artifacts published for it.
 
 ---""",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Confirmed: 0292 is a real table, routed value set only over http://hl7.org/fhir/sid/cvx, consistent with 0227. The Concept Domain Only flag is the error. No CodeSystem/v2-0292 is minted.",
+            "effect": "The tentative override becomes a ruled reclassification (RULED_RECLASSIFICATIONS). The published value set does not change, and the guide no longer has any un-ruled deviations.",
+        },
     },
 ]

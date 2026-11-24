@@ -195,6 +195,15 @@ PROPERTY_DEFINITIONS = {
         "description": "A code that indicates the status of the concept",
         "type": "code",
     },
+    # Not declared by any THO v2 code system today; used only where a ruling
+    # in RULED_CONCEPT_STATUSES retires a concept. Wording copied from the
+    # one THO declaration of it (CodeSystem/insurance-plan-type).
+    "inactive": {
+        "uri": "http://hl7.org/fhir/concept-properties#inactive",
+        "description": "True if the concept is not considered active - e.g. "
+                       "not a valid concept any more",
+        "type": "boolean",
+    },
     "v2-concComment": {
         "uri": "http://terminology.hl7.org/CodeSystem/utg-concept-properties"
                "#v2-concComment",
@@ -230,6 +239,190 @@ STATUS_MAP = {
     "N": "active",
     "B": "deprecated",
 }
+
+
+# --------------------------------------------------------------------------
+# Concept status by ruling
+# --------------------------------------------------------------------------
+#
+# Individual concepts whose standing a ruling sets, overriding whatever the
+# chapter row or THO's concept would otherwise give them. Every other ruling
+# mechanism in this module acts on a whole table; this one acts on single
+# codes, because the 2026-11-20 deprecation review was decided code by code.
+#
+# The problem it answers: THO carries a `v2-table-deprecated` marker on 225
+# concepts that contradicts either Chapter 2C (which lists some of them as
+# current) or THO's own `status` (most of the rest say `active`). See
+# `esc-deprecation-flag-contradicts-status` and
+# `esc-concepts-absent-from-chapter`.
+#
+# An entry is keyed by (table, code) and says:
+#
+#   status          the FHIR concept status to publish: active, deprecated or
+#                   retired
+#   inactive        True to add the `inactive` concept property
+#                   (http://hl7.org/fhir/concept-properties#inactive) with
+#                   value true. Only ever paired with `retired`: a deprecated
+#                   concept is still active, and says so by omitting this.
+#   drop_deprecated True to remove THO's `v2-table-deprecated` marker, used
+#                   where the ruling is that the concept was never deprecated
+#   register_item   the register item carrying the decision
+#   tentative       False for a settled ruling, which must name an ANSWERED
+#                   register item; True for a status published while a
+#                   question is out, which must name an OPEN one. Tests
+#                   enforce both, as they do for the table-level mechanisms.
+#
+# Deleting an entry restores the merged reading of that concept and changes
+# nothing else.
+ConceptRuling = namedtuple(
+    "ConceptRuling",
+    "status inactive drop_deprecated register_item tentative")
+
+DEPRECATION_REVIEW_ITEM = "esc-deprecation-flag-contradicts-status"
+ABSENT_CONCEPTS_ITEM = "esc-concepts-absent-from-chapter"
+
+
+def _concept_rulings(table, codes, status, *, inactive=False,
+                     drop_deprecated=False,
+                     register_item=DEPRECATION_REVIEW_ITEM, tentative=False):
+    """Build one ruling per code, all with the same outcome.
+
+    A helper so that the table below reads as the decisions were given --
+    "these ten codes are retired and inactive" -- rather than as ten
+    near-identical lines.
+    """
+    ruling = ConceptRuling(status, inactive, drop_deprecated, register_item,
+                           tentative)
+    return {(table, code): ruling for code in codes}
+
+
+def _tentative_absent(table, active_codes, deprecated_codes):
+    """The interim rule for concepts V2 Management is being asked about.
+
+    Stated by the project lead on 2026-11-20 for codes that are not in
+    Chapter 2C and that THO flags `v2-table-deprecated` 2.9:
+
+    * THO says `active`     -> publish `deprecated` (still active)
+    * THO says `deprecated` -> publish `retired`, with `inactive` true
+    """
+    rulings = _concept_rulings(table, active_codes, "deprecated",
+                               register_item=ABSENT_CONCEPTS_ITEM,
+                               tentative=True)
+    rulings.update(_concept_rulings(table, deprecated_codes, "retired",
+                                    inactive=True,
+                                    register_item=ABSENT_CONCEPTS_ITEM,
+                                    tentative=True))
+    return rulings
+
+
+# The German code systems in 0396 that Chapter 2C flags `N`. THO marks all 22
+# of them deprecated in 2.9 (15 with status `deprecated`, 7 `active`), which
+# is the evidence the project lead asked for: every `N` code in the table was
+# turned into a deprecation, consistent with a bulk conversion error.
+GERMAN_0396_CODES = (
+    [f"ALPHAID{year}" for year in range(2010, 2017)]
+    + ["GMDC2009"]
+    + [f"ICD10GM{year}" for year in range(2010, 2017)]
+    + [f"OPS{year}" for year in range(2010, 2017)]
+)
+
+RULED_CONCEPT_STATUSES = {
+    # Part A: listed in Chapter 2C as current. Not deprecated, and THO should
+    # not say they were.
+    **_concept_rulings("0396", GERMAN_0396_CODES, "active",
+                       drop_deprecated=True),
+    **_concept_rulings("0916", ["FNA"], "active", drop_deprecated=True),
+
+    # Part B, decided: not in Chapter 2C.
+    **_concept_rulings("0003", ["varies"], "retired", inactive=True),
+    **_concept_rulings("0006", ["A", "B", "C", "E", "J", "L", "M", "N", "P",
+                                "QUA"], "retired", inactive=True),
+    **_concept_rulings("0104", ["2.3.2"], "deprecated"),
+    **_concept_rulings("0163", ["LNB", "LV"], "deprecated"),
+    **_concept_rulings("0200", ["O"], "deprecated"),
+    **_concept_rulings("0200", ["..."], "retired", inactive=True),
+
+    # Part B, tentative while V2 Management is asked (email attachment
+    # v291-extracted/absent-concepts-v2mgmt-2026-11-24.html).
+    **_tentative_absent("0065", ["C"], []),
+    **_tentative_absent("0066", ["F", "P", "D"], ["..."]),
+    **_tentative_absent("0074", ["IMG", "PAR", "PAT", "URN"], []),
+    **_tentative_absent("0076", ["ARD", "CNQ", "ERQ", "EDR", "EQQ", "ERP",
+                                 "MCF", "ROC", "ROD", "RQQ", "SPQ", "VQQ"],
+                        []),
+    **_tentative_absent("0131", ["BP", "CP", "EP", "PR"], []),
+    # OM1-OM6 (THO: deprecated) is deliberately absent: the project lead
+    # noted it is to be made inactive by a future Jira ticket, which
+    # conflicts with the interim rule's `retired`. Awaiting their call.
+    **_tentative_absent("0175", ["OM1", "OM2", "OM3", "OM4", "OM5", "OM6",
+                                 "CM0", "CM1", "CM2"], []),
+    **_tentative_absent("0191", [], ["Image", "Audio", "Application"]),
+    **_tentative_absent("0211", ["JAS2020", "JIS X 0202", "UNICODE UTF-16",
+                                 "UNICODE UTF-32"], []),
+    **_tentative_absent("0223", ["D", "WU", "CB"], []),
+}
+
+
+def apply_concept_rulings(rows, table, observe):
+    """Apply `RULED_CONCEPT_STATUSES` to a table's merged concept rows.
+
+    Runs after the THO merge, so it sees each concept as it would otherwise
+    be published and changes only what the ruling names. Each change is
+    recorded as a discrepancy against THO, because every one of them is a
+    place this guide publishes something THO does not.
+
+    Returns:
+        The codes the rulings name that are not in the table, so a ruling
+        that no longer matches anything is reported rather than silently
+        doing nothing.
+    """
+    wanted = {code: ruling for (ruled_table, code), ruling
+              in RULED_CONCEPT_STATUSES.items() if ruled_table == table}
+    if not wanted:
+        return []
+
+    seen = set()
+    for row in rows:
+        ruling = wanted.get(row.get("code"))
+        if ruling is None:
+            continue
+        seen.add(row["code"])
+        context = {"table": table, "resource": "CodeSystem",
+                   "code": row["code"], "registerItem": ruling.register_item,
+                   "tentative": ruling.tentative or None}
+
+        kept = []
+        old_status = None
+        for name, key, value in row.get("properties") or []:
+            if name == "status":
+                old_status = value
+                continue
+            if name == "inactive":
+                continue
+            if name == "v2-table-deprecated" and ruling.drop_deprecated:
+                observe.discrepancy(
+                    element="concept.property:v2-table-deprecated",
+                    ours=None, tho=value,
+                    reason="Ruled never deprecated; THO's marker is removed.",
+                    **context)
+                continue
+            kept.append((name, key, value))
+
+        kept.append(("status", "valueCode", ruling.status))
+        if ruling.inactive:
+            kept.append(("inactive", "valueBoolean", True))
+        row["properties"] = kept
+
+        if old_status != ruling.status:
+            observe.discrepancy(element="concept.property:status (ruling)",
+                                ours=ruling.status, tho=old_status,
+                                reason="Set by ruling.", **context)
+        if ruling.inactive:
+            observe.discrepancy(element="concept.property:inactive",
+                                ours=True, tho=None,
+                                reason="Set by ruling.", **context)
+
+    return sorted(set(wanted) - seen)
 
 # Steward initials in Chapter 2C against HL7 work group codes. A steward naming
 # two groups, such as "InM/PA", is attributed to the first. An unrecognised
@@ -323,35 +516,10 @@ TentativeOverride = namedtuple(
     "TentativeOverride",
     "gate chapter_says guide_publishes register_item evidence")
 
-TENTATIVE_OVERRIDES = {
-    "0292": TentativeOverride(
-        gate="concept-domain-only",
-        chapter_says="The table is flagged `Concept Domain Only: yes`, which "
-                     "stops classification at that gate, so nothing is "
-                     "written for the table at all.",
-        guide_publishes="The table is treated as a real one whose code system "
-                        "belongs to the CDC. The concept-domain-only gate is "
-                        "skipped and classification carries on, which reaches "
-                        "the table's own OID and resolves it through THO.",
-        register_item="esc-0292-cdo-contradiction",
-        evidence=(
-            "The chapter's own table-metadata grid for 0292 names the code "
-            "system -- Full Name \"Vaccines Administered Code System\" -- and "
-            "prints its canonical, http://hl7.org/fhir/sid/cvx, in the same "
-            "section that declares the table domain-only.",
-            "THO publishes a live ValueSet/v2-0292 composing from that same "
-            "URI.",
-            "THO's NamingSystem/CVX registers this table's own OID, "
-            "2.16.840.1.113883.12.292, against that URI.",
-            "Sibling table 0227 (MVX) is the same shape -- an external code "
-            "system reached through a NamingSystem on the table's own OID -- "
-            "is flagged `Concept Domain Only: no`, and is published.",
-            "None of the 14 tables typed `External` routes to "
-            "code-system-and-value-set, so reading this one as external is "
-            "the ordinary treatment rather than a new one.",
-        ),
-    ),
-}
+# Empty since 2026-11-24, when 0292, the only entry, was confirmed and moved
+# to RULED_RECLASSIFICATIONS. The mechanism stays for the next pending
+# question.
+TENTATIVE_OVERRIDES = {}
 
 
 # --------------------------------------------------------------------------
@@ -1018,6 +1186,31 @@ RULED_RECLASSIFICATIONS = {
             "urn:iso:std:iso:3166:-2.",
             "The canonical moves to ValueSet/v2-0347 by the same ruling; "
             "see RULED_CANONICALS.",
+        ),
+    ),
+    # Was ADR-0011's only tentative override until the project lead
+    # confirmed the reading on 2026-11-24. The output is unchanged: the
+    # override reached this same classification through THO's NamingSystem.
+    "0292": Reclassification(
+        action="value-set-only",
+        system_url="http://hl7.org/fhir/sid/cvx",
+        unresolved=None,
+        ruling="0292 is a real table, routed value set only over "
+               "http://hl7.org/fhir/sid/cvx, consistent with 0227. The "
+               "chapter's `Concept Domain Only: yes` flag is the error. No "
+               "CodeSystem/v2-0292 is minted.",
+        register_item="esc-0292-cdo-contradiction",
+        rationale=(
+            "The chapter's own table-metadata grid for 0292 names the code "
+            "system -- Full Name \"Vaccines Administered Code System\" -- and "
+            "prints its canonical, http://hl7.org/fhir/sid/cvx, in the same "
+            "section that declares the table domain-only.",
+            "THO publishes a live ValueSet/v2-0292 composing from that same "
+            "URI.",
+            "THO's NamingSystem/CVX registers this table's own OID, "
+            "2.16.840.1.113883.12.292, against that URI.",
+            "Sibling table 0227 (MVX) is the same shape and is flagged "
+            "`Concept Domain Only: no`, and is published.",
         ),
     ),
 }
@@ -2232,6 +2425,7 @@ def plan_code_system(record, plan, utg, published_urls=None, snapshot=None,
     ]
     rows = (tho_merge.merge_concepts(chapter_rows, tho, observe, table)
             if tho else chapter_rows)
+    unmatched_rulings = apply_concept_rulings(rows, table, observe)
     # Ids are handed out after the merge so that a concept inherited from THO
     # keeps THO's id rather than being given a fresh one.
     for row in rows:
@@ -2274,6 +2468,7 @@ def plan_code_system(record, plan, utg, published_urls=None, snapshot=None,
         "concepts": rows,
         "propertyDeclarations": declarations,
         "unknownProperties": unknown,
+        "unmatchedConceptRulings": unmatched_rulings,
         "unknownStatuses": unknown_statuses,
         "version": resolve_version("CodeSystem", snapshot, tho, inherited,
                                    changed),
@@ -2700,6 +2895,9 @@ def process(records, utg, oid_index, published_urls=None, snapshot=None,
                 entry["unknownProperties"] = resolved["unknownProperties"]
             if resolved["unknownStatuses"]:
                 entry["unknownStatuses"] = resolved["unknownStatuses"]
+            if resolved["unmatchedConceptRulings"]:
+                entry["unmatchedConceptRulings"] = (
+                    resolved["unmatchedConceptRulings"])
             document = render_document(render_code_system(resolved))
             path = f"codeSystems/cs-v2-{table}.xml"
             files[path] = document
@@ -2879,6 +3077,19 @@ OBSERVATION_CLASSES = {
          "Most of these are codes THO still marks 'N' -- new, in some past "
          "release -- that the 2.9.1 chapter no longer flags, so ours reads "
          "'active'."),
+    ("discrepancy", "concept.property:status (ruling)"):
+        ("Concept status set by ruling",
+         "Individual concepts whose status a ruling decides, from the "
+         "2026-11-20 deprecation review. Entries marked tentative follow the "
+         "interim rule while V2 Management is asked."),
+    ("discrepancy", "concept.property:inactive"):
+        ("Concepts marked inactive by ruling",
+         "Retired by a ruling in RULED_CONCEPT_STATUSES, so they carry the "
+         "FHIR `inactive` property set to true. THO does not mark them."),
+    ("discrepancy", "concept.property:v2-table-deprecated"):
+        ("Deprecation markers removed by ruling",
+         "THO says these were deprecated in 2.9. A ruling says they never "
+         "were, so the marker is not published."),
     ("discrepancy", "concept.property:v2-concComment"):
         ("Concept comments where the chapter and THO disagree", ""),
     ("discrepancy", "name"):
@@ -3139,6 +3350,14 @@ def main():
                 print(f"  {block['table']}  -> retired, see "
                       f"{block['replacementName']}  "
                       f"({block['registerItem']})")
+
+    unmatched = [e for e in report if e.get("unmatchedConceptRulings")]
+    if unmatched:
+        print("\nConcept rulings naming a code the table does not have "
+              "(the ruling no longer matches; check RULED_CONCEPT_STATUSES):")
+        for entry in unmatched:
+            print(f"  {entry['table']}: "
+                  f"{', '.join(entry['unmatchedConceptRulings'])}")
 
     overrides = tentative_override_summary(report)
     if overrides["count"]:

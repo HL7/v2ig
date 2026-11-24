@@ -396,6 +396,13 @@ ESCALATIONS = [
             "unilaterally.</b> The contradiction is stated in the guide "
             "itself, on the General questions page, so a reader meets it "
             "rather than having to find this register.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: settled. This guide publishes THO's 0560 CodeSystem and ValueSet, carrying the chapter's five codes (ADR-0010). Whether the table's content is right is a question for a later Jira ticket, not this load.",
+            "effect": "None. The published pair already matches THO.",
+        },
     },
     {
         "id": "esc-0821-blank-grid",
@@ -541,6 +548,13 @@ ESCALATIONS = [
             "to separate the genuine exceptions from the copy-paste errors "
             "&mdash; this project can produce the candidate list but cannot "
             "make that call.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).",
+            "effect": "None. Resource names and titles come from symbolic names, not the chapter's Full Name, so no published resource carries the copied text.",
+        },
     },
     {
         "id": "esc-placeholder-metadata",
@@ -603,6 +617,13 @@ ESCALATIONS = [
             "tables should be treated the same way. <b>Nothing will be "
             "altered in THO's existing records on this project's "
             "initiative.</b>",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: settled. This guide follows THO on both tables, publishing 0560's pair and nothing for 0910. The placeholder text itself reaches no resource.",
+            "effect": "None.",
+        },
     },
     {
         "id": "esc-0347-iso3166",
@@ -685,6 +706,13 @@ ESCALATIONS = [
             "Confirm the older numbers are deprecated in favour of the newer "
             "ones, and say so in the chapter. This IG needs to know whether "
             "to publish two resources or one with an alias.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: settled by <code>esc-0567-0568-deprecation</code> (2026-09-23). 0567 and 0568 should never have been created; THO retires their value sets by a separate Jira ticket, and this guide does nothing with them.",
+            "effect": "None beyond that ruling: 0567 and 0568 are withheld.",
+        },
     },
     {
         "id": "esc-conflicting-descriptions",
@@ -702,6 +730,13 @@ ESCALATIONS = [
         "ask":
             "Reconcile the five at source and say which description is "
             "correct.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).",
+            "effect": "None. THO's wording is published for all five concept domains.",
+        },
     },
     {
         "id": "esc-tho-definition-differences",
@@ -723,6 +758,13 @@ ESCALATIONS = [
             "definitions matter more than the near-match: if Chapter 2C and "
             "THO genuinely disagree about what a domain means, choosing a "
             "wording does not fix that.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).",
+            "effect": "None. THO's wording is published for all five concept domains.",
+        },
     },
     {
         "id": "esc-truncated-value-set-descriptions",
@@ -854,6 +896,13 @@ ESCALATIONS = [
             "is a change to content in the field and needs a decision from the "
             "owners rather than from this project. Listed in full below.",
         "evidence": punctuation_evidence,
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 <code>...</code>), the outcome is recorded on <code>esc-deprecation-flag-contradicts-status</code> and <code>esc-concepts-absent-from-chapter</code>. Any further retirement is for a later Jira ticket.",
+            "effect": "None beyond those rulings.",
+        },
     },
     {
         "id": "esc-0954-0957-duplicate-of-v3",
@@ -1718,6 +1767,13 @@ ESCALATIONS = [
             "it makes 0954 consistent with its sibling 0957 and with THO, and "
             "it removes a dependency on how a given expansion engine treats an "
             "advisory property.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: settled by <code>esc-0954-0957-duplicate-of-v3</code> (2026-10-15). THO's <code>v3-WorkScheduleODH</code> is used, so this guide writes no 0954 value set whose definition could lack the exclusion.",
+            "effect": "None. No 0954 value set is written.",
+        },
     },
     {
         "id": "esc-domain-example-codes",
@@ -1978,6 +2034,13 @@ ESCALATIONS = [
             "as needing attention, so the tentative reading is visible rather "
             "than silent, and it is reverted if the ruling goes the other "
             "way.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Confirmed. 0292 is a real table, routed value set only, its value set composing over <code>http://hl7.org/fhir/sid/cvx</code>, consistent with 0227. The <code>Concept Domain Only: yes</code> flag is the error. No <code>CodeSystem/v2-0292</code> is minted.",
+            "effect": "The tentative override (ADR-0011) becomes a ruled reclassification: 0292 moves from <code>TENTATIVE_OVERRIDES</code> to <code>RULED_RECLASSIFICATIONS</code>. The published value set does not change. This guide no longer has any un-ruled deviations.",
+        },
     },
     {
         "id": "esc-0567-0568-deprecation",
@@ -2261,6 +2324,13 @@ ESCALATIONS = [
             "<code>ValueSet/v2-0823</code> needs to exist in THO. If they "
             "were dropped, say so and this project will record them as "
             "published-but-unimplemented rather than as blockers.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: settled by <code>esc-0823-multi-system-compose</code> (2026-11-05). 0823 is a live commitment, and its value set is published as a first publication composing from its three code systems.",
+            "effect": "None beyond that ruling.",
+        },
     },
     {
         "id": "esc-0459-unresolvable-oid",
@@ -2390,6 +2460,13 @@ ESCALATIONS = [
             "rather than case by case. The answer no longer changes any "
             "published artifact; it decides what happens to 0093's codes "
             "and sets the precedent.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: settled. Both minted canonicals are gone (0411 by <code>esc-0411-concept-domain-only</code>, 0460 by <code>esc-0460-oce-realignment</code>), and the remaining case, 0093's Y and N, is covered by <code>esc-domain-example-codes</code> (2026-11-20): they are carried as examples in the ReleaseInformation concept domain.",
+            "effect": "None. This guide mints no CodeSystem canonical anywhere.",
+        },
     },
     {
         "id": "esc-0411-concept-domain-only",
@@ -2507,6 +2584,13 @@ ESCALATIONS = [
             "rather than codes. If they are meant to be usable, they need to "
             "be expressed as external code system references rather than as "
             "grid rows.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).",
+            "effect": "None. 0340 is concept-domain-only; its two rows are carried as examples in the ProcedureCodeModifier concept domain under <code>esc-domain-example-codes</code>.",
+        },
     },
     {
         "id": "esc-heading-styles",
@@ -2523,6 +2607,13 @@ ESCALATIONS = [
             "this list and needs nothing from this project.",
         "ask":
             "Fix the styles in a future publication.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).",
+            "effect": "None.",
+        },
     },
     {
         "id": "esc-tho-dangling-value-sets",
@@ -2710,6 +2801,13 @@ ESCALATIONS = [
             "string with no such contract, that is worth stating, because "
             "readers will assume otherwise. Retyping it as <code>code</code> "
             "would let validation catch the next occurrence.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed as out of scope: this guide does not publish <code>CodeSystem/v2-tables</code>, so nothing it publishes can change the answer.",
+            "effect": "None.",
+        },
     },
     {
         "id": "esc-v2tables-siteadministered",
@@ -2751,6 +2849,13 @@ ESCALATIONS = [
             "<i>defined</i> in <code>conceptdomains</code>, or the property "
             "cleared because table 0034 has left the standard, is part of "
             "<code>esc-v2tables-domain-gaps</code>.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed as out of scope: this guide does not publish <code>CodeSystem/v2-tables</code>, so nothing it publishes can change the answer.",
+            "effect": "None.",
+        },
     },
     {
         "id": "esc-v2tables-retirement",
@@ -2828,6 +2933,13 @@ ESCALATIONS = [
             "per-table pages become where that information lives. Either way "
             "the answer needs both groups: V2 Management owns what the tables "
             "are, TSMG owns what THO publishes about them.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed as out of scope: this guide does not publish <code>CodeSystem/v2-tables</code>, so nothing it publishes can change the answer.",
+            "effect": "None.",
+        },
     },
     {
         "id": "esc-0133-contradictory",
@@ -3070,6 +3182,13 @@ ESCALATIONS = [
             "0078's collision existed only because this guide was about to "
             "create the second artifact, and 0001 and 0719 are conflicts "
             "between artifacts that already exist.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: settled. 0001 publishes THO's OID, since an identifier is identity and the canonical is THO's. 0719 is retired and pointed at <code>v3-ActInformationSensitivityPolicy</code> (<code>esc-0719-superseded-by-v3</code>), and 0078 is no longer written (<code>esc-0078-alias-of-v3</code>). Which OID is registered for 0001 is a Chapter 2C question.",
+            "effect": "None. The published identifiers already match THO.",
+        },
     },
     {
         "id": "esc-table-oid-unpublished",
@@ -3117,6 +3236,13 @@ ESCALATIONS = [
             "may well be right &mdash; but it should be a ruling rather than "
             "an accident, because the identifier is in the published chapter "
             "and its absence from the FHIR artifacts is silent.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed as out of scope: THO itself puts no table OID on v2 resources, and this guide does not publish <code>CodeSystem/v2-tables</code>.",
+            "effect": "None. Table OIDs stay unpublished, now as a decision.",
+        },
     },
     {
         "id": "esc-status-n-b-undefined",
@@ -3294,6 +3420,83 @@ ESCALATIONS = [
             "<code>status</code> says the same thing, or whether it becomes "
             "the record of <i>when</i>, which <code>status</code> cannot "
             "carry.",
+        "resolution": {
+            "who": "V2 Management (V2+ tooling group); project lead",
+            "forum": "V2+ tooling group meeting (2026-11-20); project lead's "
+                     "review of the deprecated-concepts list (2026-11-24)",
+            "date": "2026-11-24",
+            "ruling": "In general, a concept Chapter 2C calls deprecated "
+                      "carries <code>status: deprecated</code>, and stays "
+                      "active. <b>Deprecated does not mean inactive.</b> Code "
+                      "by code, after reviewing the list: "
+                      "<b>Listed in Chapter 2C as current:</b> the 22 German "
+                      "code systems Chapter 2C flags <code>N</code> in "
+                      "<code>0396</code> are active, and THO should not say "
+                      "they were deprecated in 2.9; the deprecation looks "
+                      "like a bulk conversion error that turned every "
+                      "<code>N</code> into a deprecation. <code>0916</code> "
+                      "<code>FNA</code> is a regular active code. "
+                      "<code>0396</code> <code>ISO</code> and "
+                      "<code>ISO+</code> should probably be deprecated, but by "
+                      "a later Jira ticket, not here. "
+                      "<b>Not in Chapter 2C:</b> <code>0003</code> "
+                      "<code>varies</code>, the single-letter codes in "
+                      "<code>0006</code> and <code>0006</code> "
+                      "<code>QUA</code> are retired and inactive. "
+                      "<code>0104</code> <code>2.3.2</code> and "
+                      "<code>0163</code> <code>LNB</code>/<code>LV</code> stay "
+                      "deprecated, each with a Jira note to retire them. "
+                      "<code>0200</code> <code>O</code> is deprecated (still "
+                      "active); <code>0200</code> <code>...</code> is retired "
+                      "and inactive. The codes in nine more tables go to V2 "
+                      "Management: see <code>esc-concepts-absent-from-chapter"
+                      "</code>.",
+            "effect": "New mechanism <code>RULED_CONCEPT_STATUSES</code> in "
+                      "<code>write_utg_xml.py</code>, applied after the THO "
+                      "merge. 0396's 22 codes and 0916 FNA publish "
+                      "<code>active</code> with THO's "
+                      "<code>v2-table-deprecated</code> removed. 0003 varies, "
+                      "0006 (10 codes) and 0200 ... publish "
+                      "<code>retired</code> plus the FHIR <code>inactive</code> "
+                      "property set to true. 0104 2.3.2 and 0200 O move from "
+                      "active to <code>deprecated</code>; 0163 LNB/LV were "
+                      "already deprecated. ISO is unchanged. THO declares no "
+                      "<code>deprecated</code> concept property on any v2 code "
+                      "system, so the instruction to replace it with "
+                      "<code>status</code> had nothing to act on. Future Jira "
+                      "entries added for ISO/ISO+, 0104, 0163, 0200 O, 0359 "
+                      "<code>2 ...</code> and 0175 OM1-OM6.",
+        },
+    },
+    {
+        "id": "esc-concepts-absent-from-chapter",
+        "who": "V2 Management",
+        "tables": "0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223",
+        "title": "Codes THO carries that Chapter 2C does not list: should they "
+                 "be retired?",
+        "body":
+            "Each of these nine tables has codes in THO, flagged "
+            "<code>v2-table-deprecated</code> 2.9, that Chapter 2C does not "
+            "list at all. It is hard to believe that, for example, "
+            "<code>0074</code>'s IMG, PAR, PAT and URN really should be "
+            "missing. Table <code>0191</code> raises a larger question: its "
+            "text says it was replaced by IANA MIME types after v2.6, so the "
+            "whole code system and value set may be candidates for "
+            "retirement. In <code>0223</code>, D <i>Spouse dependent</i> "
+            "duplicates S <i>Spouse Dependent</i> apart from capitalisation. "
+            "The question has been sent to V2 Management with the attachment "
+            "<code>v291-extracted/absent-concepts-v2mgmt-2026-11-24.html</code>.",
+        "ask":
+            "For each code: should it really be missing from Chapter 2C, and "
+            "if so, is it retired and inactive in THO? For 0191: should the "
+            "code system and value set be retired? "
+            "<b>What this guide publishes meanwhile</b> (the project lead's "
+            "interim rule, 2026-11-20): where THO says <code>active</code>, "
+            "the guide publishes <code>deprecated</code>, which is still "
+            "active; where THO already says <code>deprecated</code>, the "
+            "guide publishes <code>retired</code> with <code>inactive</code> "
+            "true. Leaving them deprecated is the easy path, but retiring "
+            "them is not hard and is a viable option.",
     },
     {
         "id": "esc-concept-ordering",
@@ -3377,6 +3580,13 @@ ESCALATIONS = [
             "concept definitions and displays, and confirm whether the missing "
             "ValueSet carve-out is deliberate. Each answer is a located change "
             "in this project; none of them is a rewrite.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: settled by TSMG. There is no editorial exemption: any changed description is a major version increment, on CodeSystem and ValueSet alike (see <code>tho_versioning_policy.py</code>).",
+            "effect": "Already applied: the artifacts whose description changed publish at an incremented version.",
+        },
     },
     {
         "id": "esc-tho-descriptions-say-more",
@@ -3409,6 +3619,13 @@ ESCALATIONS = [
             "should happen to a THO artifact whose own description says it was "
             "created in error &mdash; and settle that together with its OID "
             "conflict, since the two are likely the same story.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the open-items list",
+            "date": "2026-11-24",
+            "ruling": "Closed: settled. 0227 publishes THO 4.0.0's full description. 0719 is retired and points at <code>v3-ActInformationSensitivityPolicy</code> (<code>esc-0719-superseded-by-v3</code>).",
+            "effect": "None beyond those rulings.",
+        },
     },
 ]
 
