@@ -10,7 +10,7 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.16.840.1.113883.18.296"/>
   </identifier>
-  <version value="4.0.0"/>
+  <version value="3.0.0"/>
   <name value="AmbulatoryPaymentClassification"/>
   <title value="ambulatoryPaymentClassification"/>
   <status value="active"/>
@@ -41,12 +41,6 @@
     <uri value="http://hl7.org/fhir/concept-properties#status"/>
     <description value="A code that indicates the status of the concept"/>
     <type value="code"/>
-  </property>
-  <property>
-    <code value="inactive"/>
-    <uri value="http://hl7.org/fhir/concept-properties#inactive"/>
-    <description value="True if the concept is not considered active - e.g. not a valid concept any more"/>
-    <type value="boolean"/>
   </property>
   <concept id="4847">
     <code value="031"/>
@@ -89,11 +83,7 @@
     </designation>
     <property>
       <code value="status"/>
-      <valueCode value="retired"/>
-    </property>
-    <property>
-      <code value="inactive"/>
-      <valueBoolean value="true"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
 </CodeSystem>

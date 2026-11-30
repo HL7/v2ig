@@ -1513,3 +1513,11 @@ def test_an_ellipsis_is_retired_and_inactive_without_an_entry(monkeypatch):
     assert props["inactive"] == "true"
     assert resolved["unmatchedConceptRulings"] == [], (
         "the general rule is not an explicit ruling, so it cannot go stale")
+
+
+def test_a_chapter_listed_ellipsis_keeps_the_chapters_status():
+    """0418 and 0466: Chapter 2C lists "..." as deprecated, and that stands
+    until a Jira ticket retires it (project lead, 2026-11-30)."""
+    assert writer.concept_ruling("0418", "...", in_chapter=True) is None
+    assert writer.concept_ruling("0418", "...", in_chapter=False) is (
+        writer.ELLIPSIS_RULING)

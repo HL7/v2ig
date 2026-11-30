@@ -3,7 +3,7 @@ One section per table: **everything this guide publishes that differs from what 
 
 [What this guide keeps from THO](tho-merge.html) reports the same merge by *class* — what kinds of thing happened and how often. This page is the other axis. Use that page to understand the merge; use this one to check a table.
 
-Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,467 observations across 430 tables.
+Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,463 observations across 430 tables.
 
 ### How to read a section
 
@@ -37,7 +37,7 @@ THO uses those same two arcs for those same two resource types, so the compariso
 
 ### Tables with a difference from THO or an open item
 
-**112 tables differ from THO** in at least one element that survived into the published artifact, **115 carry an open register item**, and **1 are blocked on a decision** and have nothing published for them yet. Everything else either matches THO on every element compared, or is content THO has never seen.
+**111 tables differ from THO** in at least one element that survived into the published artifact, **115 carry an open register item**, and **1 are blocked on a decision** and have nothing published for them yet. Everything else either matches THO on every element compared, or is content THO has never seen.
 
 This is about **content and governance**. Whether the right kind of artifact exists at all is a separate question, answered by [the tables whose artifact is missing, unexpected, or cannot expand](table-index.html#coverage-anomalies) on the table index — a much shorter list. A table can appear on both lists, on one, or on neither.
 
@@ -47,15 +47,15 @@ Each of these tables has its section heading shaded below, so the same informati
 
 <p class="tl-jump">Blocked on a decision: <a href="#tbl-0956">0956</a></p>
 
-<p class="tl-jump">Differs from THO: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0048">0048</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0070">0070</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0083">0083</a> <a href="#tbl-0102">0102</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0106">0106</a> <a href="#tbl-0107">0107</a> <a href="#tbl-0108">0108</a> <a href="#tbl-0109">0109</a> <a href="#tbl-0119">0119</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0136">0136</a> <a href="#tbl-0156">0156</a> <a href="#tbl-0157">0157</a> <a href="#tbl-0158">0158</a> <a href="#tbl-0174">0174</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0201">0201</a> <a href="#tbl-0202">0202</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0208">0208</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0232">0232</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0290">0290</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0301">0301</a> <a href="#tbl-0323">0323</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0338">0338</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0356">0356</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0434">0434</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0496">0496</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0524">0524</a> <a href="#tbl-0529">0529</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0548">0548</a> <a href="#tbl-0555">0555</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0717">0717</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0834">0834</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0909">0909</a> <a href="#tbl-0912">0912</a> <a href="#tbl-0914">0914</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0945">0945</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0949">0949</a> <a href="#tbl-0950">0950</a> <a href="#tbl-0951">0951</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0970">0970</a> <a href="#tbl-0971">0971</a> <a href="#tbl-4000">4000</a></p>
+<p class="tl-jump">Differs from THO: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0048">0048</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0070">0070</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0083">0083</a> <a href="#tbl-0102">0102</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0106">0106</a> <a href="#tbl-0107">0107</a> <a href="#tbl-0108">0108</a> <a href="#tbl-0109">0109</a> <a href="#tbl-0119">0119</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0136">0136</a> <a href="#tbl-0156">0156</a> <a href="#tbl-0157">0157</a> <a href="#tbl-0158">0158</a> <a href="#tbl-0174">0174</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0201">0201</a> <a href="#tbl-0202">0202</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0208">0208</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0232">0232</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0290">0290</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0301">0301</a> <a href="#tbl-0323">0323</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0338">0338</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0356">0356</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0434">0434</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0496">0496</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0524">0524</a> <a href="#tbl-0529">0529</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0548">0548</a> <a href="#tbl-0555">0555</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0717">0717</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0834">0834</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0909">0909</a> <a href="#tbl-0912">0912</a> <a href="#tbl-0914">0914</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0945">0945</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0949">0949</a> <a href="#tbl-0950">0950</a> <a href="#tbl-0951">0951</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0970">0970</a> <a href="#tbl-0971">0971</a> <a href="#tbl-4000">4000</a></p>
 
 <p class="tl-jump">Open register item: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0010">0010</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0078">0078</a> <a href="#tbl-0093">0093</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0125">0125</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0188">0188</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0292">0292</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0340">0340</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0350">0350</a> <a href="#tbl-0351">0351</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0411">0411</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0451">0451</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0523">0523</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0626">0626</a> <a href="#tbl-0675">0675</a> <a href="#tbl-0685">0685</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0767">0767</a> <a href="#tbl-0820">0820</a> <a href="#tbl-0821">0821</a> <a href="#tbl-0822">0822</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0824">0824</a> <a href="#tbl-0827">0827</a> <a href="#tbl-0828">0828</a> <a href="#tbl-0895">0895</a> <a href="#tbl-0910">0910</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0931">0931</a> <a href="#tbl-0932">0932</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0953">0953</a> <a href="#tbl-0954">0954</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0957">0957</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0960">0960</a> <a href="#tbl-0962">0962</a> <a href="#tbl-0963">0963</a> <a href="#tbl-0967">0967</a></p>
 
 <p class="tl-legend">
 <span class="tl-hd tl-hd-attention">Needs special consideration (1)</span>
 <span class="tl-hd tl-hd-decision">Blocked on a decision (1)</span>
-<span class="tl-hd tl-hd-both">Differs from THO and carries an open register item (58)</span>
-<span class="tl-hd tl-hd-issue">Carries an open register item (55)</span>
+<span class="tl-hd tl-hd-both">Differs from THO and carries an open register item (57)</span>
+<span class="tl-hd tl-hd-issue">Carries an open register item (56)</span>
 <span class="tl-hd tl-hd-diff">Differs from THO (54)</span>
 </p>
 
@@ -175,8 +175,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (status) | `RER` | deprecated | active | 25 other tables |
 | Disagreement | `concept.property` (status) | `RGR` | deprecated | active | 25 other tables |
 | Disagreement | `concept.property` (status) | `X01` | deprecated | active | 25 other tables |
-| Disagreement | `concept.property:inactive` | `varies` | True<br/><span class="tl-note">Not in Chapter 2C. Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `varies` | retired<br/><span class="tl-note">Not in Chapter 2C. Retired and inactive.</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:inactive` | `varies` | True<br/><span class="tl-note">Not in Chapter 2C. Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `varies` | retired<br/><span class="tl-note">Not in Chapter 2C. Retired and inactive.</span> | deprecated | 30 other tables |
 | Disagreement | `name` | — | Hl7VSEvent | Hl7VSEventCode | only here |
 | Disagreement | `purpose` | — | Underlying Master Code System for V2 table 0003 (Event) | Underlying Master Code System for V2 table 0003 (Event Type) | 2 other tables |
 | Disagreement | `title` | — | hl7VS-event | hl7VS-eventCode | only here |
@@ -284,26 +284,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `A` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `B` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `C` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `E` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `J` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `L` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `M` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `N` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `P` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `QUA` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `A` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `B` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `C` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `E` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `J` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `L` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `M` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `N` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `P` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `QUA` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
+| Disagreement | `concept.property:inactive` | `A` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `B` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `C` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `E` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `J` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `L` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `M` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `N` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `P` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `QUA` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `A` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `B` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `C` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `E` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `J` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `L` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `M` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `N` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `P` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `QUA` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
 
 **Kept from THO (107).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -518,7 +518,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `C` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `C` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 
 **Kept from THO (15).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -552,11 +552,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `D` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `F` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `P` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `D` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `F` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `P` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 
 **Kept from THO (23).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -608,10 +608,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `IMG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PAR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PAT` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `URN` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `IMG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PAR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PAT` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `URN` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 
 **Kept from THO (84).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -645,18 +645,18 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `ARD` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `CNQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `EDR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `EQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `ERP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `ERQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `MCF` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `ROC` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `ROD` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `RQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `SPQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `VQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ARD` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CNQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `EDR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `EQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ERP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ERQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `MCF` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ROC` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ROD` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `SPQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `VQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -864,7 +864,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---|---|---|---|---|
 | Disagreement | `concept.display` | `2.9` | Release 2.9 | Draft 2.9 | 14 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `2.9` | Sep. 2019 | Sep. 2017 | 22 other tables |
-| Disagreement | `concept.property:status (ruling)` | `2.3.2` | deprecated<br/><span class="tl-note">Not in Chapter 2C. Stays deprecated; Jira J8 to retire it.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `2.3.2` | deprecated<br/><span class="tl-note">Not in Chapter 2C. Stays deprecated; Jira J8 to retire it.</span> | active | 30 other tables |
 | Added here | `concept` | `2.9.1` | Draft 2.9.1 | nothing | 2 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
@@ -1145,10 +1145,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `BP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `CP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `EP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `BP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `EP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 
 **Kept from THO (20).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1673,15 +1673,15 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `CM0` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `CM1` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `CM2` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OM1` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OM2` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OM3` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OM4` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OM5` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OM6` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CM0` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CM1` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CM2` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OM1` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OM2` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OM3` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OM4` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OM5` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OM6` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 
 **Kept from THO (32).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1906,12 +1906,12 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `Application` | True<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `Audio` | True<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `Image` | True<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `Application` | retired<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `Audio` | retired<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `Image` | retired<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:inactive` | `Application` | True<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `Audio` | True<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `Image` | True<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `Application` | retired<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `Audio` | retired<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `Image` | retired<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | deprecated | 30 other tables |
 
 **Kept from THO (22).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1966,9 +1966,9 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (v2-concComment) | `L` | …espond to legal name For many people, customary name is also their official name | …espond to legal name<p>For many people, customary name is also their official name | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `NAV` | Information is not available at this time but it is expected that it will be available later. Includes John or Jane Doe situations | Information is not available at this time but it is expected that it will be available later.<p>Includes John or Jane Doe situations | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `R` | (animals only) Retained for backwards compatibility only as of v2.7. Use "L" instead - has same meaning | (animals only)<p>Retained for backwards compatibility only as of v2.7. Use "L" instead - has same meaning | 22 other tables |
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `O` | deprecated<br/><span class="tl-note">Not in Chapter 2C. Deprecated but still active, the safer choice; possible Jira J10 to retire it.</span> | active | 31 other tables |
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `O` | deprecated<br/><span class="tl-note">Not in Chapter 2C. Deprecated but still active, the safer choice; possible Jira J10 to retire it.</span> | active | 30 other tables |
 
 **Written differently, saying the same thing (4).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2286,10 +2286,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property` (v2-concComment) | `UNICODE` | …code encoding codes. Usage Note: Available from The Unicode Consortium, P.O. Box 700519, San Jose, CA 95170-0519. See http://www.unicode.org/unicode/… | …code encoding codes. | 22 other tables |
-| Disagreement | `concept.property:status (ruling)` | `JAS2020` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `JIS X 0202` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `UNICODE UTF-16` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `UNICODE UTF-32` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `JAS2020` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `JIS X 0202` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `UNICODE UTF-16` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `UNICODE UTF-32` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 
 **Kept from THO (36).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2414,9 +2414,9 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `CB` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `D` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `WU` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CB` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `D` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `WU` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3153,12 +3153,12 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `1` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `2` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `3` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `RE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `UC` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `VR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `1` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `2` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `3` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `UC` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `VR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 30 other tables |
 
 **Kept from THO (9).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3238,9 +3238,9 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `COMPLETE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `NORMAL` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `TENTATIVE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `COMPLETE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `NORMAL` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `TENTATIVE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3285,16 +3285,16 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.display` | `Pending` | Appointment has not yet been confirmed | Pending | 14 other tables |
 | Disagreement | `concept.display` | `Started` | The indicated appointment has begun and is currently in progress | Started | 14 other tables |
 | Disagreement | `concept.display` | `Waitlist` | Appointment has been placed on a waiting list for a particular slot, or set of slots | Waitlist | 14 other tables |
-| Disagreement | `concept.property:inactive` | `DC` | True<br/><span class="tl-note">Chapter 2C lists DC as deprecated; retired and inactive by ruling.</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `BOOKED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `CANCELLED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `COMPLETE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `DC` | retired<br/><span class="tl-note">Chapter 2C lists DC as deprecated; retired and inactive by ruling.</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `DELETED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OVERBOOK` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PENDING` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `STARTED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `WAITLIST` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:inactive` | `DC` | True<br/><span class="tl-note">Chapter 2C lists DC as deprecated; retired and inactive by ruling.</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `BOOKED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CANCELLED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `COMPLETE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `DC` | retired<br/><span class="tl-note">Chapter 2C lists DC as deprecated; retired and inactive by ruling.</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `DELETED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OVERBOOK` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PENDING` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `STARTED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `WAITLIST` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 
 **Kept from THO (21).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3327,10 +3327,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `CONFIRM` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `NO` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `NOTIFY` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `YES` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CONFIRM` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `NO` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `NOTIFY` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `YES` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3378,12 +3378,12 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `HOM` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `LAB` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `MED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PSY` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `RAD` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `SKN` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `HOM` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `LAB` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `MED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PSY` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RAD` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `SKN` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3517,10 +3517,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `compose.include.concept.display` | `TIFF` | TIFF image data | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `XML` | Extensible Markup Language (HL7 V2.3.1 and later) | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `x-hl7-cda-level-one` | HL7 Clinical Document Architecture Level One document | — | 3 other tables |
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 
 **Kept from THO (19).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3588,15 +3588,15 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (v2-concComment) | `Thu` | In component 2, specify OK or NO. OK = Preferred appointment day NO = Day is not preferred | In component 2, specify OK or NO.<p>OK = Preferred appointment day NO = Day is not preferred | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `Tue` | In component 2, specify OK or NO. OK = Preferred appointment day NO = Day is not preferred | In component 2, specify OK or NO.<p>OK = Preferred appointment day NO = Day is not preferred | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `Wed` | In component 2, specify OK or NO. OK = Preferred appointment day NO = Day is not preferred | In component 2, specify OK or NO.<p>OK = Preferred appointment day NO = Day is not preferred | 22 other tables |
-| Disagreement | `concept.property:status (ruling)` | `FRI` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `MON` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PREFEND` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PREFSTART` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `SAT` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `SUN` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `THU` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `TUE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `WED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `FRI` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `MON` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PREFEND` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PREFSTART` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `SAT` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `SUN` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `THU` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `TUE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `WED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 
 **Kept from THO (27).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4336,10 +4336,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `2 ...` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. "2 ..." is a candidate for retirem…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `2 and higher` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. "2 ..." is a candidate for retirem…</span> | active | 31 other tables |
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `2 ...` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. "2 ..." is a candidate for retirem…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `2 and higher` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. "2 ..." is a candidate for retirem…</span> | active | 30 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4403,10 +4403,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 
 **Kept from THO (11).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4436,10 +4436,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4469,10 +4469,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4757,30 +4757,30 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `ENCODED ORDER` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `FINANCIAL_COMMON ORDER` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `FINANCIAL_TIMING QUANTITY` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `GENERAL RESOURCE` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `LOCATION RESOURCE` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `PATIENT VISIT` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `PERSONNEL RESOURCE` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `etc` | True<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `CLOCK_AND_STATS_WITH_NOTE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `ENCODED ORDER` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `FINANCIAL_COMMON ORDER` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `FINANCIAL_TIMING QUANTITY` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `GENERAL RESOURCE` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `LOCATION RESOURCE` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OBRG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `ORCG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PATIENT VISIT` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PERSONNEL RESOURCE` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PIDG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `RXAG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `RXDG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `RXEG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `RXOG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `etc` | retired<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:inactive` | `ENCODED ORDER` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `FINANCIAL_COMMON ORDER` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `FINANCIAL_TIMING QUANTITY` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `GENERAL RESOURCE` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `LOCATION RESOURCE` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `PATIENT VISIT` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `PERSONNEL RESOURCE` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 15 other tables |
+| Disagreement | `concept.property:inactive` | `etc` | True<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CLOCK_AND_STATS_WITH_NOTE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ENCODED ORDER` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `FINANCIAL_COMMON ORDER` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `FINANCIAL_TIMING QUANTITY` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `GENERAL RESOURCE` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `LOCATION RESOURCE` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OBRG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ORCG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PATIENT VISIT` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PERSONNEL RESOURCE` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PIDG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RXAG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RXDG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RXEG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RXOG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `etc` | retired<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | deprecated | 30 other tables |
 
 **Kept from THO (16).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4901,18 +4901,18 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Disagreement | `concept.property` (v2-concComment) | `PHDSCSOPT` | The Source of Payment Typology was developed and is maintained by the Public Health Data Standards Consortium's Payer Type Subcommittee. The purpose… | The Source of Payment Typology (SOPT) is maintained by the Centers for Disease Control and Prevention (CDC), National Center for Health Statistics (N… | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `ROLECLASS` | For use in v2.x systems interoperating with V3 systems. Identical to the code system 2.16.840.1.113883.5.110 RoleCode in the Version 3 vocabulary. | For use in v2.x systems interoperating with V3 systems. Identical to the code system 2.16.840.1.113883.5.111 RoleCode in the Version 3 vocabulary. | 22 other tables |
 | Disagreement | `concept.property` (status) | `X12DEnnnn` | deprecated | active | 25 other tables |
-| Disagreement | `concept.property:status (ruling)` | `99zzz or L` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `CE (obsolete)` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `DCL` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `DQL` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `FDAUDI` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `GS1UDI` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `General code` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `HIBUDI` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `IBTnnnn` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `ICCUDI` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `ISOnnnn (deprecated)` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `X12Dennnn` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `99zzz or L` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CE (obsolete)` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `DCL` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `DQL` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `FDAUDI` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `GS1UDI` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `General code` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `HIBUDI` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `IBTnnnn` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ICCUDI` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ISOnnnn (deprecated)` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `X12Dennnn` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 30 other tables |
 | Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2010` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
 | Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2011` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
 | Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2012` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
@@ -5269,14 +5269,12 @@ Nothing to report: what this guide publishes matches THO on every element compar
 - Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
 
-**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5288,8 +5286,12 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
-- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Both ellipsis codes are retired and inactive, including the one Chapter 2C lists.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The ellipsis THO carries that Chapter 2C does not list (…) is retired and inactive. The one Chapter 2C lists (...) stays deprecated, as the chapter says; Jira J22 to retire it.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
+
+**Future Jira tickets.**
+
+- J22 — Retire the ellipsis code "..." in table 0418 — *to file*
 
 <a id="tbl-0421"></a>
 
@@ -5863,21 +5865,14 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0466"></a>
 
 #### 0466 — Ambulatory Payment Classification Code
-{: .tl-hd .tl-hd-both}
+{: .tl-hd .tl-hd-issue}
 
-<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
+<p class="tl-why tl-why-issue">Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
+- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
-
-| Difference | Element | Code | This guide publishes | THO has | Also affects |
-|---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5892,8 +5887,12 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
-- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The ellipsis code is retired and inactive (ellipses are always retired).</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Chapter 2C lists the ellipsis as deprecated, so it stays deprecated; Jira J23 to retire it.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
+
+**Future Jira tickets.**
+
+- J23 — Retire the ellipsis code "..." in table 0466 — *to file*
 
 <a id="tbl-0467"></a>
 
@@ -6027,8 +6026,8 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `L` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `M` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `L` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `M` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6180,9 +6179,9 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
-| Disagreement | `concept.property:status (ruling)` | `BONE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `concept.property:status (ruling)` | `BONE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6290,8 +6289,8 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `??` | True<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `??` | retired<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | active | 31 other tables |
+| Disagreement | `concept.property:inactive` | `??` | True<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `??` | retired<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | active | 30 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6936,8 +6935,8 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 
 **Kept from THO (43).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 

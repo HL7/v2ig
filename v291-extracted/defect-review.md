@@ -44,7 +44,7 @@ Between 2026-11-05 and 2026-11-06 four tables in the GP1/GP2 pair were realigned
 
 **What this guide publishes today:**
 
-- `0466` Ambulatory Payment Classification Code: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 3.0.0 (held)
+- `0466` Ambulatory Payment Classification Code: CodeSystem + ValueSet published — CS 3.0.0 (held) VS 3.0.0 (held)
 - `0468` Payment Adjustment Code: CodeSystem + ValueSet published — CS 3.0.0 (held) VS 3.0.0 (held)
 - `0469` Packaging Status Code: CodeSystem + ValueSet published — CS 3.0.0 (held) VS 3.0.0 (held)
 - `0470` Reimbursement Type Code: CodeSystem + ValueSet published — CS 3.0.0 (held) VS 3.0.0 (held)

@@ -259,6 +259,22 @@ TICKETS = [
         "publish deprecated) and CNS is published as THO has it.",
         tables=["0440"], register_item=REVIEW_ITEM,
         source="Project lead, 2026-11-30"),
+    _ticket(
+        "J22", "Retire the ellipsis code \"...\" in table 0418",
+        "Chapter 2C lists \"...\" as deprecated, so this IG publishes it "
+        "deprecated. An ellipsis is a placeholder for more rows, never a "
+        "concept, so it should be retired and marked inactive.",
+        tables=["0418"], codes=[("0418", "...")],
+        register_item=REVIEW_ITEM, source="Project lead, 2026-11-30"),
+    _ticket(
+        "J23", "Retire the ellipsis code \"...\" in table 0466",
+        "Chapter 2C lists \"...\" as deprecated, so this IG publishes it "
+        "deprecated. An ellipsis is a placeholder for more rows, never a "
+        "concept, so it should be retired and marked inactive. (0466 is also "
+        "one of the tables the Financial Management WG is being asked "
+        "about.)",
+        tables=["0466"], codes=[("0466", "...")],
+        register_item=REVIEW_ITEM, source="Project lead, 2026-11-30"),
 ]
 
 

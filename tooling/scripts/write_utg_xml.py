@@ -275,10 +275,13 @@ STATUS_MAP = {
 #                   every change into the merge report, so the table ledger
 #                   says what was decided rather than only that something was.
 #
-# One rule is general rather than per code: an ellipsis code (`...` or `…`) is
-# always retired and inactive, wherever it appears (project lead,
-# 2026-11-30). An ellipsis is a placeholder for "more rows", never a concept.
-# See `concept_ruling`.
+# One rule is general rather than per code: an ellipsis code (`...` or `…`)
+# that THO carries and Chapter 2C does not list is retired and inactive
+# (project lead, 2026-11-30). An ellipsis is a placeholder for "more rows",
+# never a concept. Where Chapter 2C itself lists the ellipsis (0418, 0466),
+# the chapter's status stands and a Jira ticket will retire it (project lead,
+# 2026-11-30, correcting the first version of the rule). See
+# `concept_ruling`.
 #
 # Deleting an entry restores the merged reading of that concept and changes
 # nothing else.
@@ -293,8 +296,8 @@ REMAINING_TABLES_ITEM = "esc-deprecation-review-remaining-tables"
 ELLIPSIS_CODES = ("...", "\u2026")
 ELLIPSIS_RULING = ConceptRuling(
     "retired", True, False, REMAINING_TABLES_ITEM, False,
-    "Ellipses are always retired: an ellipsis is a placeholder, never a "
-    "concept (project lead, 2026-11-30).")
+    "Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, "
+    "never a concept (project lead, 2026-11-30).")
 
 # The interim rule for codes V2 Management is being asked about, stated by the
 # project lead on 2026-11-20.
@@ -466,14 +469,16 @@ RULED_CONCEPT_STATUSES = {
 }
 
 
-def concept_ruling(table, code):
+def concept_ruling(table, code, in_chapter=False):
     """The ruling for one concept, or None.
 
-    An explicit entry in RULED_CONCEPT_STATUSES wins; otherwise an ellipsis
-    code gets the general ellipsis ruling.
+    An explicit entry in RULED_CONCEPT_STATUSES wins. Otherwise an ellipsis
+    code gets the general ellipsis ruling, but only when Chapter 2C does not
+    list it (`in_chapter` False): a chapter-listed ellipsis keeps the
+    chapter's status.
     """
     ruling = RULED_CONCEPT_STATUSES.get((table, code))
-    if ruling is None and code in ELLIPSIS_CODES:
+    if ruling is None and code in ELLIPSIS_CODES and not in_chapter:
         ruling = ELLIPSIS_RULING
     return ruling
 
@@ -497,7 +502,8 @@ def apply_concept_rulings(rows, table, observe):
 
     seen = set()
     for row in rows:
-        ruling = concept_ruling(table, row.get("code"))
+        in_chapter = row.get("origin") in ("chapter", "both")
+        ruling = concept_ruling(table, row.get("code"), in_chapter)
         if ruling is None:
             continue
         seen.add(row["code"])

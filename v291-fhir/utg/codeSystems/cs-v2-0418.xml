@@ -95,11 +95,7 @@
     </designation>
     <property>
       <code value="status"/>
-      <valueCode value="retired"/>
-    </property>
-    <property>
-      <code value="inactive"/>
-      <valueBoolean value="true"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="4571">

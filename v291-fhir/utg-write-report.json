@@ -8329,12 +8329,10 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0466",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "4.0.0",
-        "reason": "Changed: concept.",
-        "incremented": true,
-        "triggers": [
-          "concept"
-        ],
+        "version": "3.0.0",
+        "reason": "Nothing the policy counts as a change, so THO's version stands.",
+        "incremented": false,
+        "triggers": [],
         "judgement": [],
         "newArtifact": []
       },
