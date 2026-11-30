@@ -2,7 +2,7 @@
 
 Older session entries, moved out of `JOURNAL.md` to keep session-start context lean. Append-only; read on demand only — not loaded at session start.
 
-The split moves as `JOURNAL.md` grows past ~600 lines. It last moved on **2026-10-15**, when the 2026-09-22 *"The first ruling, and somewhere to put the next one"* entry came across: the active `JOURNAL.md` now starts at the 2026-09-29 *"Session 7: the briefing's own claims, checked"* entry, and everything earlier is below.
+The split moves as `JOURNAL.md` grows past ~600 lines. It last moved on **2026-11-30**, when the 2026-10-15 *"Session 9"* entry came across (appended at the bottom, after Sessions 7 and 8, as the previous moves did). The active `JOURNAL.md` now starts at Session 10.
 
 ---
 
@@ -3637,3 +3637,105 @@ two expected warnings, but **the IG on disk is from 2026-09-23** and predates
 every ruling in this session.
 
 ---
+
+## 2026-10-15 — Session 9: six rulings, a fourth mechanism, and a status field nothing could write
+
+One commit, `fb605979`, no build. Six new entries in
+`docs/issue_resolutions.md` at session start; eleven more arrived while the
+first six were being implemented and are **still uncommitted and unactioned**
+— they are the next session's first job.
+
+### What the rulings changed
+
+Three tables stopped being published and three changed standing. **0954,
+0957 and 0960 are suppressed** — all three were about to mint duplicates of
+value sets that already exist, and 0954 and 0957 each carried the OID of the
+artifact they duplicated. **0719, 0952 and 0959 are retired and point at
+their replacements**, which needed a mechanism that did not exist. **0895 is
+published** against the chapter, composing over the CMS coding page.
+**9999 is excluded from the IG entirely**, taking the table count from 799
+to 798.
+
+### Why a fourth mechanism, and the distinction it turns on
+
+The ruling covering 0954/0957/0960 and the one covering 0719/0952/0959 read
+almost identically — *a correct value set already exists, use that* — and
+they need opposite machinery.
+
+For the first three the guide had not yet published anything, so not writing
+the artifact closes the question. For the second three **THO already
+publishes the value set**. Suppressing those would unpublish nothing; it
+would only stop this guide saying anything about them, leaving three live
+artifacts in the field with nothing pointing at their replacements. So
+`RULED_SUPERSESSIONS` (ADR-0014) keeps the artifact, sets it `retired`, and
+prefixes a version-less markdown pointer to its description.
+
+**Version-less is an invariant with a test, not a style note.** The reviewer
+cited `terminology.hl7.org/7.4.0/en/ValueSet-...` — the natural thing to
+paste from a browser, and a link that rots at the next THO release, which is
+exactly the failure the pointer exists to prevent. The test refuses a URL
+with a version segment and refuses a rendered `.html` page.
+
+### The defect found on the way, and why it was invisible
+
+**THO has `ValueSet/v2-0719` retired, and this guide was writing it back out
+as active.** The only artifact in the corpus whose status disagreed with
+THO's, and the disagreement ran in the most damaging direction available:
+un-retiring something a terminology authority had retired.
+
+Two causes compounded. `status` sits in `COMPARED_VALUE_SET_FIELDS` and not
+in `FILLABLE_VALUE_SET_FIELDS`, so a difference against THO was reported and
+bumped the version — **the 4.0.0 increment on that artifact names `status`
+among its triggers** — but never filled. And `add_common_metadata`
+hard-coded `DEFAULT_STATUS`, so even a status settled in the plan could not
+reach the XML. The pipeline noticed the problem every single run and had
+nowhere to put the answer.
+
+That is the part worth remembering: *the detection worked and the correction
+was unreachable.* A reported difference that cannot be acted on looks
+identical to one nobody has looked at.
+
+### 0895, and being wrong in the record
+
+I reported to the reviewer on 2026-10-14 that 0895 was blocked for a CLD
+shape the guide does not build. **That was wrong.** The CLD is *all codes*,
+which the guide builds routinely; the obstacle was the system URL all along.
+The reviewer corrected it, and was right in more detail than I had found.
+
+THO's `NamingSystem/presentOnAdmission` carries the CMS coding page as its
+**preferred** URI and lists `CodeSystem/v2-0895` as a secondary identifier,
+on the same OID Chapter 2C gives, with `CodeSystem/presentOnAdmission`
+published complete with five concepts at the CMS URL — and THO's own
+`ValueSet/POAIndicators` composing over it. Only `ValueSet/v2-0895` points
+at the empty v2 canonical.
+
+**Why this could not be derived:** two NamingSystems register that OID, and
+`load_oid_index` loads them in sorted filename order letting the last win.
+`NamingSystem-v2-0895.json` sorts after `NamingSystem-presentOnAdmission.json`
+and overwrote it. The evidence was in THO and not in the field the resolver
+reads — the same shape of trap as session 8's dangling-value-sets mistake,
+where the distinction lived in a NamingSystem nobody was reading.
+
+### 9999, and how a table reaches a page three ways
+
+The ruling was "do not put 9999 in this IG at all", conditional on nothing
+binding to it. Checked first: **1,187 bound fields across 731 distinct
+tables** in the extracted segments and data types, no reference to 9999. The
+same scan finds 7 bindings to withdrawn 0010 and 1 to 0188, so it does
+detect bindings to dead tables where they exist.
+
+Excluding it took three filters, which is the finding. It reached the
+published IG through the write report, through the ledger's **own join
+against the register** — its new resolution put it straight back — and
+through the ledger's chapter index read from `vocabulary-index.json`.
+`EXCLUDED_SECTIONS` now lives in `write_utg_xml.py` with the other modules
+importing it, and a test checks no page carries an excluded section.
+
+### Drift, again
+
+Four authored numbers were wrong: `artifacts generated` (820 against a real
+818), the kept-version count (819 → 817), and two on `index.md`. Two were
+caught by the tests added in session 8. **The `index.md` ones were not** —
+its route table had been authored with five routes and there are now seven,
+so a new route adds a row no test knows to expect. That is the fourth
+consecutive session in which authored numbers have rotted.

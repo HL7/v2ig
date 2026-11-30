@@ -18,92 +18,94 @@ Everything else relevant to picking up work — paths, build commands, architect
 
 ---
 
-## ACTIVE — 2026-11-20 (session 13: build fixed, open items audited, tooling-group decisions applied)
+## ACTIVE — 2026-11-30 (session 14: deprecation reviews applied, open items closed; moving to a new mosh-pit)
 
-**Branch: `dev/v291-vocabulary-ig`. All vocabulary work is on this branch and
-nowhere else;** `dev/framework` carries only the structural-review workstream.
-**Everything through `9c44a0cd` is pushed** (2026-11-20). Check
-`git status -sb` for anything after that, and ask the user before pushing.
+### Read this first: the next session runs somewhere else
 
-### First thing next session
+**The vocabulary IG is being split into its own repository** so that HL7's
+auto-IG builder (build.fhir.org) can build it. The user will clear this
+session, make a separate directory for the vocab IG (to become an independent
+public repo, ideally in the HL7 org), and **start a new mosh-pit** to continue
+there. **This journal stays in the v2ig repo** (`/workspace/JOURNAL.md` in the
+old pit). The new pit picks up from this ACTIVE section; if the new pit cannot
+see this file, the user will copy it across.
 
-**The user will add more entries to `docs/issue_resolutions.md`.** Read the
-diff (`git diff docs/issue_resolutions.md`), ask about anything ambiguous,
-then apply each through the writer's ruling mechanisms and record it as an
-answered register item. Today's entries are under "decisions from November
-20, 2026" at the end of that file and are all applied, except the 191-concepts
-entry (below).
+**Things the new pit needs that are NOT in git** (about 760 MB, all
+gitignored, present only in the old container's `/workspace`):
 
-**Also pending the user:**
-
-1. **Their review of `v291-extracted/deprecated-concepts-review-2026-11-20.html`**
-   (local, gitignored; regenerate with the script logic in the session 13
-   entry if lost). It holds the one decision from 2026-11-20 not yet applied,
-   `esc-deprecation-flag-contradicts-status`, split in two:
-   - **Part A, 24 concepts listed in Chapter 2C as current** (22 `N` in 0396:
-     German ICD-10-GM/OPS/Alpha-ID/GMDC 2009-2016; 0396 ISO; 0916 FNA) that THO
-     flags `v2-table-deprecated` 2.9. Deprecated or active?
-   - **Part B, 201 concepts in 35 tables that are not in Chapter 2C at all**
-     (167 active, 34 already deprecated), all carrying THO's 2.9 deprecation
-     flag: the table 0006 single-letter pattern. The user's direction is
-     `inactive = true` (concept property from
-     hl7.org/fhir/codesystem-concept-properties.html); **the status to pair
-     with it is still to be decided** (recommended: `retired`).
-   - Part C lists the example codes added to concept domains, for review.
-   - 10 concepts absent from Chapter 2C carry **no** deprecation flag (0201
-     DSM; 0203 ETIN, IRISTEM, L&I, NIIH, PAYERID, UCID, UMB; 0396 CMSHCC,
-     NCIT). They look like post-2.9.1 THO additions; left alone.
-2. **A rebuild** (`--publish`, ~17 min) when the user asks. The built IG is
-   run 8, which predates the 0963 ruling's page text. No resource differs.
-3. **Waiting on outside replies:** the 0725 EXP email (moot for the build:
-   0725 is now withheld); the Financial Management WG co-chairs email on
-   0466/0468/0469/0470, where the user expects **0470's codes genuinely
-   originated in HL7** and so to stay as is; Frank on the 15 truncated
-   descriptions (J1); TSMG on PHIN VADS homes (J6) and OIDs (J2).
-
-### The stance (from the user, emphatically)
-
-- **We care about what goes into THO, not Chapter 2C as a document.** A defect
-  only in Chapter 2C's text, changing no published resource, is not an open
-  item. The IG is a best effort to put as much of Ch2C into THO as possible;
-  where we change something in THO it must be consistent with Ch2C; an
-  intractable table may simply be left out of this IG (0725 was).
-- **Never drop THO content because Chapter 2C doesn't align with it.** Saved as
-  a memory.
-- **Keep records current.** The open-items page had drifted badly: items stayed
-  open "against the chapter" after their THO outcome was applied. When a
-  ruling is applied, record the `resolution` on the register item in the same
-  change.
-
-### Applied 2026-11-20 (commits `752e5606`, `9c44a0cd`)
-
-| Decision | Mechanism | Effect |
+| Path | Size | What it is |
 |---|---|---|
-| 0725 | `RULED_SUPPRESSIONS` | Not written; THO's v2-0725 3.0.0 stands, EXP dropped |
-| 0347 | `RULED_CANONICALS` (new `replaces_tho`, `withhold_oid` fields) + `RULED_RECLASSIFICATIONS` | New `ValueSet/v2-0347` 1.0.0, all codes of `urn:iso:std:iso:3166:-2` (THO's `NamingSystem/ISO3166Part2`), no OID; THO's v2-notAllCodes-0347 retired by UP-901 |
-| 0929-0932 | new `UCUM_DIMENSION_FILTERS` in `chapter_compose` | UCUM `canonical` filter = g / L / Cel / s; IG shows "No Expansion", which is expected |
-| Status B | `STATUS_MAP` | `deprecated` (0003 O57; 0357 204-206) |
-| Example codes | `generate_concept_domains.py` | Appended to definitions as `**Examples:**` bullets (ReleaseInformation, ProcedureCodeModifier, SubstanceIdentifier) |
-| 0963 | `RULED_SUPPRESSIONS` + new `esc-0963-served-by-fhir-core` | Served by FHIR core `ValueSet/device-safety`; v2+ bindings to 0963 bind to it |
-| Date default, truncated descriptions | none | Kept as is, knowingly |
-| 0821, UCUM full name | register only | Answered: Ch2C-only defects |
+| `tho-r5/` | 69 MB | THO 7.3.0 snapshot, the merge baseline |
+| `UTG/` | 365 MB | UTG checkout (inherited versions, concept ids) |
+| `v291-extracted/vocabulary/` | 4 MB | The Chapter 2C extraction corpus (from the Word docs) |
+| `input-cache/` | 318 MB | `publisher.jar` and caches |
+| `vocab-ig/input-cache/` | 7 MB | IG input cache |
+| `v291-extracted/absent-concepts-v2mgmt-2026-11-24.html` | 28 KB | The V2 Management email attachment |
 
-**Future Jira list** now exists: top section of
-`v291-extracted/vocabulary-future-corrections.md`, entries J1-J6 (truncated
-descriptions; OID requests to TSMG for new artifacts with no usable OID,
-incl. 0347 and a question on the PHIN VADS / VSAC OIDs of 0955/0958/0823;
-UP-901; 0567/0568 retirement; OCE records; PHIN VADS moves). Keep statuses
-current.
+Either mount the old `/workspace` in the new pit, or copy these. The vocab IG's
+resources are **generated** by tooling in v2ig (`tooling/scripts/`), so the new
+repo cannot regenerate anything on its own.
 
-### What is really still open (audit of 2026-11-20)
+**Recommended shape (agreed in principle, not built):** the new repo holds only
+the publishable IG (`ig.ini` at the root, `input/` with the staged resources
+and pages, about 11 MB), regenerated from v2ig by a sync script still to be
+written. Tooling stays in v2ig. The user has not explicitly chosen this over
+moving the tooling; confirm before building it.
 
-The audit page `v291-extracted/real-issues-2026-11-20.html` (local) is now
-partly superseded by the applied decisions. Remaining real items:
-the 191/225 deprecated concepts (above); 0956 (PHIN VADS home, TSMG);
-the FM WG tables; the OCE code system records. Of the 23 open register items,
-most are Chapter 2C-only or out of scope (v2-tables, table OIDs) per the audit
-and could be closed with a resolution if the user agrees; **0292** is published
-under a tentative override that only needs confirming.
+**What the auto-builder needs** (checked 2026-11-30 against
+github.com/FHIR/auto-ig-builder):
+- `ig.ini` at the repo root of the branch (v2ig has none at its root, which is
+  why it cannot be used as is)
+- a public repo with the FHIR IG Builder GitHub app (already enabled for
+  HL7/v2ig, so likely available in the HL7 org)
+- branch names without `/`
+- the staged resources committed (they are gitignored here)
+- resources: CI gives 19 GB heap and a 10-hour deadline; our build needs 12 GB
+  and 18 minutes, so it fits
+- output at `https://build.fhir.org/ig/<org>/<repo>/branches/<branch>`
+
+A CI build is a preview, not a publication; formal publication is HL7's
+publication request process, and the content's real destination is THO.
+
+### Standing reminder: ASK EVERY SESSION
+
+**Ask the user whether the V2 Management email has been sent**, and keep
+asking at every session start until they confirm it. The email asks whether
+the codes THO carries that Chapter 2C omits, in 0065, 0066, 0074, 0076,
+0131, 0175, 0191, 0211 and 0223, should be retired (and 0191 as a whole). The
+attachment is
+`v291-extracted/absent-concepts-v2mgmt-2026-11-24.html`, regenerated by
+`tooling/scripts/render_absent_concepts_email.py`. The register item is
+`esc-concepts-absent-from-chapter` (open). The IG publishes the interim
+statuses meanwhile.
+
+### Queued for after the handoff, in order
+
+1. **Ask about the email** (above).
+2. **Set up the split:** confirm the repo shape with the user, write the sync
+   script (v2ig staged tree -> new repo), update the relative links into
+   `../vocab-ig/output` in the briefings, review pages and two tests to point
+   at the build.fhir.org URL. Pushing anything, or creating the repo, needs
+   the user's go-ahead.
+3. **Fix the conceptdomains narrative error** (the one non-tx, non-OCE error
+   in qa.html besides `designation.language`): `CodeSystem-conceptdomains.json`
+   carries a narrative inherited from THO with `text.status = generated`, and
+   the publisher objects to a provided narrative that claims to be generated.
+   Options: drop `text` and let the publisher generate it, or set the status
+   to `additional`. The user asked what this error was; explain it, then fix.
+4. **Rebuild** (`--publish`, ~18 min). Run 9 (2026-11-30) predates the 0291
+   value set change and the 0956 suppression.
+5. **Draft the independent-review brief** if the user wants it: a fresh
+   session without this journal or the register, given the built IG,
+   Chapter 2C and THO, asked to find where the IG misrepresents the chapter or
+   damages THO content; optionally a second model for diversity; a human
+   checks the important findings.
+6. **Decisions still with the user:** E2 rewrite or drop the stale V2
+   Management briefing prose (`render_v2mgmt_briefing.py`, counts current);
+   E3 re-merge against a newer THO than 7.3.0 before submission (on hold,
+   B4); E4 upstream reports (on hold); E6 the structural workstream's untracked
+   files, including `render_metrics_summary.py`.
+7. **Push** when the user says (branch is ahead of origin; see git).
 
 ### Where the corpus is
 
@@ -111,59 +113,123 @@ under a tentative override that only needs confirming.
 |---|---|
 | Tables | 798 |
 | CodeSystems / ValueSets | 397 / 423 |
-| Needs-decision | **1**: `0956` |
-| Withheld on a ruling | 16 |
-| Register | 58 items: 23 open, 35 answered |
-| Tests | **615 pass**, 1 skips (the low-memory refusal test) |
-| Last build | run 8, 2026-11-20: 17.5 min, 0 broken links, 3,290 errors (all but ~25 are the suppressed `designation.language` errors) |
+| Needs-decision | **0** (0956 deferred and withheld by ruling) |
+| Withheld on a ruling | 17 |
+| Tentative overrides | 0 (0292 confirmed, now a ruled reclassification) |
+| Register | 60 items: **2 open** (`esc-gp2-oce-siblings`, `esc-concepts-absent-from-chapter`), 58 answered |
+| General questions | all 7 answered |
+| Future Jira tickets | 25 records (J1-J25), 23 to file; none are filed until the IG is done |
+| Tests | **636 pass**, 1 skips |
+| Last build | run 9, 2026-11-30: 17.8 min, 0 broken links, 3,290 errors (designation.language, tx.fhir.org cache/timeouts, 4 OCE systems, 1 conceptdomains narrative) |
+
+### Mechanisms added this session (in `write_utg_xml.py` unless noted)
+
+- **`RULED_CONCEPT_STATUSES`** keyed by (table, code): status, `inactive`
+  (only ever with `retired`), `drop_deprecated`, register item, `tentative`,
+  and a `note` that the merge report and ledger show. Tests: settled rulings
+  name answered items, tentative ones name open items.
+- **The ellipsis rule** (`concept_ruling`): an ellipsis (`...`, `…`) that THO
+  carries and Chapter 2C does not list is retired and inactive. A
+  chapter-listed ellipsis keeps the chapter's status (0418, 0466 stay
+  deprecated; J22, J23 retire them later).
+- **`RULED_VALUE_SET_MEMBER_REMOVALS`**: 0291's enumerated value set no longer
+  lists the retired `…`.
+- **`future_jira_tickets.py`**: one record per ticket with the Jira REST
+  fields; `render_future_jira_tickets.py` regenerates the table in
+  `vocabulary-future-corrections.md` (never edit it by hand) and
+  `v291-extracted/future-jira-tickets.json` (payloads). Project `UP` assumed
+  from UP-901; issue type and HL7 custom fields unknown until createmeta is
+  read, which needs the user's OK (it contacts jira.hl7.org).
+- **Register `resolution.by_table`**: per-table decision lines; the table
+  ledger prefers them, lists each table's Jira tickets with their conditions,
+  and has jump lists for "Future Jira ticket queued" and "Waiting on someone
+  outside this IG".
+
+### The stance (from the user, emphatically)
+
+- **We care about what goes into THO, not Chapter 2C as a document.**
+- **Never drop THO content because Chapter 2C doesn't align with it.**
+- **Deprecated does not mean inactive.** A deprecated concept is active.
+  `inactive = true` goes only with `retired`.
+- **Keep records current**, and record every decision where the ledger can
+  show it. Anything deferred becomes a Jira ticket record.
+- **Restate a decision in full when asking for one**; do not lean on
+  indirect references.
 
 ### Things that will bite
 
-- **`version-comparison` = `n/a` suppresses by being EMPTY, not absent.** Do
-  not "tidy" it out of `vocabulary.xml`.
-- **`vocab-ig/temp/` is cumulative;** `clear_stale_temp()` clears it before
-  each `--publish`. If output contains something no step produced, suspect
-  `temp/`.
-- **"Publisher exited -9" is the OOM killer.** The build refuses below 12 GB
-  available; the container is now 32 GB. Peak heap in run 8 was 3 GB.
-- **Hand-stated counts are guarded by tests and drift with every ruling:**
-  `index.md` route table, `known-issues.md` blocked list, the V2 Management
-  briefing's numbers. Update them when a ruling moves a table.
-- **`render_defect_review.py` CLASSIFICATION must not contain answered items**
-  (test). Remove an item there when it gets a resolution.
-- **The vocabulary register markdown and defect-review list are not
-  regenerated by the build chain**: run `vocabulary_escalations.py` and
-  `render_defect_review.py` after register changes.
-- **`render_v2mgmt_briefing.py` prose is stale** (still says the
-  reproduce-or-correct ruling is outstanding); only its counts were updated.
+- **`version-comparison` = `n/a` suppresses by being EMPTY, not absent.**
+- **`vocab-ig/temp/` is cumulative;** `clear_stale_temp()` handles it.
+- **"Publisher exited -9" is the OOM killer;** the build refuses below 12 GB.
+- **Hand-stated counts are guarded by tests:** `index.md` route table,
+  `known-issues.md` blocked list (now "No tables", with a "None." paragraph
+  the test parses), the briefing's kept-version count.
+- **`render_defect_review.py` CLASSIFICATION must not contain answered items.**
+- **Run `vocabulary_escalations.py`, `render_defect_review.py` and
+  `render_future_jira_tickets.py` after register or ticket changes**; the
+  build chain does not.
+- **`write_utg_xml.py --table NNNN` overwrites `utg-write-report.json` with
+  that one table**; run the full build afterwards.
 - **`git add -A tooling/scripts/` sweeps in structural-workstream files.**
-  Stage vocabulary files explicitly.
-- A background `cmd > log; echo exit=$? >> log` reports exit 0 regardless;
-  read the log's `exit=` line.
-
-### On hold, by the user
-
-- **Remote builds** (`apptainer/remote-build.sh vocab`): dropped; it is out of
-  date and must not be used as is.
-- **Upstream reports** in `v291-extracted/upstream-reports/`: complete, not to
-  be filed until the user asks (filing needs a reproduction procedure).
-- **THO version:** staying on 7.3.0 (B4).
+- **The link-check tests** compare against the last *published* build, so
+  they fail after a change that moves an anchor until the next `--publish`.
 
 ### Build
 
 ```
 python3 tooling/scripts/build_vocab_ig.py            # preprocessing, ~25 s
-python3 tooling/scripts/build_vocab_ig.py --publish  # + publisher, ~17 min
+python3 tooling/scripts/build_vocab_ig.py --publish  # + publisher, ~18 min
 ```
 
 ### Not ours — leave alone
 
 Six untracked files belong to the **structural** workstream: three
 `render_*` scripts in `tooling/scripts/`, two decision/comparison report HTMLs,
-and `vocabulary-comparison-report.html`. **`render_metrics_summary.py` is
-still undecided.**
+and `vocabulary-comparison-report.html`.
 
 ## Session History
+
+## 2026-11-24 → 2026-11-30 — Session 14: two deprecation reviews applied, the open items closed, and a move to a new repo
+
+**The deprecation question was settled code by code.** The user reviewed the
+225 concepts THO flags `v2-table-deprecated` 2.9 in two rounds
+(`docs/issue_resolutions.md` for 2026-11-24, `docs/review_deprecation_status.md`
+for 2026-11-30). That needed a per-concept mechanism, because every existing
+ruling mechanism acts on whole tables: `RULED_CONCEPT_STATUSES`. Evidence the
+user asked for: all 22 of 0396's `N` codes had been turned into deprecations in
+THO, consistent with a bulk conversion error; those are now active with the
+flag removed. Nine tables' absent codes went to V2 Management by email (not yet
+sent) with an interim status; most of the rest follow the "normal rule"
+(THO active, not in Ch2C -> deprecated). 0207, 0354 and 0440 are left alone
+pending Jira tickets.
+
+**Two corrections from the user along the way, both worth remembering.** The
+ellipsis rule was first written as "always retired" and reached 0418's and
+0466's `...`, which Chapter 2C itself lists as deprecated; the user corrected it
+to apply only to ellipses Chapter 2C does not list. And a question restated
+the interim rule by reference ("the tentative rule"); the user asked that
+decisions always be restated in full.
+
+**The open-items page went from 14 items to 2.** 20 register items and 5
+general questions the 2026-11-20 audit had found settled, Ch2C-only or out of
+scope were closed with resolutions; 0292 was confirmed (tentative override ->
+ruled reclassification, output unchanged); 0956 was deferred and is withheld by
+ruling; ruled groups stopped appearing under "Decide".
+
+**Future Jira tickets became data** (`future_jira_tickets.py`), so they can be
+created through the Jira REST API once the IG is done. The user was explicit:
+make the records now, file nothing yet.
+
+**Repo split.** The user wants the vocab IG built by HL7's auto-IG builder,
+which needs `ig.ini` at a repo root, so it moves to its own repo and a new
+mosh-pit. Checked against the auto-ig-builder source: CI resources (19 GB heap,
+10 h) are enough. The catch is that the IG is generated from ~760 MB of
+gitignored local inputs; see ACTIVE.
+
+Also: rebuild run 9 (0 broken links, errors unchanged), `inactive` property
+declared with THO's own wording, index.md's ValueSet count corrected to 423,
+`apptainer/remote-build.sh` marked unusable. Commits `1221812e`, `c99e3732`,
+`88c05735`, `40dc7207`.
 
 ## 2026-11-13 → 2026-11-20 — Session 13: the build is fixed, the open items were audited, and the tooling group's decisions are applied
 
@@ -406,105 +472,3 @@ published a session earlier. Both it and `index.md`'s route table now have
 tests covering the numbers *and* the shape, verified to fail on drift in both
 directions — and they immediately earned it by catching the 0962 change
 nobody made.
-
-## 2026-10-15 — Session 9: six rulings, a fourth mechanism, and a status field nothing could write
-
-One commit, `fb605979`, no build. Six new entries in
-`docs/issue_resolutions.md` at session start; eleven more arrived while the
-first six were being implemented and are **still uncommitted and unactioned**
-— they are the next session's first job.
-
-### What the rulings changed
-
-Three tables stopped being published and three changed standing. **0954,
-0957 and 0960 are suppressed** — all three were about to mint duplicates of
-value sets that already exist, and 0954 and 0957 each carried the OID of the
-artifact they duplicated. **0719, 0952 and 0959 are retired and point at
-their replacements**, which needed a mechanism that did not exist. **0895 is
-published** against the chapter, composing over the CMS coding page.
-**9999 is excluded from the IG entirely**, taking the table count from 799
-to 798.
-
-### Why a fourth mechanism, and the distinction it turns on
-
-The ruling covering 0954/0957/0960 and the one covering 0719/0952/0959 read
-almost identically — *a correct value set already exists, use that* — and
-they need opposite machinery.
-
-For the first three the guide had not yet published anything, so not writing
-the artifact closes the question. For the second three **THO already
-publishes the value set**. Suppressing those would unpublish nothing; it
-would only stop this guide saying anything about them, leaving three live
-artifacts in the field with nothing pointing at their replacements. So
-`RULED_SUPERSESSIONS` (ADR-0014) keeps the artifact, sets it `retired`, and
-prefixes a version-less markdown pointer to its description.
-
-**Version-less is an invariant with a test, not a style note.** The reviewer
-cited `terminology.hl7.org/7.4.0/en/ValueSet-...` — the natural thing to
-paste from a browser, and a link that rots at the next THO release, which is
-exactly the failure the pointer exists to prevent. The test refuses a URL
-with a version segment and refuses a rendered `.html` page.
-
-### The defect found on the way, and why it was invisible
-
-**THO has `ValueSet/v2-0719` retired, and this guide was writing it back out
-as active.** The only artifact in the corpus whose status disagreed with
-THO's, and the disagreement ran in the most damaging direction available:
-un-retiring something a terminology authority had retired.
-
-Two causes compounded. `status` sits in `COMPARED_VALUE_SET_FIELDS` and not
-in `FILLABLE_VALUE_SET_FIELDS`, so a difference against THO was reported and
-bumped the version — **the 4.0.0 increment on that artifact names `status`
-among its triggers** — but never filled. And `add_common_metadata`
-hard-coded `DEFAULT_STATUS`, so even a status settled in the plan could not
-reach the XML. The pipeline noticed the problem every single run and had
-nowhere to put the answer.
-
-That is the part worth remembering: *the detection worked and the correction
-was unreachable.* A reported difference that cannot be acted on looks
-identical to one nobody has looked at.
-
-### 0895, and being wrong in the record
-
-I reported to the reviewer on 2026-10-14 that 0895 was blocked for a CLD
-shape the guide does not build. **That was wrong.** The CLD is *all codes*,
-which the guide builds routinely; the obstacle was the system URL all along.
-The reviewer corrected it, and was right in more detail than I had found.
-
-THO's `NamingSystem/presentOnAdmission` carries the CMS coding page as its
-**preferred** URI and lists `CodeSystem/v2-0895` as a secondary identifier,
-on the same OID Chapter 2C gives, with `CodeSystem/presentOnAdmission`
-published complete with five concepts at the CMS URL — and THO's own
-`ValueSet/POAIndicators` composing over it. Only `ValueSet/v2-0895` points
-at the empty v2 canonical.
-
-**Why this could not be derived:** two NamingSystems register that OID, and
-`load_oid_index` loads them in sorted filename order letting the last win.
-`NamingSystem-v2-0895.json` sorts after `NamingSystem-presentOnAdmission.json`
-and overwrote it. The evidence was in THO and not in the field the resolver
-reads — the same shape of trap as session 8's dangling-value-sets mistake,
-where the distinction lived in a NamingSystem nobody was reading.
-
-### 9999, and how a table reaches a page three ways
-
-The ruling was "do not put 9999 in this IG at all", conditional on nothing
-binding to it. Checked first: **1,187 bound fields across 731 distinct
-tables** in the extracted segments and data types, no reference to 9999. The
-same scan finds 7 bindings to withdrawn 0010 and 1 to 0188, so it does
-detect bindings to dead tables where they exist.
-
-Excluding it took three filters, which is the finding. It reached the
-published IG through the write report, through the ledger's **own join
-against the register** — its new resolution put it straight back — and
-through the ledger's chapter index read from `vocabulary-index.json`.
-`EXCLUDED_SECTIONS` now lives in `write_utg_xml.py` with the other modules
-importing it, and a test checks no page carries an excluded section.
-
-### Drift, again
-
-Four authored numbers were wrong: `artifacts generated` (820 against a real
-818), the kept-version count (819 → 817), and two on `index.md`. Two were
-caught by the tests added in session 8. **The `index.md` ones were not** —
-its route table had been authored with five routes and there are now seven,
-so a new route adds a row no test knows to expect. That is the fourth
-consecutive session in which authored numbers have rotted.
