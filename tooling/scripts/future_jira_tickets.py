@@ -1,0 +1,298 @@
+#!/usr/bin/env python3
+"""The Jira tickets to file after this IG's content is loaded into THO.
+
+Why this is a module and not a markdown table
+---------------------------------------------
+
+The list began as a hand-edited table in
+`v291-extracted/vocabulary-future-corrections.md`. The project lead wants
+these tickets created through the Jira REST API when the time comes, so each
+one is held here as a record with the fields that API needs, plus the fields
+that tie it back to this guide (tables, codes, register item). Tests check the
+cross-references, so a ticket cannot name a code that does not exist or a
+register item that was renamed.
+
+`render_future_jira_tickets.py` turns this list into:
+
+* the markdown table in `vocabulary-future-corrections.md`, between the
+  `BEGIN/END future-jira-tickets` markers (do not edit that table by hand),
+* `v291-extracted/future-jira-tickets.json`, one Jira create-issue payload per
+  ticket still to be filed.
+
+Edit tickets here, then run the renderer.
+
+Fields of a ticket
+------------------
+
+  id            "J1", "J2", ... -- this guide's own number, never reused
+  summary       one line; becomes the Jira summary (Jira caps it at 255)
+  description   the body, in plain text with light markdown
+  status        "to file", "filed" or "done"
+  jira_key      the Jira issue key once filed, e.g. "UP-901"; else None
+  tables        the v2 table numbers the ticket is about
+  codes         (table, code) pairs, where the ticket is about single codes
+  register_item the register item behind it, or None
+  source        who asked for it and when, in words
+  condition     None, or a sentence saying what must happen before filing
+                (e.g. waiting on TSMG, or "possible" tickets)
+"""
+
+# What a create-issue payload needs that this guide cannot know yet. The
+# project key is the one UP-901 was filed in. HL7's Jira projects have their
+# own required custom fields; read them from
+# GET /rest/api/2/issue/createmeta?projectKeys=UP&expand=projects.issuetypes.fields
+# when the tickets are about to be filed, and fill these in.
+JIRA_PROJECT = "UP"
+JIRA_ISSUE_TYPE = None   # unknown until createmeta is read
+JIRA_LABELS = ["v2-vocabulary", "v291-chapter-2c"]
+
+STATUSES = ("to file", "filed", "done")
+
+DEPRECATION_ITEM = "esc-deprecation-flag-contradicts-status"
+REVIEW_ITEM = "esc-deprecation-review-remaining-tables"
+
+CASE_DUPLICATE_TEXT = (
+    "THO carries each code of this table twice, once in the mixed case "
+    "Chapter 2C prints (e.g. `Complete`) and once in upper case (e.g. "
+    "`COMPLETE`). The upper-case copies are not in Chapter 2C and THO flags "
+    "them deprecated in 2.9; this IG publishes them as deprecated. Review "
+    "them for retirement. This could be resolved instead by setting "
+    "`caseSensitive = false` on the CodeSystem, which would make each pair "
+    "one code."
+)
+
+
+def _ticket(id, summary, description, *, status="to file", jira_key=None,
+            tables=(), codes=(), register_item=None, source="",
+            condition=None):
+    """Build one ticket record. A function so every record has every field."""
+    return {
+        "id": id,
+        "summary": summary,
+        "description": description,
+        "status": status,
+        "jira_key": jira_key,
+        "tables": list(tables),
+        "codes": [list(pair) for pair in codes],
+        "register_item": register_item,
+        "source": source,
+        "condition": condition,
+    }
+
+
+def _codes(table, codes):
+    """(table, code) pairs for several codes in one table."""
+    return [(table, code) for code in codes]
+
+
+TICKETS = [
+    _ticket(
+        "J1", "Recover the full text of 15 truncated ValueSet descriptions",
+        "Each of these ValueSet descriptions stops mid-word at about 250 "
+        "characters, in Chapter 2C and in THO alike: 0038, 0170, 0254, 0315, "
+        "0326, 0335, 0389, 0392, 0406, 0508, 0510, 0511, 0513, 0520, 0544. "
+        "One more attempt is being made to get the full text from the source "
+        "database (Frank); if it turns up before submission, fix the "
+        "descriptions in this IG instead and drop this ticket.",
+        tables=["0038", "0170", "0254", "0315", "0326", "0335", "0389",
+                "0392", "0406", "0508", "0510", "0511", "0513", "0520",
+                "0544"],
+        register_item="esc-truncated-value-set-descriptions",
+        source="V2+ tooling group, 2026-11-20"),
+    _ticket(
+        "J2", "Request OIDs from TSMG for new artifacts with no usable OID",
+        "`ValueSet/v2-0347` has none: the chapter's value set OID "
+        "(2.16.840.1.113883.21.224) stays with THO's v2-notAllCodes-0347, "
+        "which J3 retires. Also confirm whether these remain usable or need "
+        "HL7 OIDs: `ValueSet/v2-0955` and `v2-0958` carry CDC PHIN VADS OIDs "
+        "(2.16.840.1.114222.4.11.7187 / .7186), and PHIN VADS is being "
+        "decommissioned; `ValueSet/v2-0823` carries a VSAC OID "
+        "(2.16.840.1.113762.1.4.1021.33). Rule: any new artifact that never "
+        "had an OID that remains usable needs one.",
+        tables=["0347", "0955", "0958", "0823"],
+        source="Project lead, 2026-11-20"),
+    _ticket(
+        "J3", "Retire THO's ValueSet/v2-notAllCodes-0347",
+        "It names ISO 3166 part 1 for a part 2 table and enumerates two "
+        "codes; this IG replaces it with `ValueSet/v2-0347`.",
+        status="filed", jira_key="UP-901", tables=["0347"],
+        register_item="esc-0347-iso3166",
+        source="V2+ tooling group, 2026-11-20"),
+    _ticket(
+        "J4", "Retire THO's ValueSet/v2-0567 and ValueSet/v2-0568",
+        "The tables should never have been created; their CodeSystems are "
+        "already retired. This IG does nothing with them.",
+        tables=["0567", "0568"],
+        register_item="esc-0567-0568-deprecation",
+        source="V2 Management, 2026-09-23"),
+    _ticket(
+        "J5", "External code system records for the CMS I/OCE code systems",
+        "Records for the code systems used by 0458, 0459 and 0460, and the "
+        "HCPCS system for 0467, so their value sets resolve.",
+        status="filed", tables=["0458", "0459", "0460", "0467"],
+        register_item="esc-0459-unresolvable-oid",
+        source="V2 Management, 2026-11",
+        condition="Raised; the ticket number is not recorded here yet."),
+    _ticket(
+        "J6", "Move PHIN VADS-hosted vocabulary to its new home(s)",
+        "Once TSMG has settled where that is. Affected: 0956 (excluded from "
+        "this IG for now, nothing published; esc-0956-no-stable-home stays "
+        "open); 0955 and 0958 (published, carrying PHIN VADS OIDs; see J2); "
+        "0227 (its description links to PHIN VADS, as THO's does). Until "
+        "then the existing, likely-to-break PHIN VADS references stay as "
+        "they are.",
+        tables=["0956", "0955", "0958", "0227"],
+        register_item="esc-0956-no-stable-home",
+        source="Issue resolutions, PHIN VADS entry, 2026-11-20",
+        condition="After TSMG settles the new homes."),
+    _ticket(
+        "J7", "Deprecate ISO and ISO+ in table 0396",
+        "Chapter 2C lists both as current, with the same display and comment "
+        "(\"ISO 2955.83 (units of measure) with HL7 extensions\"). Both "
+        "almost certainly should be deprecated. THO already flags `ISO` "
+        "deprecated in 2.9 while its status says active; this IG leaves that "
+        "as it is.",
+        tables=["0396"], codes=_codes("0396", ["ISO", "ISO+"]),
+        register_item=DEPRECATION_ITEM, source="Project lead, 2026-11-24"),
+    _ticket(
+        "J8", "Retire 2.3.2 in table 0104",
+        "Not in Chapter 2C; this IG publishes it as deprecated.",
+        tables=["0104"], codes=[("0104", "2.3.2")],
+        register_item=DEPRECATION_ITEM, source="Project lead, 2026-11-24"),
+    _ticket(
+        "J9", "Retire LNB and LV in table 0163",
+        "Not in Chapter 2C, but they look like they belong in THO; this IG "
+        "keeps them deprecated.",
+        tables=["0163"], codes=_codes("0163", ["LNB", "LV"]),
+        register_item=DEPRECATION_ITEM, source="Project lead, 2026-11-24"),
+    _ticket(
+        "J10", "Possibly retire O (Other) in table 0200",
+        "Not in Chapter 2C; this IG publishes it deprecated and still "
+        "active, the safer choice.",
+        tables=["0200"], codes=[("0200", "O")],
+        register_item=DEPRECATION_ITEM, source="Project lead, 2026-11-24",
+        condition="Possible ticket: file only if still wanted."),
+    _ticket(
+        "J11", "Retire \"2 ...\" in table 0359",
+        "An obvious candidate for retirement. Not in Chapter 2C; this IG "
+        "publishes it as deprecated (THO: active, deprecated in 2.9).",
+        tables=["0359"], codes=[("0359", "2 ...")],
+        register_item=REVIEW_ITEM, source="Project lead, 2026-11-24"),
+    _ticket(
+        "J12", "Make OM1-OM6 in table 0175 inactive",
+        "A range written as a code. THO already says deprecated, and this "
+        "IG leaves it deprecated.",
+        tables=["0175"], codes=[("0175", "OM1-OM6")],
+        register_item=DEPRECATION_ITEM,
+        source="Project lead, 2026-11-24; confirmed 2026-11-30"),
+    _ticket(
+        "J13", "Review the two \"not present\" codes in table 0207 for "
+               "retirement",
+        "THO carries `Not present` (in Chapter 2C, status D) and `not "
+        "present` (not in Chapter 2C, flagged deprecated in 2.9). Both are "
+        "deprecated in THO and stay deprecated in this IG.",
+        tables=["0207"], codes=_codes("0207", ["Not present", "not present"]),
+        register_item=REVIEW_ITEM, source="Project lead, 2026-11-30"),
+    _ticket(
+        "J14", "Review the six codes in table 0272 missing from Chapter 2C "
+               "for retirement",
+        "1, 2, 3, RE, UC and VR are in THO but not in Chapter 2C, flagged "
+        "deprecated in 2.9. THO says active; this IG publishes them as "
+        "deprecated.",
+        tables=["0272"],
+        codes=_codes("0272", ["1", "2", "3", "RE", "UC", "VR"]),
+        register_item=REVIEW_ITEM, source="Project lead, 2026-11-30"),
+    _ticket(
+        "J15", "Review the upper-case duplicate codes in table 0277",
+        CASE_DUPLICATE_TEXT,
+        tables=["0277"],
+        codes=_codes("0277", ["COMPLETE", "NORMAL", "TENTATIVE"]),
+        register_item=REVIEW_ITEM, source="Project lead, 2026-11-30"),
+    _ticket(
+        "J16", "Review the upper-case duplicate codes in table 0278",
+        CASE_DUPLICATE_TEXT + " Separately, this IG publishes `DC` as "
+        "retired and inactive.",
+        tables=["0278"],
+        codes=_codes("0278", ["BLOCKED", "BOOKED", "CANCELLED", "COMPLETE",
+                              "DELETED", "OVERBOOK", "PENDING", "STARTED",
+                              "WAITLIST"]),
+        register_item=REVIEW_ITEM, source="Project lead, 2026-11-30"),
+    _ticket(
+        "J17", "Review the upper-case duplicate codes in table 0279",
+        CASE_DUPLICATE_TEXT,
+        tables=["0279"],
+        codes=_codes("0279", ["CONFIRM", "NO", "NOTIFY", "YES"]),
+        register_item=REVIEW_ITEM, source="Project lead, 2026-11-30"),
+    _ticket(
+        "J18", "Review the upper-case duplicate codes in table 0281",
+        CASE_DUPLICATE_TEXT,
+        tables=["0281"],
+        codes=_codes("0281", ["HOM", "LAB", "MED", "PSY", "RAD", "SKN"]),
+        register_item=REVIEW_ITEM, source="Project lead, 2026-11-30"),
+    _ticket(
+        "J19", "Review the upper-case duplicate codes in table 0294",
+        CASE_DUPLICATE_TEXT,
+        tables=["0294"],
+        codes=_codes("0294", ["PREFSTART", "PREFEND", "MON", "TUE", "WED",
+                              "THU", "FRI", "SAT", "SUN"]),
+        register_item=REVIEW_ITEM, source="Project lead, 2026-11-30"),
+    _ticket(
+        "J20", "Clean up table 0354 Message Structure",
+        "Several issues, to be settled before any deprecation or retirement "
+        "decision. (1) The display and definition values are the message "
+        "types that use each structure: useful information, but not "
+        "appropriate as a display or definition. (2) The code system "
+        "description does not limit the concepts to structures used in the "
+        "current version of V2, which brings into question whether any of "
+        "them should be deprecated; that needs clarifying first. This IG "
+        "leaves the 55 codes THO carries that Chapter 2C does not list "
+        "exactly as THO has them.",
+        tables=["0354"], register_item=REVIEW_ITEM,
+        source="Project lead, 2026-11-30"),
+    _ticket(
+        "J21", "Clarify which V2 version table 0440 Data Types applies to",
+        "Many concepts are active in THO while also saying they are "
+        "withdrawn (CE, CK, and others), which makes no sense. The table "
+        "needs a statement of which version of V2 it applies to before the "
+        "statuses can be put right. This IG leaves 0440 alone, except that "
+        "the chapter's D status is published (LA1 and LA2, `B` in THO, "
+        "publish deprecated) and CNS is published as THO has it.",
+        tables=["0440"], register_item=REVIEW_ITEM,
+        source="Project lead, 2026-11-30"),
+]
+
+
+def tickets_by_table():
+    """Ticket ids keyed by table number, for pages that list them per table."""
+    index = {}
+    for ticket in TICKETS:
+        for table in ticket["tables"]:
+            index.setdefault(table, []).append(ticket)
+    return index
+
+
+def jira_payload(ticket):
+    """The Jira REST create-issue body for one ticket.
+
+    `missing` lists the fields still unknown (see JIRA_ISSUE_TYPE), so a
+    filing script can refuse to send an incomplete payload.
+    """
+    description = ticket["description"]
+    if ticket["codes"]:
+        listed = ", ".join(f"{table} {code}" for table, code in ticket["codes"])
+        description += f"\n\nCodes: {listed}"
+    if ticket["tables"]:
+        description += f"\nTables: {', '.join(ticket['tables'])}"
+    description += (f"\n\nRaised by the V2.9.1 vocabulary IG as {ticket['id']}"
+                    f" ({ticket['source']}).")
+    fields = {
+        "project": {"key": JIRA_PROJECT},
+        "summary": ticket["summary"],
+        "description": description,
+        "issuetype": {"name": JIRA_ISSUE_TYPE},
+        "labels": list(JIRA_LABELS),
+    }
+    missing = [name for name, value in (("issuetype", JIRA_ISSUE_TYPE),)
+               if value is None]
+    return {"id": ticket["id"], "condition": ticket["condition"],
+            "missing": missing, "fields": fields}

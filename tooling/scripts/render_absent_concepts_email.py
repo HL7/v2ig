@@ -19,8 +19,8 @@ Where the numbers come from
 * What Chapter 2C lists comes from the extracted corpus
   (`v291-extracted/vocabulary/NNNN.json`).
 * The interim status this guide publishes comes from
-  `write_utg_xml.RULED_CONCEPT_STATUSES`, so the attachment cannot say
-  something different from what the build does.
+  `write_utg_xml.concept_ruling`, so the attachment cannot say something
+  different from what the build does.
 
 Usage:
     python3 tooling/scripts/render_absent_concepts_email.py
@@ -77,7 +77,7 @@ def property_value(concept, code):
 
 def interim_status(table, code, tho_status):
     """What this guide publishes for the code while the question is out."""
-    ruling = write_utg_xml.RULED_CONCEPT_STATUSES.get((table, code))
+    ruling = write_utg_xml.concept_ruling(table, code)
     if ruling is None:
         return f"{tho_status} (unchanged)"
     if ruling.inactive:

@@ -3347,10 +3347,10 @@ ESCALATIONS = [
     {
         "id": "esc-deprecation-flag-contradicts-status",
         "who": "V2 Management",
+        # Narrowed on 2026-11-30 to the tables this ruling decided; the rest
+        # were decided by esc-deprecation-review-remaining-tables.
         "tables": "0003, 0006, 0065, 0066, 0074, 0076, 0104, 0131, 0163, "
-                  "0175, 0191, 0200, 0207, 0211, 0223, 0272, 0277, 0278, "
-                  "0279, 0281, 0291, 0294, 0354, 0359, 0365, 0366, 0367, "
-                  "0391, 0396, 0418, 0440, 0474, 0487, 0492, 0544, 0916",
+                  "0175, 0191, 0200, 0211, 0223, 0396, 0916",
         "title": "191 concepts say they are active and deprecated as of 2.9 "
                  "at the same time",
         "body":
@@ -3466,6 +3466,24 @@ ESCALATIONS = [
                       "<code>status</code> had nothing to act on. Future Jira "
                       "entries added for ISO/ISO+, 0104, 0163, 0200 O, 0359 "
                       "<code>2 ...</code> and 0175 OM1-OM6.",
+            "by_table": {
+                "0396": "The 22 German codes Chapter 2C flags N are active; THO's deprecation in 2.9 is removed. ISO and ISO+ are unchanged (Jira J7 to deprecate them).",
+                "0916": "FNA is a regular active code; THO's deprecation flag is removed.",
+                "0003": "varies is retired and inactive.",
+                "0006": "The single-letter codes and QUA are retired and inactive.",
+                "0104": "2.3.2 stays deprecated; Jira J8 to retire it.",
+                "0163": "LNB and LV stay deprecated; Jira J9 to retire them.",
+                "0200": "O is deprecated and still active (possible Jira J10); the ellipsis is retired and inactive.",
+                "0065": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.",
+                "0066": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. The ellipsis is retired under the general rule.",
+                "0074": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.",
+                "0076": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.",
+                "0131": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.",
+                "0175": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. OM1-OM6 stays deprecated until Jira J12.",
+                "0191": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. Also asked: should the whole code system and value set be retired?",
+                "0211": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.",
+                "0223": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. D duplicates S apart from capitalisation.",
+            },
         },
     },
     {
@@ -3497,6 +3515,49 @@ ESCALATIONS = [
             "guide publishes <code>retired</code> with <code>inactive</code> "
             "true. Leaving them deprecated is the easy path, but retiring "
             "them is not hard and is a viable option.",
+    },
+    {
+        "id": "esc-deprecation-review-remaining-tables",
+        "who": "Project lead",
+        "tables": "0066, 0200, 0207, 0272, 0277, 0278, 0279, 0281, 0291, 0294, 0354, 0359, 0365, 0366, 0367, 0391, 0396, 0418, 0440, 0466, 0474, 0487, 0492, 0544",
+        "title": "Codes not in Chapter 2C in the remaining tables, and ellipsis codes",
+        "body":
+            "After the 2026-11-24 decisions, 140 concepts in 21 tables were still in THO but not in Chapter 2C, flagged deprecated in 2.9, with no decision. Several published code systems also carry ellipsis codes (<code>...</code>, <code>&hellip;</code>), which are placeholders for more rows rather than concepts.",
+        "ask":
+            "Decide each table. Should ellipsis codes ever stay?",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the remaining deprecated concepts (docs/review_deprecation_status.md)",
+            "date": "2026-11-30",
+            "ruling": "<b>Ellipses are always retired</b>, and marked inactive, wherever they appear. Otherwise the normal rule applies to a code THO says is active but flags deprecated in 2.9 and Chapter 2C does not list: it becomes <code>deprecated</code>, which is still active. Exceptions by table: 0207, 0354 and 0440 are left alone pending Jira tickets; 0278 DC, 0391's underscore duplicates and <code>etc</code>, and 0492 <code>??</code> are retired and inactive. Upper-case duplicates of mixed-case codes (0277, 0278, 0279, 0281, 0294) are deprecated, each with a Jira ticket to review them, noting that <code>caseSensitive = false</code> could resolve them.",
+            "effect": "New entries in <code>RULED_CONCEPT_STATUSES</code> and a general ellipsis rule (<code>concept_ruling</code>) in <code>write_utg_xml.py</code>. Each table's decision is recorded in <code>by_table</code> below and shown in the table ledger. Jira tickets J13-J21 added to <code>future_jira_tickets.py</code>.",
+            "by_table": {
+                "0066": "The ellipsis code is retired and inactive (ellipses are always retired).",
+                "0200": "The ellipsis code is retired and inactive (ellipses are always retired).",
+                "0207": "Both \"not present\" codes stay deprecated. Jira J13 to review them for retirement.",
+                "0272": "1, 2, 3, RE, UC and VR are deprecated. Jira J14 to review them for retirement.",
+                "0277": "The upper-case duplicates are deprecated. Jira J15 to review them; setting caseSensitive = false on the CodeSystem could resolve it.",
+                "0278": "DC is retired and inactive. The upper-case duplicates, BLOCKED included, are deprecated. Jira J16; caseSensitive = false could resolve the duplicates.",
+                "0279": "The upper-case duplicates are deprecated. Jira J17 to review them; caseSensitive = false could resolve it.",
+                "0281": "The upper-case duplicates are deprecated. Jira J18 to review them; caseSensitive = false could resolve it.",
+                "0291": "Both ellipsis codes are retired and inactive.",
+                "0294": "The upper-case duplicates are deprecated. Jira J19 to review them; caseSensitive = false could resolve it.",
+                "0354": "Not touched. The table needs its own Jira ticket (J20): displays and definitions hold message types, and the code system description does not limit it to the current version, so deprecation cannot be decided yet.",
+                "0359": "\"2 and higher\" and \"2 ...\" are deprecated; \"...\" is retired and inactive. \"2 ...\" is a candidate for retirement (J11).",
+                "0365": "Both ellipsis codes are retired and inactive.",
+                "0366": "Both ellipsis codes are retired and inactive.",
+                "0367": "Both ellipsis codes are retired and inactive.",
+                "0391": "The seven codes that duplicate a Chapter 2C code but for a missing underscore are retired and inactive (a line-ball call), as is etc. PIDG, OBRG, ORCG, RXAG, RXDG, RXEG, RXOG and CLOCK_AND_STATS_WITH_NOTE follow the normal rule and are deprecated.",
+                "0396": "The twelve codes not in Chapter 2C follow the normal rule and are deprecated. 0396 is also getting attention from TSMG and V2 Management.",
+                "0418": "Both ellipsis codes are retired and inactive, including the one Chapter 2C lists.",
+                "0440": "Not touched. Jira J21 to clarify which V2 version the table applies to. LA1 and LA2, status B in THO, publish deprecated because Chapter 2C marks them D. CNS is published as THO has it.",
+                "0466": "The ellipsis code is retired and inactive (ellipses are always retired).",
+                "0474": "L and M are deprecated.",
+                "0487": "BONE is deprecated; the ellipsis is retired and inactive.",
+                "0492": "\"??\" is a placeholder: retired and inactive.",
+                "0544": "The ellipsis is retired and inactive.",
+            },
+        },
     },
     {
         "id": "esc-concept-ordering",

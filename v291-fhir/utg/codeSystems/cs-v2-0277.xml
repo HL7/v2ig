@@ -7,7 +7,7 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.16.840.1.113883.18.170"/>
   </identifier>
-  <version value="3.0.0"/>
+  <version value="4.0.0"/>
   <name value="AppointmentType"/>
   <title value="appointmentType"/>
   <status value="active"/>
@@ -82,7 +82,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="2675">
@@ -95,7 +95,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="2676">
@@ -108,7 +108,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
 </CodeSystem>

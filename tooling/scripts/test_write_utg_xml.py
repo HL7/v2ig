@@ -1422,7 +1422,7 @@ def concept_properties(root, code):
 def test_a_retired_ruling_writes_status_and_inactive(monkeypatch):
     monkeypatch.setattr(writer, "RULED_CONCEPT_STATUSES", {
         ("0001", "X"): writer.ConceptRuling(
-            "retired", True, False, "esc-test", False)})
+            "retired", True, False, "esc-test", False, "A test ruling.")})
     root, resolved = build_with_tho(
         snapshot=FakeSnapshot({"0001": tho_with_flagged_concept("active")}))
 
@@ -1439,7 +1439,7 @@ def test_a_retired_ruling_writes_status_and_inactive(monkeypatch):
 def test_a_deprecated_ruling_is_not_inactive(monkeypatch):
     monkeypatch.setattr(writer, "RULED_CONCEPT_STATUSES", {
         ("0001", "X"): writer.ConceptRuling(
-            "deprecated", False, False, "esc-test", True)})
+            "deprecated", False, False, "esc-test", True, "A test ruling.")})
     root, resolved = build_with_tho(
         snapshot=FakeSnapshot({"0001": tho_with_flagged_concept("active")}))
 
@@ -1453,7 +1453,7 @@ def test_a_deprecated_ruling_is_not_inactive(monkeypatch):
 def test_a_never_deprecated_ruling_drops_thos_marker(monkeypatch):
     monkeypatch.setattr(writer, "RULED_CONCEPT_STATUSES", {
         ("0001", "X"): writer.ConceptRuling(
-            "active", False, True, "esc-test", False)})
+            "active", False, True, "esc-test", False, "A test ruling.")})
     root, _ = build_with_tho(
         snapshot=FakeSnapshot({"0001": tho_with_flagged_concept("deprecated")}))
 
@@ -1465,7 +1465,7 @@ def test_a_ruling_for_a_missing_code_is_reported(monkeypatch):
     """A ruling that matches nothing must say so, not silently do nothing."""
     monkeypatch.setattr(writer, "RULED_CONCEPT_STATUSES", {
         ("0001", "GONE"): writer.ConceptRuling(
-            "retired", True, False, "esc-test", False)})
+            "retired", True, False, "esc-test", False, "A test ruling.")})
     _root, resolved = build_with_tho(
         snapshot=FakeSnapshot({"0001": tho_with_flagged_concept("active")}))
     assert resolved["unmatchedConceptRulings"] == ["GONE"]
@@ -1484,3 +1484,32 @@ def test_every_concept_ruling_matches_a_code_tho_publishes():
         if code not in codes:
             missing.append((table, code))
     assert not missing, missing
+
+
+def test_every_concept_ruling_says_what_was_decided():
+    """The note is what the table ledger shows; an empty one would leave the
+    ledger saying only that something was ruled."""
+    silent = [key for key, ruling in writer.RULED_CONCEPT_STATUSES.items()
+              if not (ruling.note or "").strip()]
+    assert not silent, silent
+
+
+def test_ellipses_are_left_to_the_general_rule():
+    """One rule, one place: an explicit entry for an ellipsis code could
+    contradict the rule that ellipses are always retired."""
+    explicit = [key for key in writer.RULED_CONCEPT_STATUSES
+                if key[1] in writer.ELLIPSIS_CODES]
+    assert not explicit, explicit
+
+
+def test_an_ellipsis_is_retired_and_inactive_without_an_entry(monkeypatch):
+    monkeypatch.setattr(writer, "RULED_CONCEPT_STATUSES", {})
+    tho = tho_with_flagged_concept("deprecated")
+    tho["concept"][-1]["code"] = "\u2026"
+    root, resolved = build_with_tho(snapshot=FakeSnapshot({"0001": tho}))
+
+    props = concept_properties(root, "\u2026")
+    assert props["status"] == "retired"
+    assert props["inactive"] == "true"
+    assert resolved["unmatchedConceptRulings"] == [], (
+        "the general rule is not an explicit ruling, so it cannot go stale")

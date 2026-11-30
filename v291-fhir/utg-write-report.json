@@ -4515,10 +4515,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0272",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -4629,10 +4631,12 @@
       "resolvedBy": "published URI",
       "note": "No work group extension: steward None is not a work group we map.",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -4689,10 +4693,12 @@
       "resolvedBy": "published URI",
       "note": "No work group extension: steward None is not a work group we map.",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -4745,10 +4751,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0281",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -4937,10 +4945,12 @@
       "resolvedBy": "published URI",
       "note": "No work group extension: steward None is not a work group we map.",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -6140,10 +6150,12 @@
       "resolvedBy": "published URI",
       "note": "No work group extension: steward None is not a work group we map.",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -6245,10 +6257,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0365",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -6273,10 +6287,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0366",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -6302,9 +6318,10 @@
       "resolvedBy": "published URI",
       "codeSystemVersion": {
         "version": "4.0.0",
-        "reason": "Changed: description.",
+        "reason": "Changed: concept, description.",
         "incremented": true,
         "triggers": [
+          "concept",
           "description"
         ],
         "judgement": [],
@@ -6809,10 +6826,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0391",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -7333,10 +7352,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0418",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -8308,10 +8329,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0466",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -8514,10 +8537,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0474",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -8925,10 +8950,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0492",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },
@@ -10019,10 +10046,12 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0544",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: concept.",
+        "incremented": true,
+        "triggers": [
+          "concept"
+        ],
         "judgement": [],
         "newArtifact": []
       },

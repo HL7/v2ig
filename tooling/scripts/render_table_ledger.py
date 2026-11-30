@@ -59,6 +59,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from render_review_pages import question_anchor  # noqa: E402
 
+import future_jira_tickets  # noqa: E402
 import vocabulary_escalations  # noqa: E402
 import write_utg_xml  # noqa: E402  (for EXCLUDED_SECTIONS)
 from write_utg_xml import observation_class  # noqa: E402
@@ -256,6 +257,11 @@ def load_register():
                 "who": item.get("who", ""),
                 "partial": partial,
                 "resolution": item.get("resolution"),
+                # A ruling that spans many tables can say what it decided
+                # for each one; the ledger shows that line instead of the
+                # whole ruling.
+                "forThisTable": ((item.get("resolution") or {})
+                                 .get("by_table", {}).get(number)),
             })
     for items in by_table.values():
         items.sort(key=lambda entry: entry["id"])
@@ -457,7 +463,7 @@ def presentation_reason(record):
 
 def render_table_section(table, name, entry, diffs, fill_counts, fill_titles,
                          classes, issues, oids, in_chapter=True, flag=None,
-                         reasons=()):
+                         reasons=(), jira=()):
     """One table's section: what changed, what was kept, what is open.
 
     `in_chapter` is false for a `v2-NNNN` canonical THO publishes that Chapter
@@ -608,11 +614,19 @@ def render_table_section(table, name, entry, diffs, fill_counts, fill_titles,
         for issue in answered:
             resolution = issue["resolution"]
             ruling = vocabulary_escalations.to_markdown_text(
-                resolution["ruling"])
+                issue.get("forThisTable") or resolution["ruling"])
             lines.append(
                 f"- `{issue['id']}` — {issue['title']} "
                 f"— *{resolution['who']}, {resolution['date']}*<br/>"
                 f"<span class=\"tl-note\">{ruling}</span>")
+        lines.append("")
+
+    if jira:
+        lines += ["**Future Jira tickets.**", ""]
+        for ticket in jira:
+            key = f" ({ticket['jira_key']})" if ticket["jira_key"] else ""
+            lines.append(f"- {ticket['id']}{key} — {ticket['summary']} "
+                         f"— *{ticket['status']}*")
         lines.append("")
 
     if oids:
@@ -622,7 +636,7 @@ def render_table_section(table, name, entry, diffs, fill_counts, fill_titles,
     # compare. A table blocked on a decision has no artifact at all, and its
     # callout has just said so.
     if not (diffs or fill_counts or open_issues or answered or oids
-            or blocked):
+            or blocked or jira):
         lines += ["Nothing to report: what this guide publishes matches THO "
                   "on every element compared.", ""]
     return lines
@@ -969,7 +983,8 @@ def render_page(report, write_report, index, register):
             differences.get(table, []), fills.get(table, Counter()),
             fill_titles, classes, register.get(table, []), oids,
             in_chapter=table in chapter, flag=flags.get(table),
-            reasons=reasons.get(table, ())))
+            reasons=reasons.get(table, ()),
+            jira=future_jira_tickets.tickets_by_table().get(table, ())))
 
     for table in covered_chapter:
         emit(table)

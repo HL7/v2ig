@@ -10,7 +10,7 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.16.840.1.113883.18.166"/>
   </identifier>
-  <version value="3.0.0"/>
+  <version value="4.0.0"/>
   <name value="DocumentConfidentialityStatus2"/>
   <title value="documentConfidentialityStatus2"/>
   <status value="active"/>
@@ -85,7 +85,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="2653">
@@ -98,7 +98,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="2654">
@@ -111,7 +111,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="2655">
@@ -124,7 +124,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="2656">
@@ -137,7 +137,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="2657">
@@ -150,7 +150,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
 </CodeSystem>

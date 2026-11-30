@@ -271,48 +271,82 @@ STATUS_MAP = {
 #                   register item; True for a status published while a
 #                   question is out, which must name an OPEN one. Tests
 #                   enforce both, as they do for the table-level mechanisms.
+#   note            the decision for this table, in words. It travels with
+#                   every change into the merge report, so the table ledger
+#                   says what was decided rather than only that something was.
+#
+# One rule is general rather than per code: an ellipsis code (`...` or `…`) is
+# always retired and inactive, wherever it appears (project lead,
+# 2026-11-30). An ellipsis is a placeholder for "more rows", never a concept.
+# See `concept_ruling`.
 #
 # Deleting an entry restores the merged reading of that concept and changes
 # nothing else.
 ConceptRuling = namedtuple(
     "ConceptRuling",
-    "status inactive drop_deprecated register_item tentative")
+    "status inactive drop_deprecated register_item tentative note")
 
 DEPRECATION_REVIEW_ITEM = "esc-deprecation-flag-contradicts-status"
 ABSENT_CONCEPTS_ITEM = "esc-concepts-absent-from-chapter"
+REMAINING_TABLES_ITEM = "esc-deprecation-review-remaining-tables"
+
+ELLIPSIS_CODES = ("...", "\u2026")
+ELLIPSIS_RULING = ConceptRuling(
+    "retired", True, False, REMAINING_TABLES_ITEM, False,
+    "Ellipses are always retired: an ellipsis is a placeholder, never a "
+    "concept (project lead, 2026-11-30).")
+
+# The interim rule for codes V2 Management is being asked about, stated by the
+# project lead on 2026-11-20.
+INTERIM_RULE_NOTE = (
+    "Not in Chapter 2C; V2 Management is being asked whether it should be "
+    "retired. Interim rule meanwhile: THO active -> deprecated (still "
+    "active); THO deprecated -> retired and inactive.")
+
+# The normal rule for codes not in Chapter 2C that THO flags deprecated in 2.9
+# and says are active: publish them deprecated, which is still active.
+NORMAL_RULE_NOTE = (
+    "Not in Chapter 2C; THO says active but flags it deprecated in 2.9. "
+    "Normal rule: deprecated, which is still active.")
 
 
-def _concept_rulings(table, codes, status, *, inactive=False,
+def _concept_rulings(table, codes, status, note, *, inactive=False,
                      drop_deprecated=False,
                      register_item=DEPRECATION_REVIEW_ITEM, tentative=False):
-    """Build one ruling per code, all with the same outcome.
+    """Build one ruling per code, all with the same outcome and note.
 
     A helper so that the table below reads as the decisions were given --
     "these ten codes are retired and inactive" -- rather than as ten
     near-identical lines.
     """
     ruling = ConceptRuling(status, inactive, drop_deprecated, register_item,
-                           tentative)
+                           tentative, note)
     return {(table, code): ruling for code in codes}
 
 
 def _tentative_absent(table, active_codes, deprecated_codes):
     """The interim rule for concepts V2 Management is being asked about.
 
-    Stated by the project lead on 2026-11-20 for codes that are not in
-    Chapter 2C and that THO flags `v2-table-deprecated` 2.9:
-
     * THO says `active`     -> publish `deprecated` (still active)
     * THO says `deprecated` -> publish `retired`, with `inactive` true
+
+    Ellipsis codes are left out: the general ellipsis rule covers them.
     """
     rulings = _concept_rulings(table, active_codes, "deprecated",
+                               INTERIM_RULE_NOTE,
                                register_item=ABSENT_CONCEPTS_ITEM,
                                tentative=True)
     rulings.update(_concept_rulings(table, deprecated_codes, "retired",
-                                    inactive=True,
+                                    INTERIM_RULE_NOTE, inactive=True,
                                     register_item=ABSENT_CONCEPTS_ITEM,
                                     tentative=True))
     return rulings
+
+
+def _decided(table, codes, status, note, *, inactive=False):
+    """A settled ruling from the project lead's 2026-11-30 review."""
+    return _concept_rulings(table, codes, status, note, inactive=inactive,
+                            register_item=REMAINING_TABLES_ITEM)
 
 
 # The German code systems in 0396 that Chapter 2C flags `N`. THO marks all 22
@@ -326,70 +360,151 @@ GERMAN_0396_CODES = (
     + [f"OPS{year}" for year in range(2010, 2017)]
 )
 
+CASE_DUPLICATE_NOTE = (
+    "Upper-case copy of a code Chapter 2C prints in mixed case; not in "
+    "Chapter 2C. Deprecated; a Jira ticket will review it for retirement, "
+    "or setting caseSensitive = false on the CodeSystem could resolve it.")
+
 RULED_CONCEPT_STATUSES = {
-    # Part A: listed in Chapter 2C as current. Not deprecated, and THO should
-    # not say they were.
-    **_concept_rulings("0396", GERMAN_0396_CODES, "active",
-                       drop_deprecated=True),
-    **_concept_rulings("0916", ["FNA"], "active", drop_deprecated=True),
+    # 2026-11-24, listed in Chapter 2C as current. Not deprecated, and THO
+    # should not say they were.
+    **_concept_rulings(
+        "0396", GERMAN_0396_CODES, "active",
+        "Chapter 2C lists it as current (flag N). Active; THO's deprecation "
+        "in 2.9 looks like a bulk conversion of N codes and is removed.",
+        drop_deprecated=True),
+    **_concept_rulings(
+        "0916", ["FNA"], "active",
+        "A regular active code; THO's deprecation flag is an error and is "
+        "removed.",
+        drop_deprecated=True),
 
-    # Part B, decided: not in Chapter 2C.
-    **_concept_rulings("0003", ["varies"], "retired", inactive=True),
+    # 2026-11-24, decided: not in Chapter 2C.
+    **_concept_rulings("0003", ["varies"], "retired",
+                       "Not in Chapter 2C. Retired and inactive.",
+                       inactive=True),
     **_concept_rulings("0006", ["A", "B", "C", "E", "J", "L", "M", "N", "P",
-                                "QUA"], "retired", inactive=True),
-    **_concept_rulings("0104", ["2.3.2"], "deprecated"),
-    **_concept_rulings("0163", ["LNB", "LV"], "deprecated"),
-    **_concept_rulings("0200", ["O"], "deprecated"),
-    **_concept_rulings("0200", ["..."], "retired", inactive=True),
+                                "QUA"], "retired",
+                       "Not in Chapter 2C (the single-letter codes; QUA is in "
+                       "neither 2.9 nor 2.9.1). Retired and inactive.",
+                       inactive=True),
+    **_concept_rulings("0104", ["2.3.2"], "deprecated",
+                       "Not in Chapter 2C. Stays deprecated; Jira J8 to "
+                       "retire it."),
+    **_concept_rulings("0163", ["LNB", "LV"], "deprecated",
+                       "Not in Chapter 2C but belongs in THO. Stays "
+                       "deprecated; Jira J9 to retire them."),
+    **_concept_rulings("0200", ["O"], "deprecated",
+                       "Not in Chapter 2C. Deprecated but still active, the "
+                       "safer choice; possible Jira J10 to retire it."),
 
-    # Part B, tentative while V2 Management is asked (email attachment
+    # 2026-11-24, tentative while V2 Management is asked (email attachment
     # v291-extracted/absent-concepts-v2mgmt-2026-11-24.html).
     **_tentative_absent("0065", ["C"], []),
-    **_tentative_absent("0066", ["F", "P", "D"], ["..."]),
+    **_tentative_absent("0066", ["F", "P", "D"], []),
     **_tentative_absent("0074", ["IMG", "PAR", "PAT", "URN"], []),
     **_tentative_absent("0076", ["ARD", "CNQ", "ERQ", "EDR", "EQQ", "ERP",
                                  "MCF", "ROC", "ROD", "RQQ", "SPQ", "VQQ"],
                         []),
     **_tentative_absent("0131", ["BP", "CP", "EP", "PR"], []),
-    # OM1-OM6 (THO: deprecated) is deliberately absent: the project lead
-    # noted it is to be made inactive by a future Jira ticket, which
-    # conflicts with the interim rule's `retired`. Awaiting their call.
+    # OM1-OM6 (THO: deprecated) is deliberately absent: it stays deprecated
+    # until Jira J12 makes it inactive (project lead, 2026-11-30).
     **_tentative_absent("0175", ["OM1", "OM2", "OM3", "OM4", "OM5", "OM6",
                                  "CM0", "CM1", "CM2"], []),
     **_tentative_absent("0191", [], ["Image", "Audio", "Application"]),
     **_tentative_absent("0211", ["JAS2020", "JIS X 0202", "UNICODE UTF-16",
                                  "UNICODE UTF-32"], []),
     **_tentative_absent("0223", ["D", "WU", "CB"], []),
+
+    # 2026-11-30, the project lead's review of the remaining tables. 0207,
+    # 0354 and 0440 are left as they are (Jira J13, J20, J21), and every
+    # ellipsis is covered by the general rule above.
+    **_decided("0272", ["1", "2", "3", "RE", "UC", "VR"], "deprecated",
+               NORMAL_RULE_NOTE + " Jira J14 to review for retirement."),
+    **_decided("0277", ["COMPLETE", "NORMAL", "TENTATIVE"], "deprecated",
+               CASE_DUPLICATE_NOTE + " (J15)"),
+    **_decided("0278", ["DC"], "retired",
+               "Chapter 2C lists DC as deprecated; retired and inactive by "
+               "ruling.", inactive=True),
+    **_decided("0278", ["BLOCKED", "BOOKED", "CANCELLED", "COMPLETE",
+                        "DELETED", "OVERBOOK", "PENDING", "STARTED",
+                        "WAITLIST"], "deprecated",
+               CASE_DUPLICATE_NOTE + " (J16)"),
+    **_decided("0279", ["CONFIRM", "NO", "NOTIFY", "YES"], "deprecated",
+               CASE_DUPLICATE_NOTE + " (J17)"),
+    **_decided("0281", ["HOM", "LAB", "MED", "PSY", "RAD", "SKN"],
+               "deprecated", CASE_DUPLICATE_NOTE + " (J18)"),
+    **_decided("0294", ["PREFSTART", "PREFEND", "MON", "TUE", "WED", "THU",
+                        "FRI", "SAT", "SUN"], "deprecated",
+               CASE_DUPLICATE_NOTE + " (J19)"),
+    **_decided("0359", ["2 and higher", "2 ..."], "deprecated",
+               NORMAL_RULE_NOTE + " \"2 ...\" is a candidate for retirement "
+               "(J11)."),
+    **_decided("0391", ["ENCODED ORDER", "FINANCIAL_COMMON ORDER",
+                        "FINANCIAL_TIMING QUANTITY", "GENERAL RESOURCE",
+                        "LOCATION RESOURCE", "PATIENT VISIT",
+                        "PERSONNEL RESOURCE"], "retired",
+               "Duplicate of a Chapter 2C code but for a missing underscore. "
+               "Retired and inactive (a line-ball call).", inactive=True),
+    **_decided("0391", ["etc"], "retired",
+               "A placeholder, not a code. Retired and inactive.",
+               inactive=True),
+    **_decided("0391", ["PIDG", "OBRG", "ORCG", "RXAG", "RXDG", "RXEG",
+                        "RXOG", "CLOCK_AND_STATS_WITH_NOTE"], "deprecated",
+               NORMAL_RULE_NOTE),
+    **_decided("0396", ["General code", "99zzz or L", "DCL", "DQL",
+                        "CE (obsolete)", "FDAUDI", "GS1UDI", "HIBUDI",
+                        "IBTnnnn", "ICCUDI", "ISOnnnn (deprecated)",
+                        "X12Dennnn"], "deprecated",
+               NORMAL_RULE_NOTE + " (0396 is also getting attention from TSMG "
+               "and V2 Management.)"),
+    **_decided("0474", ["L", "M"], "deprecated", NORMAL_RULE_NOTE),
+    **_decided("0487", ["BONE"], "deprecated", NORMAL_RULE_NOTE),
+    **_decided("0492", ["??"], "retired",
+               "A placeholder, not a code. Retired and inactive.",
+               inactive=True),
 }
 
 
+def concept_ruling(table, code):
+    """The ruling for one concept, or None.
+
+    An explicit entry in RULED_CONCEPT_STATUSES wins; otherwise an ellipsis
+    code gets the general ellipsis ruling.
+    """
+    ruling = RULED_CONCEPT_STATUSES.get((table, code))
+    if ruling is None and code in ELLIPSIS_CODES:
+        ruling = ELLIPSIS_RULING
+    return ruling
+
+
 def apply_concept_rulings(rows, table, observe):
-    """Apply `RULED_CONCEPT_STATUSES` to a table's merged concept rows.
+    """Apply the concept rulings (see `concept_ruling`) to a table's rows.
 
     Runs after the THO merge, so it sees each concept as it would otherwise
     be published and changes only what the ruling names. Each change is
     recorded as a discrepancy against THO, because every one of them is a
-    place this guide publishes something THO does not.
+    place this guide publishes something THO does not; the ruling's note is
+    the recorded reason, which is what the table ledger shows.
 
     Returns:
-        The codes the rulings name that are not in the table, so a ruling
-        that no longer matches anything is reported rather than silently
-        doing nothing.
+        The codes RULED_CONCEPT_STATUSES names for this table that are not in
+        it, so a ruling that no longer matches anything is reported rather
+        than silently doing nothing.
     """
-    wanted = {code: ruling for (ruled_table, code), ruling
-              in RULED_CONCEPT_STATUSES.items() if ruled_table == table}
-    if not wanted:
-        return []
+    explicit = {code for (ruled_table, code) in RULED_CONCEPT_STATUSES
+                if ruled_table == table}
 
     seen = set()
     for row in rows:
-        ruling = wanted.get(row.get("code"))
+        ruling = concept_ruling(table, row.get("code"))
         if ruling is None:
             continue
         seen.add(row["code"])
         context = {"table": table, "resource": "CodeSystem",
                    "code": row["code"], "registerItem": ruling.register_item,
-                   "tentative": ruling.tentative or None}
+                   "tentative": ruling.tentative or None,
+                   "reason": ruling.note}
 
         kept = []
         old_status = None
@@ -402,9 +517,7 @@ def apply_concept_rulings(rows, table, observe):
             if name == "v2-table-deprecated" and ruling.drop_deprecated:
                 observe.discrepancy(
                     element="concept.property:v2-table-deprecated",
-                    ours=None, tho=value,
-                    reason="Ruled never deprecated; THO's marker is removed.",
-                    **context)
+                    ours=None, tho=value, **context)
                 continue
             kept.append((name, key, value))
 
@@ -415,14 +528,12 @@ def apply_concept_rulings(rows, table, observe):
 
         if old_status != ruling.status:
             observe.discrepancy(element="concept.property:status (ruling)",
-                                ours=ruling.status, tho=old_status,
-                                reason="Set by ruling.", **context)
+                                ours=ruling.status, tho=old_status, **context)
         if ruling.inactive:
             observe.discrepancy(element="concept.property:inactive",
-                                ours=True, tho=None,
-                                reason="Set by ruling.", **context)
+                                ours=True, tho=None, **context)
 
-    return sorted(set(wanted) - seen)
+    return sorted(explicit - seen)
 
 # Steward initials in Chapter 2C against HL7 work group codes. A steward naming
 # two groups, such as "InM/PA", is attributed to the first. An unrecognised

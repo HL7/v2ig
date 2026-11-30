@@ -3,7 +3,7 @@ One section per table: **everything this guide publishes that differs from what 
 
 [What this guide keeps from THO](tho-merge.html) reports the same merge by *class* — what kinds of thing happened and how often. This page is the other axis. Use that page to understand the merge; use this one to check a table.
 
-Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,358 observations across 430 tables.
+Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,467 observations across 430 tables.
 
 ### How to read a section
 
@@ -37,7 +37,7 @@ THO uses those same two arcs for those same two resource types, so the compariso
 
 ### Tables with a difference from THO or an open item
 
-**99 tables differ from THO** in at least one element that survived into the published artifact, **115 carry an open register item**, and **1 are blocked on a decision** and have nothing published for them yet. Everything else either matches THO on every element compared, or is content THO has never seen.
+**112 tables differ from THO** in at least one element that survived into the published artifact, **115 carry an open register item**, and **1 are blocked on a decision** and have nothing published for them yet. Everything else either matches THO on every element compared, or is content THO has never seen.
 
 This is about **content and governance**. Whether the right kind of artifact exists at all is a separate question, answered by [the tables whose artifact is missing, unexpected, or cannot expand](table-index.html#coverage-anomalies) on the table index — a much shorter list. A table can appear on both lists, on one, or on neither.
 
@@ -47,15 +47,15 @@ Each of these tables has its section heading shaded below, so the same informati
 
 <p class="tl-jump">Blocked on a decision: <a href="#tbl-0956">0956</a></p>
 
-<p class="tl-jump">Differs from THO: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0048">0048</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0070">0070</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0083">0083</a> <a href="#tbl-0102">0102</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0106">0106</a> <a href="#tbl-0107">0107</a> <a href="#tbl-0108">0108</a> <a href="#tbl-0109">0109</a> <a href="#tbl-0119">0119</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0136">0136</a> <a href="#tbl-0156">0156</a> <a href="#tbl-0157">0157</a> <a href="#tbl-0158">0158</a> <a href="#tbl-0174">0174</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0201">0201</a> <a href="#tbl-0202">0202</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0208">0208</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0232">0232</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0290">0290</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0301">0301</a> <a href="#tbl-0323">0323</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0338">0338</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0356">0356</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0434">0434</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0496">0496</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0524">0524</a> <a href="#tbl-0529">0529</a> <a href="#tbl-0548">0548</a> <a href="#tbl-0555">0555</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0717">0717</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0834">0834</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0909">0909</a> <a href="#tbl-0912">0912</a> <a href="#tbl-0914">0914</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0945">0945</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0949">0949</a> <a href="#tbl-0950">0950</a> <a href="#tbl-0951">0951</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0970">0970</a> <a href="#tbl-0971">0971</a> <a href="#tbl-4000">4000</a></p>
+<p class="tl-jump">Differs from THO: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0048">0048</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0070">0070</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0083">0083</a> <a href="#tbl-0102">0102</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0106">0106</a> <a href="#tbl-0107">0107</a> <a href="#tbl-0108">0108</a> <a href="#tbl-0109">0109</a> <a href="#tbl-0119">0119</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0136">0136</a> <a href="#tbl-0156">0156</a> <a href="#tbl-0157">0157</a> <a href="#tbl-0158">0158</a> <a href="#tbl-0174">0174</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0201">0201</a> <a href="#tbl-0202">0202</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0208">0208</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0232">0232</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0290">0290</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0301">0301</a> <a href="#tbl-0323">0323</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0338">0338</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0356">0356</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0434">0434</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0496">0496</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0524">0524</a> <a href="#tbl-0529">0529</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0548">0548</a> <a href="#tbl-0555">0555</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0717">0717</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0834">0834</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0909">0909</a> <a href="#tbl-0912">0912</a> <a href="#tbl-0914">0914</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0945">0945</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0949">0949</a> <a href="#tbl-0950">0950</a> <a href="#tbl-0951">0951</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0970">0970</a> <a href="#tbl-0971">0971</a> <a href="#tbl-4000">4000</a></p>
 
 <p class="tl-jump">Open register item: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0010">0010</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0078">0078</a> <a href="#tbl-0093">0093</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0125">0125</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0188">0188</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0292">0292</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0340">0340</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0350">0350</a> <a href="#tbl-0351">0351</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0411">0411</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0451">0451</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0523">0523</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0626">0626</a> <a href="#tbl-0675">0675</a> <a href="#tbl-0685">0685</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0767">0767</a> <a href="#tbl-0820">0820</a> <a href="#tbl-0821">0821</a> <a href="#tbl-0822">0822</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0824">0824</a> <a href="#tbl-0827">0827</a> <a href="#tbl-0828">0828</a> <a href="#tbl-0895">0895</a> <a href="#tbl-0910">0910</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0931">0931</a> <a href="#tbl-0932">0932</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0953">0953</a> <a href="#tbl-0954">0954</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0957">0957</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0960">0960</a> <a href="#tbl-0962">0962</a> <a href="#tbl-0963">0963</a> <a href="#tbl-0967">0967</a></p>
 
 <p class="tl-legend">
 <span class="tl-hd tl-hd-attention">Needs special consideration (1)</span>
 <span class="tl-hd tl-hd-decision">Blocked on a decision (1)</span>
-<span class="tl-hd tl-hd-both">Differs from THO and carries an open register item (45)</span>
-<span class="tl-hd tl-hd-issue">Carries an open register item (68)</span>
+<span class="tl-hd tl-hd-both">Differs from THO and carries an open register item (58)</span>
+<span class="tl-hd tl-hd-issue">Carries an open register item (55)</span>
 <span class="tl-hd tl-hd-diff">Differs from THO (54)</span>
 </p>
 
@@ -175,8 +175,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (status) | `RER` | deprecated | active | 25 other tables |
 | Disagreement | `concept.property` (status) | `RGR` | deprecated | active | 25 other tables |
 | Disagreement | `concept.property` (status) | `X01` | deprecated | active | 25 other tables |
-| Disagreement | `concept.property:inactive` | `varies` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:status (ruling)` | `varies` | retired<br/><span class="tl-note">Set by ruling.</span> | deprecated | 12 other tables |
+| Disagreement | `concept.property:inactive` | `varies` | True<br/><span class="tl-note">Not in Chapter 2C. Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `varies` | retired<br/><span class="tl-note">Not in Chapter 2C. Retired and inactive.</span> | deprecated | 31 other tables |
 | Disagreement | `name` | — | Hl7VSEvent | Hl7VSEventCode | only here |
 | Disagreement | `purpose` | — | Underlying Master Code System for V2 table 0003 (Event) | Underlying Master Code System for V2 table 0003 (Event Type) | 2 other tables |
 | Disagreement | `title` | — | hl7VS-event | hl7VS-eventCode | only here |
@@ -228,7 +228,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">varies is retired and inactive.</span>
 - `esc-status-n-b-undefined` — The concept statuses `N` and `B` are defined nowhere; `N` is now mapped, `B` is not — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">The value B may safely be interpreted as deprecated. (N had already been mapped to active.)</span>
 
 <a id="tbl-0004"></a>
@@ -284,26 +284,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `A` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:inactive` | `B` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:inactive` | `C` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:inactive` | `E` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:inactive` | `J` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:inactive` | `L` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:inactive` | `M` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:inactive` | `N` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:inactive` | `P` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:inactive` | `QUA` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:status (ruling)` | `A` | retired<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `B` | retired<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `C` | retired<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `E` | retired<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `J` | retired<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `L` | retired<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `M` | retired<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `N` | retired<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `P` | retired<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `QUA` | retired<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
+| Disagreement | `concept.property:inactive` | `A` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `B` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `C` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `E` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `J` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `L` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `M` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `N` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `P` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `QUA` | True<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `A` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `B` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `C` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `E` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `J` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `L` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `M` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `N` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `P` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `QUA` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 31 other tables |
 
 **Kept from THO (107).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -315,7 +315,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">The single-letter codes and QUA are retired and inactive.</span>
 
 <a id="tbl-0007"></a>
 
@@ -433,6 +433,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
 
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+
 <a id="tbl-0052"></a>
 
 #### 0052 — Diagnosis Type
@@ -514,7 +518,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `C` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
+| Disagreement | `concept.property:status (ruling)` | `C` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
 
 **Kept from THO (15).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -530,7 +534,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.</span>
 
 <a id="tbl-0066"></a>
 
@@ -548,11 +552,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Set by ruling.</span> | deprecated | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `D` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `F` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `P` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `D` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `F` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `P` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
 
 **Kept from THO (23).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -568,7 +572,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. The ellipsis is retired under the general rule.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The ellipsis code is retired and inactive (ellipses are always retired).</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
 - `esc-tho-definition-differences` — Five concept domain definitions differ between Chapter 2C and THO — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).</span>
 
@@ -603,10 +608,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `IMG` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PAR` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PAT` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `URN` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
+| Disagreement | `concept.property:status (ruling)` | `IMG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PAR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PAT` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `URN` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
 
 **Kept from THO (84).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -622,7 +627,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.</span>
 
 <a id="tbl-0076"></a>
 
@@ -640,18 +645,18 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `ARD` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `CNQ` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `EDR` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `EQQ` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `ERP` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `ERQ` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `MCF` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `ROC` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `ROD` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `RQQ` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `SPQ` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `VQQ` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ARD` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CNQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `EDR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `EQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ERP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ERQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `MCF` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ROC` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ROD` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `SPQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `VQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -675,7 +680,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.</span>
 
 <a id="tbl-0078"></a>
 
@@ -859,7 +864,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---|---|---|---|---|
 | Disagreement | `concept.display` | `2.9` | Release 2.9 | Draft 2.9 | 14 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `2.9` | Sep. 2019 | Sep. 2017 | 22 other tables |
-| Disagreement | `concept.property:status (ruling)` | `2.3.2` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
+| Disagreement | `concept.property:status (ruling)` | `2.3.2` | deprecated<br/><span class="tl-note">Not in Chapter 2C. Stays deprecated; Jira J8 to retire it.</span> | active | 31 other tables |
 | Added here | `concept` | `2.9.1` | Draft 2.9.1 | nothing | 2 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
@@ -879,7 +884,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">2.3.2 stays deprecated; Jira J8 to retire it.</span>
+
+**Future Jira tickets.**
+
+- J8 — Retire 2.3.2 in table 0104 — *to file*
 
 <a id="tbl-0105"></a>
 
@@ -1136,10 +1145,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `BP` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `CP` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `EP` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `PR` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
+| Disagreement | `concept.property:status (ruling)` | `BP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `EP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
 
 **Kept from THO (20).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1155,7 +1164,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.</span>
 
 <a id="tbl-0133"></a>
 
@@ -1473,7 +1482,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">LNB and LV stay deprecated; Jira J9 to retire them.</span>
+
+**Future Jira tickets.**
+
+- J9 — Retire LNB and LV in table 0163 — *to file*
 
 <a id="tbl-0164"></a>
 
@@ -1594,6 +1607,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
 
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+
 <a id="tbl-0173"></a>
 
 #### 0173 — Coordination of Benefits
@@ -1656,15 +1673,15 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `CM0` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `CM1` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `CM2` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OM1` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OM2` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OM3` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OM4` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OM5` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `OM6` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CM0` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CM1` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CM2` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OM1` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OM2` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OM3` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OM4` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OM5` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OM6` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
 
 **Kept from THO (32).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1681,7 +1698,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. OM1-OM6 stays deprecated until Jira J12.</span>
+
+**Future Jira tickets.**
+
+- J12 — Make OM1-OM6 in table 0175 inactive — *to file*
 
 <a id="tbl-0177"></a>
 
@@ -1885,12 +1906,12 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:inactive` | `Application` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:inactive` | `Audio` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:inactive` | `Image` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:status (ruling)` | `Application` | retired<br/><span class="tl-note">Set by ruling.</span> | deprecated | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `Audio` | retired<br/><span class="tl-note">Set by ruling.</span> | deprecated | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `Image` | retired<br/><span class="tl-note">Set by ruling.</span> | deprecated | 12 other tables |
+| Disagreement | `concept.property:inactive` | `Application` | True<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `Audio` | True<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `Image` | True<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `Application` | retired<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `Audio` | retired<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `Image` | retired<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | deprecated | 31 other tables |
 
 **Kept from THO (22).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1906,7 +1927,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. Also asked: should the whole code system and value set be retired?</span>
 
 <a id="tbl-0193"></a>
 
@@ -1945,9 +1966,9 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (v2-concComment) | `L` | …espond to legal name For many people, customary name is also their official name | …espond to legal name<p>For many people, customary name is also their official name | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `NAV` | Information is not available at this time but it is expected that it will be available later. Includes John or Jane Doe situations | Information is not available at this time but it is expected that it will be available later.<p>Includes John or Jane Doe situations | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `R` | (animals only) Retained for backwards compatibility only as of v2.7. Use "L" instead - has same meaning | (animals only)<p>Retained for backwards compatibility only as of v2.7. Use "L" instead - has same meaning | 22 other tables |
-| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Set by ruling.</span> | — | 4 other tables |
-| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Set by ruling.</span> | deprecated | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `O` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `O` | deprecated<br/><span class="tl-note">Not in Chapter 2C. Deprecated but still active, the safer choice; possible Jira J10 to retire it.</span> | active | 31 other tables |
 
 **Written differently, saying the same thing (4).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1969,8 +1990,13 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">O is deprecated and still active (possible Jira J10); the ellipsis is retired and inactive.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The ellipsis code is retired and inactive (ellipses are always retired).</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
+
+**Future Jira tickets.**
+
+- J10 — Possibly retire O (Other) in table 0200 — *to file*
 
 <a id="tbl-0201"></a>
 
@@ -2182,7 +2208,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Both "not present" codes stay deprecated. Jira J13 to review them for retirement.</span>
+
+**Future Jira tickets.**
+
+- J13 — Review the two "not present" codes in table 0207 for retirement — *to file*
 
 <a id="tbl-0208"></a>
 
@@ -2256,10 +2286,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property` (v2-concComment) | `UNICODE` | …code encoding codes. Usage Note: Available from The Unicode Consortium, P.O. Box 700519, San Jose, CA 95170-0519. See http://www.unicode.org/unicode/… | …code encoding codes. | 22 other tables |
-| Disagreement | `concept.property:status (ruling)` | `JAS2020` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `JIS X 0202` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `UNICODE UTF-16` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `UNICODE UTF-32` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
+| Disagreement | `concept.property:status (ruling)` | `JAS2020` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `JIS X 0202` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `UNICODE UTF-16` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `UNICODE UTF-32` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
 
 **Kept from THO (36).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2276,7 +2306,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.</span>
 
 <a id="tbl-0213"></a>
 
@@ -2384,9 +2414,9 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:status (ruling)` | `CB` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `D` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
-| Disagreement | `concept.property:status (ruling)` | `WU` | deprecated<br/><span class="tl-note">Set by ruling.</span> | active | 12 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CB` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `D` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `WU` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 31 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2401,7 +2431,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. D duplicates S apart from capitalisation.</span>
 
 <a id="tbl-0224"></a>
 
@@ -2454,6 +2484,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-tho-descriptions-say-more` — Two THO descriptions carry text the chapter's do not, including THO documenting its own error — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. 0227 publishes THO 4.0.0's full description. 0719 is retired and points at `v3-ActInformationSensitivityPolicy` (`esc-0719-superseded-by-v3`).</span>
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
+
+**Future Jira tickets.**
+
+- J6 — Move PHIN VADS-hosted vocabulary to its new home(s) — *to file*
 
 <a id="tbl-0228"></a>
 
@@ -2873,6 +2907,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
 
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+
 <a id="tbl-0255"></a>
 
 #### 0255 — Duration Categories
@@ -3102,14 +3140,25 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0272"></a>
 
 #### 0272 — Document Confidentiality Status
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (6).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:status (ruling)` | `1` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `2` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `3` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `UC` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `VR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 31 other tables |
 
 **Kept from THO (9).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3120,7 +3169,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">1, 2, 3, RE, UC and VR are deprecated. Jira J14 to review them for retirement.</span>
+
+**Future Jira tickets.**
+
+- J14 — Review the six codes in table 0272 missing from Chapter 2C for retirement — *to file*
 
 <a id="tbl-0273"></a>
 
@@ -3172,14 +3225,22 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0277"></a>
 
 #### 0277 — Appointment Type Codes
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:status (ruling)` | `COMPLETE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `NORMAL` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `TENTATIVE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3190,7 +3251,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The upper-case duplicates are deprecated. Jira J15 to review them; setting caseSensitive = false on the CodeSystem could resolve it.</span>
+
+**Future Jira tickets.**
+
+- J15 — Review the upper-case duplicate codes in table 0277 — *to file*
 
 <a id="tbl-0278"></a>
 
@@ -3204,7 +3269,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 - Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
 
-**Differences from THO (12).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (22).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -3220,6 +3285,16 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.display` | `Pending` | Appointment has not yet been confirmed | Pending | 14 other tables |
 | Disagreement | `concept.display` | `Started` | The indicated appointment has begun and is currently in progress | Started | 14 other tables |
 | Disagreement | `concept.display` | `Waitlist` | Appointment has been placed on a waiting list for a particular slot, or set of slots | Waitlist | 14 other tables |
+| Disagreement | `concept.property:inactive` | `DC` | True<br/><span class="tl-note">Chapter 2C lists DC as deprecated; retired and inactive by ruling.</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `BOOKED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CANCELLED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `COMPLETE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `DC` | retired<br/><span class="tl-note">Chapter 2C lists DC as deprecated; retired and inactive by ruling.</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `DELETED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OVERBOOK` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PENDING` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `STARTED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `WAITLIST` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
 
 **Kept from THO (21).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3230,19 +3305,32 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">DC is retired and inactive. The upper-case duplicates, BLOCKED included, are deprecated. Jira J16; caseSensitive = false could resolve the duplicates.</span>
+
+**Future Jira tickets.**
+
+- J16 — Review the upper-case duplicate codes in table 0278 — *to file*
 
 <a id="tbl-0279"></a>
 
 #### 0279 — Allow Substitution Codes
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:status (ruling)` | `CONFIRM` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `NO` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `NOTIFY` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `YES` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3253,7 +3341,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The upper-case duplicates are deprecated. Jira J17 to review them; caseSensitive = false could resolve it.</span>
+
+**Future Jira tickets.**
+
+- J17 — Review the upper-case duplicate codes in table 0279 — *to file*
 
 <a id="tbl-0280"></a>
 
@@ -3273,14 +3365,25 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0281"></a>
 
 #### 0281 — Referral Type
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (6).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:status (ruling)` | `HOM` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `LAB` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `MED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PSY` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RAD` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `SKN` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3291,7 +3394,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The upper-case duplicates are deprecated. Jira J18 to review them; caseSensitive = false could resolve it.</span>
+
+**Future Jira tickets.**
+
+- J18 — Review the upper-case duplicate codes in table 0281 — *to file*
 
 <a id="tbl-0282"></a>
 
@@ -3388,10 +3495,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **4.0.0** — Changed: compose.include.
 
-**Differences from THO (15).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (19).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -3410,6 +3517,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `compose.include.concept.display` | `TIFF` | TIFF image data | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `XML` | Extensible Markup Language (HL7 V2.3.1 and later) | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `x-hl7-cda-level-one` | HL7 Clinical Document Architecture Level One document | — | 3 other tables |
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
 
 **Kept from THO (19).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3422,7 +3533,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Both ellipsis codes are retired and inactive.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
 
 <a id="tbl-0292"></a>
@@ -3466,7 +3577,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 - Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
 
-**Differences from THO (7).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (16).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -3477,6 +3588,15 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (v2-concComment) | `Thu` | In component 2, specify OK or NO. OK = Preferred appointment day NO = Day is not preferred | In component 2, specify OK or NO.<p>OK = Preferred appointment day NO = Day is not preferred | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `Tue` | In component 2, specify OK or NO. OK = Preferred appointment day NO = Day is not preferred | In component 2, specify OK or NO.<p>OK = Preferred appointment day NO = Day is not preferred | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `Wed` | In component 2, specify OK or NO. OK = Preferred appointment day NO = Day is not preferred | In component 2, specify OK or NO.<p>OK = Preferred appointment day NO = Day is not preferred | 22 other tables |
+| Disagreement | `concept.property:status (ruling)` | `FRI` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `MON` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PREFEND` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PREFSTART` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `SAT` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `SUN` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `THU` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `TUE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `WED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 31 other tables |
 
 **Kept from THO (27).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3488,7 +3608,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The upper-case duplicates are deprecated. Jira J19 to review them; caseSensitive = false could resolve it.</span>
+
+**Future Jira tickets.**
+
+- J19 — Review the upper-case duplicate codes in table 0294 — *to file*
 
 <a id="tbl-0298"></a>
 
@@ -3631,6 +3755,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
 
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+
 <a id="tbl-0316"></a>
 
 #### 0316 — Organ Donor Code
@@ -3751,6 +3879,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
 
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+
 <a id="tbl-0329"></a>
 
 #### 0329 — Quantity Method
@@ -3849,6 +3981,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
+
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
 
 <a id="tbl-0336"></a>
 
@@ -3975,6 +4111,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-0347-iso3166` — Table 0347 _State/Province_ gives ISO 3166 part 1's URI for a part 2 code system, and calls a partial value set “all codes” — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">THO's v2-notAllCodes-0347 is wrong; a separate ticket, UP-901, retires it. This guide creates a new ValueSet/v2-0347 with the correct system and a content logical definition of all codes from ISO 3166-2, using THO's existing external code system record for ISO 3166-2.</span>
 
+**Future Jira tickets.**
+
+- J2 — Request OIDs from TSMG for new artifacts with no usable OID — *to file*
+- J3 (UP-901) — Retire THO's ValueSet/v2-notAllCodes-0347 — *filed*
+
 <a id="tbl-0350"></a>
 
 #### 0350 — Occurrence Code
@@ -4098,7 +4239,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Not touched. The table needs its own Jira ticket (J20): displays and definitions hold message types, and the code system description does not limit it to the current version, so deprecation cannot be decided yet.</span>
+
+**Future Jira tickets.**
+
+- J20 — Clean up table 0354 Message Structure — *to file*
 
 <a id="tbl-0355"></a>
 
@@ -4178,14 +4323,23 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0359"></a>
 
 #### 0359 — Diagnosis Priority
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `2 ...` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. "2 ..." is a candidate for retirem…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `2 and higher` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. "2 ..." is a candidate for retirem…</span> | active | 31 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4196,8 +4350,12 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">"2 and higher" and "2 ..." are deprecated; "..." is retired and inactive. "2 ..." is a candidate for retirement (J11).</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
+
+**Future Jira tickets.**
+
+- J11 — Retire "2 ..." in table 0359 — *to file*
 
 <a id="tbl-0360"></a>
 
@@ -4232,14 +4390,23 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0365"></a>
 
 #### 0365 — Equipment State
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
 
 **Kept from THO (11).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4250,20 +4417,29 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Both ellipsis codes are retired and inactive.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
 
 <a id="tbl-0366"></a>
 
 #### 0366 — Local/Remote Control State
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4274,7 +4450,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Both ellipsis codes are retired and inactive.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
 
 <a id="tbl-0367"></a>
@@ -4286,8 +4462,17 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: description.
+- Code system **4.0.0** — Changed: concept, description.
 - Value set **4.0.0** — Changed: description.
+
+**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4306,7 +4491,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Both ellipsis codes are retired and inactive.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
 
 <a id="tbl-0368"></a>
@@ -4552,17 +4737,50 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
 
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+
 <a id="tbl-0391"></a>
 
 #### 0391 — Segment Group
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (24).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:inactive` | `ENCODED ORDER` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `FINANCIAL_COMMON ORDER` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `FINANCIAL_TIMING QUANTITY` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `GENERAL RESOURCE` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `LOCATION RESOURCE` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `PATIENT VISIT` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `PERSONNEL RESOURCE` | True<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `etc` | True<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CLOCK_AND_STATS_WITH_NOTE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ENCODED ORDER` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `FINANCIAL_COMMON ORDER` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `FINANCIAL_TIMING QUANTITY` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `GENERAL RESOURCE` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `LOCATION RESOURCE` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `OBRG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ORCG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PATIENT VISIT` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PERSONNEL RESOURCE` | retired<br/><span class="tl-note">Duplicate of a Chapter 2C code but for a missing underscore. Retired and inactive (a line-ball call).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `PIDG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RXAG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RXDG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RXEG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `RXOG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `etc` | retired<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | deprecated | 31 other tables |
 
 **Kept from THO (16).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4572,7 +4790,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The seven codes that duplicate a Chapter 2C code but for a missing underscore are retired and inactive (a line-ball call), as is etc. PIDG, OBRG, ORCG, RXAG, RXDG, RXEG, RXOG and CLOCK_AND_STATS_WITH_NOTE follow the normal rule and are deprecated.</span>
 
 <a id="tbl-0392"></a>
 
@@ -4595,6 +4813,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Answered by a committee.**
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
+
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
 
 <a id="tbl-0393"></a>
 
@@ -4653,7 +4875,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 - Code system **6.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
 
-**Differences from THO (105).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 29 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (117).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 29 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -4679,28 +4901,40 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Disagreement | `concept.property` (v2-concComment) | `PHDSCSOPT` | The Source of Payment Typology was developed and is maintained by the Public Health Data Standards Consortium's Payer Type Subcommittee. The purpose… | The Source of Payment Typology (SOPT) is maintained by the Centers for Disease Control and Prevention (CDC), National Center for Health Statistics (N… | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `ROLECLASS` | For use in v2.x systems interoperating with V3 systems. Identical to the code system 2.16.840.1.113883.5.110 RoleCode in the Version 3 vocabulary. | For use in v2.x systems interoperating with V3 systems. Identical to the code system 2.16.840.1.113883.5.111 RoleCode in the Version 3 vocabulary. | 22 other tables |
 | Disagreement | `concept.property` (status) | `X12DEnnnn` | deprecated | active | 25 other tables |
-| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2010` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2011` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2012` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2013` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2014` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2015` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2016` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `GMDC2009` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2010` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2011` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2012` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2013` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2014` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2015` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2016` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `OPS2010` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `OPS2011` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `OPS2012` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `OPS2013` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `OPS2014` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `OPS2015` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `concept.property:v2-table-deprecated` | `OPS2016` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:status (ruling)` | `99zzz or L` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `CE (obsolete)` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `DCL` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `DQL` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `FDAUDI` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `GS1UDI` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `General code` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `HIBUDI` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `IBTnnnn` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ICCUDI` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `ISOnnnn (deprecated)` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `X12Dennnn` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. (0396 is also getting attention fr…</span> | active | 31 other tables |
+| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2010` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2011` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2012` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2013` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2014` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2015` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ALPHAID2016` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `GMDC2009` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2010` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2011` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2012` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2013` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2014` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2015` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `ICD10GM2016` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `OPS2010` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `OPS2011` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `OPS2012` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `OPS2013` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `OPS2014` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `OPS2015` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `OPS2016` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
 | Added here | `concept` | `ALPHAID2017` | German Alpha-ID v2017 | nothing | 2 other tables |
 | Added here | `concept` | `ALPHAID2018` | German Alpha-ID v2018 | nothing | 2 other tables |
 | Added here | `concept` | `ALPHAID2019` | German Alpha-ID v2019 | nothing | 2 other tables |
@@ -4808,7 +5042,12 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">The 22 German codes Chapter 2C flags N are active; THO's deprecation in 2.9 is removed. ISO and ISO+ are unchanged (Jira J7 to deprecate them).</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The twelve codes not in Chapter 2C follow the normal rule and are deprecated. 0396 is also getting attention from TSMG and V2 Management.</span>
+
+**Future Jira tickets.**
+
+- J7 — Deprecate ISO and ISO+ in table 0396 — *to file*
 
 <a id="tbl-0397"></a>
 
@@ -4941,6 +5180,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
 
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+
 <a id="tbl-0409"></a>
 
 #### 0409 — Application Change Type
@@ -5017,14 +5260,23 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0418"></a>
 
 #### 0418 — Procedure Priority
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5036,7 +5288,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Both ellipsis codes are retired and inactive, including the one Chapter 2C lists.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
 
 <a id="tbl-0421"></a>
@@ -5388,7 +5640,11 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Not touched. Jira J21 to clarify which V2 version the table applies to. LA1 and LA2, status B in THO, publish deprecated because Chapter 2C marks them D. CNS is published as THO has it.</span>
+
+**Future Jira tickets.**
+
+- J21 — Clarify which V2 version table 0440 Data Types applies to — *to file*
 
 <a id="tbl-0441"></a>
 
@@ -5546,6 +5802,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 - `esc-0459-unresolvable-oid` — Tables 0458 and 0459 name a CMS code system by an OID that THO does not yet register — *V2 Management, 2026-11-06*<br/><span class="tl-note">The codes for both tables come from the CMS Integrated Outpatient Code Editor specification, which CMS defines and maintains. Jira tickets have been raised to create external code system records in THO: `CodeSystem/oce-edit-codes` for 0458, and `CodeSystem/oce-reimbursement-action-codes` for 0459. Publish a value set for each over its canonical, with the supplied description. Create no CodeSystem for either, and extract nothing from the I/OCE specification PDF — the canonical from the THO record is all that is needed.</span>
 - `esc-full-name-copy-paste` — The copy-pasted Full Name is not confined to the UCUM tables — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).</span>
 
+**Future Jira tickets.**
+
+- J5 — External code system records for the CMS I/OCE code systems — *filed*
+
 <a id="tbl-0459"></a>
 
 #### 0459 — Reimbursement Action Code
@@ -5561,6 +5821,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-0459-unresolvable-oid` — Tables 0458 and 0459 name a CMS code system by an OID that THO does not yet register — *V2 Management, 2026-11-06*<br/><span class="tl-note">The codes for both tables come from the CMS Integrated Outpatient Code Editor specification, which CMS defines and maintains. Jira tickets have been raised to create external code system records in THO: `CodeSystem/oce-edit-codes` for 0458, and `CodeSystem/oce-reimbursement-action-codes` for 0459. Publish a value set for each over its canonical, with the supplied description. Create no CodeSystem for either, and extract nothing from the I/OCE specification PDF — the canonical from the THO record is all that is needed.</span>
 
+**Future Jira tickets.**
+
+- J5 — External code system records for the CMS I/OCE code systems — *filed*
+
 <a id="tbl-0460"></a>
 
 #### 0460 — Denial or Rejection Code
@@ -5575,6 +5839,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Answered by a committee.**
 
 - `esc-0460-oce-realignment` — Table 0460's codes are CMS I/OCE content, and this guide was minting an HL7 code system for them — *V2 Management, 2026-11-06*<br/><span class="tl-note">Align 0460 with the other I/OCE tables. The codes are CMS's Line-item Denial or Rejection Flag. The external metadata record URL is `CodeSystem/oce-denial-or-rejection-flag`. Publish the value set over that canonical with the supplied description, and stop minting a v2 CodeSystem.</span>
+
+**Future Jira tickets.**
+
+- J5 — External code system records for the CMS I/OCE code systems — *filed*
 
 <a id="tbl-0465"></a>
 
@@ -5595,14 +5863,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0466"></a>
 
 #### 0466 — Ambulatory Payment Classification Code
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5617,6 +5892,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The ellipsis code is retired and inactive (ellipses are always retired).</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
 
 <a id="tbl-0467"></a>
@@ -5633,6 +5909,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Answered by a committee.**
 
 - `esc-0467-oce-modifier-edit` — Table 0467's code system is an OCE arc OID that THO does not yet register — *V2 Management, 2026-11-05*<br/><span class="tl-note">A Jira ticket has been raised to create an external code system record for this code system. Its URL and OID will be the ones Chapter 2C already lists. Publish the value set over that canonical with a content logical definition of all codes from the system.</span>
+
+**Future Jira tickets.**
+
+- J5 — External code system records for the CMS I/OCE code systems — *filed*
 
 <a id="tbl-0468"></a>
 
@@ -5734,14 +6014,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0474"></a>
 
 #### 0474 — Practitioner Organization Unit Type
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:status (ruling)` | `L` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `M` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5752,7 +6039,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">L and M are deprecated.</span>
 
 <a id="tbl-0475"></a>
 
@@ -5889,6 +6176,14 @@ Nothing to report: what this guide publishes matches THO on every element compar
 - Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
 
+**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
+| Disagreement | `concept.property:status (ruling)` | `BONE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 31 other tables |
+
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
@@ -5906,7 +6201,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">BONE is deprecated; the ellipsis is retired and inactive.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
 
 <a id="tbl-0488"></a>
@@ -5982,14 +6277,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0492"></a>
 
 #### 0492 — Specimen Appropriateness
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:inactive` | `??` | True<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `??` | retired<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | active | 31 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6000,7 +6302,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">"??" is a placeholder: retired and inactive.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
 
 <a id="tbl-0493"></a>
@@ -6281,6 +6583,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
 
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+
 <a id="tbl-0510"></a>
 
 #### 0510 — Blood Product Dispense Status
@@ -6304,6 +6610,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
 
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+
 <a id="tbl-0511"></a>
 
 #### 0511 — BP Observation Status Codes Interpretation
@@ -6325,6 +6635,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Answered by a committee.**
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
+
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
 
 <a id="tbl-0513"></a>
 
@@ -6348,6 +6662,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Answered by a committee.**
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
+
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
 
 <a id="tbl-0514"></a>
 
@@ -6432,6 +6750,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Answered by a committee.**
 
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
+
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
 
 <a id="tbl-0523"></a>
 
@@ -6601,14 +6923,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0544"></a>
 
 #### 0544 — Container Condition
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept.
 - Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 16 other tables |
+| Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Ellipses are always retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 31 other tables |
 
 **Kept from THO (43).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6620,9 +6949,13 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The ellipsis is retired and inactive.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
+
+**Future Jira tickets.**
+
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
 
 <a id="tbl-0547"></a>
 
@@ -6935,6 +7268,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 - `esc-duplicate-tables` — Two pairs of tables are duplicates of each other — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled by `esc-0567-0568-deprecation` (2026-09-23). 0567 and 0568 should never have been created; THO retires their value sets by a separate Jira ticket, and this guide does nothing with them.</span>
 - `esc-ucum-full-name` — All six UCUM-backed tables name the code system “Donation Duration Units Code System” — *Project lead, 2026-11-20*<br/><span class="tl-note">Obviously wrong in Chapter 2C, already discussed, and dropped: it changes nothing that goes into THO.</span>
 
+**Future Jira tickets.**
+
+- J4 — Retire THO's ValueSet/v2-0567 and ValueSet/v2-0568 — *to file*
+
 <a id="tbl-0568"></a>
 
 #### 0568 — Volume Units
@@ -6956,6 +7293,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 - `esc-0567-0568-representation` — Deprecating a V2 value set in THO has no established representation, and would be a first — *V2 Management, 2026-09-23*<br/><span class="tl-note">Both halves are settled, and neither lands on this IG. The 0567/0568 retirement goes to THO as a separate Jira ticket, so no deprecation needs representing here. For table 0005, the value set stays and the code system is correctly retired already; this IG will not link the value set and should not inform any change to it.</span>
 - `esc-duplicate-tables` — Two pairs of tables are duplicates of each other — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled by `esc-0567-0568-deprecation` (2026-09-23). 0567 and 0568 should never have been created; THO retires their value sets by a separate Jira ticket, and this guide does nothing with them.</span>
 - `esc-ucum-full-name` — All six UCUM-backed tables name the code system “Donation Duration Units Code System” — *Project lead, 2026-11-20*<br/><span class="tl-note">Obviously wrong in Chapter 2C, already discussed, and dropped: it changes nothing that goes into THO.</span>
+
+**Future Jira tickets.**
+
+- J4 — Retire THO's ValueSet/v2-0567 and ValueSet/v2-0568 — *to file*
 
 <a id="tbl-0569"></a>
 
@@ -7765,6 +8106,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 - `esc-0823-multi-system-compose` — Table 0823's value set draws on three code systems, and the chapter says which code comes from which — *V2 Management, 2026-11-05*<br/><span class="tl-note">The content logical definition correctly pulls codes from three code systems and this is fine. A value set is not restricted to one code system.</span>
 - `esc-0823-not-in-tho` — Table 0823 _Sexual Orientation_ draws on three code systems and has no value set in THO — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled by `esc-0823-multi-system-compose` (2026-11-05). 0823 is a live commitment, and its value set is published as a first publication composing from its three code systems.</span>
 
+**Future Jira tickets.**
+
+- J2 — Request OIDs from TSMG for new artifacts with no usable OID — *to file*
+
 <a id="tbl-0824"></a>
 
 #### 0824 — Recorded Sex or Gender Type
@@ -8148,7 +8493,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `concept.property:v2-table-deprecated` | `FNA` | —<br/><span class="tl-note">Ruled never deprecated; THO's marker is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `concept.property:v2-table-deprecated` | `FNA` | —<br/><span class="tl-note">A regular active code; THO's deprecation flag is an error and is removed.</span> | 2.9 | 1 other table |
 | Disagreement | `purpose` | — | Underlying Master Code System for V2 table 0916 (Relevant Clinicial Information) | Underlying Master Code System for V2 table 0916 (Relevant Clincial Information) | 2 other tables |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
@@ -8160,7 +8505,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
-- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">In general, a concept Chapter 2C calls deprecated carries `status: deprecated`, and stays active. **Deprecated does not mean inactive.** Code by code, after reviewing the list: **Listed in Chapter 2C as current:** the 22 German code systems Chapter 2C flags `N` in `0396` are active, and THO should not say they were deprecated in 2.9; the deprecation looks like a bulk conversion error that turned every `N` into a deprecation. `0916` `FNA` is a regular active code. `0396` `ISO` and `ISO+` should probably be deprecated, but by a later Jira ticket, not here. **Not in Chapter 2C:** `0003` `varies`, the single-letter codes in `0006` and `0006` `QUA` are retired and inactive. `0104` `2.3.2` and `0163` `LNB`/`LV` stay deprecated, each with a Jira note to retire them. `0200` `O` is deprecated (still active); `0200` `...` is retired and inactive. The codes in nine more tables go to V2 Management: see `esc-concepts-absent-from-chapter`.</span>
+- `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">FNA is a regular active code; THO's deprecation flag is removed.</span>
 
 <a id="tbl-0917"></a>
 
@@ -8791,7 +9136,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - Value set **1.0.0** — THO publishes no such artifact, so this is a first publication.
 
-Nothing to report: what this guide publishes matches THO on every element compared.
+**Future Jira tickets.**
+
+- J2 — Request OIDs from TSMG for new artifacts with no usable OID — *to file*
+- J6 — Move PHIN VADS-hosted vocabulary to its new home(s) — *to file*
 
 <a id="tbl-0956"></a>
 
@@ -8810,6 +9158,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Open issues.**
 
 - `esc-0956-no-stable-home` — Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned — *V2 Management + TSMG*
+
+**Future Jira tickets.**
+
+- J6 — Move PHIN VADS-hosted vocabulary to its new home(s) — *to file*
 
 <a id="tbl-0957"></a>
 
@@ -8833,7 +9185,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - Value set **1.0.0** — THO publishes no such artifact, so this is a first publication.
 
-Nothing to report: what this guide publishes matches THO on every element compared.
+**Future Jira tickets.**
+
+- J2 — Request OIDs from TSMG for new artifacts with no usable OID — *to file*
+- J6 — Move PHIN VADS-hosted vocabulary to its new home(s) — *to file*
 
 <a id="tbl-0959"></a>
 

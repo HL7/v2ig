@@ -7,7 +7,7 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.16.840.1.113883.18.218"/>
   </identifier>
-  <version value="3.0.0"/>
+  <version value="4.0.0"/>
   <name value="DiagnosisPriority"/>
   <title value="diagnosisPriority"/>
   <status value="active"/>
@@ -44,6 +44,12 @@
     <uri value="http://terminology.hl7.org/CodeSystem/utg-concept-properties#v2-table-deprecated"/>
     <description value="Version of HL7 in which the code was deprecated"/>
     <type value="code"/>
+  </property>
+  <property>
+    <code value="inactive"/>
+    <uri value="http://hl7.org/fhir/concept-properties#inactive"/>
+    <description value="True if the concept is not considered active - e.g. not a valid concept any more"/>
+    <type value="boolean"/>
   </property>
   <concept id="3586">
     <code value="0"/>
@@ -100,7 +106,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="3589">
@@ -113,7 +119,7 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="active"/>
+      <valueCode value="deprecated"/>
     </property>
   </concept>
   <concept id="3591">
@@ -134,7 +140,11 @@
     </property>
     <property>
       <code value="status"/>
-      <valueCode value="deprecated"/>
+      <valueCode value="retired"/>
+    </property>
+    <property>
+      <code value="inactive"/>
+      <valueBoolean value="true"/>
     </property>
   </concept>
 </CodeSystem>
