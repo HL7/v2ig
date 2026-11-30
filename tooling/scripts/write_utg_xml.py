@@ -469,6 +469,44 @@ RULED_CONCEPT_STATUSES = {
 }
 
 
+# Value set members a ruling removes from an enumerated compose. THO's
+# v2-notAllCodes-0291 enumerates the ellipsis `…`, which the code system now
+# retires; the project lead ruled on 2026-11-30 that it comes out of the value
+# set too. Keyed by table; each entry is (codes, register item, note).
+RULED_VALUE_SET_MEMBER_REMOVALS = {
+    "0291": (("\u2026",), REMAINING_TABLES_ITEM,
+             "The ellipsis is retired in the code system and is not a "
+             "concept, so it is removed from the enumerated value set "
+             "(project lead, 2026-11-30)."),
+}
+
+
+def remove_ruled_members(compose, table, observe, context):
+    """Drop the members RULED_VALUE_SET_MEMBER_REMOVALS names for a table.
+
+    Runs after the THO merge has filled the compose, so a member THO
+    enumerates is removed rather than re-added. Each removal is recorded as a
+    discrepancy against THO.
+    """
+    entry = RULED_VALUE_SET_MEMBER_REMOVALS.get(table)
+    if entry is None:
+        return compose
+    codes, register_item, note = entry
+    for include in compose.get("include") or []:
+        kept = []
+        for concept in include.get("concept") or []:
+            if concept.get("code") in codes:
+                observe.discrepancy(
+                    element="compose.include.concept", code=concept["code"],
+                    ours=None, tho=concept.get("code"),
+                    registerItem=register_item, reason=note, **context)
+                continue
+            kept.append(concept)
+        if "concept" in include:
+            include["concept"] = kept
+    return compose
+
+
 def concept_ruling(table, code, in_chapter=False):
     """The ruling for one concept, or None.
 
@@ -676,6 +714,16 @@ TENTATIVE_OVERRIDES = {}
 Suppression = namedtuple("Suppression", "ruling register_item consequence")
 
 RULED_SUPPRESSIONS = {
+    "0956": Suppression(
+        ruling="Deferred. The table's codes have no stable home: the only "
+               "value sets carrying them are a withdrawn FHIR draft and a "
+               "PHIN VADS entry being decommissioned. This IG publishes "
+               "nothing for 0956; a future Jira ticket (J24) publishes it "
+               "once TSMG has settled where PHIN VADS content goes.",
+        register_item="esc-0956-no-stable-home",
+        consequence="No ValueSet is written for table 0956. THO has nothing "
+                    "for it either, so nothing is removed.",
+    ),
     "0399": Suppression(
         ruling="The correct value set for table 0399 already exists in THO, "
                "ValueSet/v2-notAllCodes-0399. It is the one to "
@@ -2851,6 +2899,7 @@ def plan_value_set(record, plan, utg, published_urls=None, snapshot=None,
     shape = parse_logical_definition(logical_definition_text(record))
     compose = tho_merge.merge_compose(
         chapter_compose(record, plan, shape), tho, observe, context)
+    compose = remove_ruled_members(compose, table, observe, context)
 
     oid, changed = tho_merge.merge_identifier(
         value_set.get("Value Set OID"), tho, observe, context)

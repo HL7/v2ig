@@ -19,26 +19,14 @@ this file.
 
 ## Contents
 
-1. [Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned](#1) — 0956
-2. [Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them](#2) — 0466, 0468, 0469, 0470
-3. [Codes THO carries that Chapter 2C does not list: should they be retired?](#3) — 0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223
+1. [Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them](#1) — 0466, 0468, 0469, 0470
+2. [Codes THO carries that Chapter 2C does not list: should they be retired?](#2) — 0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223
 
 ---
 
 <a id="1"></a>
 
-## 1. Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned
-
-**Tables:** 0956  
-**Goes to:** V2 Management + TSMG
-
-`0956` _Job Supervisory Level or Pay Grade_ declares the code system `PHOccupationalDataForHealthODH` and gives its content logical definition as “unspecified”, which is not a shape this guide can build. THO publishes no `ValueSet/v2-0956` and no obvious equivalent. **Two candidate value sets exist and neither is a durable home.** One is `valueset-supervisory-level-odh-us`, published in **FHIR 3.3 (2018May)** — a draft ballot snapshot, not a released FHIR version, and not a canonical anything should be bound to today. The other is a PHIN VADS value set at OID `2.16.840.1.114222.4.11.7613`; **PHIN VADS is being decommissioned by the CDC**, so everything hosted there is of uncertain future. Pointing this guide at either would be binding V2.9.1 content to a location that is known in advance to be going away. That is worse than publishing nothing, because a dead pointer in a published IG is harder to retract than an acknowledged gap.
-
-**The ask:** **Something needs to happen for 0956 and nobody yet knows what.** This item exists to keep that fact from being lost, which is the whole of its present purpose. The question for V2 Management and TSMG is where the supervisory level / pay grade codes should live once PHIN VADS is gone: a THO value set created for the purpose, an external code system record pointing at whatever the CDC designates as the successor, or a decision that the table is not viable and should become concept domain only. **In the meantime this guide publishes no CodeSystem and no ValueSet for 0956**, by decision rather than by omission. Its concept domain `JobSupervisoryLevelorPayGrade` is published in `CodeSystem/conceptdomains` and is unaffected, so a binding to the domain remains expressible while the terminology question is settled.
-
-<a id="2"></a>
-
-## 2. Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them
+## 1. Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them
 
 **Tables:** 0466, 0468, 0469, 0470  
 **Goes to:** Financial Management WG
@@ -47,9 +35,9 @@ Between 2026-11-05 and 2026-11-06 four tables in the GP1/GP2 pair were realigned
 
 **The ask:** **This is a question for the Financial Management Work Group**, which stewards both this vocabulary and the GP1/GP2 segments that use it, rather than for V2 Management. For each of the four: are the codes CMS's, published in the I/OCE specification, in the way 0458, 0459, 0460 and 0467's are? If so each needs an external code system record in THO and a value set composing over it, and this guide should stop publishing a CodeSystem for it — the same treatment the other four just received. If the codes are genuinely HL7's, nothing changes and this item closes with that on the record. **Nothing is being changed for these four in the meantime.** They continue to publish a CodeSystem and a ValueSet at their existing canonicals exactly as before, so no answer is urgent and no artifact is at risk while the question is open.
 
-<a id="3"></a>
+<a id="2"></a>
 
-## 3. Codes THO carries that Chapter 2C does not list: should they be retired?
+## 2. Codes THO carries that Chapter 2C does not list: should they be retired?
 
 **Tables:** 0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223  
 **Goes to:** V2 Management
@@ -367,6 +355,19 @@ Each of these seven tables names, in its own Value Set URI field or its content 
 **Effect here:** 0467 stops routing `needs-decision` and publishes `ValueSet/v2-0467` as a first publication at 1.0.0, composing over all codes from `CodeSystem/v2-0467`, with the chapter's own description. **The reviewer offered a fuller description** — “The CMS I/OCE edit codes reported against a HCPCS or CPT modifier on a claim line, as listed in the _Modifier edit return buffer_ row of the Edit Return Buffer Table in the I/OCE Specifications for the applicable release” — which is more informative than the chapter's “Value Set of codes that specify the edits of the modifiers for each line or HCPCS/CPT.” **The chapter's text is kept for now**, because this guide carries Chapter 2C's descriptions as published and replacing one is a deviation that needs its own decision. The offered text is recorded here so adopting it is a one-line change if that is wanted. **No CodeSystem is written** — the content is CMS's. Until the THO record is created the value set composes over a canonical that does not yet resolve, which is a known and accepted interim state rather than a defect.
 
 `0467` _Modifier Edit Code_ declares the code system `cms-OCEModifierEditCode-cs` at `http://terminology.hl7.org/CodeSystem/v2-0467` with OID `2.16.840.1.113883.6.301.10`, publishes no codes, and gives its content logical definition as “all codes”. The writer reported it blocked because a table that owns its code system but lists no codes cannot yield a complete CodeSystem. **The table does not own that code system.** The OID sits in the same CMS Outpatient Code Editor arc as 0458's `…6.301.9`, and the codes are CMS's, published in the I/OCE specification rather than in Chapter 2C. Neither OID resolves to a canonical in the THO 7.3.0 snapshot. The difference from 0458 and 0459 is that a Jira ticket has been raised to create the external code system record for this one, and it will carry the URL and OID Chapter 2C already prints — so the canonical this guide composes over is known in advance and will resolve once the record lands.
+
+<a id="esc-0956-no-stable-home"></a>
+
+### Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned
+
+**Tables:** 0956  
+**Answered by:** Project lead — Review of the outstanding issues, 2026-11-30
+
+**Ruling:** Defer 0956. It is not part of this IG; record it for a future Jira ticket.
+
+**Effect here:** 0956 is withheld by ruling (`RULED_SUPPRESSIONS`) instead of sitting as the guide's only needs-decision table. Jira J24 publishes its value set once TSMG settles where PHIN VADS content goes (see also J6).
+
+`0956` _Job Supervisory Level or Pay Grade_ declares the code system `PHOccupationalDataForHealthODH` and gives its content logical definition as “unspecified”, which is not a shape this guide can build. THO publishes no `ValueSet/v2-0956` and no obvious equivalent. **Two candidate value sets exist and neither is a durable home.** One is `valueset-supervisory-level-odh-us`, published in **FHIR 3.3 (2018May)** — a draft ballot snapshot, not a released FHIR version, and not a canonical anything should be bound to today. The other is a PHIN VADS value set at OID `2.16.840.1.114222.4.11.7613`; **PHIN VADS is being decommissioned by the CDC**, so everything hosted there is of uncertain future. Pointing this guide at either would be binding V2.9.1 content to a location that is known in advance to be going away. That is worse than publishing nothing, because a dead pointer in a published IG is harder to retract than an acknowledged gap.
 
 <a id="esc-0962-already-in-tho"></a>
 

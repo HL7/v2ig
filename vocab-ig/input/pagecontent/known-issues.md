@@ -16,35 +16,29 @@ publish a code system of that id at that canonical, and anything else is left
 exactly as published and reported. Narrative takes no part in the merge or in
 versioning, so no artifact version moved.
 
-### One table with nothing written
+### No tables with nothing written
 
-This is blocked on a decision, not on work:
+Tables blocked on a decision:
 
-`0956`
+None. Every table the writer reaches now either publishes or is withheld on a
+recorded decision.
 
-It is recorded with its evidence on the [per-table
-ledger](table-ledger.html), and the reason the writer stopped is under [what
-needs an answer](open-items.html).
+`0956` was the last table here. It was deferred on 2026-11-30: its codes have
+no durable home (the only value sets carrying them are a withdrawn FHIR 3.3
+ballot draft and a PHIN VADS entry the CDC is decommissioning), so this guide
+publishes nothing for it and future Jira ticket J24 will publish it once TSMG
+has settled where PHIN VADS content goes. It is now withheld by ruling, with
+the decision on the [per-table ledger](table-ledger.html). Its concept domain
+is still published in `CodeSystem/conceptdomains`, so a binding to the domain
+remains expressible.
 
-**It is waiting on somebody else.** `0956` has no durable home — the only
-value sets carrying its codes are a withdrawn FHIR 3.3 ballot draft and a
-PHIN VADS entry the CDC is decommissioning, so pointing at either would bind
-this guide to a location known in advance to be going away. The new homes
-for PHIN VADS content are going through TSMG.
-
-`0963` was the second table here until 2026-11-20, when it was ruled to be
-served by FHIR core's `ValueSet/device-safety`: v2+ bindings to table 0963
-are bindings to that value set, and nothing is added to THO.
-
-`0956` still publishes its concept domain in `CodeSystem/conceptdomains`, so a
-binding to the domain remains expressible while the terminology question is
-settled.
+`0963` was blocked here until 2026-11-20, when it was ruled to be served by
+FHIR core's `ValueSet/device-safety`.
 
 This list was fourteen tables in October 2026. V2 Management rulings cleared
 nine, the CMS I/OCE realignment of `0458`, `0459` and `0467` cleared three
-more, and `0962` resolved once the FHIR R5 core package was present on the
-build machine — see `esc-0962-already-in-tho`, which is about that dependency
-rather than about the table.
+more, `0962` resolved once the FHIR R5 core package was present on the build
+machine (see `esc-0962-already-in-tho`), and `0956` was deferred.
 
 ### Defects reproduced from the published chapter on purpose
 

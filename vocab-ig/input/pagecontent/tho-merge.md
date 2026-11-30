@@ -7,7 +7,7 @@ The rule this guide follows, and what this page reports on:
 
 > Where THO has content and Chapter 2C has no opinion, **THO's content survives**. Where both have something and they differ, the **chapter wins** and the disagreement is recorded.
 
-Everything below is measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,463 observations in total.
+Everything below is measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,464 observations in total.
 
 ### Kept from THO
 
@@ -33,7 +33,7 @@ Content THO publishes that Chapter 2C says nothing about. Without the merge each
 
 Both carry a value and the two differ by more than whitespace. The chapter's value is published, because publishing the chapter is what this guide is for, and the disagreement is listed here so that it is a decision rather than an accident.
 
-**672 in total.**
+**673 in total.**
 
 | What | Count | Tables |
 |---|---:|---|
@@ -53,6 +53,7 @@ Both carry a value and the two differ by more than whitespace. The chapter's val
 | Resource names where the chapter and THO disagree | 1 | 1 |
 | Resource titles where the chapter and THO disagree | 1 | 1 |
 | Purposes where the chapter and THO disagree<br/><span class="tl-note">The purpose is generated from the table number and name, so a difference here is a disagreement about the table's name.</span> | 1 | 1 |
+| discrepancy in compose.include.concept | 1 | 1 |
 
 ### What this guide contributes
 

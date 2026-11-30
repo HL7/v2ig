@@ -3,10 +3,9 @@
     "code-system-and-value-set": 397,
     "concept-domain-only": 356,
     "nothing-to-write": 2,
-    "suppressed-by-ruling": 16,
+    "suppressed-by-ruling": 17,
     "value-set-only": 23,
-    "superseded-by-ruling": 3,
-    "needs-decision": 1
+    "superseded-by-ruling": 3
   },
   "tentativeOverrides": {
     "count": 0,
@@ -15,7 +14,7 @@
     "appliedThisRun": []
   },
   "ruledSuppressions": {
-    "count": 16,
+    "count": 17,
     "tables": [
       "0078",
       "0399",
@@ -30,6 +29,7 @@
       "0828",
       "0953",
       "0954",
+      "0956",
       "0957",
       "0960",
       "0963"
@@ -40,6 +40,7 @@
       "esc-0567-0568-deprecation",
       "esc-0725-missing-uri",
       "esc-0954-0957-duplicate-of-v3",
+      "esc-0956-no-stable-home",
       "esc-0960-duplicate-of-fhir-core",
       "esc-0963-served-by-fhir-core",
       "esc-served-by-existing-tho-value-sets"
@@ -14549,12 +14550,12 @@
     },
     {
       "table": "0956",
-      "name": "Job Supervisory Level or Pay Grade",
-      "action": "needs-decision",
-      "reason": "The Content Logical Definition is not one of the shapes we build -- all codes, enumerated per table content, or an is-a filter: 'unspecified'.",
+      "action": "suppressed-by-ruling",
+      "reason": "Deferred. The table's codes have no stable home: the only value sets carrying them are a withdrawn FHIR draft and a PHIN VADS entry being decommissioned. This IG publishes nothing for 0956; a future Jira ticket (J24) publishes it once TSMG has settled where PHIN VADS content goes.",
+      "registerItem": "esc-0956-no-stable-home",
+      "consequence": "No ValueSet is written for table 0956. THO has nothing for it either, so nothing is removed.",
       "written": [],
-      "systemUrl": "http://terminology.hl7.org/CodeSystem/PHOccupationalDataForHealthODH",
-      "resolvedBy": "THO resolves OID 2.16.840.1.114222.4.5.327"
+      "name": "Job Supervisory Level or Pay Grade"
     },
     {
       "table": "0957",

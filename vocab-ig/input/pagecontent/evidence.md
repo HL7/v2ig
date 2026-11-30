@@ -20,7 +20,7 @@
 .ri-answered p { margin: 0.35rem 0; }
 </style>
 
-Every finding this guide has already settled, and everything disclosed for completeness: **2,145 values** across **97 groups**. Nothing on this page is asking for anything. What is still open is on [what needs an answer](open-items.html).
+Every finding this guide has already settled, and everything disclosed for completeness: **2,146 values** across **97 groups**. Nothing on this page is asking for anything. What is still open is on [what needs an answer](open-items.html).
 
 This page exists so that any claim the guide makes about the chapter can be checked against the thing that was observed, without reading the pipeline. It is long by design and is meant to be searched rather than read.
 
@@ -403,7 +403,7 @@ artifacts published for it.
 
 ---
 
-### Decided <span class="ri-count">&mdash; 79 groups, 1,600 values</span>
+### Decided <span class="ri-count">&mdash; 79 groups, 1,601 values</span>
 
 A judgement was made and applied. The reasoning is recorded with each group.
 
@@ -1957,7 +1957,7 @@ A judgement was made and applied. The reasoning is recorded with each group.
   <div class="ri-who">LLM: <div class="cell"><span class="empty">(empty)</span></div></div>
 </div>
 
-#### For V2 Management / TSMG &mdash; Answered <span class="ri-count">&mdash; 57 items</span>
+#### For V2 Management / TSMG &mdash; Answered <span class="ri-count">&mdash; 58 items</span>
 
 <div class="ri-blurb">Register items a committee has ruled on. The original finding and ask are kept alongside the ruling, so that the record shows what was asked as well as what came back.</div>
 
@@ -2075,6 +2075,11 @@ A judgement was made and applied. The reasoning is recorded with each group.
   <div class="ri-key">0467</div>
   <p><b>Table 0467's code system is an OCE arc OID that THO does not yet register</b></p><p><code>0467</code> <i>Modifier Edit Code</i> declares the code system <code>cms-OCEModifierEditCode-cs</code> at <code>http://terminology.hl7.org/CodeSystem/v2-0467</code> with OID <code>2.16.840.1.113883.6.301.10</code>, publishes no codes, and gives its content logical definition as &ldquo;all codes&rdquo;. The writer reported it blocked because a table that owns its code system but lists no codes cannot yield a complete CodeSystem. <b>The table does not own that code system.</b> The OID sits in the same CMS Outpatient Code Editor arc as 0458's <code>&hellip;6.301.9</code>, and the codes are CMS's, published in the I/OCE specification rather than in Chapter 2C. Neither OID resolves to a canonical in the THO 7.3.0 snapshot. The difference from 0458 and 0459 is that a Jira ticket has been raised to create the external code system record for this one, and it will carry the URL and OID Chapter 2C already prints &mdash; so the canonical this guide composes over is known in advance and will resolve once the record lands.</p><p class="ask"><b>The ask:</b> Nothing. Answered &mdash; see the resolution below.</p>
   <div class="ri-who">Ruling: <p><b>V2 Management</b> &mdash; Written review, 2026-11-05.</p><p><b>Ruling:</b> A Jira ticket has been raised to create an external code system record for this code system. Its URL and OID will be the ones Chapter 2C already lists. Publish the value set over that canonical with a content logical definition of all codes from the system.</p><p><b>Effect here:</b> 0467 stops routing <code>needs-decision</code> and publishes <code>ValueSet/v2-0467</code> as a first publication at 1.0.0, composing over all codes from <code>CodeSystem/v2-0467</code>, with the chapter's own description. <b>The reviewer offered a fuller description</b> &mdash; &ldquo;The CMS I/OCE edit codes reported against a HCPCS or CPT modifier on a claim line, as listed in the <i>Modifier edit return buffer</i> row of the Edit Return Buffer Table in the I/OCE Specifications for the applicable release&rdquo; &mdash; which is more informative than the chapter's &ldquo;Value Set of codes that specify the edits of the modifiers for each line or HCPCS/CPT.&rdquo; <b>The chapter's text is kept for now</b>, because this guide carries Chapter 2C's descriptions as published and replacing one is a deviation that needs its own decision. The offered text is recorded here so adopting it is a one-line change if that is wanted. <b>No CodeSystem is written</b> &mdash; the content is CMS's. Until the THO record is created the value set composes over a canonical that does not yet resolve, which is a known and accepted interim state rather than a defect.</p></div>
+</div>
+<div class="ri-item ri-resolved">
+  <div class="ri-key">0956</div>
+  <p><b>Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned</b></p><p><code>0956</code> <i>Job Supervisory Level or Pay Grade</i> declares the code system <code>PHOccupationalDataForHealthODH</code> and gives its content logical definition as &ldquo;unspecified&rdquo;, which is not a shape this guide can build. THO publishes no <code>ValueSet/v2-0956</code> and no obvious equivalent. <b>Two candidate value sets exist and neither is a durable home.</b> One is <code>valueset-supervisory-level-odh-us</code>, published in <b>FHIR 3.3 (2018May)</b> &mdash; a draft ballot snapshot, not a released FHIR version, and not a canonical anything should be bound to today. The other is a PHIN VADS value set at OID <code>2.16.840.1.114222.4.11.7613</code>; <b>PHIN VADS is being decommissioned by the CDC</b>, so everything hosted there is of uncertain future. Pointing this guide at either would be binding V2.9.1 content to a location that is known in advance to be going away. That is worse than publishing nothing, because a dead pointer in a published IG is harder to retract than an acknowledged gap.</p><p class="ask"><b>The ask:</b> <b>Something needs to happen for 0956 and nobody yet knows what.</b> This item exists to keep that fact from being lost, which is the whole of its present purpose. The question for V2 Management and TSMG is where the supervisory level / pay grade codes should live once PHIN VADS is gone: a THO value set created for the purpose, an external code system record pointing at whatever the CDC designates as the successor, or a decision that the table is not viable and should become concept domain only. <b>In the meantime this guide publishes no CodeSystem and no ValueSet for 0956</b>, by decision rather than by omission. Its concept domain <code>JobSupervisoryLevelorPayGrade</code> is published in <code>CodeSystem/conceptdomains</code> and is unaffected, so a binding to the domain remains expressible while the terminology question is settled.</p>
+  <div class="ri-who">Ruling: <p><b>Project lead</b> &mdash; Review of the outstanding issues, 2026-11-30.</p><p><b>Ruling:</b> Defer 0956. It is not part of this IG; record it for a future Jira ticket.</p><p><b>Effect here:</b> 0956 is withheld by ruling (<code>RULED_SUPPRESSIONS</code>) instead of sitting as the guide's only needs-decision table. Jira J24 publishes its value set once TSMG settles where PHIN VADS content goes (see also J6).</p></div>
 </div>
 <div class="ri-item ri-resolved">
   <div class="ri-key">0962</div>

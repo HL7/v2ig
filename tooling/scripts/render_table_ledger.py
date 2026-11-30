@@ -625,8 +625,10 @@ def render_table_section(table, name, entry, diffs, fill_counts, fill_titles,
         lines += ["**Future Jira tickets.**", ""]
         for ticket in jira:
             key = f" ({ticket['jira_key']})" if ticket["jira_key"] else ""
+            waiting = (f" <span class=\"tl-note\">{ticket['condition']}</span>"
+                       if ticket["condition"] else "")
             lines.append(f"- {ticket['id']}{key} — {ticket['summary']} "
-                         f"— *{ticket['status']}*")
+                         f"— *{ticket['status']}*{waiting}")
         lines.append("")
 
     if oids:
@@ -922,6 +924,18 @@ def render_page(report, write_report, index, register):
               + "</p>", ""]
     lines += ["<p class=\"tl-jump\">Open register item: "
               + " ".join(f"<a href=\"#tbl-{t}\">{t}</a>" for t in with_issues)
+              + "</p>", ""]
+    # What still needs attention after this IG: tables with a queued Jira
+    # ticket, and the subset waiting on somebody outside this project.
+    jira_by_table = future_jira_tickets.tickets_by_table()
+    queued = sorted(t for t in jira_by_table if t in covered)
+    waiting = sorted(t for t in queued
+                     if any(ticket["condition"] for ticket in jira_by_table[t]))
+    lines += ["<p class=\"tl-jump\">Future Jira ticket queued: "
+              + " ".join(f"<a href=\"#tbl-{t}\">{t}</a>" for t in queued)
+              + "</p>", ""]
+    lines += ["<p class=\"tl-jump\">Waiting on someone outside this IG: "
+              + " ".join(f"<a href=\"#tbl-{t}\">{t}</a>" for t in waiting)
               + "</p>", ""]
 
     lines += ["<p class=\"tl-legend\">"] + [

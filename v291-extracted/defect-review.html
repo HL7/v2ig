@@ -115,13 +115,13 @@ li { margin-bottom: 5px; }
 <div class="brand-sub">Review list for V2 Management</div>
 <a class="top" href="#top">Why this list exists</a>
 <h2>Classes</h2>
-<a href="#wrong-identifier">Wrong or missing identifiers <span class="n">2</span></a>
+<a href="#wrong-identifier">Wrong or missing identifiers <span class="n">1</span></a>
 <a href="#tho-divergence">Where this guide and THO disagree <span class="n">1</span></a>
 </div>
 <div id="main">
 <a id="top"></a>
 <h1>Chapter 2C defects, grouped for decision</h1>
-<p class="sub">Review list for V2 Management &middot; 3 open findings</p>
+<p class="sub">Review list for V2 Management &middot; 2 open findings</p>
 <div class="asks-card">
 <h2 class='plain'>Why this list exists</h2>
 <p>This project asked V2 Management a single policy question: when Chapter 2C publishes something demonstrably wrong, does this IG reproduce it or correct it? The answer, on 2026-10-08, was that <b>There is no one-size-fits-all answer to reproduce-or-correct. It has to be decided per class of defect and possibly case by case, with individual issues reviewed for decision.</b></p>
@@ -129,19 +129,9 @@ li { margin-bottom: 5px; }
 <p>The current-output line under each entry is read from the build's own report, not transcribed, so it is what the guide does today rather than what it did when the finding was written.</p>
 </div>
 <a id="wrong-identifier"></a>
-<h2>Wrong or missing identifiers <span class="n">(2)</span></h2>
+<h2>Wrong or missing identifiers <span class="n">(1)</span></h2>
 <p class="lede">The chapter names the wrong thing, or omits a name it needs. A URI that points at the wrong code system is not a typographic matter &mdash; it resolves, and it resolves to something else.</p>
 <p class="sub"><b>Cost of granting the class:</b> Correct the identifier. Mechanical, but it changes a normative value, so it needs confirming rather than just fixing.</p>
-<div class="item k-esc-0956-no-stable-home">
-<h3>Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned</h3>
-<p class="tables">0956 &middot; goes to V2 Management + TSMG &middot; <code>esc-0956-no-stable-home</code></p>
-<p class="sub"><b>Why this class:</b> The only two value sets that carry these codes are a withdrawn FHIR 3.3 ballot draft and a PHIN VADS entry the CDC is decommissioning. Neither is a location anything should be bound to, so the table has no usable value set identity at all.</p>
-<p><code>0956</code> <i>Job Supervisory Level or Pay Grade</i> declares the code system <code>PHOccupationalDataForHealthODH</code> and gives its content logical definition as &ldquo;unspecified&rdquo;, which is not a shape this guide can build. THO publishes no <code>ValueSet/v2-0956</code> and no obvious equivalent. <b>Two candidate value sets exist and neither is a durable home.</b> One is <code>valueset-supervisory-level-odh-us</code>, published in <b>FHIR 3.3 (2018May)</b> &mdash; a draft ballot snapshot, not a released FHIR version, and not a canonical anything should be bound to today. The other is a PHIN VADS value set at OID <code>2.16.840.1.114222.4.11.7613</code>; <b>PHIN VADS is being decommissioned by the CDC</b>, so everything hosted there is of uncertain future. Pointing this guide at either would be binding V2.9.1 content to a location that is known in advance to be going away. That is worse than publishing nothing, because a dead pointer in a published IG is harder to retract than an acknowledged gap.</p>
-<div class="settled"><b>What this guide publishes today</b><ul>
-<li><code>0956</code> Job Supervisory Level or Pay Grade: BLOCKED — no artifact, pipeline cannot settle it</li>
-</ul></div>
-<p class="ask"><b>Decision needed:</b> <b>Something needs to happen for 0956 and nobody yet knows what.</b> This item exists to keep that fact from being lost, which is the whole of its present purpose. The question for V2 Management and TSMG is where the supervisory level / pay grade codes should live once PHIN VADS is gone: a THO value set created for the purpose, an external code system record pointing at whatever the CDC designates as the successor, or a decision that the table is not viable and should become concept domain only. <b>In the meantime this guide publishes no CodeSystem and no ValueSet for 0956</b>, by decision rather than by omission. Its concept domain <code>JobSupervisoryLevelorPayGrade</code> is published in <code>CodeSystem/conceptdomains</code> and is unaffected, so a binding to the domain remains expressible while the terminology question is settled.</p>
-</div>
 <div class="item k-esc-gp2-oce-siblings">
 <h3>Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them</h3>
 <p class="tables">0466, 0468, 0469, 0470 &middot; goes to Financial Management WG &middot; <code>esc-gp2-oce-siblings</code></p>

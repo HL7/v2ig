@@ -1,5 +1,15 @@
 #!/usr/bin/env bash
+# shellcheck disable=SC2317  # everything after the early exit is unreachable on purpose
 set -euo pipefail
+
+# UNUSABLE (marked 2026-11-30 by the project lead's decision). This script is
+# out of date and must not be used as is: remote builds were dropped after
+# the local container was resized to 32 GB, and the vocabulary IG is moving
+# to its own repository built by HL7's auto-IG builder (build.fhir.org). The
+# rest of the file is kept for reference only. It exits here so that running
+# it cannot sync or build anything.
+echo "apptainer/remote-build.sh is marked unusable (out of date; see the header)." >&2
+exit 1
 
 # Remote IG Publisher build on postproc-g via Apptainer
 #

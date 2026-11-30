@@ -3,7 +3,7 @@ One section per table: **everything this guide publishes that differs from what 
 
 [What this guide keeps from THO](tho-merge.html) reports the same merge by *class* — what kinds of thing happened and how often. This page is the other axis. Use that page to understand the merge; use this one to check a table.
 
-Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,463 observations across 430 tables.
+Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,464 observations across 430 tables.
 
 ### How to read a section
 
@@ -37,7 +37,7 @@ THO uses those same two arcs for those same two resource types, so the compariso
 
 ### Tables with a difference from THO or an open item
 
-**111 tables differ from THO** in at least one element that survived into the published artifact, **115 carry an open register item**, and **1 are blocked on a decision** and have nothing published for them yet. Everything else either matches THO on every element compared, or is content THO has never seen.
+**111 tables differ from THO** in at least one element that survived into the published artifact, **115 carry an open register item**, and **0 are blocked on a decision** and have nothing published for them yet. Everything else either matches THO on every element compared, or is content THO has never seen.
 
 This is about **content and governance**. Whether the right kind of artifact exists at all is a separate question, answered by [the tables whose artifact is missing, unexpected, or cannot expand](table-index.html#coverage-anomalies) on the table index — a much shorter list. A table can appear on both lists, on one, or on neither.
 
@@ -45,17 +45,21 @@ Each of these tables has its section heading shaded below, so the same informati
 
 <p class="tl-jump">Needs special consideration: <a href="#tbl-0821">0821</a></p>
 
-<p class="tl-jump">Blocked on a decision: <a href="#tbl-0956">0956</a></p>
+<p class="tl-jump">Blocked on a decision: </p>
 
 <p class="tl-jump">Differs from THO: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0048">0048</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0070">0070</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0083">0083</a> <a href="#tbl-0102">0102</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0106">0106</a> <a href="#tbl-0107">0107</a> <a href="#tbl-0108">0108</a> <a href="#tbl-0109">0109</a> <a href="#tbl-0119">0119</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0136">0136</a> <a href="#tbl-0156">0156</a> <a href="#tbl-0157">0157</a> <a href="#tbl-0158">0158</a> <a href="#tbl-0174">0174</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0201">0201</a> <a href="#tbl-0202">0202</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0208">0208</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0232">0232</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0290">0290</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0301">0301</a> <a href="#tbl-0323">0323</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0338">0338</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0356">0356</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0434">0434</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0496">0496</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0524">0524</a> <a href="#tbl-0529">0529</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0548">0548</a> <a href="#tbl-0555">0555</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0717">0717</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0834">0834</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0909">0909</a> <a href="#tbl-0912">0912</a> <a href="#tbl-0914">0914</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0945">0945</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0949">0949</a> <a href="#tbl-0950">0950</a> <a href="#tbl-0951">0951</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0970">0970</a> <a href="#tbl-0971">0971</a> <a href="#tbl-4000">4000</a></p>
 
 <p class="tl-jump">Open register item: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0010">0010</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0078">0078</a> <a href="#tbl-0093">0093</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0125">0125</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0188">0188</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0292">0292</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0340">0340</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0350">0350</a> <a href="#tbl-0351">0351</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0411">0411</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0451">0451</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0523">0523</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0626">0626</a> <a href="#tbl-0675">0675</a> <a href="#tbl-0685">0685</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0767">0767</a> <a href="#tbl-0820">0820</a> <a href="#tbl-0821">0821</a> <a href="#tbl-0822">0822</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0824">0824</a> <a href="#tbl-0827">0827</a> <a href="#tbl-0828">0828</a> <a href="#tbl-0895">0895</a> <a href="#tbl-0910">0910</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0931">0931</a> <a href="#tbl-0932">0932</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0953">0953</a> <a href="#tbl-0954">0954</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0957">0957</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0960">0960</a> <a href="#tbl-0962">0962</a> <a href="#tbl-0963">0963</a> <a href="#tbl-0967">0967</a></p>
 
+<p class="tl-jump">Future Jira ticket queued: <a href="#tbl-0038">0038</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a></p>
+
+<p class="tl-jump">Waiting on someone outside this IG: <a href="#tbl-0038">0038</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a></p>
+
 <p class="tl-legend">
 <span class="tl-hd tl-hd-attention">Needs special consideration (1)</span>
-<span class="tl-hd tl-hd-decision">Blocked on a decision (1)</span>
+<span class="tl-hd tl-hd-decision">Blocked on a decision (0)</span>
 <span class="tl-hd tl-hd-both">Differs from THO and carries an open register item (57)</span>
-<span class="tl-hd tl-hd-issue">Carries an open register item (56)</span>
+<span class="tl-hd tl-hd-issue">Carries an open register item (57)</span>
 <span class="tl-hd tl-hd-diff">Differs from THO (54)</span>
 </p>
 
@@ -435,7 +439,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0052"></a>
 
@@ -1609,7 +1613,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0173"></a>
 
@@ -1996,7 +2000,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Future Jira tickets.**
 
-- J10 — Possibly retire O (Other) in table 0200 — *to file*
+- J10 — Possibly retire O (Other) in table 0200 — *to file* <span class="tl-note">Possible ticket: file only if still wanted.</span>
 
 <a id="tbl-0201"></a>
 
@@ -2487,7 +2491,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Future Jira tickets.**
 
-- J6 — Move PHIN VADS-hosted vocabulary to its new home(s) — *to file*
+- J6 — Move PHIN VADS-hosted vocabulary to its new home(s) — *to file* <span class="tl-note">After TSMG settles the new homes.</span>
 
 <a id="tbl-0228"></a>
 
@@ -2909,7 +2913,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0255"></a>
 
@@ -3498,10 +3502,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 - Code system **4.0.0** — Changed: concept.
 - Value set **4.0.0** — Changed: compose.include.
 
-**Differences from THO (19).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (20).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
+| Disagreement | `compose.include.concept` | `…` | —<br/><span class="tl-note">The ellipsis is retired in the code system and is not a concept, so it is removed from the enumerated value set (project lead, 2026-11-30).</span> | … | only here |
 | Disagreement | `compose.include.concept.display` | `BASIC` | ISDN PCM audio data | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `DICOM` | Digital Imaging and Communications in Medicine | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `FAX` | Facsimile data | — | 3 other tables |
@@ -3757,7 +3762,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0316"></a>
 
@@ -3881,7 +3886,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0329"></a>
 
@@ -3984,7 +3989,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0336"></a>
 
@@ -4113,7 +4118,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Future Jira tickets.**
 
-- J2 — Request OIDs from TSMG for new artifacts with no usable OID — *to file*
+- J2 — Request OIDs from TSMG for new artifacts with no usable OID — *to file* <span class="tl-note">TSMG decides the OIDs.</span>
 - J3 (UP-901) — Retire THO's ValueSet/v2-notAllCodes-0347 — *filed*
 
 <a id="tbl-0350"></a>
@@ -4739,7 +4744,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0391"></a>
 
@@ -4816,7 +4821,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0393"></a>
 
@@ -5182,7 +5187,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0409"></a>
 
@@ -5806,7 +5811,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J5 — External code system records for the CMS I/OCE code systems — *filed*
+- J5 — External code system records for the CMS I/OCE code systems — *filed* <span class="tl-note">Raised; the ticket number is not recorded here yet.</span>
 
 <a id="tbl-0459"></a>
 
@@ -5825,7 +5830,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J5 — External code system records for the CMS I/OCE code systems — *filed*
+- J5 — External code system records for the CMS I/OCE code systems — *filed* <span class="tl-note">Raised; the ticket number is not recorded here yet.</span>
 
 <a id="tbl-0460"></a>
 
@@ -5844,7 +5849,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J5 — External code system records for the CMS I/OCE code systems — *filed*
+- J5 — External code system records for the CMS I/OCE code systems — *filed* <span class="tl-note">Raised; the ticket number is not recorded here yet.</span>
 
 <a id="tbl-0465"></a>
 
@@ -5893,6 +5898,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Future Jira tickets.**
 
 - J23 — Retire the ellipsis code "..." in table 0466 — *to file*
+- J25 — Realign 0466, 0468, 0469 and 0470 if they are CMS I/OCE content — *to file* <span class="tl-note">Waiting on the Financial Management WG's reply; file only for the tables they say are CMS content.</span>
 
 <a id="tbl-0467"></a>
 
@@ -5911,7 +5917,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J5 — External code system records for the CMS I/OCE code systems — *filed*
+- J5 — External code system records for the CMS I/OCE code systems — *filed* <span class="tl-note">Raised; the ticket number is not recorded here yet.</span>
 
 <a id="tbl-0468"></a>
 
@@ -5935,6 +5941,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-gp2-oce-siblings` — Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them — *Financial Management WG*
 
+**Future Jira tickets.**
+
+- J25 — Realign 0466, 0468, 0469 and 0470 if they are CMS I/OCE content — *to file* <span class="tl-note">Waiting on the Financial Management WG's reply; file only for the tables they say are CMS content.</span>
+
 <a id="tbl-0469"></a>
 
 #### 0469 — Packaging Status Code
@@ -5957,6 +5967,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-gp2-oce-siblings` — Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them — *Financial Management WG*
 
+**Future Jira tickets.**
+
+- J25 — Realign 0466, 0468, 0469 and 0470 if they are CMS I/OCE content — *to file* <span class="tl-note">Waiting on the Financial Management WG's reply; file only for the tables they say are CMS content.</span>
+
 <a id="tbl-0470"></a>
 
 #### 0470 — Reimbursement Type Code
@@ -5978,6 +5992,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Open issues.**
 
 - `esc-gp2-oce-siblings` — Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them — *Financial Management WG*
+
+**Future Jira tickets.**
+
+- J25 — Realign 0466, 0468, 0469 and 0470 if they are CMS I/OCE content — *to file* <span class="tl-note">Waiting on the Financial Management WG's reply; file only for the tables they say are CMS content.</span>
 
 <a id="tbl-0472"></a>
 
@@ -6584,7 +6602,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0510"></a>
 
@@ -6611,7 +6629,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0511"></a>
 
@@ -6637,7 +6655,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0513"></a>
 
@@ -6664,7 +6682,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0514"></a>
 
@@ -6752,7 +6770,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0523"></a>
 
@@ -6954,7 +6972,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file*
+- J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
 
 <a id="tbl-0547"></a>
 
@@ -8107,7 +8125,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J2 — Request OIDs from TSMG for new artifacts with no usable OID — *to file*
+- J2 — Request OIDs from TSMG for new artifacts with no usable OID — *to file* <span class="tl-note">TSMG decides the OIDs.</span>
 
 <a id="tbl-0824"></a>
 
@@ -9137,30 +9155,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J2 — Request OIDs from TSMG for new artifacts with no usable OID — *to file*
-- J6 — Move PHIN VADS-hosted vocabulary to its new home(s) — *to file*
+- J2 — Request OIDs from TSMG for new artifacts with no usable OID — *to file* <span class="tl-note">TSMG decides the OIDs.</span>
+- J6 — Move PHIN VADS-hosted vocabulary to its new home(s) — *to file* <span class="tl-note">After TSMG settles the new homes.</span>
 
 <a id="tbl-0956"></a>
 
 #### 0956 — Job Supervisory Level or Pay Grade
-{: .tl-hd .tl-hd-decision}
+{: .tl-hd .tl-hd-issue}
 
-<p class="tl-why tl-why-decision">Blocked on a decision · Open register item</p>
+<p class="tl-why tl-why-issue">Open register item</p>
 
-*Route: blocked on a decision.*
+*Route: withheld on a ruling.*
 
-> **This table is blocked on a decision, so this guide publishes no code system and no value set for it.** The Content Logical Definition is not one of the shapes this guide builds — all codes, enumerated per table content, or an is-a filter: 'unspecified'.
->
-> Whatever THO already publishes at these canonicals stands untouched in the meantime.
-{: .tl-callout}
+**Answered by a committee.**
 
-**Open issues.**
-
-- `esc-0956-no-stable-home` — Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned — *V2 Management + TSMG*
+- `esc-0956-no-stable-home` — Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned — *Project lead, 2026-11-30*<br/><span class="tl-note">Defer 0956. It is not part of this IG; record it for a future Jira ticket.</span>
 
 **Future Jira tickets.**
 
-- J6 — Move PHIN VADS-hosted vocabulary to its new home(s) — *to file*
+- J6 — Move PHIN VADS-hosted vocabulary to its new home(s) — *to file* <span class="tl-note">After TSMG settles the new homes.</span>
+- J24 — Publish a value set for table 0956 Job Supervisory Level or Pay Grade — *to file* <span class="tl-note">After J6: TSMG must settle the PHIN VADS home first.</span>
 
 <a id="tbl-0957"></a>
 
@@ -9186,8 +9200,8 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Future Jira tickets.**
 
-- J2 — Request OIDs from TSMG for new artifacts with no usable OID — *to file*
-- J6 — Move PHIN VADS-hosted vocabulary to its new home(s) — *to file*
+- J2 — Request OIDs from TSMG for new artifacts with no usable OID — *to file* <span class="tl-note">TSMG decides the OIDs.</span>
+- J6 — Move PHIN VADS-hosted vocabulary to its new home(s) — *to file* <span class="tl-note">After TSMG settles the new homes.</span>
 
 <a id="tbl-0959"></a>
 

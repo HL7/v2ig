@@ -98,7 +98,9 @@ TICKETS = [
                 "0392", "0406", "0508", "0510", "0511", "0513", "0520",
                 "0544"],
         register_item="esc-truncated-value-set-descriptions",
-        source="V2+ tooling group, 2026-11-20"),
+        source="V2+ tooling group, 2026-11-20",
+        condition="Waiting on Frank: if he finds the full text, fix it in "
+                  "this IG and drop the ticket."),
     _ticket(
         "J2", "Request OIDs from TSMG for new artifacts with no usable OID",
         "`ValueSet/v2-0347` has none: the chapter's value set OID "
@@ -110,7 +112,8 @@ TICKETS = [
         "(2.16.840.1.113762.1.4.1021.33). Rule: any new artifact that never "
         "had an OID that remains usable needs one.",
         tables=["0347", "0955", "0958", "0823"],
-        source="Project lead, 2026-11-20"),
+        source="Project lead, 2026-11-20",
+        condition="TSMG decides the OIDs."),
     _ticket(
         "J3", "Retire THO's ValueSet/v2-notAllCodes-0347",
         "It names ISO 3166 part 1 for a part 2 table and enumerates two "
@@ -275,6 +278,31 @@ TICKETS = [
         "about.)",
         tables=["0466"], codes=[("0466", "...")],
         register_item=REVIEW_ITEM, source="Project lead, 2026-11-30"),
+    _ticket(
+        "J24", "Publish a value set for table 0956 Job Supervisory Level or "
+               "Pay Grade",
+        "Deferred from this IG: the codes' only homes are a withdrawn FHIR "
+        "3.3 draft (supervisory-level-odh-us) and a PHIN VADS entry being "
+        "decommissioned. Once TSMG settles where PHIN VADS content goes "
+        "(J6), publish the value set there.",
+        tables=["0956"], register_item="esc-0956-no-stable-home",
+        source="Project lead, 2026-11-30",
+        condition="After J6: TSMG must settle the PHIN VADS home first."),
+    _ticket(
+        "J25", "Realign 0466, 0468, 0469 and 0470 if they are CMS I/OCE "
+               "content",
+        "Asked of the Financial Management WG: are these tables' codes "
+        "CMS's, from the I/OCE specification, like 0458, 0459, 0460 and "
+        "0467? If so, each needs an external code system record in THO and "
+        "a value set over it, and the v2 CodeSystem should not be "
+        "published. The project lead expects 0470's codes to have genuinely "
+        "originated in HL7, in which case 0470 stays as it is. This IG "
+        "publishes all four unchanged, at THO's 3.0.0, meanwhile.",
+        tables=["0466", "0468", "0469", "0470"],
+        register_item="esc-gp2-oce-siblings",
+        source="Register, 2026-11; FM WG email sent",
+        condition="Waiting on the Financial Management WG's reply; file only "
+                  "for the tables they say are CMS content."),
 ]
 
 

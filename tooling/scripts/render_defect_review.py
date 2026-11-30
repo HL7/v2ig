@@ -169,12 +169,6 @@ CLASSIFICATION = {
         "Four GP2 tables publishing CMS I/OCE content, if that is what it "
         "is, at HL7 canonicals. The same shape as 0460, which was "
         "realigned once somebody read its own description."),
-    "esc-0956-no-stable-home": (
-        "wrong-identifier",
-        "The only two value sets that carry these codes are a withdrawn "
-        "FHIR 3.3 ballot draft and a PHIN VADS entry the CDC is "
-        "decommissioning. Neither is a location anything should be bound "
-        "to, so the table has no usable value set identity at all."),
     "esc-concepts-absent-from-chapter": (
         "tho-divergence",
         "Codes THO carries that Chapter 2C does not list, in nine tables. "

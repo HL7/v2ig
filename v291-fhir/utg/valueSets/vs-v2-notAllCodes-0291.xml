@@ -89,9 +89,6 @@
         <code value="x-hl7-cda-level-one"/>
         <display value="HL7 Clinical Document Architecture Level One document"/>
       </concept>
-      <concept>
-        <code value="…"/>
-      </concept>
     </include>
   </compose>
 </ValueSet>

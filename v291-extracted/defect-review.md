@@ -1,6 +1,6 @@
 # Chapter 2C defects, grouped for decision
 
-Review list for V2 Management — 3 open findings.
+Review list for V2 Management — 2 open findings.
 
 This document replaces the blanket policy question `esc-retain-known-errors`. V2 Management ruled on 2026-10-08 that There is no one-size-fits-all answer to reproduce-or-correct. It has to be decided per class of defect and possibly case by case, with individual issues reviewed for decision.
 
@@ -8,29 +8,11 @@ Findings are grouped by class and ordered so the classes needing the cheapest an
 
 ---
 
-## Wrong or missing identifiers (2)
+## Wrong or missing identifiers (1)
 
 The chapter names the wrong thing, or omits a name it needs. A URI that points at the wrong code system is not a typographic matter — it resolves, and it resolves to something else.
 
 **Cost of granting the class:** Correct the identifier. Mechanical, but it changes a normative value, so it needs confirming rather than just fixing.
-
-### Table 0956's value set exists only in a withdrawn FHIR draft and a code repository being decommissioned
-
-**Tables:** 0956  
-**Goes to:** V2 Management + TSMG  
-**Register id:** `esc-0956-no-stable-home`
-
-*Why this class: The only two value sets that carry these codes are a withdrawn FHIR 3.3 ballot draft and a PHIN VADS entry the CDC is decommissioning. Neither is a location anything should be bound to, so the table has no usable value set identity at all.*
-
-0956 Job Supervisory Level or Pay Grade declares the code system PHOccupationalDataForHealthODH and gives its content logical definition as “unspecified”, which is not a shape this guide can build. THO publishes no ValueSet/v2-0956 and no obvious equivalent. Two candidate value sets exist and neither is a durable home. One is valueset-supervisory-level-odh-us, published in FHIR 3.3 (2018May) — a draft ballot snapshot, not a released FHIR version, and not a canonical anything should be bound to today. The other is a PHIN VADS value set at OID 2.16.840.1.114222.4.11.7613; PHIN VADS is being decommissioned by the CDC, so everything hosted there is of uncertain future. Pointing this guide at either would be binding V2.9.1 content to a location that is known in advance to be going away. That is worse than publishing nothing, because a dead pointer in a published IG is harder to retract than an acknowledged gap.
-
-**What this guide publishes today:**
-
-- `0956` Job Supervisory Level or Pay Grade: BLOCKED — no artifact, pipeline cannot settle it
-
-**Decision needed:** Something needs to happen for 0956 and nobody yet knows what. This item exists to keep that fact from being lost, which is the whole of its present purpose. The question for V2 Management and TSMG is where the supervisory level / pay grade codes should live once PHIN VADS is gone: a THO value set created for the purpose, an external code system record pointing at whatever the CDC designates as the successor, or a decision that the table is not viable and should become concept domain only. In the meantime this guide publishes no CodeSystem and no ValueSet for 0956, by decision rather than by omission. Its concept domain JobSupervisoryLevelorPayGrade is published in CodeSystem/conceptdomains and is unaffected, so a binding to the domain remains expressible while the terminology question is settled.
-
----
 
 ### Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them
 

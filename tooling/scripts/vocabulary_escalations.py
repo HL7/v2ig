@@ -1466,6 +1466,13 @@ ESCALATIONS = [
             "<code>CodeSystem/conceptdomains</code> and is unaffected, so "
             "a binding to the domain remains expressible while the "
             "terminology question is settled.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the outstanding issues",
+            "date": "2026-11-30",
+            "ruling": "Defer 0956. It is not part of this IG; record it for a future Jira ticket.",
+            "effect": "0956 is withheld by ruling (<code>RULED_SUPPRESSIONS</code>) instead of sitting as the guide's only needs-decision table. Jira J24 publishes its value set once TSMG settles where PHIN VADS content goes (see also J6).",
+        },
     },
     {
         "id": "esc-0962-already-in-tho",
