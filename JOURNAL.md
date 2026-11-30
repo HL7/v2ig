@@ -87,12 +87,9 @@ statuses meanwhile.
    `../vocab-ig/output` in the briefings, review pages and two tests to point
    at the build.fhir.org URL. Pushing anything, or creating the repo, needs
    the user's go-ahead.
-3. **Fix the conceptdomains narrative error** (the one non-tx, non-OCE error
-   in qa.html besides `designation.language`): `CodeSystem-conceptdomains.json`
-   carries a narrative inherited from THO with `text.status = generated`, and
-   the publisher objects to a provided narrative that claims to be generated.
-   Options: drop `text` and let the publisher generate it, or set the status
-   to `additional`. The user asked what this error was; explain it, then fix.
+3. ~~Fix the conceptdomains narrative error~~ **Dropped by the user
+   (2026-11-30):** the narrative never transfers to THO, so the error does not
+   matter. Do not spend time on it.
 4. **Rebuild** (`--publish`, ~18 min). Run 9 (2026-11-30) predates the 0291
    value set change and the 0956 suppression.
 5. **Draft the independent-review brief** if the user wants it: a fresh
@@ -148,6 +145,9 @@ statuses meanwhile.
 ### The stance (from the user, emphatically)
 
 - **We care about what goes into THO, not Chapter 2C as a document.**
+- **This IG is only a vehicle for preparing the resources that go into THO.**
+  Anything that will not transfer to THO (rendered narrative, IG pages, qa
+  noise about presentation) does not matter.
 - **Never drop THO content because Chapter 2C doesn't align with it.**
 - **Deprecated does not mean inactive.** A deprecated concept is active.
   `inactive = true` goes only with `retired`.
