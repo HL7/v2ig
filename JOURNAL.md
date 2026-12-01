@@ -84,9 +84,26 @@ it arrives; the IG publishes the interim statuses meanwhile. Attachment:
    `../vocab-ig/output` in the briefings, review pages and two tests to point
    at the build.fhir.org URL. Pushing anything, or creating the repo, needs
    the user's go-ahead.
+   **Done 2026-12-01, except the relinking:** standalone repo
+   https://github.com/mfaughn/v2vocabIG (local `/workspace/v2vocabIG`), fed by
+   `tooling/scripts/sync_vocab_ig_repo.py`. CI rejected `fhir.base.template`
+   as untrusted (HL7 security notice, March 2026), so the IG now uses
+   `fhir2.base.template`. `input-cache/publisher.jar` is now 3.0.8 (the old
+   one is kept as `publisher-2.1.1.jar.bak`). Reproduce CI locally by adding
+   `-auto-ig-build -package-cache-folder <dir> -target
+   https://build.fhir.org/ig/mfaughn/v2vocabIG/`. Last CI-mode build: 0
+   broken links, 14 errors (2 `path-image-source` from the template,
+   upstream; 8 duplicate titles inherited from THO 7.3.0, user to decide; 4
+   OCE/v2-0467). The designation.language errors are gone. Menu dropdowns
+   point at their first child page (the template rejects `#`, and its
+   suggested `menu.html` does not exist).
 3. ~~Fix the conceptdomains narrative error~~ **Dropped by the user
    (2026-11-30):** the narrative never transfers to THO, so the error does not
    matter. Do not spend time on it.
+   *Note 2026-12-01:* the fix was made anyway (commit 17764d49) by a session
+   that had read the journal before this ruling landed: the inherited
+   narrative is now dropped in `generate_concept_domains.py`. Offered to the
+   user for revert.
 4. **Rebuild** (`--publish`, ~18 min). Run 9 (2026-11-30) predates the 0291
    value set change and the 0956 suppression.
 5. **Draft the independent-review brief** if the user wants it: a fresh
