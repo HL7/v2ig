@@ -189,3 +189,6 @@ VS_versioning_policy.pdf
 # startup, so a snapshot is taken before a build when the existing IG still
 # needs to be readable (e.g. review in progress, travelling, offline).
 vocab-ig/output-snapshot/
+
+# Written by IG Publisher 3.x at the IG root on every build
+vocab-ig/Requirements-fromNarrative.json

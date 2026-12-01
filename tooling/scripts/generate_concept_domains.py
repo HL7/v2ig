@@ -214,64 +214,28 @@ def normalize_prose(text):
     return re.sub(r"\s+", " ", normalized).strip()
 
 
-# THO's narrative links to sibling code systems as bare page filenames, which
-# only resolve inside THO's own published site. Read anywhere else -- and this
-# IG is anywhere else -- they dangle. Rewrite them to the canonical URL, which
-# the HL7 proxy redirects to the rendered page.
-NARRATIVE_PAGE_HREF_RE = re.compile(r'href="(CodeSystem-([A-Za-z0-9\-\.]+)\.html)"')
-THO_CODE_SYSTEM_CANONICAL = "http://terminology.hl7.org/CodeSystem/"
+def drop_inherited_narrative(resource):
+    """Remove the narrative copied from THO, so the IG Publisher generates one.
 
-
-def absolutize_narrative_links(resource):
-    """Rewrite THO's site-relative narrative hrefs to canonical URLs.
-
-    Each ``CodeSystem-<id>.html`` href becomes
-    ``http://terminology.hl7.org/CodeSystem/<id>``. A target is only rewritten
-    when the THO snapshot actually carries a code system with that id and that
-    canonical, so the rewrite never invents a URL.
-
-    Narrative is not compared by the merge and takes no part in versioning, so
-    this changes no artifact version.
+    THO's narrative was generated from THO's version of this code system. We
+    add concepts and bump the major version, so that narrative no longer
+    describes the resource it sits in. It also keeps ``text.status =
+    generated``, and the publisher rejects a supplied narrative that claims to
+    be generated ("Resource has provided narrative, but the narrative
+    indicates that it is generated"). Relabelling it ``additional`` would keep
+    stale text; dropping it lets the publisher render the actual content.
 
     Returns:
-        A ``(rewritten, skipped)`` pair. ``rewritten`` maps each href that was
-        replaced to its count; ``skipped`` maps each href left alone to its
-        count, for reporting.
+        True if a narrative was present and removed, False otherwise.
     """
-    div = resource.get("text", {}).get("div", "")
-    if not div:
-        return {}, {}
-
-    rewritten = {}
-    skipped = {}
-
-    def canonical_for(code_system_id):
-        """The canonical of a THO code system, or None if the snapshot lacks it."""
-        snapshot = THO_SNAPSHOT_DIR / f"CodeSystem-{code_system_id}.json"
-        if not snapshot.is_file():
-            return None
-        url = json.loads(snapshot.read_text()).get("url", "")
-        expected = THO_CODE_SYSTEM_CANONICAL + code_system_id
-        return url if url == expected else None
-
-    def replace(match):
-        href, code_system_id = match.group(1), match.group(2)
-        canonical = canonical_for(code_system_id)
-        if canonical is None:
-            skipped[href] = skipped.get(href, 0) + 1
-            return match.group(0)
-        rewritten[href] = rewritten.get(href, 0) + 1
-        return f'href="{canonical}"'
-
-    resource["text"]["div"] = NARRATIVE_PAGE_HREF_RE.sub(replace, div)
-    return rewritten, skipped
+    return resource.pop("text", None) is not None
 
 
 def build(tho_resource, tho_index, chapter_domains):
     """Build the extended CodeSystem and the list of divergences.
 
     Returns:
-        A ``(resource, divergences)`` pair.
+        A ``(resource, divergences, additions)`` triple.
     """
     divergences = []
 
@@ -294,17 +258,12 @@ def build(tho_resource, tho_index, chapter_domains):
 
     resource = copy.deepcopy(tho_resource)
 
-    rewritten_links, skipped_links = absolutize_narrative_links(resource)
-    for href, count in sorted(rewritten_links.items()):
-        record("inherited_narrative_link_absolutized", href,
-               f"THO's narrative linked to the page {href}, which resolves only "
-               f"inside THO's own site. Rewritten to the canonical URL in "
-               f"{count} place(s). Narrative takes no part in versioning.")
-    for href, count in sorted(skipped_links.items()):
-        record("inherited_narrative_link_unresolved", href,
-               f"THO's narrative links to the page {href} in {count} place(s), "
-               f"and the THO snapshot carries no code system with that id. Left "
-               f"as published; it will not resolve outside THO's site.")
+    if drop_inherited_narrative(resource):
+        record("inherited_narrative_dropped", "text",
+               "THO's generated narrative describes THO's version of this code "
+               "system, not this one, and claims status 'generated'. Dropped "
+               "so the IG Publisher generates a narrative from the actual "
+               "content. Narrative takes no part in versioning.")
 
     # Adding concepts changes the code system, so the major version increments
     # and minor and patch reset -- standard terminology versioning practice.

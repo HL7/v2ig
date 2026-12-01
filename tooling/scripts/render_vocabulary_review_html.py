@@ -113,21 +113,13 @@ CONCEPT_DOMAIN_PRESENTATION = {
         "domain's definition as examples. Ruled 2026-11-20 "
         "(esc-domain-example-codes). Listed so the added text is visible.",
     ),
-    "inherited_narrative_link_absolutized": (
+    "inherited_narrative_dropped": (
         "resolved",
-        "THO's narrative links to sibling code systems by page filename, which "
-        "resolves only inside THO's own site. Each one was rewritten to the "
-        "canonical URL, which the HL7 proxy redirects to the rendered page. "
-        "Listed so the change to THO's text is visible, not because anything "
-        "is outstanding: narrative takes no part in the merge or in versioning, "
-        "so no artifact version moved.",
-    ),
-    "inherited_narrative_link_unresolved": (
-        "decide",
-        "THO's narrative links to a page this guide cannot match to a "
-        "published code system, so the link was left exactly as published and "
-        "will not resolve. Decide whether to drop the link, point it "
-        "somewhere, or leave it as THO has it.",
+        "THO's generated narrative described THO's version of the code system, "
+        "not this one (we add concepts), and the IG Publisher rejects a "
+        "supplied narrative marked 'generated'. Dropped so the publisher "
+        "generates one from the actual content. Listed so the change to THO's "
+        "resource is visible; narrative takes no part in versioning.",
     ),
     "inherited_undeclared_property": (
         "informational",

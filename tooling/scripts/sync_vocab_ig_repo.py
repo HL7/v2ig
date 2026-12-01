@@ -57,7 +57,7 @@ TARGET_IG_INI = """\
 #
 # The template is the stock base template on purpose; see README.md.
 ig = input/vocabulary.xml
-template = fhir.base.template#current
+template = fhir2.base.template#current
 """
 
 

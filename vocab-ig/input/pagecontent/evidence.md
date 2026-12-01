@@ -20,7 +20,7 @@
 .ri-answered p { margin: 0.35rem 0; }
 </style>
 
-Every finding this guide has already settled, and everything disclosed for completeness: **2,146 values** across **97 groups**. Nothing on this page is asking for anything. What is still open is on [what needs an answer](open-items.html).
+Every finding this guide has already settled, and everything disclosed for completeness: **2,141 values** across **97 groups**. Nothing on this page is asking for anything. What is still open is on [what needs an answer](open-items.html).
 
 This page exists so that any claim the guide makes about the chapter can be checked against the thing that was observed, without reading the pipeline. It is long by design and is meant to be searched rather than read.
 
@@ -403,7 +403,7 @@ artifacts published for it.
 
 ---
 
-### Decided <span class="ri-count">&mdash; 79 groups, 1,601 values</span>
+### Decided <span class="ri-count">&mdash; 79 groups, 1,596 values</span>
 
 A judgement was made and applied. The reasoning is recorded with each group.
 
@@ -1561,42 +1561,12 @@ A judgement was made and applied. The reasoning is recorded with each group.
   <div class="ri-who">THO: <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div></div>
 </div>
 
-#### Concept domains &mdash; Inherited narrative link absolutized <span class="ri-count">&mdash; 6 items</span>
+#### Concept domains &mdash; Inherited narrative dropped <span class="ri-count">&mdash; 1 item</span>
 
-<div class="ri-blurb">THO's narrative links to sibling code systems by page filename, which resolves only inside THO's own site. Each one was rewritten to the canonical URL, which the HL7 proxy redirects to the rendered page. Listed so the change to THO's text is visible, not because anything is outstanding: narrative takes no part in the merge or in versioning, so no artifact version moved.</div>
+<div class="ri-blurb">THO's generated narrative described THO's version of the code system, not this one (we add concepts), and the IG Publisher rejects a supplied narrative marked 'generated'. Dropped so the publisher generates one from the actual content. Listed so the change to THO's resource is visible; narrative takes no part in versioning.</div>
 
 <div class="ri-item ri-resolved">
-  <div class="ri-key"><code>CodeSystem-v3-ActClass.html</code></div>
-  —
-  <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div>
-  <div class="ri-who">THO: <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div></div>
-</div>
-<div class="ri-item ri-resolved">
-  <div class="ri-key"><code>CodeSystem-v3-ActCode.html</code></div>
-  —
-  <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div>
-  <div class="ri-who">THO: <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div></div>
-</div>
-<div class="ri-item ri-resolved">
-  <div class="ri-key"><code>CodeSystem-v3-ActMood.html</code></div>
-  —
-  <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div>
-  <div class="ri-who">THO: <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div></div>
-</div>
-<div class="ri-item ri-resolved">
-  <div class="ri-key"><code>CodeSystem-v3-EntityClass.html</code></div>
-  —
-  <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div>
-  <div class="ri-who">THO: <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div></div>
-</div>
-<div class="ri-item ri-resolved">
-  <div class="ri-key"><code>CodeSystem-v3-ParticipationType.html</code></div>
-  —
-  <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div>
-  <div class="ri-who">THO: <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div></div>
-</div>
-<div class="ri-item ri-resolved">
-  <div class="ri-key"><code>CodeSystem-v3-RoleClass.html</code></div>
+  <div class="ri-key"><code>text</code></div>
   —
   <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div>
   <div class="ri-who">THO: <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div></div>

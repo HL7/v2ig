@@ -1,7 +1,11 @@
 <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <!-- Each dropdown toggle's href names its first child page. The template's
+       QA rejects href="#", and the "menu.html" its message suggests does not
+       exist, so it fails the link check on every page. data-toggle stops the
+       click from navigating either way. -->
   <li><a href="index.html">Home</a></li>
   <li class="dropdown">
-    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Tables<b class="caret"> </b></a>
+    <a href="table-index.html" class="dropdown-toggle" data-toggle="dropdown">Tables<b class="caret"> </b></a>
     <ul class="dropdown-menu">
       <li><a href="table-index.html">Table index</a></li>
       <li><a href="table-ledger.html">Per-table ledger</a></li>
@@ -9,14 +13,14 @@
   </li>
   <li><a href="artifacts.html">Artifacts</a></li>
   <li class="dropdown">
-    <a href="#" class="dropdown-toggle" data-toggle="dropdown">About this guide<b class="caret"> </b></a>
+    <a href="provenance.html" class="dropdown-toggle" data-toggle="dropdown">About this guide<b class="caret"> </b></a>
     <ul class="dropdown-menu">
       <li><a href="provenance.html">How these resources were produced</a></li>
       <li><a href="tho-merge.html">What this guide keeps from THO</a></li>
     </ul>
   </li>
   <li class="dropdown">
-    <a href="#" class="dropdown-toggle" data-toggle="dropdown">For review<b class="caret"> </b></a>
+    <a href="open-items.html" class="dropdown-toggle" data-toggle="dropdown">For review<b class="caret"> </b></a>
     <ul class="dropdown-menu">
       <li><a href="open-items.html">What needs an answer</a></li>
       <li><a href="evidence.html">Evidence</a></li>

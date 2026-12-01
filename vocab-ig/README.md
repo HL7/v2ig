@@ -70,7 +70,7 @@ Adding `special-url` was a wrong turn and was corrected.
 
 ## The template
 
-This guide uses stock `fhir.base.template#current`, **not** the v2+
+This guide uses stock `fhir2.base.template#current`, **not** the v2+
 `#local-template`. That template carries structural navigation — segment and
 message tabs — that has no meaning for terminology resources.
 

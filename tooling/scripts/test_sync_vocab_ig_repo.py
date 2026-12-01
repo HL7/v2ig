@@ -95,8 +95,16 @@ def test_an_unstaged_source_is_refused(tmp_path):
     assert any("valueSets" in problem for problem in problems)
 
 
-def test_the_real_ig_ini_points_at_the_guide_the_source_has():
-    """The ig.ini written to the target names the file vocab-ig/input holds."""
-    assert "ig = input/vocabulary.xml" in sync_module.TARGET_IG_INI
-    assert "template = fhir.base.template#current" in (
-        sync_module.PROJECT_ROOT / "vocab-ig" / "ig.ini").read_text()
+def test_the_target_ig_ini_matches_the_source_guide_and_template():
+    """The ig.ini written to the target names the same guide file and the same
+    template as vocab-ig/ig.ini, so a template change in one cannot drift from
+    the other."""
+    source_ini = (sync_module.PROJECT_ROOT / "vocab-ig" / "ig.ini").read_text()
+
+    def setting(text, key):
+        lines = [line for line in text.splitlines() if line.startswith(f"{key} =")]
+        assert len(lines) == 1, (key, lines)
+        return lines[0]
+
+    for key in ("ig", "template"):
+        assert setting(sync_module.TARGET_IG_INI, key) == setting(source_ini, key)
