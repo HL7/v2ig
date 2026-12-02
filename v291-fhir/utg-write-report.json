@@ -709,10 +709,12 @@
         "newArtifact": []
       },
       "valueSetVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
         "judgement": [],
         "newArtifact": []
       }
@@ -4695,19 +4697,22 @@
       "note": "No work group extension: steward None is not a work group we map.",
       "codeSystemVersion": {
         "version": "4.0.0",
-        "reason": "Changed: concept.",
+        "reason": "Changed: concept, title.",
         "incremented": true,
         "triggers": [
-          "concept"
+          "concept",
+          "title"
         ],
         "judgement": [],
         "newArtifact": []
       },
       "valueSetVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
         "judgement": [],
         "newArtifact": []
       }
@@ -4911,10 +4916,12 @@
         "newArtifact": []
       },
       "valueSetVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
         "judgement": [],
         "newArtifact": []
       }
@@ -7183,18 +7190,22 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0406",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
         "judgement": [],
         "newArtifact": []
       },
       "valueSetVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
         "judgement": [],
         "newArtifact": []
       }
@@ -7979,18 +7990,22 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0443",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
         "judgement": [],
         "newArtifact": []
       },
       "valueSetVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
         "judgement": [],
         "newArtifact": []
       }
@@ -8537,19 +8552,22 @@
       "resolvedBy": "published URI",
       "codeSystemVersion": {
         "version": "4.0.0",
-        "reason": "Changed: concept.",
+        "reason": "Changed: concept, title.",
         "incremented": true,
         "triggers": [
-          "concept"
+          "concept",
+          "title"
         ],
         "judgement": [],
         "newArtifact": []
       },
       "valueSetVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
         "judgement": [],
         "newArtifact": []
       }
@@ -8629,18 +8647,22 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0478",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
         "judgement": [],
         "newArtifact": []
       },
       "valueSetVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
         "judgement": [],
         "newArtifact": []
       }
@@ -11143,18 +11165,22 @@
       "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0625",
       "resolvedBy": "published URI",
       "codeSystemVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
         "judgement": [],
         "newArtifact": []
       },
       "valueSetVersion": {
-        "version": "3.0.0",
-        "reason": "Nothing the policy counts as a change, so THO's version stands.",
-        "incremented": false,
-        "triggers": [],
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
         "judgement": [],
         "newArtifact": []
       }

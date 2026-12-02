@@ -43,3 +43,15 @@ def test_the_built_resource_has_no_narrative_and_records_why():
 
     assert "text" not in resource
     assert [d["kind"] for d in divergences].count("inherited_narrative_dropped") == 1
+
+
+def test_the_description_typo_is_corrected_and_recorded():
+    tho = {"resourceType": "CodeSystem", "id": "conceptdomains", "version": "3.0.0",
+           "description": "Concept Domains - includes both v2 abd v3 concept domains",
+           "concept": []}
+
+    resource, divergences, _ = gen.build(tho, {}, {})
+
+    assert resource["description"] == (
+        "Concept Domains - includes both v2 and v3 concept domains")
+    assert "inherited_metadata_corrected" in [d["kind"] for d in divergences]

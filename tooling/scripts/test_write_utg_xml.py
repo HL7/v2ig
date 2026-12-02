@@ -1521,3 +1521,62 @@ def test_a_chapter_listed_ellipsis_keeps_the_chapters_status():
     assert writer.concept_ruling("0418", "...", in_chapter=True) is None
     assert writer.concept_ruling("0418", "...", in_chapter=False) is (
         writer.ELLIPSIS_RULING)
+
+
+def test_every_title_ruling_names_a_register_item_in_the_right_state():
+    """Same invariant as the concept rulings: tentative rests on an open item,
+    settled on an answered one."""
+    import vocabulary_escalations
+
+    by_id = {item["id"]: item for item in vocabulary_escalations.ESCALATIONS}
+    problems = {}
+    for key, ruling in writer.RULED_RESOURCE_TITLES.items():
+        item = by_id.get(ruling.register_item)
+        if item is None:
+            problems[key] = f"{ruling.register_item} does not exist"
+        elif ruling.tentative and item.get("resolution"):
+            problems[key] = f"tentative, but {ruling.register_item} is answered"
+        elif not ruling.tentative and not item.get("resolution"):
+            problems[key] = f"settled, but {ruling.register_item} is open"
+    assert not problems, problems
+
+
+def test_a_title_ruling_sets_title_only_and_carries_its_reason(monkeypatch):
+    monkeypatch.setattr(writer, "RULED_RESOURCE_TITLES", {
+        ("0001", "ValueSet"): writer.TitleRuling(
+            "hl7VS-newTitle", "esc-test", True, "A test ruling.")})
+    fields = {"name": "Hl7VSOld", "title": "hl7VS-old"}
+    context = {"table": "0001", "resource": "ValueSet"}
+
+    title_context = writer.apply_title_ruling(fields, "0001", "ValueSet", context)
+
+    assert fields == {"name": "Hl7VSOld", "title": "hl7VS-newTitle"}, (
+        "name must not change: tooling can reference a resource by name")
+    assert title_context["reason"] == "A test ruling."
+    assert title_context["registerItem"] == "esc-test"
+    assert "reason" not in context, "the shared context must not be modified"
+
+
+def test_without_a_title_ruling_nothing_changes(monkeypatch):
+    monkeypatch.setattr(writer, "RULED_RESOURCE_TITLES", {})
+    fields = {"name": "Hl7VSOld", "title": "hl7VS-old"}
+    context = {"table": "0001", "resource": "ValueSet"}
+
+    assert writer.apply_title_ruling(fields, "0001", "CodeSystem", context) is context
+    assert fields == {"name": "Hl7VSOld", "title": "hl7VS-old"}
+
+
+def test_the_published_corpus_has_no_duplicate_titles():
+    """IG Publisher 3.x rejects two resources with the same title (it would
+    duplicate a table-of-contents entry). Checks the generated corpus."""
+    corpus = writer.PROJECT_ROOT / "v291-fhir" / "utg"
+    if not corpus.is_dir():
+        pytest.skip("generated corpus not present")
+    seen = {}
+    for path in sorted(corpus.glob("*/*.xml")):
+        title = ElementTree.parse(path).getroot().find(
+            "{http://hl7.org/fhir}title")
+        if title is not None:
+            seen.setdefault(title.get("value"), []).append(path.name)
+    duplicates = {t: files for t, files in seen.items() if len(files) > 1}
+    assert not duplicates, duplicates

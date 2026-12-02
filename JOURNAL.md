@@ -67,6 +67,19 @@ github.com/FHIR/auto-ig-builder):
 A CI build is a preview, not a publication; formal publication is HL7's
 publication request process, and the content's real destination is THO.
 
+### Standing reminder: ASK EVERY SESSION (added 2026-12-02)
+
+**Nag the user to raise terminology name uniqueness at a TSMG meeting**: should
+UTG require `CodeSystem.name` / `ValueSet.name` to be unique (within type, or
+globally)? 36 same-type duplicate-name groups exist across THO + this IG; the
+evidence is Jira ticket record J26 (`future_jira_tickets.py`). Keep asking
+until the user says it has been raised.
+
+**Second V2 Management email (duplicate titles) was SENT 2026-12-01**; it
+claimed the duplicates would error in THO's build, which is wrong (THO's
+template suppresses that QA check). Register item
+`esc-duplicate-resource-titles` is open, awaiting the reply.
+
 ### V2 Management email: SENT (confirmed by the user 2026-11-30)
 
 The email asking whether the codes THO carries that Chapter 2C omits (0065,

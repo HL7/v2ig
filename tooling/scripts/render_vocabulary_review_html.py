@@ -121,6 +121,12 @@ CONCEPT_DOMAIN_PRESENTATION = {
         "generates one from the actual content. Listed so the change to THO's "
         "resource is visible; narrative takes no part in versioning.",
     ),
+    "inherited_metadata_corrected": (
+        "resolved",
+        "A typo in THO's own metadata for this code system, corrected at the "
+        "project lead's request (2026-12-01). Listed so the change to THO's "
+        "text is visible.",
+    ),
     "inherited_undeclared_property": (
         "informational",
         "A property used by THO's own content but not declared in its "

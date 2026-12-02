@@ -303,6 +303,52 @@ TICKETS = [
         source="Register, 2026-11; FM WG email sent",
         condition="Waiting on the Financial Management WG's reply; file only "
                   "for the tables they say are CMS content."),
+    _ticket(
+        "J26",
+        "Duplicate CodeSystem.name and ValueSet.name values across THO: "
+        "review, and consider a uniqueness policy",
+        "Several THO terminology resources share a `name` with another "
+        "resource of the same type. `name` is the computer-processable "
+        "label, and tooling can resolve a resource by it: FSH, for example, "
+        "lets an author reference a value set or code system by name. Where "
+        "two resources share a name, such a reference is ambiguous and can "
+        "silently resolve to the wrong one. Changing a name is itself a "
+        "breaking change for anything that already references it, which is "
+        "why the V2.9.1 vocabulary IG did not rename these and is raising "
+        "this ticket instead.\n\n"
+        "Found in THO 7.3.0 merged with the V2.9.1 vocabulary IG (2026-12-02), "
+        "36 groups. The review should not be limited to v2 artifacts:\n"
+        "- Within v2: CodeSystem AllowSubstitution (0161, 0279), "
+        "FormularyStatus (0473, 0478), ItemStatus (0625, 0776), "
+        "OrganizationUnitType (0406, 0474), ProviderRole (0286, 0443); "
+        "ValueSet Hl7VSFormularyStatus (0473, 0478), Hl7VSProviderRole "
+        "(0286, 0443), Hl7VSActionCode (0065, 0287, v2-0323), "
+        "Hl7VSNameAddressRepresentation (0465, v2-4000), Hl7VSVolumeUnits "
+        "(0930, v2-0568), Hl7VSWeightUnits (0929, v2-0567); CodeSystem "
+        "NameAddressRepresentation (0465, v2-4000), SequenceCondition (0504, "
+        "v2-0524).\n"
+        "- v2 against v3: CodeSystem Confidentiality, LivingArrangement, "
+        "LocalRemoteControlState, MaritalStatus, MessageWaitingPriority, "
+        "ModifyIndicator, ProcessingMode, QueryPriority, RelationalOperator, "
+        "ResponseLevel, ResponseModality, RouteOfAdministration, Sequencing, "
+        "SpecimenType; ValueSet Confidentiality, InformationSensitivityPolicy, "
+        "WorkClassificationODH.\n"
+        "- Outside v2: CodeSystem AlternativeCodeKind "
+        "(codesystem-altcode-kind, composition-altcode-kind), ContainerCap "
+        "(container-cap, v3-ContainerCap); ValueSet AlternativeCodeKind, "
+        "CompositeMeasureScoring (v3-CompositeMeasureScoring, "
+        "composite-measure-scoring), ContainerCap, DischargeDisposition "
+        "(encounter-discharge-disposition, v3-DischargeDisposition).\n\n"
+        "Also consider whether UTG needs a policy that terminology resource "
+        "names be unique, and whether within each resource type or globally. "
+        "The project lead intends to raise this at TSMG.",
+        tables=["0002", "0065", "0091", "0161", "0162", "0179", "0207", "0209",
+                "0220", "0279", "0286", "0287", "0366", "0394", "0395", "0397",
+                "0406", "0443", "0465", "0473", "0474", "0478", "0487", "0504",
+                "0520", "0625", "0719", "0776", "0907", "0929", "0930", "0952",
+                "0959"],
+        register_item="esc-duplicate-resource-titles",
+        source="Project lead, 2026-12-02"),
 ]
 
 

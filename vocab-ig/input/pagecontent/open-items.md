@@ -31,13 +31,13 @@ already applied.
 
 **Every general question has now been answered.** They are recorded, with who ruled and when, on the [evidence page](evidence.html).
 
-There are **2 open items** below, plus **0 general questions** that have a working answer already applied. Everything this guide has *settled* is on the [evidence page](evidence.html) instead, so that this page stays a list of things somebody still has to do.
+There are **3 open items** below, plus **0 general questions** that have a working answer already applied. Everything this guide has *settled* is on the [evidence page](evidence.html) instead, so that this page stays a list of things somebody still has to do.
 
 **7 questions have since been answered** and moved to the evidence page: [1. Does reordering a code system's concepts count as a change?](evidence.html#gq-does-reordering-a-code-system), [2. The concept status `B`, and where these letters should be defined](evidence.html#gq-the-concept-status-b-and), [3. Table 0560 — a code system the chapter says does not exist](evidence.html#gq-table-0560-a-code-system), [4. Three OIDs where one number would end up naming two artifacts](evidence.html#gq-three-oids-where-one-number), [5. Two descriptions where THO says more than the chapter](evidence.html#gq-two-descriptions-where-tho-says), [6. Chapter 2C gives every table its own OID, and we publish it nowhere](evidence.html#gq-chapter-2c-gives-every-table), [7. Table 0292 — published against the chapter's own flag, pending a ruling](evidence.html#gq-table-0292-published-against-the).
 
 ### For V2 Management / TSMG
 
-#### Open items <span class="ri-count">&mdash; 2 items</span>
+#### Open items <span class="ri-count">&mdash; 3 items</span>
 
 <div class="ri-blurb">Defects in the published Chapter 2C, in THO, or in both. None of these is this project's to resolve, and each needs a committee answer. They are listed first because a representation decision can be revisited at any time, whereas getting an item onto an agenda has a lead time.</div>
 
@@ -49,6 +49,11 @@ There are **2 open items** below, plus **0 general questions** that have a worki
 <div class="ri-item ri-escalate">
   <div class="ri-key">0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223</div>
   <p><b>Codes THO carries that Chapter 2C does not list: should they be retired?</b></p><p>Each of these nine tables has codes in THO, flagged <code>v2-table-deprecated</code> 2.9, that Chapter 2C does not list at all. It is hard to believe that, for example, <code>0074</code>'s IMG, PAR, PAT and URN really should be missing. Table <code>0191</code> raises a larger question: its text says it was replaced by IANA MIME types after v2.6, so the whole code system and value set may be candidates for retirement. In <code>0223</code>, D <i>Spouse dependent</i> duplicates S <i>Spouse Dependent</i> apart from capitalisation. The question has been sent to V2 Management with the attachment <code>v291-extracted/absent-concepts-v2mgmt-2026-11-24.html</code>.</p><p class="ask"><b>The ask:</b> For each code: should it really be missing from Chapter 2C, and if so, is it retired and inactive in THO? For 0191: should the code system and value set be retired? <b>What this guide publishes meanwhile</b> (the project lead's interim rule, 2026-11-20): where THO says <code>active</code>, the guide publishes <code>deprecated</code>, which is still active; where THO already says <code>deprecated</code>, the guide publishes <code>retired</code> with <code>inactive</code> true. Leaving them deprecated is the easy path, but retiring them is not hard and is a viable option.</p>
+  <div class="ri-who">Goes to: V2 Management</div>
+</div>
+<div class="ri-item ri-escalate">
+  <div class="ri-key">0065, 0161, 0279, 0286, 0287, 0406, 0443, 0473, 0474, 0478, 0625, 0776</div>
+  <p><b>Code systems and value sets that share a title: confirm the tentative renames</b></p><p>Chapter 2C, and THO after it, give the same title (and so the same <code>name</code>) to the code systems or value sets of two different tables: <code>hl7VS-actionCode</code> (0065, 0287), <code>allowSubstitution</code> (0161, 0279), <code>formularyStatus</code> (0473, 0478), <code>providerRole</code> (0286, 0443), <code>itemStatus</code> (0625, 0776) and <code>organizationUnitType</code> (0406, 0474). IG Publisher 3.x rejects duplicate titles as an error, so they would also raise errors in THO's own build. The project lead renamed one of each pair on 2026-12-01, tentatively: value sets 0065 <code>hl7VS-specimenAction</code> and 0287 <code>hl7VS-problem-goalAction</code> (matching their code systems); and code system and value set together for 0279 <code>allowAppointmentSubstitution</code>, 0443 <code>providerInvolvementRole</code>, 0478 <code>localFormularyStatus</code>, 0625 <code>itemAvailability</code>, 0406 <code>participantOrganizationUnitType</code> and 0474 <code>practitionerOrganizationUnitType</code>. The renames are <code>RULED_RESOURCE_TITLES</code> in <code>write_utg_xml.py</code>.</p><p class="ask"><b>The ask:</b> Confirm each rename or suggest a better name. 0161 and 0279 most need a view: 0279 as <code>allowAppointmentSubstitution</code> is a guess from its description.</p>
   <div class="ri-who">Goes to: V2 Management</div>
 </div>
 

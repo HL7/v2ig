@@ -7,7 +7,7 @@ The rule this guide follows, and what this page reports on:
 
 > Where THO has content and Chapter 2C has no opinion, **THO's content survives**. Where both have something and they differ, the **chapter wins** and the disagreement is recorded.
 
-Everything below is measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,464 observations in total.
+Everything below is measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,478 observations in total.
 
 ### Kept from THO
 
@@ -33,7 +33,7 @@ Content THO publishes that Chapter 2C says nothing about. Without the merge each
 
 Both carry a value and the two differ by more than whitespace. The chapter's value is published, because publishing the chapter is what this guide is for, and the disagreement is listed here so that it is a decision rather than an accident.
 
-**673 in total.**
+**687 in total.**
 
 | What | Count | Tables |
 |---|---:|---|
@@ -44,6 +44,7 @@ Both carry a value and the two differ by more than whitespace. The chapter's val
 | Concepts marked inactive by ruling<br/><span class="tl-note">Retired by a ruling in RULED_CONCEPT_STATUSES, so they carry the FHIR `inactive` property set to true. THO does not mark them.</span> | 38 | 16 |
 | Value set member displays where the chapter and THO disagree | 36 | 4 |
 | Deprecation markers removed by ruling<br/><span class="tl-note">THO says these were deprecated in 2.9. A ruling says they never were, so the marker is not published.</span> | 23 | 2 |
+| Resource titles where the chapter and THO disagree | 15 | 9 |
 | Descriptions differing only in punctuation<br/><span class="tl-note">Same words in the same order; only punctuation or spacing moved. The chapter's text is published and no version is incremented, which is the versioning policy's editorial-correction carve-out applied as far as a program honestly can. Recorded so the waiver can be reversed in one place if TSMG rules otherwise.</span> | 10 | 5 |
 | Definitions where the chapter and THO disagree<br/><span class="tl-note">Both carry a definition and they differ. The chapter's wins, because this guide publishes the chapter.</span> | 6 | 5 |
 | Purposes where the chapter and THO disagree<br/><span class="tl-note">The purpose is generated from the table number and name, so a difference here is a disagreement about the table's name.</span> | 3 | 3 |
@@ -51,7 +52,6 @@ Both carry a value and the two differ by more than whitespace. The chapter's val
 | Identifiers where the chapter and THO disagree<br/><span class="tl-note">The chapter's OID is published. Under the versioning policy a changed identifier cannot be expressed as a version at all — it calls for a new artifact at a new canonical — so each of these needs resolving before publication.</span> | 2 | 2 |
 | Resource status where the chapter and THO disagree | 2 | 2 |
 | Resource names where the chapter and THO disagree | 1 | 1 |
-| Resource titles where the chapter and THO disagree | 1 | 1 |
 | Purposes where the chapter and THO disagree<br/><span class="tl-note">The purpose is generated from the table number and name, so a difference here is a disagreement about the table's name.</span> | 1 | 1 |
 | discrepancy in compose.include.concept | 1 | 1 |
 
@@ -89,11 +89,11 @@ The one rule behind these numbers that used to rest on a judgement rather than a
 
 | Outcome | Count |
 |---|---:|
-| codeSystem: incremented | 79 |
-| codeSystem: unchanged, THO's version kept | 318 |
+| codeSystem: incremented | 83 |
+| codeSystem: unchanged, THO's version kept | 314 |
 | valueSet: first publication at 1.0.0 | 9 |
-| valueSet: incremented | 19 |
-| valueSet: unchanged, THO's version kept | 395 |
+| valueSet: incremented | 27 |
+| valueSet: unchanged, THO's version kept | 387 |
 
 ### The artifacts THO has and this guide does not
 

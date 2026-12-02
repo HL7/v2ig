@@ -3,7 +3,7 @@ One section per table: **everything this guide publishes that differs from what 
 
 [What this guide keeps from THO](tho-merge.html) reports the same merge by *class* — what kinds of thing happened and how often. This page is the other axis. Use that page to understand the merge; use this one to check a table.
 
-Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,464 observations across 430 tables.
+Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,478 observations across 430 tables.
 
 ### How to read a section
 
@@ -37,7 +37,7 @@ THO uses those same two arcs for those same two resource types, so the compariso
 
 ### Tables with a difference from THO or an open item
 
-**111 tables differ from THO** in at least one element that survived into the published artifact, **115 carry an open register item**, and **0 are blocked on a decision** and have nothing published for them yet. Everything else either matches THO on every element compared, or is content THO has never seen.
+**115 tables differ from THO** in at least one element that survived into the published artifact, **123 carry an open register item**, and **0 are blocked on a decision** and have nothing published for them yet. Everything else either matches THO on every element compared, or is content THO has never seen.
 
 This is about **content and governance**. Whether the right kind of artifact exists at all is a separate question, answered by [the tables whose artifact is missing, unexpected, or cannot expand](table-index.html#coverage-anomalies) on the table index — a much shorter list. A table can appear on both lists, on one, or on neither.
 
@@ -47,9 +47,9 @@ Each of these tables has its section heading shaded below, so the same informati
 
 <p class="tl-jump">Blocked on a decision: </p>
 
-<p class="tl-jump">Differs from THO: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0048">0048</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0070">0070</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0083">0083</a> <a href="#tbl-0102">0102</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0106">0106</a> <a href="#tbl-0107">0107</a> <a href="#tbl-0108">0108</a> <a href="#tbl-0109">0109</a> <a href="#tbl-0119">0119</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0136">0136</a> <a href="#tbl-0156">0156</a> <a href="#tbl-0157">0157</a> <a href="#tbl-0158">0158</a> <a href="#tbl-0174">0174</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0201">0201</a> <a href="#tbl-0202">0202</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0208">0208</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0232">0232</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0290">0290</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0301">0301</a> <a href="#tbl-0323">0323</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0338">0338</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0356">0356</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0434">0434</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0496">0496</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0524">0524</a> <a href="#tbl-0529">0529</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0548">0548</a> <a href="#tbl-0555">0555</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0717">0717</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0834">0834</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0909">0909</a> <a href="#tbl-0912">0912</a> <a href="#tbl-0914">0914</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0945">0945</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0949">0949</a> <a href="#tbl-0950">0950</a> <a href="#tbl-0951">0951</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0970">0970</a> <a href="#tbl-0971">0971</a> <a href="#tbl-4000">4000</a></p>
+<p class="tl-jump">Differs from THO: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0048">0048</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0070">0070</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0083">0083</a> <a href="#tbl-0102">0102</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0106">0106</a> <a href="#tbl-0107">0107</a> <a href="#tbl-0108">0108</a> <a href="#tbl-0109">0109</a> <a href="#tbl-0119">0119</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0136">0136</a> <a href="#tbl-0156">0156</a> <a href="#tbl-0157">0157</a> <a href="#tbl-0158">0158</a> <a href="#tbl-0174">0174</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0201">0201</a> <a href="#tbl-0202">0202</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0208">0208</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0232">0232</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0290">0290</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0301">0301</a> <a href="#tbl-0323">0323</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0338">0338</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0356">0356</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0434">0434</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0496">0496</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0524">0524</a> <a href="#tbl-0529">0529</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0548">0548</a> <a href="#tbl-0555">0555</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0717">0717</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0834">0834</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0909">0909</a> <a href="#tbl-0912">0912</a> <a href="#tbl-0914">0914</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0945">0945</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0949">0949</a> <a href="#tbl-0950">0950</a> <a href="#tbl-0951">0951</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0970">0970</a> <a href="#tbl-0971">0971</a> <a href="#tbl-4000">4000</a></p>
 
-<p class="tl-jump">Open register item: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0010">0010</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0078">0078</a> <a href="#tbl-0093">0093</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0125">0125</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0188">0188</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0292">0292</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0340">0340</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0350">0350</a> <a href="#tbl-0351">0351</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0411">0411</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0451">0451</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0523">0523</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0626">0626</a> <a href="#tbl-0675">0675</a> <a href="#tbl-0685">0685</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0767">0767</a> <a href="#tbl-0820">0820</a> <a href="#tbl-0821">0821</a> <a href="#tbl-0822">0822</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0824">0824</a> <a href="#tbl-0827">0827</a> <a href="#tbl-0828">0828</a> <a href="#tbl-0895">0895</a> <a href="#tbl-0910">0910</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0931">0931</a> <a href="#tbl-0932">0932</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0953">0953</a> <a href="#tbl-0954">0954</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0957">0957</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0960">0960</a> <a href="#tbl-0962">0962</a> <a href="#tbl-0963">0963</a> <a href="#tbl-0967">0967</a></p>
+<p class="tl-jump">Open register item: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0010">0010</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0078">0078</a> <a href="#tbl-0093">0093</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0125">0125</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0188">0188</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0292">0292</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0340">0340</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0350">0350</a> <a href="#tbl-0351">0351</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0411">0411</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0451">0451</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0523">0523</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0626">0626</a> <a href="#tbl-0675">0675</a> <a href="#tbl-0685">0685</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0767">0767</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0820">0820</a> <a href="#tbl-0821">0821</a> <a href="#tbl-0822">0822</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0824">0824</a> <a href="#tbl-0827">0827</a> <a href="#tbl-0828">0828</a> <a href="#tbl-0895">0895</a> <a href="#tbl-0910">0910</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0931">0931</a> <a href="#tbl-0932">0932</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0953">0953</a> <a href="#tbl-0954">0954</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0957">0957</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0960">0960</a> <a href="#tbl-0962">0962</a> <a href="#tbl-0963">0963</a> <a href="#tbl-0967">0967</a></p>
 
 <p class="tl-jump">Future Jira ticket queued: <a href="#tbl-0038">0038</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a></p>
 
@@ -58,9 +58,9 @@ Each of these tables has its section heading shaded below, so the same informati
 <p class="tl-legend">
 <span class="tl-hd tl-hd-attention">Needs special consideration (1)</span>
 <span class="tl-hd tl-hd-decision">Blocked on a decision (0)</span>
-<span class="tl-hd tl-hd-both">Differs from THO and carries an open register item (57)</span>
-<span class="tl-hd tl-hd-issue">Carries an open register item (57)</span>
-<span class="tl-hd tl-hd-diff">Differs from THO (54)</span>
+<span class="tl-hd tl-hd-both">Differs from THO and carries an open register item (62)</span>
+<span class="tl-hd tl-hd-issue">Carries an open register item (60)</span>
+<span class="tl-hd tl-hd-diff">Differs from THO (53)</span>
 </p>
 
 <style>
@@ -183,7 +183,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `varies` | retired<br/><span class="tl-note">Not in Chapter 2C. Retired and inactive.</span> | deprecated | 30 other tables |
 | Disagreement | `name` | — | Hl7VSEvent | Hl7VSEventCode | only here |
 | Disagreement | `purpose` | — | Underlying Master Code System for V2 table 0003 (Event) | Underlying Master Code System for V2 table 0003 (Event Type) | 2 other tables |
-| Disagreement | `title` | — | hl7VS-event | hl7VS-eventCode | only here |
+| Disagreement | `title` | — | hl7VS-event | hl7VS-eventCode | 8 other tables |
 
 **Written differently, saying the same thing (30).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -516,13 +516,14 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 *Route: code system + value set.*
 
 - Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:status (ruling)` | `C` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `title` | — | hl7VS-specimenAction<br/><span class="tl-note">Chapter 2C titles the value sets of 0065 and 0287 both hl7VS-actionCode. Renamed to match the code system's title.</span> | hl7VS-actionCode | 8 other tables |
 
 **Kept from THO (15).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -535,6 +536,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Open issues.**
 
 - `esc-concepts-absent-from-chapter` — Codes THO carries that Chapter 2C does not list: should they be retired? — *V2 Management*
+- `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
 **Answered by a committee.**
 
@@ -1434,6 +1436,9 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0161"></a>
 
 #### 0161 — Allow Substitution
+{: .tl-hd .tl-hd-issue}
+
+<p class="tl-why tl-why-issue">Open register item</p>
 
 *Route: code system + value set.*
 
@@ -1446,6 +1451,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 3 |
 | Translations kept from THO | 3 |
+
+**Open issues.**
+
+- `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
 <a id="tbl-0162"></a>
 
@@ -3324,10 +3333,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (6).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -3335,6 +3344,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `NO` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `NOTIFY` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `YES` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `title` | — | allowAppointmentSubstitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. 0279 is abou…</span> | allowSubstitution | 8 other tables |
+| Disagreement | `title` | — | hl7VS-allowAppointmentSubstitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. 0279 is abou…</span> | hl7VS-allowSubstitutionCodes | 8 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3342,6 +3353,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 4 |
 | Codes kept from THO that the chapter does not list | 4 |
+
+**Open issues.**
+
+- `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
 **Answered by a committee.**
 
@@ -3452,6 +3467,9 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0286"></a>
 
 #### 0286 — Provider Role
+{: .tl-hd .tl-hd-issue}
+
+<p class="tl-why tl-why-issue">Open register item</p>
 
 *Route: code system + value set.*
 
@@ -3464,17 +3482,27 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 4 |
 
+**Open issues.**
+
+- `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
+
 <a id="tbl-0287"></a>
 
 #### 0287 — Problem/Goal Action Code
-{: .tl-hd .tl-hd-diff}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-diff">Differs from THO</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
 - Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | hl7VS-problem-goalAction<br/><span class="tl-note">Chapter 2C titles the value sets of 0065 and 0287 both hl7VS-actionCode. Renamed to match the code system's title.</span> | hl7VS-actionCode | 8 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3489,6 +3517,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 6 |
 | Translations kept from THO | 6 |
+
+**Open issues.**
+
+- `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
 <a id="tbl-0291"></a>
 
@@ -5166,20 +5198,31 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0406"></a>
 
 #### 0406 — Participant Organization Unit Type
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | participantOrganizationUnitType<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Participant Organization Unit…</span> | organizationUnitType | 8 other tables |
+| Disagreement | `title` | — | hl7VS-participantOrganizationUnitType<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Participant Organization Unit…</span> | hl7VS-organizationUnitType | 8 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
 | What | Count |
 |---|---:|
 | Concept definitions kept from THO | 7 |
+
+**Open issues.**
+
+- `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
 **Answered by a committee.**
 
@@ -5686,11 +5729,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0443"></a>
 
 #### 0443 — Provider Role
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | providerInvolvementRole<br/><span class="tl-note">Chapter 2C names 0286 and 0443 both Provider Role, with the same titles. 0443 describes functional involvement with an activity, so it is renamed; 02…</span> | providerRole | 8 other tables |
+| Disagreement | `title` | — | hl7VS-providerInvolvementRole<br/><span class="tl-note">Chapter 2C names 0286 and 0443 both Provider Role, with the same titles. 0443 describes functional involvement with an activity, so it is renamed; 02…</span> | hl7VS-providerRole | 8 other tables |
 
 **Kept from THO (49).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5699,6 +5752,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 23 |
 | Comments-as-published kept from THO | 15 |
 | Translations kept from THO | 11 |
+
+**Open issues.**
+
+- `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
 <a id="tbl-0444"></a>
 
@@ -6016,6 +6073,9 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0473"></a>
 
 #### 0473 — Formulary Status
+{: .tl-hd .tl-hd-issue}
+
+<p class="tl-why tl-why-issue">Open register item</p>
 
 *Route: code system + value set.*
 
@@ -6028,6 +6088,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 4 |
 
+**Open issues.**
+
+- `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
+
 <a id="tbl-0474"></a>
 
 #### 0474 — Practitioner Organization Unit Type
@@ -6037,15 +6101,17 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:status (ruling)` | `L` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `M` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
+| Disagreement | `title` | — | practitionerOrganizationUnitType<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Practitioner Organization Unit…</span> | organizationUnitType | 8 other tables |
+| Disagreement | `title` | — | hl7VS-practitionerOrganizationUnitType<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Practitioner Organization Unit…</span> | hl7VS-organizationUnitType-Org | 8 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6053,6 +6119,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 5 |
 | Codes kept from THO that the chapter does not list | 2 |
+
+**Open issues.**
+
+- `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
 **Answered by a committee.**
 
@@ -6092,17 +6162,31 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0478"></a>
 
 #### 0478 — Formulary Status
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | localFormularyStatus<br/><span class="tl-note">Chapter 2C names 0473 and 0478 both Formulary Status, with the same titles. 0478 is about the local formulary, so it is renamed; 0473 keeps formulary…</span> | formularyStatus | 8 other tables |
+| Disagreement | `title` | — | hl7VS-localFormularyStatus<br/><span class="tl-note">Chapter 2C names 0473 and 0478 both Formulary Status, with the same titles. 0478 is about the local formulary, so it is renamed; 0473 keeps formulary…</span> | hl7VS-formularyStatus | 8 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
 | What | Count |
 |---|---:|
 | Concept definitions kept from THO | 4 |
+
+**Open issues.**
+
+- `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
 <a id="tbl-0480"></a>
 
@@ -7445,11 +7529,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0625"></a>
 
 #### 0625 — Item Status Codes
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | itemAvailability<br/><span class="tl-note">Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. 0625 identifies the state of an inventory item, so it is renamed; 0776 keeps ite…</span> | itemStatus | 8 other tables |
+| Disagreement | `title` | — | hl7VS-itemAvailability<br/><span class="tl-note">Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. 0625 identifies the state of an inventory item, so it is renamed; 0776 keeps ite…</span> | hl7VS-itemStatusCodes | 8 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7457,6 +7551,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 3 |
 | Comments-as-published kept from THO | 3 |
+
+**Open issues.**
+
+- `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
 <a id="tbl-0626"></a>
 
@@ -7976,6 +8074,9 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0776"></a>
 
 #### 0776 — Item Status
+{: .tl-hd .tl-hd-issue}
+
+<p class="tl-why tl-why-issue">Open register item</p>
 
 *Route: code system + value set.*
 
@@ -7988,6 +8089,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 3 |
 | Comments-as-published kept from THO | 3 |
+
+**Open issues.**
+
+- `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
 <a id="tbl-0778"></a>
 

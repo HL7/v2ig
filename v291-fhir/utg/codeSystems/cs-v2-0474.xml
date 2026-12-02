@@ -12,7 +12,7 @@
   </identifier>
   <version value="4.0.0"/>
   <name value="OrganizationUnitType"/>
-  <title value="organizationUnitType"/>
+  <title value="practitionerOrganizationUnitType"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

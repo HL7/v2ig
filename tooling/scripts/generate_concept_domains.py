@@ -231,6 +231,27 @@ def drop_inherited_narrative(resource):
     return resource.pop("text", None) is not None
 
 
+# Typos in THO's own metadata, corrected at the project lead's request
+# (2026-12-01). Each is (field, THO's text, corrected text). A correction whose
+# THO text is no longer there is skipped, so a fix THO makes upstream does not
+# turn into a stale edit here.
+METADATA_CORRECTIONS = (
+    ("description",
+     "Concept Domains - includes both v2 abd v3 concept domains",
+     "Concept Domains - includes both v2 and v3 concept domains"),
+)
+
+
+def correct_metadata(resource):
+    """Apply METADATA_CORRECTIONS to *resource*, returning the fields changed."""
+    corrected = []
+    for field, tho_text, fixed_text in METADATA_CORRECTIONS:
+        if resource.get(field) == tho_text:
+            resource[field] = fixed_text
+            corrected.append(field)
+    return corrected
+
+
 def build(tho_resource, tho_index, chapter_domains):
     """Build the extended CodeSystem and the list of divergences.
 
@@ -264,6 +285,11 @@ def build(tho_resource, tho_index, chapter_domains):
                "system, not this one, and claims status 'generated'. Dropped "
                "so the IG Publisher generates a narrative from the actual "
                "content. Narrative takes no part in versioning.")
+
+    for field in correct_metadata(resource):
+        record("inherited_metadata_corrected", field,
+               f"THO's {field} had a typo ('abd' for 'and'); corrected at "
+               f"the project lead's request (2026-12-01).")
 
     # Adding concepts changes the code system, so the major version increments
     # and minor and patch reset -- standard terminology versioning practice.

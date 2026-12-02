@@ -481,6 +481,116 @@ RULED_VALUE_SET_MEMBER_REMOVALS = {
 }
 
 
+# Ruled renames of a CodeSystem's or ValueSet's title. Chapter 2C, and THO
+# after it, give the same title to the code systems or value sets of two
+# different tables, and the stock IG template's QA rejects duplicate titles
+# (THO's own build suppresses that check). The project lead chose titles that
+# say what each table is for (2026-12-01), tentatively, pending V2 Management
+# (register item `esc-duplicate-resource-titles`). Keyed by (table, resource
+# type).
+#
+# Only `title` changes. `name` is left as it was, even where it is a
+# duplicate: tooling such as FSH can reference a resource by name, so
+# changing it can break things. Duplicate names are queued as a Jira ticket
+# instead (project lead, 2026-12-02).
+#
+# Deleting an entry restores the chapter's title and changes nothing else.
+TitleRuling = namedtuple("TitleRuling", "title register_item tentative note")
+
+DUPLICATE_TITLES_ITEM = "esc-duplicate-resource-titles"
+
+
+def _tentative_title(table, code_system_title, value_set_title, note):
+    """Rulings renaming a table's CodeSystem and/or ValueSet, pending V2 Management.
+
+    Pass None for a resource whose title stays as it is.
+    """
+    rulings = {}
+    for resource_type, title in (("CodeSystem", code_system_title),
+                                 ("ValueSet", value_set_title)):
+        if title is not None:
+            rulings[(table, resource_type)] = TitleRuling(
+                title, DUPLICATE_TITLES_ITEM, True, note)
+    return rulings
+
+
+RULED_RESOURCE_TITLES = {
+    **_tentative_title(
+        "0065", None, "hl7VS-specimenAction",
+        "Chapter 2C titles the value sets of 0065 and 0287 both "
+        "hl7VS-actionCode. Renamed to match the code system's title."),
+    **_tentative_title(
+        "0287", None, "hl7VS-problem-goalAction",
+        "Chapter 2C titles the value sets of 0065 and 0287 both "
+        "hl7VS-actionCode. Renamed to match the code system's title."),
+    **_tentative_title(
+        "0279", "allowAppointmentSubstitution",
+        "hl7VS-allowAppointmentSubstitution",
+        "Chapter 2C titles the code systems of 0161 and 0279 both "
+        "allowSubstitution, and disambiguates the value sets only by a "
+        "trailing 'Codes'. 0279 is about appointment resources, so both are "
+        "renamed to say so; 0161 keeps allowSubstitution."),
+    **_tentative_title(
+        "0443", "providerInvolvementRole", "hl7VS-providerInvolvementRole",
+        "Chapter 2C names 0286 and 0443 both Provider Role, with the same "
+        "titles. 0443 describes functional involvement with an activity, so "
+        "it is renamed; 0286 keeps providerRole."),
+    **_tentative_title(
+        "0478", "localFormularyStatus", "hl7VS-localFormularyStatus",
+        "Chapter 2C names 0473 and 0478 both Formulary Status, with the same "
+        "titles. 0478 is about the local formulary, so it is renamed; 0473 "
+        "keeps formularyStatus."),
+    **_tentative_title(
+        "0625", "itemAvailability", "hl7VS-itemAvailability",
+        "Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. "
+        "0625 identifies the state of an inventory item, so it is renamed; "
+        "0776 keeps itemStatus."),
+    **_tentative_title(
+        "0406", "participantOrganizationUnitType",
+        "hl7VS-participantOrganizationUnitType",
+        "Chapter 2C titles the code systems of 0406 and 0474 both "
+        "organizationUnitType. Renamed after the chapter's table name, "
+        "Participant Organization Unit Type."),
+    **_tentative_title(
+        "0474", "practitionerOrganizationUnitType",
+        "hl7VS-practitionerOrganizationUnitType",
+        "Chapter 2C titles the code systems of 0406 and 0474 both "
+        "organizationUnitType. Renamed after the chapter's table name, "
+        "Practitioner Organization Unit Type."),
+}
+
+
+def apply_title_ruling(fields, table, resource_type, context):
+    """Apply a ruled rename to *fields*, and return the context to compare with.
+
+    Sets `title` to the ruled title; `name` is deliberately left alone (see
+    RULED_RESOURCE_TITLES). The returned context is *context* plus the ruling's register item, tentative
+    flag and note, so the discrepancies against THO that `changed_fields`
+    records for name and title carry the reason, as concept rulings do. With
+    no ruling, *fields* is unchanged and *context* is returned as is.
+    """
+    ruling = RULED_RESOURCE_TITLES.get((table, resource_type))
+    if ruling is None:
+        return context
+    fields["title"] = ruling.title
+    return {**context, "registerItem": ruling.register_item,
+            "tentative": ruling.tentative or None, "reason": ruling.note}
+
+
+def compare_fields(fields, tho, compared, observe, context, title_context):
+    """`changed_fields`, with name and title compared under *title_context*.
+
+    Name and title come first in both compared lists, so the report order is
+    the same as a single call would give.
+    """
+    title_fields = [f for f in compared if f in ("name", "title")]
+    other_fields = [f for f in compared if f not in ("name", "title")]
+    return (tho_merge.changed_fields(fields, tho, title_fields, observe,
+                                     title_context)
+            + tho_merge.changed_fields(fields, tho, other_fields, observe,
+                                       context))
+
+
 def remove_ruled_members(compose, table, observe, context):
     """Drop the members RULED_VALUE_SET_MEMBER_REMOVALS names for a table.
 
@@ -2603,8 +2713,10 @@ def plan_code_system(record, plan, utg, published_urls=None, snapshot=None,
 
     oid, changed = tho_merge.merge_identifier(
         system.get("Code System OID"), tho, observe, context)
-    changed += tho_merge.changed_fields(
-        fields, tho, tho_merge.COMPARED_CODE_SYSTEM_FIELDS, observe, context)
+    title_context = apply_title_ruling(fields, table, "CodeSystem", context)
+    changed += compare_fields(
+        fields, tho, tho_merge.COMPARED_CODE_SYSTEM_FIELDS, observe, context,
+        title_context)
     if tho and tho_merge.concepts_changed(rows, tho):
         changed.append("concept")
 
@@ -2908,8 +3020,10 @@ def plan_value_set(record, plan, utg, published_urls=None, snapshot=None,
     ruled = ruled_canonical(table)
     if ruled is not None and ruled.withhold_oid and identity["url"] == ruled.url:
         oid = None
-    changed += tho_merge.changed_fields(
-        fields, tho, tho_merge.COMPARED_VALUE_SET_FIELDS, observe, context)
+    title_context = apply_title_ruling(fields, table, "ValueSet", context)
+    changed += compare_fields(
+        fields, tho, tho_merge.COMPARED_VALUE_SET_FIELDS, observe, context,
+        title_context)
     if tho and tho_merge.compose_changed(compose, tho):
         changed.append("compose.include")
 

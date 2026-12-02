@@ -169,6 +169,11 @@ CLASSIFICATION = {
         "Four GP2 tables publishing CMS I/OCE content, if that is what it "
         "is, at HL7 canonicals. The same shape as 0460, which was "
         "realigned once somebody read its own description."),
+    "esc-duplicate-resource-titles": (
+        "wrong-identifier",
+        "Six pairs of tables whose code systems or value sets share a title "
+        "and name. The chapter omits the name that tells them apart; the "
+        "guide publishes tentative renames meanwhile."),
     "esc-concepts-absent-from-chapter": (
         "tho-divergence",
         "Codes THO carries that Chapter 2C does not list, in nine tables. "

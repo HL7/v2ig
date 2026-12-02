@@ -1,6 +1,6 @@
 # Chapter 2C defects, grouped for decision
 
-Review list for V2 Management — 2 open findings.
+Review list for V2 Management — 3 open findings.
 
 This document replaces the blanket policy question `esc-retain-known-errors`. V2 Management ruled on 2026-10-08 that There is no one-size-fits-all answer to reproduce-or-correct. It has to be decided per class of defect and possibly case by case, with individual issues reviewed for decision.
 
@@ -8,7 +8,7 @@ Findings are grouped by class and ordered so the classes needing the cheapest an
 
 ---
 
-## Wrong or missing identifiers (1)
+## Wrong or missing identifiers (2)
 
 The chapter names the wrong thing, or omits a name it needs. A URI that points at the wrong code system is not a typographic matter — it resolves, and it resolves to something else.
 
@@ -35,6 +35,35 @@ Between 2026-11-05 and 2026-11-06 four tables in the GP1/GP2 pair were realigned
 
 ---
 
+### Code systems and value sets that share a title: confirm the tentative renames
+
+**Tables:** 0065, 0161, 0279, 0286, 0287, 0406, 0443, 0473, 0474, 0478, 0625, 0776  
+**Goes to:** V2 Management  
+**Register id:** `esc-duplicate-resource-titles`
+
+*Why this class: Six pairs of tables whose code systems or value sets share a title and name. The chapter omits the name that tells them apart; the guide publishes tentative renames meanwhile.*
+
+Chapter 2C, and THO after it, give the same title to the code systems or value sets of two different tables: hl7VS-actionCode (0065, 0287), allowSubstitution (0161, 0279), formularyStatus (0473, 0478), providerRole (0286, 0443), itemStatus (0625, 0776) and organizationUnitType (0406, 0474). The stock IG template's QA rejects duplicate titles as an error (THO's own build suppresses that check). The project lead retitled one of each pair on 2026-12-01, tentatively: value sets 0065 hl7VS-specimenAction and 0287 hl7VS-problem-goalAction; and code system and value set together for 0279 allowAppointmentSubstitution, 0443 providerInvolvementRole, 0478 localFormularyStatus, 0625 itemAvailability, 0406 participantOrganizationUnitType and 0474 practitionerOrganizationUnitType. Only titles change: name stays as it was, because tooling can reference a resource by name (2026-12-02); duplicate names are Jira ticket J26. The question went to V2 Management by email on 2026-12-01. The renames are RULED_RESOURCE_TITLES in write_utg_xml.py.
+
+**What this guide publishes today:**
+
+- `0065` Specimen Action Code: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 4.0.0 (incremented)
+- `0161` Allow Substitution: CodeSystem + ValueSet published — CS 3.0.0 (held) VS 3.0.0 (held)
+- `0279` Allow Substitution Codes: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 4.0.0 (incremented)
+- `0286` Provider Role: CodeSystem + ValueSet published — CS 3.0.0 (held) VS 3.0.0 (held)
+- `0287` Problem/Goal Action Code: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 4.0.0 (incremented)
+- `0406` Participant Organization Unit Type: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 4.0.0 (incremented)
+- `0443` Provider Role: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 4.0.0 (incremented)
+- `0473` Formulary Status: CodeSystem + ValueSet published — CS 3.0.0 (held) VS 3.0.0 (held)
+- `0474` Practitioner Organization Unit Type: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 4.0.0 (incremented)
+- `0478` Formulary Status: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 4.0.0 (incremented)
+- `0625` Item Status Codes: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 4.0.0 (incremented)
+- `0776` Item Status: CodeSystem + ValueSet published — CS 3.0.0 (held) VS 3.0.0 (held)
+
+**Decision needed:** Confirm each retitling or suggest a better title. 0161 and 0279 most need a view: 0279 as allowAppointmentSubstitution is a guess from its description.
+
+---
+
 ## Where this guide and THO disagree (1)
 
 Both bodies publish something, and they differ. Whatever is decided has to be decided for both, or the two fork.
@@ -53,7 +82,7 @@ Each of these nine tables has codes in THO, flagged v2-table-deprecated 2.9, tha
 
 **What this guide publishes today:**
 
-- `0065` Specimen Action Code: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 3.0.0 (held)
+- `0065` Specimen Action Code: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 4.0.0 (incremented)
 - `0066` Employment Status: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 3.0.0 (held)
 - `0074` Diagnostic Service Section ID: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 3.0.0 (held)
 - `0076` Message Type: CodeSystem + ValueSet published — CS 4.0.0 (incremented) VS 3.0.0 (held)

@@ -20,7 +20,7 @@
 .ri-answered p { margin: 0.35rem 0; }
 </style>
 
-Every finding this guide has already settled, and everything disclosed for completeness: **2,141 values** across **97 groups**. Nothing on this page is asking for anything. What is still open is on [what needs an answer](open-items.html).
+Every finding this guide has already settled, and everything disclosed for completeness: **2,142 values** across **98 groups**. Nothing on this page is asking for anything. What is still open is on [what needs an answer](open-items.html).
 
 This page exists so that any claim the guide makes about the chapter can be checked against the thing that was observed, without reading the pipeline. It is long by design and is meant to be searched rather than read.
 
@@ -403,7 +403,7 @@ artifacts published for it.
 
 ---
 
-### Decided <span class="ri-count">&mdash; 79 groups, 1,596 values</span>
+### Decided <span class="ri-count">&mdash; 80 groups, 1,597 values</span>
 
 A judgement was made and applied. The reasoning is recorded with each group.
 
@@ -1558,6 +1558,17 @@ A judgement was made and applied. The reasoning is recorded with each group.
   <div class="ri-key"><code>SubstanceIdentifier</code></div>
   0451
   <div class="cell">ALL: Used for query of all inventory items</div>
+  <div class="ri-who">THO: <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div></div>
+</div>
+
+#### Concept domains &mdash; Inherited metadata corrected <span class="ri-count">&mdash; 1 item</span>
+
+<div class="ri-blurb">A typo in THO's own metadata for this code system, corrected at the project lead's request (2026-12-01). Listed so the change to THO's text is visible.</div>
+
+<div class="ri-item ri-resolved">
+  <div class="ri-key"><code>description</code></div>
+  —
+  <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div>
   <div class="ri-who">THO: <div class="cell"><span class="absent">&mdash; absent &mdash;</span></div></div>
 </div>
 

@@ -3524,6 +3524,44 @@ ESCALATIONS = [
             "them is not hard and is a viable option.",
     },
     {
+        "id": "esc-duplicate-resource-titles",
+        "who": "V2 Management",
+        "tables": "0065, 0161, 0279, 0286, 0287, 0406, 0443, 0473, 0474, 0478, 0625, 0776",
+        "title": "Code systems and value sets that share a title: confirm the "
+                 "tentative renames",
+        "body":
+            "Chapter 2C, and THO after it, give the same title to the code "
+            "systems or value sets of two different tables: "
+            "<code>hl7VS-actionCode</code> (0065, 0287), "
+            "<code>allowSubstitution</code> (0161, 0279), "
+            "<code>formularyStatus</code> (0473, 0478), "
+            "<code>providerRole</code> (0286, 0443), "
+            "<code>itemStatus</code> (0625, 0776) and "
+            "<code>organizationUnitType</code> (0406, 0474). The stock IG "
+            "template's QA rejects duplicate titles as an error (THO's own "
+            "build suppresses that check). The project lead retitled one of "
+            "each pair on 2026-12-01, tentatively: value sets 0065 "
+            "<code>hl7VS-specimenAction</code> and 0287 "
+            "<code>hl7VS-problem-goalAction</code>; and code system and value "
+            "set together for 0279 <code>allowAppointmentSubstitution</code>, "
+            "0443 <code>providerInvolvementRole</code>, 0478 "
+            "<code>localFormularyStatus</code>, 0625 "
+            "<code>itemAvailability</code>, 0406 "
+            "<code>participantOrganizationUnitType</code> and 0474 "
+            "<code>practitionerOrganizationUnitType</code>. Only titles "
+            "change: <code>name</code> stays as it was, because tooling can "
+            "reference a resource by name (2026-12-02); duplicate names are "
+            "Jira ticket J26. The question went to V2 Management by email "
+            "on 2026-12-01. The renames are "
+            "<code>RULED_RESOURCE_TITLES</code> in "
+            "<code>write_utg_xml.py</code>.",
+        "ask":
+            "Confirm each retitling or suggest a better title. 0161 and 0279 "
+            "most need a view: 0279 as "
+            "<code>allowAppointmentSubstitution</code> is a guess from its "
+            "description.",
+    },
+    {
         "id": "esc-deprecation-review-remaining-tables",
         "who": "Project lead",
         "tables": "0066, 0200, 0207, 0272, 0277, 0278, 0279, 0281, 0291, 0294, 0354, 0359, 0365, 0366, 0367, 0391, 0396, 0418, 0440, 0466, 0474, 0487, 0492, 0544",

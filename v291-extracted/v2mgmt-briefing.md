@@ -6,7 +6,7 @@ We have extracted the whole of Chapter 2C — **799 tables, 5,540 codes** — an
 
 **Since we last met on 28 August, it builds as an implementation guide.** **824 artifacts** — 399 CodeSystems, 424 ValueSets and the concept domains — generate and validate through the IG Publisher, with **zero broken links across 625,068 checked**. You can open it and follow any claim on this page to the evidence behind it. **It is not a published IG** — publication is a status conferred by the HL7 process, and nothing here has been through it.
 
-**It is additive with respect to THO.** We publish at THO's own canonical URLs, so a naive load would silently delete anything THO carries that Chapter 2C is silent about. It does not: **7,588 values that exist only in THO are preserved**, and **734 of 821 artifacts keep THO's existing version number** because nothing about them actually changed.
+**It is additive with respect to THO.** We publish at THO's own canonical URLs, so a naive load would silently delete anything THO carries that Chapter 2C is silent about. It does not: **7,587 values that exist only in THO are preserved**, and **701 of 820 artifacts keep THO's existing version number** because nothing about them actually changed.
 
 The work is destined for **THO**, and it establishes a corrected baseline for v2 terminology there. It was walked through with the **Terminology Infrastructure WG on 21 September**; the canonical URLs and the merge route are agreed, and TSMG settled the one versioning question that was still open.
 
@@ -40,7 +40,7 @@ Each of these could be preserved as a concept property or an extension, but ever
 
 Not table-specific — it applies to all 799, and decides what a FHIR consumer can recover about any of them.
 
-- [The same question for one field, the per-table OID, with what we do today](../vocab-ig/output/open-items.html#gq-chapter-2c-gives-every-table)
+- [The same question for one field, the per-table OID, with what we do today](../vocab-ig/output/evidence.html#gq-chapter-2c-gives-every-table)
 - [What the guide does carry, table by table](../vocab-ig/output/table-index.html)
 
 ## Already settled — here so they are not raised twice
@@ -70,7 +70,7 @@ Our governing requirement has been fidelity — publish exactly what Chapter 2C 
 
 The three instances the argument rests on. The ruling asked for is on the principle, and it reaches every class further down this page.
 
-- [Table 0560, as its own question with what we publish today](../vocab-ig/output/open-items.html#gq-table-0560-a-code-system)
+- [Table 0560, as its own question with what we publish today](../vocab-ig/output/evidence.html#gq-table-0560-a-code-system)
 - [The register: 37 open items, each with its affected tables](../vocab-ig/output/open-items.html)
 
 ### 2. Chapter 2C and THO define the same concept domains differently. THO wins — confirm that.
@@ -188,4 +188,4 @@ Mentioned only so it is on the record that the chapter's published text needed r
 
 **The full detail** is in a register of 37 open items written for V2 Management and TSMG, which lists every affected table. This page is the executive cut; the register has the evidence for each item, and the register itself is now a page in the guide rather than a separate document, so every item can be followed to the artifact it is about. The field-by-field mapping behind the design question is still a separate document and can be circulated on request.
 
-_Generated 2026-11-10 by `tooling/scripts/render_v2mgmt_briefing.py`. Edit the module, not this file._
+_Generated 2026-12-01 by `tooling/scripts/render_v2mgmt_briefing.py`. Edit the module, not this file._

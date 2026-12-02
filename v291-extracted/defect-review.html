@@ -115,13 +115,13 @@ li { margin-bottom: 5px; }
 <div class="brand-sub">Review list for V2 Management</div>
 <a class="top" href="#top">Why this list exists</a>
 <h2>Classes</h2>
-<a href="#wrong-identifier">Wrong or missing identifiers <span class="n">1</span></a>
+<a href="#wrong-identifier">Wrong or missing identifiers <span class="n">2</span></a>
 <a href="#tho-divergence">Where this guide and THO disagree <span class="n">1</span></a>
 </div>
 <div id="main">
 <a id="top"></a>
 <h1>Chapter 2C defects, grouped for decision</h1>
-<p class="sub">Review list for V2 Management &middot; 2 open findings</p>
+<p class="sub">Review list for V2 Management &middot; 3 open findings</p>
 <div class="asks-card">
 <h2 class='plain'>Why this list exists</h2>
 <p>This project asked V2 Management a single policy question: when Chapter 2C publishes something demonstrably wrong, does this IG reproduce it or correct it? The answer, on 2026-10-08, was that <b>There is no one-size-fits-all answer to reproduce-or-correct. It has to be decided per class of defect and possibly case by case, with individual issues reviewed for decision.</b></p>
@@ -129,7 +129,7 @@ li { margin-bottom: 5px; }
 <p>The current-output line under each entry is read from the build's own report, not transcribed, so it is what the guide does today rather than what it did when the finding was written.</p>
 </div>
 <a id="wrong-identifier"></a>
-<h2>Wrong or missing identifiers <span class="n">(1)</span></h2>
+<h2>Wrong or missing identifiers <span class="n">(2)</span></h2>
 <p class="lede">The chapter names the wrong thing, or omits a name it needs. A URI that points at the wrong code system is not a typographic matter &mdash; it resolves, and it resolves to something else.</p>
 <p class="sub"><b>Cost of granting the class:</b> Correct the identifier. Mechanical, but it changes a normative value, so it needs confirming rather than just fixing.</p>
 <div class="item k-esc-gp2-oce-siblings">
@@ -145,6 +145,27 @@ li { margin-bottom: 5px; }
 </ul></div>
 <p class="ask"><b>Decision needed:</b> <b>This is a question for the Financial Management Work Group</b>, which stewards both this vocabulary and the GP1/GP2 segments that use it, rather than for V2 Management. For each of the four: are the codes CMS's, published in the I/OCE specification, in the way 0458, 0459, 0460 and 0467's are? If so each needs an external code system record in THO and a value set composing over it, and this guide should stop publishing a CodeSystem for it &mdash; the same treatment the other four just received. If the codes are genuinely HL7's, nothing changes and this item closes with that on the record. <b>Nothing is being changed for these four in the meantime.</b> They continue to publish a CodeSystem and a ValueSet at their existing canonicals exactly as before, so no answer is urgent and no artifact is at risk while the question is open.</p>
 </div>
+<div class="item k-esc-duplicate-resource-titles">
+<h3>Code systems and value sets that share a title: confirm the tentative renames</h3>
+<p class="tables">0065, 0161, 0279, 0286, 0287, 0406, 0443, 0473, 0474, 0478, 0625, 0776 &middot; goes to V2 Management &middot; <code>esc-duplicate-resource-titles</code></p>
+<p class="sub"><b>Why this class:</b> Six pairs of tables whose code systems or value sets share a title and name. The chapter omits the name that tells them apart; the guide publishes tentative renames meanwhile.</p>
+<p>Chapter 2C, and THO after it, give the same title to the code systems or value sets of two different tables: <code>hl7VS-actionCode</code> (0065, 0287), <code>allowSubstitution</code> (0161, 0279), <code>formularyStatus</code> (0473, 0478), <code>providerRole</code> (0286, 0443), <code>itemStatus</code> (0625, 0776) and <code>organizationUnitType</code> (0406, 0474). The stock IG template's QA rejects duplicate titles as an error (THO's own build suppresses that check). The project lead retitled one of each pair on 2026-12-01, tentatively: value sets 0065 <code>hl7VS-specimenAction</code> and 0287 <code>hl7VS-problem-goalAction</code>; and code system and value set together for 0279 <code>allowAppointmentSubstitution</code>, 0443 <code>providerInvolvementRole</code>, 0478 <code>localFormularyStatus</code>, 0625 <code>itemAvailability</code>, 0406 <code>participantOrganizationUnitType</code> and 0474 <code>practitionerOrganizationUnitType</code>. Only titles change: <code>name</code> stays as it was, because tooling can reference a resource by name (2026-12-02); duplicate names are Jira ticket J26. The question went to V2 Management by email on 2026-12-01. The renames are <code>RULED_RESOURCE_TITLES</code> in <code>write_utg_xml.py</code>.</p>
+<div class="settled"><b>What this guide publishes today</b><ul>
+<li><code>0065</code> Specimen Action Code: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 4.0.0 (incremented)</li>
+<li><code>0161</code> Allow Substitution: CodeSystem + ValueSet published &mdash; CS 3.0.0 (held) VS 3.0.0 (held)</li>
+<li><code>0279</code> Allow Substitution Codes: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 4.0.0 (incremented)</li>
+<li><code>0286</code> Provider Role: CodeSystem + ValueSet published &mdash; CS 3.0.0 (held) VS 3.0.0 (held)</li>
+<li><code>0287</code> Problem/Goal Action Code: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 4.0.0 (incremented)</li>
+<li><code>0406</code> Participant Organization Unit Type: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 4.0.0 (incremented)</li>
+<li><code>0443</code> Provider Role: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 4.0.0 (incremented)</li>
+<li><code>0473</code> Formulary Status: CodeSystem + ValueSet published &mdash; CS 3.0.0 (held) VS 3.0.0 (held)</li>
+<li><code>0474</code> Practitioner Organization Unit Type: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 4.0.0 (incremented)</li>
+<li><code>0478</code> Formulary Status: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 4.0.0 (incremented)</li>
+<li><code>0625</code> Item Status Codes: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 4.0.0 (incremented)</li>
+<li><code>0776</code> Item Status: CodeSystem + ValueSet published &mdash; CS 3.0.0 (held) VS 3.0.0 (held)</li>
+</ul></div>
+<p class="ask"><b>Decision needed:</b> Confirm each retitling or suggest a better title. 0161 and 0279 most need a view: 0279 as <code>allowAppointmentSubstitution</code> is a guess from its description.</p>
+</div>
 <a id="tho-divergence"></a>
 <h2>Where this guide and THO disagree <span class="n">(1)</span></h2>
 <p class="lede">Both bodies publish something, and they differ. Whatever is decided has to be decided for both, or the two fork.</p>
@@ -155,7 +176,7 @@ li { margin-bottom: 5px; }
 <p class="sub"><b>Why this class:</b> Codes THO carries that Chapter 2C does not list, in nine tables. Whether they are retired decides what both bodies publish; the guide applies an interim status meanwhile.</p>
 <p>Each of these nine tables has codes in THO, flagged <code>v2-table-deprecated</code> 2.9, that Chapter 2C does not list at all. It is hard to believe that, for example, <code>0074</code>'s IMG, PAR, PAT and URN really should be missing. Table <code>0191</code> raises a larger question: its text says it was replaced by IANA MIME types after v2.6, so the whole code system and value set may be candidates for retirement. In <code>0223</code>, D <i>Spouse dependent</i> duplicates S <i>Spouse Dependent</i> apart from capitalisation. The question has been sent to V2 Management with the attachment <code>v291-extracted/absent-concepts-v2mgmt-2026-11-24.html</code>.</p>
 <div class="settled"><b>What this guide publishes today</b><ul>
-<li><code>0065</code> Specimen Action Code: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 3.0.0 (held)</li>
+<li><code>0065</code> Specimen Action Code: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 4.0.0 (incremented)</li>
 <li><code>0066</code> Employment Status: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 3.0.0 (held)</li>
 <li><code>0074</code> Diagnostic Service Section ID: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 3.0.0 (held)</li>
 <li><code>0076</code> Message Type: CodeSystem + ValueSet published &mdash; CS 4.0.0 (incremented) VS 3.0.0 (held)</li>

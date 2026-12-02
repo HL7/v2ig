@@ -21,6 +21,7 @@ this file.
 
 1. [Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them](#1) — 0466, 0468, 0469, 0470
 2. [Codes THO carries that Chapter 2C does not list: should they be retired?](#2) — 0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223
+3. [Code systems and value sets that share a title: confirm the tentative renames](#3) — 0065, 0161, 0279, 0286, 0287, 0406, 0443, 0473, 0474, 0478, 0625, 0776
 
 ---
 
@@ -45,6 +46,17 @@ Between 2026-11-05 and 2026-11-06 four tables in the GP1/GP2 pair were realigned
 Each of these nine tables has codes in THO, flagged `v2-table-deprecated` 2.9, that Chapter 2C does not list at all. It is hard to believe that, for example, `0074`'s IMG, PAR, PAT and URN really should be missing. Table `0191` raises a larger question: its text says it was replaced by IANA MIME types after v2.6, so the whole code system and value set may be candidates for retirement. In `0223`, D _Spouse dependent_ duplicates S _Spouse Dependent_ apart from capitalisation. The question has been sent to V2 Management with the attachment `v291-extracted/absent-concepts-v2mgmt-2026-11-24.html`.
 
 **The ask:** For each code: should it really be missing from Chapter 2C, and if so, is it retired and inactive in THO? For 0191: should the code system and value set be retired? **What this guide publishes meanwhile** (the project lead's interim rule, 2026-11-20): where THO says `active`, the guide publishes `deprecated`, which is still active; where THO already says `deprecated`, the guide publishes `retired` with `inactive` true. Leaving them deprecated is the easy path, but retiring them is not hard and is a viable option.
+
+<a id="3"></a>
+
+## 3. Code systems and value sets that share a title: confirm the tentative renames
+
+**Tables:** 0065, 0161, 0279, 0286, 0287, 0406, 0443, 0473, 0474, 0478, 0625, 0776  
+**Goes to:** V2 Management
+
+Chapter 2C, and THO after it, give the same title to the code systems or value sets of two different tables: `hl7VS-actionCode` (0065, 0287), `allowSubstitution` (0161, 0279), `formularyStatus` (0473, 0478), `providerRole` (0286, 0443), `itemStatus` (0625, 0776) and `organizationUnitType` (0406, 0474). The stock IG template's QA rejects duplicate titles as an error (THO's own build suppresses that check). The project lead retitled one of each pair on 2026-12-01, tentatively: value sets 0065 `hl7VS-specimenAction` and 0287 `hl7VS-problem-goalAction`; and code system and value set together for 0279 `allowAppointmentSubstitution`, 0443 `providerInvolvementRole`, 0478 `localFormularyStatus`, 0625 `itemAvailability`, 0406 `participantOrganizationUnitType` and 0474 `practitionerOrganizationUnitType`. Only titles change: `name` stays as it was, because tooling can reference a resource by name (2026-12-02); duplicate names are Jira ticket J26. The question went to V2 Management by email on 2026-12-01. The renames are `RULED_RESOURCE_TITLES` in `write_utg_xml.py`.
+
+**The ask:** Confirm each retitling or suggest a better title. 0161 and 0279 most need a view: 0279 as `allowAppointmentSubstitution` is a guess from its description.
 
 ---
 
