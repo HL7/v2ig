@@ -18,166 +18,94 @@ Everything else relevant to picking up work — paths, build commands, architect
 
 ---
 
-## ACTIVE — 2026-11-30 (session 14: deprecation reviews applied, open items closed; moving to a new mosh-pit)
+## ACTIVE — 2026-12-03 (session 15: standalone vocab IG repo on build.fhir.org; human-friendly titles)
 
-### Read this first: the next session runs somewhere else
+### Where things are
 
-**The vocabulary IG is being split into its own repository** so that HL7's
-auto-IG builder (build.fhir.org) can build it. The user will clear this
-session, make a separate directory for the vocab IG (to become an independent
-public repo, ideally in the HL7 org), and **start a new mosh-pit** to continue
-there. **This journal stays in the v2ig repo** (`/workspace/JOURNAL.md` in the
-old pit). The new pit picks up from this ACTIVE section; if the new pit cannot
-see this file, the user will copy it across.
+- **Two repos now.** Tooling stays in v2ig (`dev/v291-vocabulary-ig`, pushed
+  2026-12-03 at `7db3d000`). The publishable IG lives in
+  **https://github.com/mfaughn/v2vocabIG** (local `/workspace/v2vocabIG`,
+  `main`, pushed at `5c134fa`), with the FHIR IG Builder app installed. CI
+  output: `https://build.fhir.org/ig/mfaughn/v2vocabIG` (log at
+  `.../branches/main/build.log`; a failed run writes `.../failure/build.log`).
+- **To publish a change:** edit and build in v2ig, then
+  `python3 tooling/scripts/sync_vocab_ig_repo.py` (runs the chain, replaces
+  `ig.ini` + `input/` in v2vocabIG), commit there, push. Never edit
+  v2vocabIG's `ig.ini`/`input/` by hand.
+- **First CI build after the fixes was pushed 2026-12-03 ~21:10 UTC.** Check
+  its result first thing (the session ended before it finished). The last
+  local CI-mode build: 0 broken links, 388 errors = 380 code system/value set
+  pairs sharing a title (accepted, the user does not care), 2 template
+  `path-image-source` (upstream), 4 OCE/v2-0467 (known), and 2 narrative
+  errors since fixed (`7db3d000`).
+- **Reproduce CI locally:** `input-cache/publisher.jar` is now 3.0.8 (old one
+  at `publisher-2.1.1.jar.bak`); run it from v2vocabIG with `-auto-ig-build
+  -package-cache-folder <dir> -tx https://tx.fhir.org -target
+  https://build.fhir.org/ig/mfaughn/v2vocabIG/ -no-sushi`, 12 GB heap, ~11 min.
+  CI rejects `fhir.base.template` (HL7 security notice 2026-03); the IG uses
+  `fhir2.base.template`.
 
-**Things the new pit needs that are NOT in git** (about 760 MB, all
-gitignored, present only in the old container's `/workspace`):
+### Standing reminders: ASK EVERY SESSION
 
-| Path | Size | What it is |
+1. **Has the user raised terminology name uniqueness at TSMG?** (Should UTG
+   require CodeSystem/ValueSet names to be unique, within type or globally?
+   Evidence: Jira record J26, 36 duplicate-name groups.) Keep asking until
+   they say yes.
+2. **Any replies from V2 Management** on the two emails (below)?
+
+### Waiting on others before the finish line
+
+| From | What | Where it's tracked |
 |---|---|---|
-| `tho-r5/` | 69 MB | THO 7.3.0 snapshot, the merge baseline |
-| `UTG/` | 365 MB | UTG checkout (inherited versions, concept ids) |
-| `v291-extracted/vocabulary/` | 4 MB | The Chapter 2C extraction corpus (from the Word docs) |
-| `input-cache/` | 318 MB | `publisher.jar` and caches |
-| `vocab-ig/input-cache/` | 7 MB | IG input cache |
-| `v291-extracted/absent-concepts-v2mgmt-2026-11-24.html` | 28 KB | The V2 Management email attachment |
+| V2 Management | Reply: should the THO codes Chapter 2C omits (0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223) be retired? Email sent 2026-11-24/30 | register `esc-concepts-absent-from-chapter` (interim statuses published) |
+| V2 Management | Reply: confirm the tentative retitlings of six duplicate-titled pairs; 0161/0279 most need names. Email sent 2026-12-01 (its claim that THO's build would error was wrong; THO's template suppresses that check) | register `esc-duplicate-resource-titles` |
+| Financial Management WG | Are 0466, 0468, 0469, 0470 CMS I/OCE content? | register `esc-gp2-oce-siblings`, Jira J25 |
+| Recipient of the user's v2-4000 email | What is THO's v2-4000 and why does it exist? | Jira J28 |
+| Frank | Full text of 15 truncated value set descriptions | Jira J1 |
+| TSMG | OIDs for new artifacts (J2); PHIN VADS homes (J6, then J24); name uniqueness policy (J26) | Jira records |
 
-Either mount the old `/workspace` in the new pit, or copy these. The vocab IG's
-resources are **generated** by tooling in v2ig (`tooling/scripts/`), so the new
-repo cannot regenerate anything on its own.
+### Decisions still with the user
 
-**Recommended shape (agreed in principle, not built):** the new repo holds only
-the publishable IG (`ig.ini` at the root, `input/` with the staged resources
-and pages, about 11 MB), regenerated from v2ig by a sync script still to be
-written. Tooling stays in v2ig. The user has not explicitly chosen this over
-moving the tooling; confirm before building it.
+- E2 rewrite or drop the stale V2 Management briefing prose
+  (`render_v2mgmt_briefing.py`); E3 re-merge against a newer THO than 7.3.0
+  before submission (on hold); E4 upstream reports (on hold); E6 the
+  structural workstream's untracked files.
+- OK to read Jira createmeta (contacts jira.hl7.org) before filing the 29
+  tickets, which wait until the IG is done.
 
-**What the auto-builder needs** (checked 2026-11-30 against
-github.com/FHIR/auto-ig-builder):
-- `ig.ini` at the repo root of the branch (v2ig has none at its root, which is
-  why it cannot be used as is)
-- a public repo with the FHIR IG Builder GitHub app (already enabled for
-  HL7/v2ig, so likely available in the HL7 org)
-- branch names without `/`
-- the staged resources committed (they are gitignored here)
-- resources: CI gives 19 GB heap and a 10-hour deadline; our build needs 12 GB
-  and 18 minutes, so it fits
-- output at `https://build.fhir.org/ig/<org>/<repo>/branches/<branch>`
+### Our own remaining work
 
-A CI build is a preview, not a publication; formal publication is HL7's
-publication request process, and the content's real destination is THO.
-
-### Standing reminder: ASK EVERY SESSION (added 2026-12-02)
-
-**Nag the user to raise terminology name uniqueness at a TSMG meeting**: should
-UTG require `CodeSystem.name` / `ValueSet.name` to be unique (within type, or
-globally)? 36 same-type duplicate-name groups exist across THO + this IG; the
-evidence is Jira ticket record J26 (`future_jira_tickets.py`). Keep asking
-until the user says it has been raised.
-
-**Second V2 Management email (duplicate titles) was SENT 2026-12-01**; it
-claimed the duplicates would error in THO's build, which is wrong (THO's
-template suppresses that QA check). Register item
-`esc-duplicate-resource-titles` is open, awaiting the reply.
-
-### Titles (2026-12-03)
-
-Every CodeSystem/ValueSet title is now human-friendly (`vocabulary_titles.py`,
-applied by `apply_human_title` in `write_utg_xml.py`); names never change.
-Decisions: `docs/review_titles_decisions.md`; register item
-`esc-human-friendly-titles` (answered). THO's v2-0524 is republished as Order
-Sequence Condition by the new `import_tho_resources.py` step (first resource
-this IG publishes without a Chapter 2C table). Only 2 of 820 artifacts keep
-THO's version now (0657, left alone). Jira J26-J31 added.
-
-### V2 Management email: SENT (confirmed by the user 2026-11-30)
-
-The email asking whether the codes THO carries that Chapter 2C omits (0065,
-0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223, and 0191 as a whole) should
-be retired has been sent; stop asking. Now waiting on the committee's
-reply. The register item `esc-concepts-absent-from-chapter` stays open until
-it arrives; the IG publishes the interim statuses meanwhile. Attachment:
-`v291-extracted/absent-concepts-v2mgmt-2026-11-24.html`.
-
-### Queued for after the handoff, in order
-
-1. ~~Ask about the email~~ (sent, 2026-11-30).
-2. **Set up the split:** confirm the repo shape with the user, write the sync
-   script (v2ig staged tree -> new repo), update the relative links into
-   `../vocab-ig/output` in the briefings, review pages and two tests to point
-   at the build.fhir.org URL. Pushing anything, or creating the repo, needs
-   the user's go-ahead.
-   **Done 2026-12-01, except the relinking:** standalone repo
-   https://github.com/mfaughn/v2vocabIG (local `/workspace/v2vocabIG`), fed by
-   `tooling/scripts/sync_vocab_ig_repo.py`. CI rejected `fhir.base.template`
-   as untrusted (HL7 security notice, March 2026), so the IG now uses
-   `fhir2.base.template`. `input-cache/publisher.jar` is now 3.0.8 (the old
-   one is kept as `publisher-2.1.1.jar.bak`). Reproduce CI locally by adding
-   `-auto-ig-build -package-cache-folder <dir> -target
-   https://build.fhir.org/ig/mfaughn/v2vocabIG/`. Last CI-mode build: 0
-   broken links, 14 errors (2 `path-image-source` from the template,
-   upstream; 8 duplicate titles inherited from THO 7.3.0, user to decide; 4
-   OCE/v2-0467). The designation.language errors are gone. Menu dropdowns
-   point at their first child page (the template rejects `#`, and its
-   suggested `menu.html` does not exist).
-3. ~~Fix the conceptdomains narrative error~~ **Dropped by the user
-   (2026-11-30):** the narrative never transfers to THO, so the error does not
-   matter. Do not spend time on it.
-   *Note 2026-12-01:* the fix was made anyway (commit 17764d49) by a session
-   that had read the journal before this ruling landed: the inherited
-   narrative is now dropped in `generate_concept_domains.py`. Offered to the
-   user for revert.
-4. **Rebuild** (`--publish`, ~18 min). Run 9 (2026-11-30) predates the 0291
-   value set change and the 0956 suppression.
-5. **Draft the independent-review brief** if the user wants it: a fresh
-   session without this journal or the register, given the built IG,
-   Chapter 2C and THO, asked to find where the IG misrepresents the chapter or
-   damages THO content; optionally a second model for diversity; a human
-   checks the important findings.
-6. **Decisions still with the user:** E2 rewrite or drop the stale V2
-   Management briefing prose (`render_v2mgmt_briefing.py`, counts current);
-   E3 re-merge against a newer THO than 7.3.0 before submission (on hold,
-   B4); E4 upstream reports (on hold); E6 the structural workstream's untracked
-   files, including `render_metrics_summary.py`.
-7. **Push** when the user says (branch is ahead of origin; see git).
+1. Point the briefings, review pages and two tests that link to
+   `../vocab-ig/output` at the build.fhir.org URL.
+2. Apply V2 Management's answers when they arrive (rulings are tentative and
+   keyed to the open register items).
+3. THO submission via the UTG process once the waits above clear.
 
 ### Where the corpus is
 
 | | |
 |---|---|
 | Tables | 798 |
-| CodeSystems / ValueSets | 397 / 423 |
-| Needs-decision | **0** (0956 deferred and withheld by ruling) |
-| Withheld on a ruling | 17 |
-| Tentative overrides | 0 (0292 confirmed, now a ruled reclassification) |
-| Register | 60 items: **2 open** (`esc-gp2-oce-siblings`, `esc-concepts-absent-from-chapter`), 58 answered |
-| General questions | all 7 answered |
-| Future Jira tickets | 25 records (J1-J25), 23 to file; none are filed until the IG is done |
-| Tests | **636 pass**, 1 skips |
-| Last build | run 9, 2026-11-30: 17.8 min, 0 broken links, 3,290 errors (designation.language, tx.fhir.org cache/timeouts, 4 OCE systems, 1 conceptdomains narrative) |
+| CodeSystems / ValueSets | 397 / 423, + conceptdomains, + 2 imported (v2-0524 CS/VS) |
+| Register | 62 items: **3 open** (above), 59 answered |
+| Future Jira tickets | 31 records (J1-J31), 29 to file |
+| Tests | 652 pass, 1 skips |
+| Versions | only 2 of 820 keep THO's version (0657, left alone); every title changed |
 
-### Mechanisms added this session (in `write_utg_xml.py` unless noted)
+### Mechanisms added this session
 
-- **`RULED_CONCEPT_STATUSES`** keyed by (table, code): status, `inactive`
-  (only ever with `retired`), `drop_deprecated`, register item, `tentative`,
-  and a `note` that the merge report and ledger show. Tests: settled rulings
-  name answered items, tentative ones name open items.
-- **The ellipsis rule** (`concept_ruling`): an ellipsis (`...`, `…`) that THO
-  carries and Chapter 2C does not list is retired and inactive. A
-  chapter-listed ellipsis keeps the chapter's status (0418, 0466 stay
-  deprecated; J22, J23 retire them later).
-- **`RULED_VALUE_SET_MEMBER_REMOVALS`**: 0291's enumerated value set no longer
-  lists the retired `…`.
-- **`future_jira_tickets.py`**: one record per ticket with the Jira REST
-  fields; `render_future_jira_tickets.py` regenerates the table in
-  `vocabulary-future-corrections.md` (never edit it by hand) and
-  `v291-extracted/future-jira-tickets.json` (payloads). Project `UP` assumed
-  from UP-901; issue type and HL7 custom fields unknown until createmeta is
-  read, which needs the user's OK (it contacts jira.hl7.org).
-- **Register `resolution.by_table`**: per-table decision lines; the table
-  ledger prefers them, lists each table's Jira tickets with their conditions,
-  and has jump lists for "Future Jira ticket queued" and "Waiting on someone
-  outside this IG".
+- **`vocabulary_titles.py`** (applied by `apply_human_title` in
+  `write_utg_xml.py`): rules + `TITLE_OVERRIDES`, `PLURAL_CODES_TABLES`,
+  `NO_CODE_TABLES`, `V2_SUFFIX`, `LEFT_ALONE`. Names never change. Tests
+  forbid same-type duplicate titles, and same-type matches against THO apart
+  from an accepted list.
+- **`RULED_RESOURCE_TITLES`** (tentative retitlings, register
+  `esc-duplicate-resource-titles`) runs after the human-title rule.
+- **`import_tho_resources.py`** (build step): republishes THO resources
+  Chapter 2C lacks (`RULED_IMPORTS`; only v2-0524 so far), title changed,
+  narrative dropped, staged to `input/resources/imported/`.
+- **`sync_vocab_ig_repo.py`**: v2ig -> v2vocabIG.
+- conceptdomains: inherited narrative dropped; "abd" typo fixed.
 
 ### The stance (from the user, emphatically)
 
@@ -208,6 +136,12 @@ it arrives; the IG publishes the interim statuses meanwhile. Attachment:
 - **`write_utg_xml.py --table NNNN` overwrites `utg-write-report.json` with
   that one table**; run the full build afterwards.
 - **`git add -A tooling/scripts/` sweeps in structural-workstream files.**
+- **The template's QA flags any two resources with the same title, across
+  types**; THO suppresses that check, CI can't. Only same-type collisions
+  matter to the user.
+- **THO has no "major" version**; say "version change".
+- **Imported or inherited THO narrative marked `generated` is a publisher
+  error**; drop `text` and let the publisher generate it.
 - **The link-check tests** compare against the last *published* build, so
   they fail after a change that moves an anchor until the next `--publish`.
 
@@ -225,6 +159,36 @@ Six untracked files belong to the **structural** workstream: three
 and `vocabulary-comparison-report.html`.
 
 ## Session History
+
+## 2026-11-30 → 2026-12-03 — Session 15: standalone repo, CI fixed, human-friendly titles
+
+**The split.** The user chose the publishable-only shape: v2vocabIG holds
+`ig.ini` + `input/`, regenerated by `sync_vocab_ig_repo.py`; tooling stays in
+v2ig. The first CI build failed in 5 s: `fhir.base.template` is untrusted
+since HL7's March 2026 security notice (a malicious npm package was published
+under that name). Moved to `fhir2.base.template`; upgraded the local publisher
+to 3.0.8 so CI could be reproduced. New 3.x QA checks then surfaced: menu
+dropdown `href="#"` (the suggested `menu.html` doesn't exist, so dropdowns
+point at their first child page), generated narratives, and duplicate titles.
+
+**Duplicate titles became a title review.** Six pairs of tables share a
+code system or value set title. The user retitled one of each (tentative,
+emailed to V2 Management). Names were changed too, then reverted: `name` is
+only changed to fix a known problem, because FSH and other tools can
+reference by name; duplicate names became Jira J26 and a TSMG question. The
+user then asked for human-friendly titles throughout; the review
+(`docs/review_titles.md`) and their decisions
+(`docs/review_titles_decisions.md`) drove `vocabulary_titles.py`. The
+template's duplicate check turned out to compare across types and to be
+suppressed in THO's own build; the user accepts code system/value set pairs
+sharing a title.
+
+**Also:** a session that had read the journal before the user's 11-30
+"drop the narrative fix" ruling fixed it anyway; the user later approved
+letting the publisher generate it. V2-0524 is the first THO resource this IG
+republishes without a Chapter 2C table. Jira J26-J31 added (J27: table 0396
+should list every THO code system, with the HL7nnnn and ISO families broken
+out).
 
 ## 2026-11-24 → 2026-11-30 — Session 14: two deprecation reviews applied, the open items closed, and a move to a new repo
 
