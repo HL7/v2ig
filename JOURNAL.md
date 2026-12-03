@@ -80,6 +80,16 @@ claimed the duplicates would error in THO's build, which is wrong (THO's
 template suppresses that QA check). Register item
 `esc-duplicate-resource-titles` is open, awaiting the reply.
 
+### Titles (2026-12-03)
+
+Every CodeSystem/ValueSet title is now human-friendly (`vocabulary_titles.py`,
+applied by `apply_human_title` in `write_utg_xml.py`); names never change.
+Decisions: `docs/review_titles_decisions.md`; register item
+`esc-human-friendly-titles` (answered). THO's v2-0524 is republished as Order
+Sequence Condition by the new `import_tho_resources.py` step (first resource
+this IG publishes without a Chapter 2C table). Only 2 of 820 artifacts keep
+THO's version now (0657, left alone). Jira J26-J31 added.
+
 ### V2 Management email: SENT (confirmed by the user 2026-11-30)
 
 The email asking whether the codes THO carries that Chapter 2C omits (0065,

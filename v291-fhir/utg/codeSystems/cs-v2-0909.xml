@@ -12,7 +12,7 @@
   </identifier>
   <version value="4.0.0"/>
   <name value="PatientResultsReleaseCategorizationScheme"/>
-  <title value="patientResultsReleaseCategorizationScheme"/>
+  <title value="Patient Results Release Categorization Scheme"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

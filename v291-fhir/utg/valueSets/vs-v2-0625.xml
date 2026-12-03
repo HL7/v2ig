@@ -9,7 +9,7 @@
   </identifier>
   <version value="4.0.0"/>
   <name value="Hl7VSItemStatusCodes"/>
-  <title value="hl7VS-itemAvailability"/>
+  <title value="Item Availability"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

@@ -7,7 +7,7 @@ The rule this guide follows, and what this page reports on:
 
 > Where THO has content and Chapter 2C has no opinion, **THO's content survives**. Where both have something and they differ, the **chapter wins** and the disagreement is recorded.
 
-Everything below is measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,478 observations in total.
+Everything below is measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 9,270 observations in total.
 
 ### Kept from THO
 
@@ -33,10 +33,11 @@ Content THO publishes that Chapter 2C says nothing about. Without the merge each
 
 Both carry a value and the two differ by more than whitespace. The chapter's value is published, because publishing the chapter is what this guide is for, and the disagreement is listed here so that it is a decision rather than an accident.
 
-**687 in total.**
+**1,479 in total.**
 
 | What | Count | Tables |
 |---|---:|---|
+| Resource titles where the chapter and THO disagree | 796 | 412 |
 | Concept status where the chapter and THO disagree<br/><span class="tl-note">Most of these are codes THO still marks 'N' -- new, in some past release -- that the 2.9.1 chapter no longer flags, so ours reads 'active'.</span> | 263 | 26 |
 | Concept status set by ruling<br/><span class="tl-note">Individual concepts whose status a ruling decides, from the 2026-11-20 deprecation review. Entries marked tentative follow the interim rule while V2 Management is asked.</span> | 141 | 31 |
 | Concept comments where the chapter and THO disagree | 98 | 23 |
@@ -44,7 +45,7 @@ Both carry a value and the two differ by more than whitespace. The chapter's val
 | Concepts marked inactive by ruling<br/><span class="tl-note">Retired by a ruling in RULED_CONCEPT_STATUSES, so they carry the FHIR `inactive` property set to true. THO does not mark them.</span> | 38 | 16 |
 | Value set member displays where the chapter and THO disagree | 36 | 4 |
 | Deprecation markers removed by ruling<br/><span class="tl-note">THO says these were deprecated in 2.9. A ruling says they never were, so the marker is not published.</span> | 23 | 2 |
-| Resource titles where the chapter and THO disagree | 15 | 9 |
+| Resource titles where the chapter and THO disagree | 11 | 11 |
 | Descriptions differing only in punctuation<br/><span class="tl-note">Same words in the same order; only punctuation or spacing moved. The chapter's text is published and no version is incremented, which is the versioning policy's editorial-correction carve-out applied as far as a program honestly can. Recorded so the waiver can be reversed in one place if TSMG rules otherwise.</span> | 10 | 5 |
 | Definitions where the chapter and THO disagree<br/><span class="tl-note">Both carry a definition and they differ. The chapter's wins, because this guide publishes the chapter.</span> | 6 | 5 |
 | Purposes where the chapter and THO disagree<br/><span class="tl-note">The purpose is generated from the table number and name, so a difference here is a disagreement about the table's name.</span> | 3 | 3 |
@@ -89,11 +90,11 @@ The one rule behind these numbers that used to rest on a judgement rather than a
 
 | Outcome | Count |
 |---|---:|
-| codeSystem: incremented | 83 |
-| codeSystem: unchanged, THO's version kept | 314 |
+| codeSystem: incremented | 396 |
+| codeSystem: unchanged, THO's version kept | 1 |
 | valueSet: first publication at 1.0.0 | 9 |
-| valueSet: incremented | 27 |
-| valueSet: unchanged, THO's version kept | 387 |
+| valueSet: incremented | 413 |
+| valueSet: unchanged, THO's version kept | 1 |
 
 ### The artifacts THO has and this guide does not
 

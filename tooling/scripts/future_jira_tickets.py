@@ -349,6 +349,71 @@ TICKETS = [
                 "0959"],
         register_item="esc-duplicate-resource-titles",
         source="Project lead, 2026-12-02"),
+    _ticket(
+        "J27",
+        "Table 0396: list every code system in THO, and break out the HL7nnnn "
+        "and ISO families into their own code systems",
+        "Table 0396 (Coding System) should have an entry for every code "
+        "system that exists in THO, HL7-defined and external alike; today it "
+        "does not.\n\n"
+        "Some of 0396's content should also move into separate code systems. "
+        "The main case is `HL7nnnn`, a single code standing for every v2 "
+        "table. Instead there should be a code system that enumerates the v2 "
+        "tables (HL70001, HL70002, ...), and a 0396 value set whose "
+        "compose includes both the 0396 code system and that new code "
+        "system. The ISO standard codes are a similar case: either a "
+        "separate code system included the same way, or enumerated directly "
+        "in 0396; either could work.",
+        tables=["0396"],
+        source="Project lead, 2026-12-03",
+        condition="After this IG is prepared."),
+    _ticket(
+        "J28",
+        "Possibly retire THO's CodeSystem and ValueSet v2-4000",
+        "THO publishes CodeSystem and ValueSet `v2-4000` (title "
+        "`name-addressRepresentation`), which duplicate table 0465 "
+        "(Name/Address Representation) in name and title. There is no table "
+        "4000 in Chapter 2C. The V2.9.1 vocabulary IG retitled 0465 and left "
+        "v2-4000 alone. Retire v2-4000 if it turns out to have no purpose.",
+        tables=["0465"],
+        source="Project lead, 2026-12-03",
+        condition="Waiting on the reply to the project lead's email asking "
+                  "what v2-4000 is and why it exists."),
+    _ticket(
+        "J29",
+        "Retire CodeSystem and ValueSet v2-0657 (Device Type)",
+        "Table 0657 is an example, not a usable code system. Anything bound "
+        "to it should bind to a concept domain instead (an extension will "
+        "support binding to a concept domain). The V2.9.1 vocabulary IG "
+        "leaves both resources unchanged meanwhile.",
+        tables=["0657"],
+        source="Project lead, 2026-12-03"),
+    _ticket(
+        "J30",
+        "Retire CodeSystem v2-0191, and retire ValueSet v2-0191 or point it "
+        "at the MIME types code system",
+        "Table 0191 (Type of Referenced Data) was replaced by IANA MIME types "
+        "after v2.6. Retire the code system; then either retire the value "
+        "set or redirect its compose to the MIME types code system. (V2 "
+        "Management has also been asked whether 0191 should be retired; see "
+        "register item esc-concepts-absent-from-chapter.)",
+        tables=["0191"],
+        register_item="esc-concepts-absent-from-chapter",
+        source="Project lead, 2026-12-03"),
+    _ticket(
+        "J31",
+        "Review CodeSystem and ValueSet v2-0682 (Sterilization Device "
+        "Status) against ValueSet v2-0962 (Device Status)",
+        "ValueSet v2-0962 (Device Status) draws on FHIR's "
+        "`http://hl7.org/fhir/device-status`, while table 0682 carries its "
+        "own v2 code system for device status. 0682's context is specific "
+        "(the state of a sterilization device, used in the SCD segment), "
+        "which argues for keeping it; the V2.9.1 vocabulary IG retitled it "
+        "Sterilization Device Status. Decide whether to keep 0682 as it is, "
+        "point ValueSet v2-0682's compose at ValueSet v2-0962, or retire "
+        "0682.",
+        tables=["0682", "0962"],
+        source="Project lead, 2026-12-03"),
 ]
 
 

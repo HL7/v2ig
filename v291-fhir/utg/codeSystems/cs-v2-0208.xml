@@ -12,7 +12,7 @@
   </identifier>
   <version value="4.0.0"/>
   <name value="QueryResponseStatus"/>
-  <title value="queryResponseStatus"/>
+  <title value="Query Response Status"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

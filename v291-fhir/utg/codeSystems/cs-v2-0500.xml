@@ -10,9 +10,9 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.16.840.1.113883.18.324"/>
   </identifier>
-  <version value="3.0.0"/>
+  <version value="4.0.0"/>
   <name value="ConsentDisclosureLevel"/>
-  <title value="consentDisclosureLevel"/>
+  <title value="Consent Disclosure Level"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

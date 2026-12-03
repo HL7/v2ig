@@ -9,7 +9,7 @@
   </identifier>
   <version value="4.0.0"/>
   <name value="Hl7VSYesNoIndicator"/>
-  <title value="hl7VS-yes-no-Indicator"/>
+  <title value="Yes/No Indicator"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

@@ -38,6 +38,9 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 SOURCE_UTG = PROJECT_ROOT / "v291-fhir" / "utg"
 SOURCE_CONCEPT_DOMAINS = PROJECT_ROOT / "v291-fhir" / "CodeSystem-conceptdomains.json"
+# THO resources republished without a Chapter 2C table; see
+# import_tho_resources.py. JSON, unlike the corpus.
+SOURCE_IMPORTED = PROJECT_ROOT / "v291-fhir" / "imported"
 STAGE_ROOT = PROJECT_ROOT / "vocab-ig" / "input" / "resources"
 INDEX_PAGE = PROJECT_ROOT / "vocab-ig" / "input" / "pagecontent" / "index.md"
 
@@ -84,6 +87,20 @@ def stage_concept_domains(check_only: bool) -> None:
         shutil.rmtree(target_dir)
     target_dir.mkdir(parents=True)
     shutil.copy2(SOURCE_CONCEPT_DOMAINS, target_dir / SOURCE_CONCEPT_DOMAINS.name)
+
+
+def stage_imported(check_only: bool) -> int:
+    """Mirror the imported THO resources into their own directory; return the count."""
+    files = sorted(SOURCE_IMPORTED.glob("*.json")) if SOURCE_IMPORTED.is_dir() else []
+    if check_only:
+        return len(files)
+    target = STAGE_ROOT / "imported"
+    if target.exists():
+        shutil.rmtree(target)
+    target.mkdir(parents=True)
+    for path in files:
+        shutil.copy2(path, target / path.name)
+    return len(files)
 
 
 def describe_concept_domains() -> str:
@@ -143,7 +160,10 @@ def main() -> None:
     stage_concept_domains(args.check)
     print(f"  {'conceptdomains':16} 1   — {describe_concept_domains()}")
 
-    total = sum(counts.values()) + 1
+    imported = stage_imported(args.check)
+    print(f"  {'imported':16} {imported}   — THO resources without a Chapter 2C table")
+
+    total = sum(counts.values()) + 1 + imported
     print(f"  {'total':16} {total}")
 
     check_index_page_counts(

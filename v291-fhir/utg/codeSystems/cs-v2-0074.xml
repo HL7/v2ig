@@ -12,7 +12,7 @@
   </identifier>
   <version value="4.0.0"/>
   <name value="DiagnosticServiceSectionId"/>
-  <title value="diagnosticServiceSectionId"/>
+  <title value="Diagnostic Service Section ID"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

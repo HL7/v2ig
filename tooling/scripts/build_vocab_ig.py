@@ -82,6 +82,14 @@ STEPS = [
                "every later page is built from.",
     },
     {
+        "name": "import_tho_resources",
+        "produces": {"imported"},
+        "consumes": set(),
+        "why": "Copies the few THO resources this IG republishes without a "
+               "Chapter 2C table (RULED_IMPORTS). Reads only the THO "
+               "snapshot, so it can run any time before staging.",
+    },
+    {
         "name": "render_tho_merge_page",
         "produces": {"page-tho-merge"},
         "consumes": {"fill-report"},
@@ -112,7 +120,7 @@ STEPS = [
     {
         "name": "stage_vocab_ig",
         "produces": {"staged-ig"},
-        "consumes": {"resources", "concept-domains"},
+        "consumes": {"resources", "concept-domains", "imported"},
         "why": "Copies resources into vocab-ig/input and self-checks the "
                "counts on index.md. Last, so index.md counts what is really "
                "there.",

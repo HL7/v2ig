@@ -67,8 +67,10 @@ has been through it.</p>
 <p><b>It is additive with respect to THO.</b> We publish at THO's own canonical
 URLs, so a naive load would silently delete anything THO carries that
 Chapter 2C is silent about. It does not: <b>7,587 values that exist only in THO
-are preserved</b>, and <b>701 of 820 artifacts keep THO's existing version
-number</b> because nothing about them actually changed.</p>
+are preserved</b>. Only <b>2 of 820 artifacts keep THO's existing version
+number</b>: every other title was rewritten to be readable (proper
+capitalization and spacing, no <code>hl7VS-</code> prefix), and any change is a
+version change.</p>
 
 <p>The work is destined for <b>THO</b>, and it establishes a corrected baseline
 for v2 terminology there. It was walked through with the <b>Terminology

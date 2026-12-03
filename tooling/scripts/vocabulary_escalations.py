@@ -3562,6 +3562,52 @@ ESCALATIONS = [
             "description.",
     },
     {
+        "id": "esc-human-friendly-titles",
+        "who": "Project lead",
+        "tables": "0002, 0006, 0008, 0085, 0091, 0100, 0103, 0104, 0123, 0127, 0130, 0131, 0148, 0150, 0159, 0162, 0163, 0177, 0178, 0179, 0181, 0185, 0191, 0200, 0206, 0207, 0209, 0215, 0220, 0223, 0227, 0242, 0247, 0270, 0272, 0292, 0298, 0324, 0325, 0332, 0334, 0339, 0350, 0366, 0369, 0376, 0377, 0394, 0395, 0397, 0415, 0422, 0425, 0430, 0431, 0433, 0437, 0442, 0458, 0460, 0465, 0467, 0468, 0487, 0489, 0504, 0517, 0520, 0534, 0535, 0540, 0553, 0618, 0657, 0682, 0719, 0739, 0755, 0757, 0759, 0820, 0895, 0906, 0907, 0916, 0936, 0937, 0938, 0939, 0940, 0942, 0948, 0952, 0955, 0958, 0959, 0961, 0962",
+        "title": "Human-friendly titles for every code system and value set",
+        "body":
+            "Chapter 2C's symbolic names, which THO uses as titles, are "
+            "identifiers rather than titles: <code>hl7VS-acknowledgmentCode</code>, "
+            "<code>religion2</code>, <code>PHVS_Industry_CDC_Census2010</code>, "
+            "and several with typos. Some also collide with v3 resources of the "
+            "same type in THO once spacing is ignored.",
+        "ask":
+            "Should titles be rewritten for people to read, and how?",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Title review (docs/review_titles.md, decisions in "
+                     "docs/review_titles_decisions.md)",
+            "date": "2026-12-03",
+            "ruling": "Every title gets proper capitalization and spacing, "
+                      "regardless of Chapter 2C, and value set titles drop the "
+                      "<code>hl7VS-</code> prefix. <code>name</code> never "
+                      "changes. A code system and value set may share a title; "
+                      "same-type collisions with non-v2 resources get a "
+                      "&ldquo;(v2)&rdquo; suffix. Twelve tables end in "
+                      "&ldquo;Codes&rdquo;, thirty-three drop "
+                      "&ldquo;Code&rdquo;; individual titles were chosen where "
+                      "the table name and symbolic name disagree. CodeSystem "
+                      "and ValueSet 0657 and ValueSet 0719 are left alone. "
+                      "THO's v2-0524, not in Chapter 2C, is republished as "
+                      "Order Sequence Condition so that 0504 can be Sequence "
+                      "Condition. Every changed title is a version change.",
+            "effect": "<code>vocabulary_titles.py</code>, applied by "
+                      "<code>apply_human_title</code> in "
+                      "<code>write_utg_xml.py</code>; the 0524 import is "
+                      "<code>import_tho_resources.py</code>. Jira tickets "
+                      "J27-J31 added.",
+            "by_table": {
+                "0465": "Retitled Name/Address Representation; THO's v2-4000 duplicates it and is left alone (Jira J28, possible retirement).",
+                "0504": "Sequence Condition. THO's v2-0524 is republished by this IG as Order Sequence Condition.",
+                "0657": "Left alone; Jira J29 to retire the code system and value set (an example, not a usable code system).",
+                "0682": "Sterilization Device Status (0682's context is specific); Jira J31 to review it against 0962.",
+                "0719": "Left alone: a retired value set superseded by v3-ActInformationSensitivityPolicy.",
+                "0191": "Type of Referenced Data; Jira J30 to retire it or point it at MIME types.",
+            },
+        },
+    },
+    {
         "id": "esc-deprecation-review-remaining-tables",
         "who": "Project lead",
         "tables": "0066, 0200, 0207, 0272, 0277, 0278, 0279, 0281, 0291, 0294, 0354, 0359, 0365, 0366, 0367, 0391, 0396, 0418, 0440, 0466, 0474, 0487, 0492, 0544",

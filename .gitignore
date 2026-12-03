@@ -158,6 +158,9 @@ Thumbs.db
 !/v291-fhir/utg/
 !/v291-fhir/utg/**
 !/v291-fhir/utg-write-report.json
+# THO resources republished without a Chapter 2C table (import_tho_resources.py);
+# also a deliverable, and built from the ignored THO snapshot.
+!/v291-fhir/imported/
 
 # Canonical-collision smoke test #
 ##################################

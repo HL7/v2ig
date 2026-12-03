@@ -7,9 +7,9 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.16.840.1.113883.21.462"/>
   </identifier>
-  <version value="3.0.0"/>
+  <version value="4.0.0"/>
   <name value="Hl7VSVSCollectionEvent"/>
-  <title value="hl7VS-VS-collectionEvent"/>
+  <title value="Collection Event/Process Step Limit"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

@@ -9,7 +9,7 @@
   </identifier>
   <version value="4.0.0"/>
   <name value="Hl7VSFormularyStatus"/>
-  <title value="hl7VS-localFormularyStatus"/>
+  <title value="Local Formulary Status"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

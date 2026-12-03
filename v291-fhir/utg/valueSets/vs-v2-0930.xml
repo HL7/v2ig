@@ -9,7 +9,7 @@
   </identifier>
   <version value="3.0.0"/>
   <name value="Hl7VSVolumeUnits"/>
-  <title value="hl7VS-volumeUnits"/>
+  <title value="Volume Units"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

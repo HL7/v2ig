@@ -9,7 +9,7 @@
   </identifier>
   <version value="1.0.0"/>
   <name value="Hl7VSReimbursementActionCode"/>
-  <title value="hl7VS-reimbursementActionCode"/>
+  <title value="Reimbursement Action"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

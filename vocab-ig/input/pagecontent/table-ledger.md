@@ -3,7 +3,7 @@ One section per table: **everything this guide publishes that differs from what 
 
 [What this guide keeps from THO](tho-merge.html) reports the same merge by *class* — what kinds of thing happened and how often. This page is the other axis. Use that page to understand the merge; use this one to check a table.
 
-Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 8,478 observations across 430 tables.
+Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 9,270 observations across 440 tables.
 
 ### How to read a section
 
@@ -37,7 +37,7 @@ THO uses those same two arcs for those same two resource types, so the compariso
 
 ### Tables with a difference from THO or an open item
 
-**115 tables differ from THO** in at least one element that survived into the published artifact, **123 carry an open register item**, and **0 are blocked on a decision** and have nothing published for them yet. Everything else either matches THO on every element compared, or is content THO has never seen.
+**439 tables differ from THO** in at least one element that survived into the published artifact, **195 carry an open register item**, and **0 are blocked on a decision** and have nothing published for them yet. Everything else either matches THO on every element compared, or is content THO has never seen.
 
 This is about **content and governance**. Whether the right kind of artifact exists at all is a separate question, answered by [the tables whose artifact is missing, unexpected, or cannot expand](table-index.html#coverage-anomalies) on the table index — a much shorter list. A table can appear on both lists, on one, or on neither.
 
@@ -47,20 +47,20 @@ Each of these tables has its section heading shaded below, so the same informati
 
 <p class="tl-jump">Blocked on a decision: </p>
 
-<p class="tl-jump">Differs from THO: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0048">0048</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0070">0070</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0083">0083</a> <a href="#tbl-0102">0102</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0106">0106</a> <a href="#tbl-0107">0107</a> <a href="#tbl-0108">0108</a> <a href="#tbl-0109">0109</a> <a href="#tbl-0119">0119</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0136">0136</a> <a href="#tbl-0156">0156</a> <a href="#tbl-0157">0157</a> <a href="#tbl-0158">0158</a> <a href="#tbl-0174">0174</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0201">0201</a> <a href="#tbl-0202">0202</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0208">0208</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0232">0232</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0290">0290</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0301">0301</a> <a href="#tbl-0323">0323</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0338">0338</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0356">0356</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0434">0434</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0496">0496</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0524">0524</a> <a href="#tbl-0529">0529</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0548">0548</a> <a href="#tbl-0555">0555</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0717">0717</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0834">0834</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0909">0909</a> <a href="#tbl-0912">0912</a> <a href="#tbl-0914">0914</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0945">0945</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0949">0949</a> <a href="#tbl-0950">0950</a> <a href="#tbl-0951">0951</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0970">0970</a> <a href="#tbl-0971">0971</a> <a href="#tbl-4000">4000</a></p>
+<p class="tl-jump">Differs from THO: <a href="#tbl-0001">0001</a> <a href="#tbl-0002">0002</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0004">0004</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0007">0007</a> <a href="#tbl-0008">0008</a> <a href="#tbl-0009">0009</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0017">0017</a> <a href="#tbl-0027">0027</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0048">0048</a> <a href="#tbl-0052">0052</a> <a href="#tbl-0061">0061</a> <a href="#tbl-0062">0062</a> <a href="#tbl-0063">0063</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0069">0069</a> <a href="#tbl-0070">0070</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0080">0080</a> <a href="#tbl-0083">0083</a> <a href="#tbl-0085">0085</a> <a href="#tbl-0091">0091</a> <a href="#tbl-0092">0092</a> <a href="#tbl-0098">0098</a> <a href="#tbl-0100">0100</a> <a href="#tbl-0102">0102</a> <a href="#tbl-0103">0103</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0105">0105</a> <a href="#tbl-0106">0106</a> <a href="#tbl-0107">0107</a> <a href="#tbl-0108">0108</a> <a href="#tbl-0109">0109</a> <a href="#tbl-0116">0116</a> <a href="#tbl-0119">0119</a> <a href="#tbl-0121">0121</a> <a href="#tbl-0122">0122</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0124">0124</a> <a href="#tbl-0125">0125</a> <a href="#tbl-0126">0126</a> <a href="#tbl-0127">0127</a> <a href="#tbl-0128">0128</a> <a href="#tbl-0130">0130</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0135">0135</a> <a href="#tbl-0136">0136</a> <a href="#tbl-0137">0137</a> <a href="#tbl-0140">0140</a> <a href="#tbl-0142">0142</a> <a href="#tbl-0144">0144</a> <a href="#tbl-0145">0145</a> <a href="#tbl-0146">0146</a> <a href="#tbl-0147">0147</a> <a href="#tbl-0148">0148</a> <a href="#tbl-0149">0149</a> <a href="#tbl-0150">0150</a> <a href="#tbl-0155">0155</a> <a href="#tbl-0156">0156</a> <a href="#tbl-0157">0157</a> <a href="#tbl-0158">0158</a> <a href="#tbl-0159">0159</a> <a href="#tbl-0160">0160</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0162">0162</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0164">0164</a> <a href="#tbl-0165">0165</a> <a href="#tbl-0166">0166</a> <a href="#tbl-0167">0167</a> <a href="#tbl-0168">0168</a> <a href="#tbl-0169">0169</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0173">0173</a> <a href="#tbl-0174">0174</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0177">0177</a> <a href="#tbl-0178">0178</a> <a href="#tbl-0179">0179</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0181">0181</a> <a href="#tbl-0183">0183</a> <a href="#tbl-0185">0185</a> <a href="#tbl-0187">0187</a> <a href="#tbl-0189">0189</a> <a href="#tbl-0190">0190</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0193">0193</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0201">0201</a> <a href="#tbl-0202">0202</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0204">0204</a> <a href="#tbl-0205">0205</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0208">0208</a> <a href="#tbl-0209">0209</a> <a href="#tbl-0210">0210</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0213">0213</a> <a href="#tbl-0214">0214</a> <a href="#tbl-0215">0215</a> <a href="#tbl-0216">0216</a> <a href="#tbl-0217">0217</a> <a href="#tbl-0220">0220</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0224">0224</a> <a href="#tbl-0225">0225</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0228">0228</a> <a href="#tbl-0230">0230</a> <a href="#tbl-0231">0231</a> <a href="#tbl-0232">0232</a> <a href="#tbl-0234">0234</a> <a href="#tbl-0235">0235</a> <a href="#tbl-0236">0236</a> <a href="#tbl-0237">0237</a> <a href="#tbl-0238">0238</a> <a href="#tbl-0239">0239</a> <a href="#tbl-0240">0240</a> <a href="#tbl-0241">0241</a> <a href="#tbl-0242">0242</a> <a href="#tbl-0243">0243</a> <a href="#tbl-0247">0247</a> <a href="#tbl-0248">0248</a> <a href="#tbl-0250">0250</a> <a href="#tbl-0251">0251</a> <a href="#tbl-0252">0252</a> <a href="#tbl-0253">0253</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0256">0256</a> <a href="#tbl-0257">0257</a> <a href="#tbl-0258">0258</a> <a href="#tbl-0260">0260</a> <a href="#tbl-0261">0261</a> <a href="#tbl-0262">0262</a> <a href="#tbl-0263">0263</a> <a href="#tbl-0265">0265</a> <a href="#tbl-0267">0267</a> <a href="#tbl-0268">0268</a> <a href="#tbl-0269">0269</a> <a href="#tbl-0270">0270</a> <a href="#tbl-0271">0271</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0273">0273</a> <a href="#tbl-0275">0275</a> <a href="#tbl-0276">0276</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0280">0280</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0282">0282</a> <a href="#tbl-0283">0283</a> <a href="#tbl-0284">0284</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0290">0290</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0292">0292</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0298">0298</a> <a href="#tbl-0299">0299</a> <a href="#tbl-0301">0301</a> <a href="#tbl-0305">0305</a> <a href="#tbl-0309">0309</a> <a href="#tbl-0311">0311</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0316">0316</a> <a href="#tbl-0317">0317</a> <a href="#tbl-0321">0321</a> <a href="#tbl-0322">0322</a> <a href="#tbl-0323">0323</a> <a href="#tbl-0324">0324</a> <a href="#tbl-0325">0325</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0329">0329</a> <a href="#tbl-0330">0330</a> <a href="#tbl-0331">0331</a> <a href="#tbl-0332">0332</a> <a href="#tbl-0334">0334</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0336">0336</a> <a href="#tbl-0337">0337</a> <a href="#tbl-0338">0338</a> <a href="#tbl-0339">0339</a> <a href="#tbl-0344">0344</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0350">0350</a> <a href="#tbl-0351">0351</a> <a href="#tbl-0353">0353</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0355">0355</a> <a href="#tbl-0356">0356</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0360">0360</a> <a href="#tbl-0364">0364</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0368">0368</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0370">0370</a> <a href="#tbl-0371">0371</a> <a href="#tbl-0372">0372</a> <a href="#tbl-0373">0373</a> <a href="#tbl-0374">0374</a> <a href="#tbl-0375">0375</a> <a href="#tbl-0376">0376</a> <a href="#tbl-0377">0377</a> <a href="#tbl-0383">0383</a> <a href="#tbl-0384">0384</a> <a href="#tbl-0387">0387</a> <a href="#tbl-0388">0388</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0393">0393</a> <a href="#tbl-0394">0394</a> <a href="#tbl-0395">0395</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0397">0397</a> <a href="#tbl-0398">0398</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0401">0401</a> <a href="#tbl-0402">0402</a> <a href="#tbl-0403">0403</a> <a href="#tbl-0404">0404</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0409">0409</a> <a href="#tbl-0415">0415</a> <a href="#tbl-0416">0416</a> <a href="#tbl-0417">0417</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0421">0421</a> <a href="#tbl-0422">0422</a> <a href="#tbl-0423">0423</a> <a href="#tbl-0424">0424</a> <a href="#tbl-0425">0425</a> <a href="#tbl-0426">0426</a> <a href="#tbl-0427">0427</a> <a href="#tbl-0428">0428</a> <a href="#tbl-0429">0429</a> <a href="#tbl-0430">0430</a> <a href="#tbl-0431">0431</a> <a href="#tbl-0432">0432</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0434">0434</a> <a href="#tbl-0435">0435</a> <a href="#tbl-0436">0436</a> <a href="#tbl-0437">0437</a> <a href="#tbl-0438">0438</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0441">0441</a> <a href="#tbl-0442">0442</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0444">0444</a> <a href="#tbl-0445">0445</a> <a href="#tbl-0450">0450</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0457">0457</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0472">0472</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0475">0475</a> <a href="#tbl-0477">0477</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0480">0480</a> <a href="#tbl-0482">0482</a> <a href="#tbl-0483">0483</a> <a href="#tbl-0484">0484</a> <a href="#tbl-0485">0485</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0488">0488</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0490">0490</a> <a href="#tbl-0491">0491</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0493">0493</a> <a href="#tbl-0494">0494</a> <a href="#tbl-0495">0495</a> <a href="#tbl-0496">0496</a> <a href="#tbl-0497">0497</a> <a href="#tbl-0498">0498</a> <a href="#tbl-0499">0499</a> <a href="#tbl-0500">0500</a> <a href="#tbl-0501">0501</a> <a href="#tbl-0502">0502</a> <a href="#tbl-0503">0503</a> <a href="#tbl-0504">0504</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0506">0506</a> <a href="#tbl-0507">0507</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0514">0514</a> <a href="#tbl-0516">0516</a> <a href="#tbl-0517">0517</a> <a href="#tbl-0518">0518</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0523">0523</a> <a href="#tbl-0524">0524</a> <a href="#tbl-0527">0527</a> <a href="#tbl-0528">0528</a> <a href="#tbl-0529">0529</a> <a href="#tbl-0530">0530</a> <a href="#tbl-0532">0532</a> <a href="#tbl-0534">0534</a> <a href="#tbl-0535">0535</a> <a href="#tbl-0536">0536</a> <a href="#tbl-0538">0538</a> <a href="#tbl-0540">0540</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0547">0547</a> <a href="#tbl-0548">0548</a> <a href="#tbl-0550">0550</a> <a href="#tbl-0553">0553</a> <a href="#tbl-0554">0554</a> <a href="#tbl-0555">0555</a> <a href="#tbl-0556">0556</a> <a href="#tbl-0557">0557</a> <a href="#tbl-0558">0558</a> <a href="#tbl-0559">0559</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0561">0561</a> <a href="#tbl-0562">0562</a> <a href="#tbl-0564">0564</a> <a href="#tbl-0565">0565</a> <a href="#tbl-0566">0566</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0569">0569</a> <a href="#tbl-0570">0570</a> <a href="#tbl-0571">0571</a> <a href="#tbl-0572">0572</a> <a href="#tbl-0615">0615</a> <a href="#tbl-0616">0616</a> <a href="#tbl-0617">0617</a> <a href="#tbl-0618">0618</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0634">0634</a> <a href="#tbl-0642">0642</a> <a href="#tbl-0651">0651</a> <a href="#tbl-0653">0653</a> <a href="#tbl-0659">0659</a> <a href="#tbl-0667">0667</a> <a href="#tbl-0669">0669</a> <a href="#tbl-0682">0682</a> <a href="#tbl-0702">0702</a> <a href="#tbl-0717">0717</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0728">0728</a> <a href="#tbl-0731">0731</a> <a href="#tbl-0734">0734</a> <a href="#tbl-0739">0739</a> <a href="#tbl-0742">0742</a> <a href="#tbl-0749">0749</a> <a href="#tbl-0755">0755</a> <a href="#tbl-0757">0757</a> <a href="#tbl-0759">0759</a> <a href="#tbl-0761">0761</a> <a href="#tbl-0763">0763</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0778">0778</a> <a href="#tbl-0790">0790</a> <a href="#tbl-0793">0793</a> <a href="#tbl-0806">0806</a> <a href="#tbl-0818">0818</a> <a href="#tbl-0834">0834</a> <a href="#tbl-0868">0868</a> <a href="#tbl-0871">0871</a> <a href="#tbl-0881">0881</a> <a href="#tbl-0882">0882</a> <a href="#tbl-0894">0894</a> <a href="#tbl-0895">0895</a> <a href="#tbl-0904">0904</a> <a href="#tbl-0905">0905</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0909">0909</a> <a href="#tbl-0912">0912</a> <a href="#tbl-0914">0914</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0917">0917</a> <a href="#tbl-0918">0918</a> <a href="#tbl-0919">0919</a> <a href="#tbl-0920">0920</a> <a href="#tbl-0921">0921</a> <a href="#tbl-0922">0922</a> <a href="#tbl-0923">0923</a> <a href="#tbl-0924">0924</a> <a href="#tbl-0925">0925</a> <a href="#tbl-0926">0926</a> <a href="#tbl-0927">0927</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0931">0931</a> <a href="#tbl-0932">0932</a> <a href="#tbl-0933">0933</a> <a href="#tbl-0935">0935</a> <a href="#tbl-0936">0936</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0939">0939</a> <a href="#tbl-0940">0940</a> <a href="#tbl-0942">0942</a> <a href="#tbl-0945">0945</a> <a href="#tbl-0946">0946</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0949">0949</a> <a href="#tbl-0950">0950</a> <a href="#tbl-0951">0951</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0961">0961</a> <a href="#tbl-0962">0962</a> <a href="#tbl-0970">0970</a> <a href="#tbl-0971">0971</a> <a href="#tbl-4000">4000</a></p>
 
-<p class="tl-jump">Open register item: <a href="#tbl-0001">0001</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0010">0010</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0078">0078</a> <a href="#tbl-0093">0093</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0125">0125</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0188">0188</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0292">0292</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0340">0340</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0350">0350</a> <a href="#tbl-0351">0351</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0411">0411</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0451">0451</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0523">0523</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0626">0626</a> <a href="#tbl-0675">0675</a> <a href="#tbl-0685">0685</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0767">0767</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0820">0820</a> <a href="#tbl-0821">0821</a> <a href="#tbl-0822">0822</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0824">0824</a> <a href="#tbl-0827">0827</a> <a href="#tbl-0828">0828</a> <a href="#tbl-0895">0895</a> <a href="#tbl-0910">0910</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0931">0931</a> <a href="#tbl-0932">0932</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0953">0953</a> <a href="#tbl-0954">0954</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0957">0957</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0960">0960</a> <a href="#tbl-0962">0962</a> <a href="#tbl-0963">0963</a> <a href="#tbl-0967">0967</a></p>
+<p class="tl-jump">Open register item: <a href="#tbl-0001">0001</a> <a href="#tbl-0002">0002</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0008">0008</a> <a href="#tbl-0010">0010</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0078">0078</a> <a href="#tbl-0085">0085</a> <a href="#tbl-0091">0091</a> <a href="#tbl-0093">0093</a> <a href="#tbl-0100">0100</a> <a href="#tbl-0103">0103</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0125">0125</a> <a href="#tbl-0127">0127</a> <a href="#tbl-0130">0130</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0148">0148</a> <a href="#tbl-0150">0150</a> <a href="#tbl-0159">0159</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0162">0162</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0177">0177</a> <a href="#tbl-0178">0178</a> <a href="#tbl-0179">0179</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0181">0181</a> <a href="#tbl-0185">0185</a> <a href="#tbl-0188">0188</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0209">0209</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0215">0215</a> <a href="#tbl-0220">0220</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0242">0242</a> <a href="#tbl-0247">0247</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0270">0270</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0292">0292</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0298">0298</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0324">0324</a> <a href="#tbl-0325">0325</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0332">0332</a> <a href="#tbl-0334">0334</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0339">0339</a> <a href="#tbl-0340">0340</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0350">0350</a> <a href="#tbl-0351">0351</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0376">0376</a> <a href="#tbl-0377">0377</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0394">0394</a> <a href="#tbl-0395">0395</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0397">0397</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0411">0411</a> <a href="#tbl-0415">0415</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0422">0422</a> <a href="#tbl-0425">0425</a> <a href="#tbl-0430">0430</a> <a href="#tbl-0431">0431</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0437">0437</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0442">0442</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0451">0451</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0504">0504</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0517">0517</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0523">0523</a> <a href="#tbl-0534">0534</a> <a href="#tbl-0535">0535</a> <a href="#tbl-0540">0540</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0553">0553</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0618">0618</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0626">0626</a> <a href="#tbl-0657">0657</a> <a href="#tbl-0675">0675</a> <a href="#tbl-0682">0682</a> <a href="#tbl-0685">0685</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0739">0739</a> <a href="#tbl-0755">0755</a> <a href="#tbl-0757">0757</a> <a href="#tbl-0759">0759</a> <a href="#tbl-0767">0767</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0820">0820</a> <a href="#tbl-0821">0821</a> <a href="#tbl-0822">0822</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0824">0824</a> <a href="#tbl-0827">0827</a> <a href="#tbl-0828">0828</a> <a href="#tbl-0895">0895</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0910">0910</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0931">0931</a> <a href="#tbl-0932">0932</a> <a href="#tbl-0936">0936</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0939">0939</a> <a href="#tbl-0940">0940</a> <a href="#tbl-0942">0942</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0953">0953</a> <a href="#tbl-0954">0954</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0957">0957</a> <a href="#tbl-0958">0958</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0960">0960</a> <a href="#tbl-0961">0961</a> <a href="#tbl-0962">0962</a> <a href="#tbl-0963">0963</a> <a href="#tbl-0967">0967</a></p>
 
-<p class="tl-jump">Future Jira ticket queued: <a href="#tbl-0038">0038</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a></p>
+<p class="tl-jump">Future Jira ticket queued: <a href="#tbl-0002">0002</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0091">0091</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0162">0162</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0179">0179</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0209">0209</a> <a href="#tbl-0220">0220</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0394">0394</a> <a href="#tbl-0395">0395</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0397">0397</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0504">0504</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0657">0657</a> <a href="#tbl-0682">0682</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0962">0962</a></p>
 
-<p class="tl-jump">Waiting on someone outside this IG: <a href="#tbl-0038">0038</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a></p>
+<p class="tl-jump">Waiting on someone outside this IG: <a href="#tbl-0038">0038</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a></p>
 
 <p class="tl-legend">
 <span class="tl-hd tl-hd-attention">Needs special consideration (1)</span>
 <span class="tl-hd tl-hd-decision">Blocked on a decision (0)</span>
-<span class="tl-hd tl-hd-both">Differs from THO and carries an open register item (62)</span>
-<span class="tl-hd tl-hd-issue">Carries an open register item (60)</span>
-<span class="tl-hd tl-hd-diff">Differs from THO (53)</span>
+<span class="tl-hd tl-hd-both">Differs from THO and carries an open register item (162)</span>
+<span class="tl-hd tl-hd-issue">Carries an open register item (32)</span>
+<span class="tl-hd tl-hd-diff">Differs from THO (277)</span>
 </p>
 
 <style>
@@ -98,20 +98,22 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `identifier` | — | 2.16.840.1.113883.18.458 | 2.16.840.1.113883.18.2 | 1 other table |
+| Disagreement | `title` | — | Administrative Sex<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-administrativeSex | 411 other tables |
 
-**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `concept.property` (status) | `X` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Administrative Sex | administrativeSex | Same text; only spacing differs. |
 
 **Kept from THO (13).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -134,11 +136,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0002"></a>
 
 #### 0002 — Marital Status
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Marital Status (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | maritalStatus | 411 other tables |
+| Disagreement | `title` | — | Marital Status (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-maritalStatus | 411 other tables |
 
 **Kept from THO (30).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -146,6 +158,14 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 16 |
 | Translations kept from THO | 14 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0003"></a>
 
@@ -156,10 +176,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept, purpose.
+- Code system **4.0.0** — Changed: concept, purpose, title.
 - Value set **4.0.0** — Changed: name, title.
 
-**Differences from THO (21).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 30 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (21).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 31 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -181,11 +201,11 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (status) | `X01` | deprecated | active | 25 other tables |
 | Disagreement | `concept.property:inactive` | `varies` | True<br/><span class="tl-note">Not in Chapter 2C. Retired and inactive.</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `varies` | retired<br/><span class="tl-note">Not in Chapter 2C. Retired and inactive.</span> | deprecated | 30 other tables |
-| Disagreement | `name` | — | Hl7VSEvent | Hl7VSEventCode | only here |
+| Disagreement | `name` | — | Hl7VSEvent<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | Hl7VSEventCode | only here |
 | Disagreement | `purpose` | — | Underlying Master Code System for V2 table 0003 (Event) | Underlying Master Code System for V2 table 0003 (Event Type) | 2 other tables |
-| Disagreement | `title` | — | hl7VS-event | hl7VS-eventCode | 8 other tables |
+| Disagreement | `title` | — | Event<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventCode | 411 other tables |
 
-**Written differently, saying the same thing (30).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (31).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -219,6 +239,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | `concept.property` (status) | `S50` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `S51` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `S52` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Event | event | Same words; only capitalisation differs. <b>THO is the less capitalised side</b> — which may be correct style or may be a lost capital, so it is shown here rather than absorbed. |
 
 **Kept from THO (620).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -238,11 +259,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0004"></a>
 
 #### 0004 — Patient Class
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Patient Class<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientClass | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Patient Class | patientClass | Same text; only spacing differs. |
 
 **Kept from THO (17).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -281,10 +317,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (20).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (22).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -308,6 +344,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `N` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `P` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `QUA` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
+| Disagreement | `title` | — | Religion<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | religion2 | 411 other tables |
+| Disagreement | `title` | — | Religion<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-religion2 | 411 other tables |
 
 **Kept from THO (107).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -320,15 +358,31 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">The single-letter codes and QUA are retired and inactive.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0007"></a>
 
 #### 0007 — Admission Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Admission Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-admissionType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Admission Type | admissionType | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -340,11 +394,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0008"></a>
 
 #### 0008 — Acknowledgment code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Acknowledgment Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-acknowledgmentCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Acknowledgment Codes | acknowledgmentCodes | Same text; only spacing differs. |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -353,14 +422,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 6 |
 | Translations kept from THO | 6 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0009"></a>
 
 #### 0009 — Ambulatory Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Ambulatory Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-ambulatoryStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Ambulatory Status | ambulatoryStatus | Same text; only spacing differs. |
 
 **Kept from THO (32).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -385,11 +473,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0017"></a>
 
 #### 0017 — Transaction Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Transaction Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-transactionType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Transaction Type | transactionType | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -401,11 +504,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0027"></a>
 
 #### 0027 — Priority
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-priority | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Priority | priority | Same words; only capitalisation differs. <b>THO is the less capitalised side</b> — which may be correct style or may be a lost capital, so it is shown here rather than absorbed. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -417,14 +535,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0038"></a>
 
 #### 0038 — Order status
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Order Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Order Status | orderStatus | Same text; only spacing differs. |
 
 **Kept from THO (18).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -444,11 +574,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0052"></a>
 
 #### 0052 — Diagnosis Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Diagnosis Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-diagnosisType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Diagnosis Type | diagnosisType | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -460,11 +605,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0061"></a>
 
 #### 0061 — Check Digit Scheme
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Check Digit Scheme<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-checkDigitScheme | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Check Digit Scheme | checkDigitScheme | Same text; only spacing differs. |
 
 **Kept from THO (9).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -477,11 +637,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0062"></a>
 
 #### 0062 — Event Reason
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Event Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventReason | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Event Reason | eventReason | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -493,11 +668,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0063"></a>
 
 #### 0063 — Relationship
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Relationship<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationship | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Relationship | relationship | Same words; only capitalisation differs. <b>THO is the less capitalised side</b> — which may be correct style or may be a lost capital, so it is shown here rather than absorbed. |
 
 **Kept from THO (63).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -515,15 +705,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
+- Code system **4.0.0** — Changed: concept, title.
 - Value set **4.0.0** — Changed: title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:status (ruling)` | `C` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
-| Disagreement | `title` | — | hl7VS-specimenAction<br/><span class="tl-note">Chapter 2C titles the value sets of 0065 and 0287 both hl7VS-actionCode. Renamed to match the code system's title.</span> | hl7VS-actionCode | 8 other tables |
+| Disagreement | `title` | — | Specimen Action<br/><span class="tl-note">Chapter 2C titles the value sets of 0065 and 0287 both hl7VS-actionCode. Renamed to match the code system's title.</span> | hl7VS-actionCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Specimen Action | specimenAction | Same text; only spacing differs. |
 
 **Kept from THO (15).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -542,6 +738,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.</span>
 
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0066"></a>
 
 #### 0066 — Employment Status
@@ -551,10 +751,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (5).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (6).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -563,6 +763,13 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `D` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `F` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `P` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `title` | — | Employment Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-employmentStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Employment Status | employmentStatus | Same text; only spacing differs. |
 
 **Kept from THO (23).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -586,11 +793,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0069"></a>
 
 #### 0069 — Hospital Service
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Hospital Service<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-hospitalService | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Hospital Service | hospitalService | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -607,10 +829,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (5).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -618,6 +840,13 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `PAR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `PAT` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `URN` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `title` | — | Diagnostic Service Section ID<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-diagnosticServiceSectionId | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Diagnostic Service Section ID | diagnosticServiceSectionId | Same text; only spacing differs. |
 
 **Kept from THO (84).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -644,10 +873,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (12).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (13).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 3 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -663,13 +892,15 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `RQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `SPQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `VQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `title` | — | Message Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-messageType | 411 other tables |
 
-**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `concept.property` (status) | `SET` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (v2-concComment) | `VXX` | 4 - Deprecated | 4 -Deprecated | Same text; only spacing differs. |
+| `title` | — | Message Type | messageType | Same text; only spacing differs. |
 
 **Kept from THO (340).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -704,11 +935,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0080"></a>
 
 #### 0080 — Nature of Abnormal Testing
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Nature of Abnormal Testing<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-natureOfAbnormalTesting | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Nature of Abnormal Testing | natureOfAbnormalTesting | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -726,15 +972,22 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: description.
-- Value set **4.0.0** — Changed: description.
+- Code system **4.0.0** — Changed: description, title.
+- Value set **4.0.0** — Changed: description, title.
 
-**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 3 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Outlier Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-outlierType | 411 other tables |
+
+**Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `description` | — | HL7-defined code system of concepts specifying the type of outlier (i.e., period of care beyond DRG-standard stay in facility) that has been paid. Us… | HL7-defined code system of concepts specifying the type of outlier (i.e. period of care beyond DRG-standard stay in facility) that has been paid. Use… | Same words in the same order; only punctuation differs. |
 | `description` | — | Value Set of codes that specify the type of outlier (i.e., period of care beyond DRG-standard stay in facility) that has been paid. | Value Set of codes that specify the type of outlier (i.e. period of care beyond DRG-standard stay in facility) that has been paid. | Same words in the same order; only punctuation differs. |
+| `title` | — | Outlier Type | outlierType | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -745,11 +998,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0085"></a>
 
 #### 0085 — Observation Result Status Codes Interpretation
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Observation Result Status Codes Interpretation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-observationResultStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Observation Result Status Codes Interpretation | observationResultStatusCodesInterpretation | Same text; only spacing differs. |
 
 **Kept from THO (28).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -759,14 +1027,28 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Translations kept from THO | 12 |
 | Comments-as-published kept from THO | 1 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0091"></a>
 
 #### 0091 — Query Priority
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Query Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | queryPriority | 411 other tables |
+| Disagreement | `title` | — | Query Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-queryPriority | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -775,14 +1057,37 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 2 |
 | Translations kept from THO | 2 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0092"></a>
 
 #### 0092 — Re-Admission Indicator
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Re-Admission Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-re-admissionIndicator | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Re-Admission Indicator | re-admissionIndicator | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -809,11 +1114,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0098"></a>
 
 #### 0098 — Type of Agreement
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Type of Agreement<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-typeOfAgreement | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Type of Agreement | typeOfAgreement | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -824,11 +1144,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0100"></a>
 
 #### 0100 — Invocation event
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Invocation Event<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-whenToCharge | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Invocation Event | invocationEvent | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -837,20 +1172,38 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 5 |
 | Translations kept from THO | 5 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0103"></a>
 
 #### 0103 — Processing ID
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Processing ID (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | processingId | 411 other tables |
+| Disagreement | `title` | — | Processing ID (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingId | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
 | What | Count |
 |---|---:|
 | Translations kept from THO | 4 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0104"></a>
 
@@ -861,16 +1214,18 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (6).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.display` | `2.9` | Release 2.9 | Draft 2.9 | 14 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `2.9` | Sep. 2019 | Sep. 2017 | 22 other tables |
 | Disagreement | `concept.property:status (ruling)` | `2.3.2` | deprecated<br/><span class="tl-note">Not in Chapter 2C. Stays deprecated; Jira J8 to retire it.</span> | active | 30 other tables |
+| Disagreement | `title` | — | Version ID for HL7 v2<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | versionId | 411 other tables |
+| Disagreement | `title` | — | Version ID for HL7 v2<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-versionControlTable | 411 other tables |
 | Added here | `concept` | `2.9.1` | Draft 2.9.1 | nothing | 2 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
@@ -891,6 +1246,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">2.3.2 stays deprecated; Jira J8 to retire it.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 **Future Jira tickets.**
 
@@ -899,11 +1255,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0105"></a>
 
 #### 0105 — Source of Comment
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Source of Comment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sourceOfComment | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Source of Comment | sourceOfComment | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -915,11 +1286,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0116"></a>
 
 #### 0116 — Bed Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Bed Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bedStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Bed Status | bedStatus | Same text; only spacing differs. |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -937,10 +1323,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (14).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 6 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (15).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 7 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -958,8 +1344,9 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (v2-concComment) | `SN` | Placer Applications. Usage Note: See comments for NA - Number Assigned. | Placer Applications. | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `UF` | Filler Applications. Usage Note: Negative response to RF Refill order/service request, indicating that the receiving application was not able to comp… | Filler Applications. | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `UN` | Placer or Filler Applications. Usage Note: Refer to Chapter 12 Patient Care for complete discussion. | Placer or Filler Applications. | 22 other tables |
+| Disagreement | `title` | — | Order Control<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderControl | 411 other tables |
 
-**Written differently, saying the same thing (6).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (7).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -969,6 +1356,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | `concept.property` (status) | `RD` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `SQ` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `SU` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Order Control Codes | orderControlCodes | Same text; only spacing differs. |
 
 **Kept from THO (155).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -982,11 +1370,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0121"></a>
 
 #### 0121 — Response Flag
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Response Flag<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-responseFlag | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Response Flag | responseFlag | Same text; only spacing differs. |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -998,11 +1401,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0122"></a>
 
 #### 0122 — Charge Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Charge Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-chargeType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Charge Type | chargeType | Same text; only spacing differs. |
 
 **Kept from THO (16).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1014,19 +1432,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0123"></a>
 
 #### 0123 — Result Status
-{: .tl-hd .tl-hd-diff}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-diff">Differs from THO</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (5).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
+| Disagreement | `title` | — | Observation Result Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | resultStatus | 411 other tables |
+| Disagreement | `title` | — | Observation Result Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-resultStatus-Obr | 411 other tables |
 | Added here | `concept.property` (v2-concComment) | `N` | Usage Note: Transitions/Relationships: OBR-25 Valid preceding state (... to N): O, I, S. Succeeding state (N to ...): P, A, R, F, X OBX-11 No OBX seg… | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `Y` | Usage Note: Used only on queries | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `Z` | Usage Note: Used only on queries | nothing | 8 other tables |
@@ -1039,14 +1459,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 5 |
 | Usage notes kept from THO | 3 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0124"></a>
 
 #### 0124 — Transportation Mode
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Transportation Mode<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-transportationMode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Transportation Mode | transportationMode | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1058,13 +1497,19 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0125"></a>
 
 #### 0125 — Value Type
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: value set only.*
 
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Value Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-valueType | 411 other tables |
 
 **Answered by a committee.**
 
@@ -1074,11 +1519,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0126"></a>
 
 #### 0126 — Quantity Limited Request
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Quantity Limited Request<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-quantityLimitedRequest | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Quantity Limited Request | quantityLimitedRequest | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1091,11 +1551,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0127"></a>
 
 #### 0127 — Allergen Type
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Allergy Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | allergenType | 411 other tables |
+| Disagreement | `title` | — | Allergy Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-allergyType | 411 other tables |
 
 **Kept from THO (16).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1104,14 +1574,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 8 |
 | Translations kept from THO | 8 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0128"></a>
 
 #### 0128 — Allergy Severity
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Allergy Severity<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-allergySeverity | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Allergy Severity | allergySeverity | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1123,17 +1612,36 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0130"></a>
 
 #### 0130 — Visit User Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Visit User Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-visitUserCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Visit User Codes | visitUserCodes | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
 | What | Count |
 |---|---:|
 | Concept definitions kept from THO | 4 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0131"></a>
 
@@ -1144,10 +1652,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (6).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -1155,6 +1663,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `CP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `EP` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `PR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `title` | — | Contact Role<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | contactRole2 | 411 other tables |
+| Disagreement | `title` | — | Contact Role<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-contactRole2 | 411 other tables |
 
 **Kept from THO (20).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1171,6 +1681,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0133"></a>
 
@@ -1195,11 +1706,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0135"></a>
 
 #### 0135 — Assignment of Benefits
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Assignment of Benefits<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-assignmentOfBenefits | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Assignment of Benefits | assignmentOfBenefits | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1217,23 +1743,39 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: value set only.*
 
-- Value set **4.0.0** — Changed: compose.include.
+- Value set **4.0.0** — Changed: compose.include, title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `compose.include.concept.display` | `N` | No | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `Y` | Yes | — | 3 other tables |
+| Disagreement | `title` | — | Yes/No Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-yes-no-Indicator | 411 other tables |
 
 <a id="tbl-0137"></a>
 
 #### 0137 — Mail Claim Party
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Mail Claim Party<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-mailClaimParty | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Mail Claim Party | mailClaimParty | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1245,11 +1787,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0140"></a>
 
 #### 0140 — Military Service
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Military Service<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-militaryService | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Military Service | militaryService | Same text; only spacing differs. |
 
 **Kept from THO (11).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1260,11 +1817,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0142"></a>
 
 #### 0142 — Military Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Military Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-militaryStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Military Status | militaryStatus | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1275,11 +1847,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0144"></a>
 
 #### 0144 — Eligibility Source
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Eligibility Source<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eligibilitySource | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Eligibility Source | eligibilitySource | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1291,11 +1878,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0145"></a>
 
 #### 0145 — Room Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Room Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-roomType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Room Type | roomType | Same text; only spacing differs. |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1307,11 +1909,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0146"></a>
 
 #### 0146 — Amount Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Amount Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-amountType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Amount Type | amountType | Same text; only spacing differs. |
 
 **Kept from THO (11).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1324,11 +1941,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0147"></a>
 
 #### 0147 — Policy Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Policy Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-policyType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Policy Type | policyType | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1340,11 +1972,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0148"></a>
 
 #### 0148 — Money or Percentage Indicator
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Money or Percentage Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-penaltyType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Money or Percentage Indicator | moneyOrPercentageIndicator | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1353,14 +2000,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 2 |
 | Translations kept from THO | 2 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0149"></a>
 
 #### 0149 — Day Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Day Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dayType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Day Type | dayType | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1372,11 +2038,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0150"></a>
 
 #### 0150 — Certification Patient Type
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Precertification Patient Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-precertificationPatientType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Certification Patient Type | certificationPatientType | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1385,14 +2066,28 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 4 |
 | Translations kept from THO | 1 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0155"></a>
 
 #### 0155 — Accept/Application Acknowledgment Conditions
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Accept/Application Acknowledgment Conditions<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | accept-applicationAcknowledgmentConditions | 411 other tables |
+| Disagreement | `title` | — | Accept/Application Acknowledgment Conditions<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-accept-applicationAcknowledgmentConditions | 411 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1404,11 +2099,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0159"></a>
 
 #### 0159 — Diet Code Specification Type
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Diet Code Specification Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dietType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Diet Code Specification Type | dietCodeSpecificationType | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1417,14 +2127,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 3 |
 | Translations kept from THO | 3 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0160"></a>
 
 #### 0160 — Tray Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Tray Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-trayType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Tray Type | trayType | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1436,14 +2165,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0161"></a>
 
 #### 0161 — Allow Substitution
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Allow Substitution<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-allowSubstitution | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Allow Substitution | allowSubstitution | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1456,14 +2197,28 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0162"></a>
 
 #### 0162 — Route of Administration
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Route of Administration (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | routeOfAdministration | 411 other tables |
+| Disagreement | `title` | — | Route of Administration (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-routeOfAdministration | 411 other tables |
 
 **Kept from THO (87).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1473,17 +2228,37 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Translations kept from THO | 40 |
 | Comments-as-published kept from THO | 4 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0163"></a>
 
 #### 0163 — Body Site
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Body Site<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-administriveSite | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Body Site | bodySite | Same text; only spacing differs. |
 
 **Kept from THO (110).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1496,6 +2271,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">LNB and LV stay deprecated; Jira J9 to retire them.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 **Future Jira tickets.**
 
@@ -1504,11 +2280,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0164"></a>
 
 #### 0164 — Administration Device
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Administration Device<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-administrationDevice | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Administration Device | administrationDevice | Same text; only spacing differs. |
 
 **Kept from THO (17).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1520,11 +2311,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0165"></a>
 
 #### 0165 — Administration Method
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Administration Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-administrationMethod | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Administration Method | administrationMethod | Same text; only spacing differs. |
 
 **Kept from THO (30).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1536,11 +2342,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0166"></a>
 
 #### 0166 — RX Component Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Rx Component Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-rxComponentType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Rx Component Type | rxComponentType | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1552,11 +2373,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0167"></a>
 
 #### 0167 — Substitution Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Substitution Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-substitutionStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Substitution Status | substitutionStatus | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1568,11 +2404,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0168"></a>
 
 #### 0168 — Processing Priority
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Processing Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingPriority | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Processing Priority | processingPriority | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1584,11 +2435,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0169"></a>
 
 #### 0169 — Reporting Priority
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Reporting Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reportingPriority | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Reporting Priority | reportingPriority | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1600,14 +2466,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0170"></a>
 
 #### 0170 — Derived Specimen
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Derived Specimen<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-derivedSpecimen | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Derived Specimen | derivedSpecimen | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1627,11 +2505,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0173"></a>
 
 #### 0173 — Coordination of Benefits
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Coordination of Benefits<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-coordinationOfBenefits | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Coordination of Benefits | coordinationOfBenefits | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1649,10 +2542,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (5).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (7).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -1661,6 +2554,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (v2-concComment) | `C` | can be associated with one or more OM4 (specimen) segments a derived quantity and would usually be associated with an OM6 segment | can be associated with one or more OM4 (specimen) segments<p>a derived quantity and would usually be associated with an OM6 segment | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `F` | can be associated with one or more OM4 (specimen) segments See comment for value S | can be associated with one or more OM4 (specimen) segments<p>See comment for value S | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `P` | can be associated with one or more OM4 (specimen) segments See comment for value S | can be associated with one or more OM4 (specimen) segments<p>See comment for value S | 22 other tables |
+| Disagreement | `title` | — | Nature of Service/Test/Observation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | natureOfServiceTestObservation | 411 other tables |
+| Disagreement | `title` | — | Nature of Service/Test/Observation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-natureOfServiceTestObservation | 411 other tables |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1679,10 +2574,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (9).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (11).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -1695,6 +2590,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `OM4` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `OM5` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `OM6` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `title` | — | Master File Identifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | masterFileIdentifierCodes | 411 other tables |
+| Disagreement | `title` | — | Master File Identifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-masterFileIdentifierCode | 411 other tables |
 
 **Kept from THO (32).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1720,11 +2617,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0177"></a>
 
 #### 0177 — Confidentiality Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Confidentiality Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-confidentialityCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Confidentiality Codes | confidentialityCodes | Same text; only spacing differs. |
 
 **Kept from THO (20).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1733,14 +2645,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 10 |
 | Translations kept from THO | 10 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0178"></a>
 
 #### 0178 — File Level Event Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | File-Level Event<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-file-levelEventCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | File-Level Event | file-levelEvent | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1749,14 +2680,28 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 2 |
 | Translations kept from THO | 2 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0179"></a>
 
 #### 0179 — Response Level
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Response Level (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | responseLevel | 411 other tables |
+| Disagreement | `title` | — | Response Level (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-responseLevel | 411 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1764,6 +2709,14 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 4 |
 | Translations kept from THO | 4 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0180"></a>
 
@@ -1774,14 +2727,16 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: purpose.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: purpose, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `purpose` | — | Underlying Master Code System for V2 table 0180 (Masterfile Action Code) | Underlying Master Code System for V2 table 0180 (Record-level Event Code) | 2 other tables |
+| Disagreement | `title` | — | Masterfile Action<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | masterfileActionCode | 411 other tables |
+| Disagreement | `title` | — | Masterfile Action<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-masterfileActionCode | 411 other tables |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1797,11 +2752,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0181"></a>
 
 #### 0181 — MFN Record-level Error Return
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | MFN Record-Level Error Return<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-mfnRecode-levelErrorReturn | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | MFN Record-Level Error Return | mfnRecord-levelErrorReturn | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1810,14 +2780,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 2 |
 | Translations kept from THO | 2 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0183"></a>
 
 #### 0183 — Active/Inactive
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Active/Inactive<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-active-inactive | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Active/Inactive | active-inactive | Same words in the same order; only punctuation differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1829,11 +2818,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0185"></a>
 
 #### 0185 — Preferred Method of Contact
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Preferred Method of Contact<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-preferredMethodOfContrct | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Preferred Method of Contact | preferredMethodOfContact | Same text; only spacing differs. |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1842,14 +2846,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 6 |
 | Translations kept from THO | 6 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0187"></a>
 
 #### 0187 — Provider Billing
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Provider Billing<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-providerBilling | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Provider Billing | providerBilling | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1874,11 +2897,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0189"></a>
 
 #### 0189 — Ethnic Group
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Ethnic Group<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-ethnicGroup | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Ethnic Group | ethnicGroup | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1889,11 +2927,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0190"></a>
 
 #### 0190 — Address Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Address Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-addressType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Address Type | addressType | Same text; only spacing differs. |
 
 **Kept from THO (48).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1912,10 +2965,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (6).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (7).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -1925,6 +2978,13 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `Application` | retired<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `Audio` | retired<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `Image` | retired<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | deprecated | 30 other tables |
+| Disagreement | `title` | — | Type of Referenced Data<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-typeOfData | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Type of Referenced Data | typeOfReferencedData | Same text; only spacing differs. |
 
 **Kept from THO (22).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1941,15 +3001,35 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. Also asked: should the whole code system and value set be retired?</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Type of Referenced Data; Jira J30 to retire it or point it at MIME types.</span>
+
+**Future Jira tickets.**
+
+- J30 — Retire CodeSystem v2-0191, and retire ValueSet v2-0191 or point it at the MIME types code system — *to file*
 
 <a id="tbl-0193"></a>
 
 #### 0193 — Amount Class
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Amount Class<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-amountClass | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Amount Class | amountClass | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1968,10 +3048,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (7).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 4 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (9).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 4 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -1982,6 +3062,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `O` | deprecated<br/><span class="tl-note">Not in Chapter 2C. Deprecated but still active, the safer choice; possible Jira J10 to retire it.</span> | active | 30 other tables |
+| Disagreement | `title` | — | Name Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | nameType2 | 411 other tables |
+| Disagreement | `title` | — | Name Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-nameType | 411 other tables |
 
 **Written differently, saying the same thing (4).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2005,6 +3087,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">O is deprecated and still active (possible Jira J10); the ellipsis is retired and inactive.</span>
 - `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">The ellipsis code is retired and inactive (ellipses are always retired).</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
 
 **Future Jira tickets.**
@@ -2020,14 +3103,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **6.0.0** — Changed: concept.
-- Value set **4.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **6.0.0** — Changed: concept, title.
+- Value set **5.0.0** — Changed: title.
 
-**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:status` | `DSM` | active<br/><span class="tl-note">The published letter is not a value of the FHIR concept status property.</span> | N | 25 other tables |
+| Disagreement | `title` | — | Telecommunication Use<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-telecommunicationUseCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Telecommunication Use | telecommunicationUse | Same text; only spacing differs. |
 
 **Kept from THO (21).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2047,14 +3137,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
+| Disagreement | `title` | — | Telecommunication Equipment Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-telecommunicationEquipmentType | 411 other tables |
 | Added here | `concept` | `DSM` | Direct Secure Messaging | nothing | 2 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Telecommunication Equipment Type | telecommunicationEquipmentType | Same text; only spacing differs. |
 
 **Kept from THO (18).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2072,10 +3169,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **6.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **6.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (14).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 30 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (15).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 31 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -2093,8 +3190,9 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (v2-concComment) | `PPIN` | Class: Insurance Usage Note: Class: Insurance | Class: Insurance | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `XV` | Also referred to as HPID (Health Plan Identifier). Usage Note: The code value ‘XV’ is used in CMS mandated Health Insurance Portability and Accountab… | Also referred to as HPID (Health Plan Identifier). | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `ZANR` | Class: Insurance | ZANR is a dentist ID. | 22 other tables |
+| Disagreement | `title` | — | Identifier Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-identifierType | 411 other tables |
 
-**Written differently, saying the same thing (30).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (31).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -2128,6 +3226,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | `concept.property` (status) | `TRL` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `XV` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `ZANR` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Identifier Type | identifierType | Same text; only spacing differs. |
 
 **Kept from THO (176).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2146,11 +3245,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0204"></a>
 
 #### 0204 — Organizational Name Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Organizational Name Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-organizationalNameType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Organizational Name Type | organizationalNameType | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2162,11 +3276,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0205"></a>
 
 #### 0205 — Price Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Price Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-priceType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Price Type | priceType | Same text; only spacing differs. |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2177,14 +3306,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0206"></a>
 
 #### 0206 — Segment Action Code
-{: .tl-hd .tl-hd-diff}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-diff">Differs from THO</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Segment Action Code<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | segmentAction | 411 other tables |
+| Disagreement | `title` | — | Segment Action Code<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-segmentActionCode | 411 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2200,17 +3336,28 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 4 |
 | Translations kept from THO | 3 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0207"></a>
 
 #### 0207 — Processing Mode
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Processing Mode (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | processingMode | 411 other tables |
+| Disagreement | `title` | — | Processing Mode (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingMode | 411 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2222,10 +3369,12 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Both "not present" codes stay deprecated. Jira J13 to review them for retirement.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 **Future Jira tickets.**
 
 - J13 — Review the two "not present" codes in table 0207 for retirement — *to file*
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0208"></a>
 
@@ -2236,15 +3385,22 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 3 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Query Response Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-queryResponseStatus | 411 other tables |
+
+**Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `concept.property` (status) | `PD` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `TM` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Query Response Status | queryResponseStatus | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2255,11 +3411,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0209"></a>
 
 #### 0209 — Relational Operator
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Relational Operator (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | relationalOperator | 411 other tables |
+| Disagreement | `title` | — | Relational Operator (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationalOperator | 411 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2267,14 +3433,37 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 8 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0210"></a>
 
 #### 0210 — Relational Conjunction
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Relational Conjunction<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationalConjunction | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Relational Conjunction | relationalConjunction | Same text; only spacing differs. |
 
 **Kept from THO (1).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2291,10 +3480,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (5).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (6).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -2303,6 +3492,13 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `JIS X 0202` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `UNICODE UTF-16` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `UNICODE UTF-32` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `title` | — | Alternate Character Sets<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-alternateCharacterSets | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Alternate Character Sets | alternateCharacterSets | Same text; only spacing differs. |
 
 **Kept from THO (36).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2324,11 +3520,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0213"></a>
 
 #### 0213 — Purge Status Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Purge Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-purgeStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Purge Status | purgeStatus | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2339,11 +3550,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0214"></a>
 
 #### 0214 — Special Program Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Special Program<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specialProgramCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Special Program | specialProgram | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2354,11 +3580,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0215"></a>
 
 #### 0215 — Publicity Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Publicity Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | publicity | 411 other tables |
+| Disagreement | `title` | — | Publicity Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-publicityCode | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2366,14 +3602,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 4 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0216"></a>
 
 #### 0216 — Patient Status Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Patient Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientStatusCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Patient Status | patientStatus | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2384,11 +3639,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0217"></a>
 
 #### 0217 — Visit Priority Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Visit Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-visitPriorityCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Visit Priority | visitPriority | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2399,17 +3669,35 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0220"></a>
 
 #### 0220 — Living Arrangement
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Living Arrangement (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | livingArrangement | 411 other tables |
+| Disagreement | `title` | — | Living Arrangement (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-livingArrangement | 411 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
 | What | Count |
 |---|---:|
 | Concept definitions kept from THO | 6 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0223"></a>
 
@@ -2420,16 +3708,18 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (5).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:status (ruling)` | `CB` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `D` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `WU` | deprecated<br/><span class="tl-note">Not in Chapter 2C; V2 Management is being asked whether it should be retired. Interim rule meanwhile: THO active -> deprecated (still active); THO de…</span> | active | 30 other tables |
+| Disagreement | `title` | — | Living Dependency<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | livingDependency2 | 411 other tables |
+| Disagreement | `title` | — | Living Dependency<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-livingDependency | 411 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2445,15 +3735,31 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. D duplicates S apart from capitalisation.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0224"></a>
 
 #### 0224 — Transport Arranged
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Transport Arranged<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-transportArranged | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Transport Arranged | transportArranged | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2464,11 +3770,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0225"></a>
 
 #### 0225 — Escort Required
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Escort Required<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-escortRequired | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Escort Required | escortRequired | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2479,13 +3800,19 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0227"></a>
 
 #### 0227 — Manufacturers of Vaccines (code=MVX)
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: value set only.*
 
-- Value set **4.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Value set **5.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Manufacturers of Vaccines (MVX)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | PHVS_ManufacturersOfVaccinesMVX_CDC_NIP | 411 other tables |
 
 **Kept from THO (1).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2495,6 +3822,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 - `esc-tho-descriptions-say-more` — Two THO descriptions carry text the chapter's do not, including THO documenting its own error — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. 0227 publishes THO 4.0.0's full description. 0719 is retired and points at `v3-ActInformationSensitivityPolicy` (`esc-0719-superseded-by-v3`).</span>
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
 
@@ -2505,11 +3833,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0228"></a>
 
 #### 0228 — Diagnosis Classification
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Diagnosis Classification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-diagnosisClassification | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Diagnosis Classification | diagnosisClassification | Same text; only spacing differs. |
 
 **Kept from THO (16).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2521,11 +3864,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0230"></a>
 
 #### 0230 — Procedure Functional Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Procedure Functional Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-procedureFunctionalType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Procedure Functional Type | procedureFunctionalType | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2537,11 +3895,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0231"></a>
 
 #### 0231 — Student Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Student Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-studentStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Student Status | studentStatus | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2558,14 +3931,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: purpose.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: purpose, title.
+- Value set **4.0.0** — Changed: title.
 
-**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Insurance Company Contact Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-insuranceCompanyContactReason | 411 other tables |
+
+**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `purpose` | — | Underlying Master Code System for V2 table 0232 (Insurance Company Contact Reason) | Underlying Master Code System for V2 table 0232 (- Insurance Company Contact Reason) | Same words in the same order; only punctuation differs. |
+| `title` | — | Insurance Company Contact Reason | insuranceCompanyContactReason | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2576,11 +3956,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0234"></a>
 
 #### 0234 — Report Timing
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Report Timing<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reportTiming | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Report Timing | reportTiming | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2591,11 +3986,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0235"></a>
 
 #### 0235 — Report Source
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Report Source<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reportSource | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Report Source | reportSource | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2606,11 +4016,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0236"></a>
 
 #### 0236 — Event Reported To
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Event Reported to<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventReportedTo | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Event Reported to | eventReportedTo | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2621,11 +4046,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0237"></a>
 
 #### 0237 — Event Qualification
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Event Qualification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventQualification | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Event Qualification | eventQualification | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2636,11 +4076,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0238"></a>
 
 #### 0238 — Event Seriousness
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Event Seriousness<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventSeriousness | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Event Seriousness | eventSeriousness | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2652,11 +4107,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0239"></a>
 
 #### 0239 — Event Expected
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Event Expected<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventExpected | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Event Expected | eventExpected | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2668,11 +4138,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0240"></a>
 
 #### 0240 — Event Consequence
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Event Consequence<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventConsequence | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Event Consequence | eventConsequence | Same text; only spacing differs. |
 
 **Kept from THO (9).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2683,11 +4168,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0241"></a>
 
 #### 0241 — Patient Outcome
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Patient Outcome<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientOutcome | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Patient Outcome | patientOutcome | Same text; only spacing differs. |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2698,11 +4198,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0242"></a>
 
 #### 0242 — Primary Observer's Qualification
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Primary Observer's Qualification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | primaryObserverQualification | 411 other tables |
+| Disagreement | `title` | — | Primary Observer's Qualification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-primaryObserver'sQualification | 411 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2710,14 +4220,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 7 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0243"></a>
 
 #### 0243 — Identity May Be Divulged
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Identity May Be Divulged<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-identityMayBeDivulged | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Identity May Be Divulged | identityMayBeDivulged | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2729,11 +4258,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0247"></a>
 
 #### 0247 — Status of Evaluation
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Status of Evaluation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-startOfEvaluation | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Status of Evaluation | statusOfEvaluation | Same text; only spacing differs. |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2741,14 +4285,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 12 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0248"></a>
 
 #### 0248 — Product Source
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Product Source<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-productSource | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Product Source | productSource | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2759,11 +4322,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0250"></a>
 
 #### 0250 — Relatedness Assessment
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Relatedness Assessment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relatednessAssessment | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Relatedness Assessment | relatednessAssessment | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2774,11 +4352,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0251"></a>
 
 #### 0251 — Action Taken in Response to the Event
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Action Taken in Response to the Event<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-actionTakenInResponseToTheEvent | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Action Taken in Response to the Event | actionTakenInResponseToTheEvent | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2789,11 +4382,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0252"></a>
 
 #### 0252 — Causality Observations
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Causality Observations<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-causalityObservations | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Causality Observations | causalityObservations | Same text; only spacing differs. |
 
 **Kept from THO (11).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2804,11 +4412,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0253"></a>
 
 #### 0253 — Indirect Exposure Mechanism
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Indirect Exposure Mechanism<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-indirectExposureMechanism | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Indirect Exposure Mechanism | indirectExposureMechanism | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2825,13 +4448,14 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (70).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (71).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
+| Disagreement | `title` | — | Kind of Quantity<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-kindOfQuantity | 411 other tables |
 | Added here | `concept.property` (v2-concComment) | `ACT` | Usage Note: Adopted from the IUPAC Silver Book 1995” to the code | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `ARB` | Usage Note: Adopted from the IUPAC Silver Book 1995” to the code | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `CACT` | Usage Note: Adopted from the IUPAC Silver Book 1995” to the code | nothing | 8 other tables |
@@ -2903,11 +4527,12 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Added here | `concept.property` (v2-concComment) | `VRAT` | Usage Note: Adopted from the IUPAC Silver Book 1995” to the code | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `VRTO` | Usage Note: Adopted from the IUPAC Silver Book 1995” to the code | nothing | 8 other tables |
 
-**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `concept.display` | `TIME` | Time (e.g., seconds) | Time (e.g. seconds) | Same words in the same order; only punctuation differs. |
+| `title` | — | Kind of Quantity | kindOfQuantity | Same text; only spacing differs. |
 
 **Kept from THO (172).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2933,15 +4558,22 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property` (v2-concComment) | `*` | Used for blood products. Usage Note: Deprecated March 2016; use code LU instead. | Used for blood products. | 22 other tables |
+| Disagreement | `title` | — | Duration Categories<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-durationCategories | 411 other tables |
 | Added here | `concept.property` (v2-concComment) | `LU` | Usage Note: In a master file update for blood products, no specific duration value can be specified (see OM1-43 “Point Versus Interval” field definit… | nothing | 8 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Duration Categories | durationCategories | Same text; only spacing differs. |
 
 **Kept from THO (27).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2957,11 +4589,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0256"></a>
 
 #### 0256 — Time Delay Post Challenge
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Time Delay Post Challenge<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-timeDelayPostChallenge | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Time Delay Post Challenge | timeDelayPostChallenge | Same text; only spacing differs. |
 
 **Kept from THO (44).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2972,11 +4619,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0257"></a>
 
 #### 0257 — Nature of Challenge
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Nature of Challenge<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-natureOfChallenge | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Nature of Challenge | natureOfChallenge | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2987,11 +4649,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0258"></a>
 
 #### 0258 — Relationship Modifier
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Relationship Modifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationshipModifier | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Relationship Modifier | relationshipModifier | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3002,11 +4679,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0260"></a>
 
 #### 0260 — Patient Location Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Patient Location Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientLocationType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Patient Location Type | patientLocationType | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3017,11 +4709,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0261"></a>
 
 #### 0261 — Location Equipment
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Location Equipment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-locationEquipment | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Location Equipment | locationEquipment | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3032,11 +4739,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0262"></a>
 
 #### 0262 — Privacy Level
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Privacy Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-privacyLevel | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Privacy Level | privacyLevel | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3047,11 +4769,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0263"></a>
 
 #### 0263 — Level of Care
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Level of Care<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-levelOfCare | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Level of Care | levelOfCare | Same text; only spacing differs. |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3062,11 +4799,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0265"></a>
 
 #### 0265 — Specialty Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Specialty Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specialtyType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Specialty Type | specialtyType | Same text; only spacing differs. |
 
 **Kept from THO (26).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3077,11 +4829,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0267"></a>
 
 #### 0267 — Days of the Week
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Days of the Week<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-daysOfTheWeek | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Days of the Week | daysOfTheWeek | Same text; only spacing differs. |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3092,11 +4859,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0268"></a>
 
 #### 0268 — Override
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Override<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-override | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Override | override | Same words; only capitalisation differs. <b>THO is the less capitalised side</b> — which may be correct style or may be a lost capital, so it is shown here rather than absorbed. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3107,11 +4889,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0269"></a>
 
 #### 0269 — Charge On Indicator
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Charge on Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-chargeOnIndicator | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Charge on Indicator | chargeOnIndicator | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3122,11 +4919,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0270"></a>
 
 #### 0270 — Document Type
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Document Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reportTypeCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Document Type | documentType | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3134,14 +4946,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 14 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0271"></a>
 
 #### 0271 — Document Completion Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Document Completion Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-documentCompletionStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Document Completion Status | documentCompletionStatus | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3159,10 +4990,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (6).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (8).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -3172,6 +5003,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `RE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `UC` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `VR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 30 other tables |
+| Disagreement | `title` | — | Document Confidentiality Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | documentConfidentialityStatus2 | 411 other tables |
+| Disagreement | `title` | — | Document Confidentiality Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-documentConfidentialityStatus | 411 other tables |
 
 **Kept from THO (9).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3183,6 +5016,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">1, 2, 3, RE, UC and VR are deprecated. Jira J14 to review them for retirement.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 **Future Jira tickets.**
 
@@ -3191,11 +5025,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0273"></a>
 
 #### 0273 — Document Availability Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Document Availability Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-documentAvailabilityStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Document Availability Status | documentAvailabilityStatus | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3207,11 +5056,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0275"></a>
 
 #### 0275 — Document Storage Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Document Storage Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-documentStorageStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Document Storage Status | documentStorageStatus | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3223,11 +5087,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0276"></a>
 
 #### 0276 — Appointment reason codes
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Appointment Reason Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-appointmentReasonCodes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Appointment Reason | appointmentReason | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3244,16 +5123,23 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:status (ruling)` | `COMPLETE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `NORMAL` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `TENTATIVE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `title` | — | Appointment Type Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-appointmentTypeCodes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Appointment Type | appointmentType | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3279,10 +5165,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (22).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (23).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -3308,6 +5194,13 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `PENDING` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `STARTED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `WAITLIST` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `title` | — | Filler Status Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-fillerStatusCodes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Filler Status | fillerStatus | Same text; only spacing differs. |
 
 **Kept from THO (21).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3344,8 +5237,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `NO` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `NOTIFY` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `YES` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
-| Disagreement | `title` | — | allowAppointmentSubstitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. 0279 is abou…</span> | allowSubstitution | 8 other tables |
-| Disagreement | `title` | — | hl7VS-allowAppointmentSubstitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. 0279 is abou…</span> | hl7VS-allowSubstitutionCodes | 8 other tables |
+| Disagreement | `title` | — | Allow Appointment Substitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. 0279 is abou…</span> | allowSubstitution | 411 other tables |
+| Disagreement | `title` | — | Allow Appointment Substitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. 0279 is abou…</span> | hl7VS-allowSubstitutionCodes | 411 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3365,15 +5258,31 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Future Jira tickets.**
 
 - J17 — Review the upper-case duplicate codes in table 0279 — *to file*
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0280"></a>
 
 #### 0280 — Referral Priority
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Referral Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralPriority | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Referral Priority | referralPriority | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3390,10 +5299,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (6).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (7).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -3403,6 +5312,13 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `PSY` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `RAD` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `SKN` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `title` | — | Referral Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Referral Type | referralType | Same text; only spacing differs. |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3422,11 +5338,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0282"></a>
 
 #### 0282 — Referral Disposition
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Referral Disposition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralDisposition | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Referral Disposition | referralDisposition | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3437,11 +5368,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0283"></a>
 
 #### 0283 — Referral Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Referral Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Referral Status | referralStatus | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3452,11 +5398,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0284"></a>
 
 #### 0284 — Referral Category
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Referral Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralCategory | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Referral Category | referralCategory | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3467,14 +5428,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0286"></a>
 
 #### 0286 — Provider Role
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Provider Role<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-providerRole | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Provider Role | providerRole | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3486,6 +5459,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0287"></a>
 
 #### 0287 — Problem/Goal Action Code
@@ -3495,14 +5472,15 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
+- Code system **4.0.0** — Changed: concept, title.
 - Value set **4.0.0** — Changed: title.
 
-**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | hl7VS-problem-goalAction<br/><span class="tl-note">Chapter 2C titles the value sets of 0065 and 0287 both hl7VS-actionCode. Renamed to match the code system's title.</span> | hl7VS-actionCode | 8 other tables |
+| Disagreement | `title` | — | Problem/Goal Action<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | problem-goalAction | 411 other tables |
+| Disagreement | `title` | — | Problem/Goal Action<br/><span class="tl-note">Chapter 2C titles the value sets of 0065 and 0287 both hl7VS-actionCode. Renamed to match the code system's title.</span> | hl7VS-actionCode | 411 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3522,6 +5500,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0291"></a>
 
 #### 0291 — Subtype of Referenced Data
@@ -3531,10 +5513,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **4.0.0** — Changed: compose.include.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: compose.include, title.
 
-**Differences from THO (20).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (21).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -3558,6 +5540,13 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `title` | — | Subtype of Referenced Data<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-subtypeOfReferencedData | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Subtype of Referenced Data | subtypeOfReferencedData | Same text; only spacing differs. |
 
 **Kept from THO (19).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3576,13 +5565,19 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0292"></a>
 
 #### 0292 — Vaccines Administered
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: value set only.*
 
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Vaccines Administered (CVX)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | PHVS_VaccinesAdministeredCVX_CDC_NIP | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3596,6 +5591,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-0292-cdo-contradiction` — Table 0292 _Vaccines Administered_ is flagged concept domain only and names a code system in the same section — *Project lead, 2026-11-24*<br/><span class="tl-note">Confirmed. 0292 is a real table, routed value set only, its value set composing over `http://hl7.org/fhir/sid/cvx`, consistent with 0227. The `Concept Domain Only: yes` flag is the error. No `CodeSystem/v2-0292` is minted.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 **Identifiers.**
 
@@ -3611,10 +5607,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (16).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (17).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -3634,6 +5630,13 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `THU` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `TUE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `WED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
+| Disagreement | `title` | — | Time Selection Criteria Parameter Class Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-timeSelectionCriteriaParameterClassCodes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Time Selection Criteria Parameter Class | timeSelectionCriteriaParameterClass | Same text; only spacing differs. |
 
 **Kept from THO (27).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3654,11 +5657,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0298"></a>
 
 #### 0298 — CP Range Type
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | CP Range Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-rangeType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | CP Range Type | cpRangeType | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3666,14 +5684,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 2 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0299"></a>
 
 #### 0299 — Encoding
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Encoding<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-encoding | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Encoding | encoding | Same words; only capitalisation differs. <b>THO is the less capitalised side</b> — which may be correct style or may be a lost capital, so it is shown here rather than absorbed. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3692,17 +5729,18 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 7 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 8 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.definition` | `Random` | Usually a base64 encoded string of random bits. Note: Random IDs are typically used for instance identifiers, rather than an identifier of an Assigni… | Usually a base64 encoded string of random bits.<p>Note: Random IDs are typically used for instance identifiers, rather than an identifier of an Assig… | 4 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `Random` | Usually a base64 encoded string of random bits. Retained for backward compatibility only as of v2.7; equivalent to a locally defined entity identifie… | Usually a base64 encoded string of random bits.Retained for backward compatibility only as of v2.7; equivalent to a locally defined entity identifier… | 22 other tables |
+| Disagreement | `title` | — | Universal ID Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-universalIdType | 411 other tables |
 
-**Written differently, saying the same thing (7).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (8).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -3713,6 +5751,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | `concept.property` (v2-concComment) | `M` | Locally defined coding entity identifier. Retained for backward compatibility only as of v 2.8 | Locally defined coding entity identifier.Retained for backward compatibility only as of v 2.8 | Same text; only spacing differs. |
 | `concept.property` (v2-concComment) | `N` | Locally defined coding entity identifier. Retained for backward compatibility only as of v 2.8 | Locally defined coding entity identifier.Retained for backward compatibility only as of v 2.8 | Same text; only spacing differs. |
 | `concept.property` (status) | `NPI` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Universal ID Type | universalIdType | Same text; only spacing differs. |
 
 **Kept from THO (22).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3726,11 +5765,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0305"></a>
 
 #### 0305 — Person Location Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Person Location Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-personLocationType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Person Location Type | personLocationType | Same text; only spacing differs. |
 
 **Kept from THO (13).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3742,11 +5796,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0309"></a>
 
 #### 0309 — Coverage Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Coverage Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-coverageType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Coverage Type | coverageType | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3757,11 +5826,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0311"></a>
 
 #### 0311 — Job Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Job Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-jobStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Job Status | jobStatus | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3773,14 +5857,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0315"></a>
 
 #### 0315 — Living Will Code
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Living Will<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-livingWill | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Living Will Codes | livingWillCodes | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3799,11 +5895,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0316"></a>
 
 #### 0316 — Organ Donor Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Organ Donor<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-organDonor | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Organ Donor Codes | organDonorCodes | Same text; only spacing differs. |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3814,11 +5925,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0317"></a>
 
 #### 0317 — Annotations
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Annotations<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-annotations | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Annotations | annotations | Same words; only capitalisation differs. <b>THO is the less capitalised side</b> — which may be correct style or may be a lost capital, so it is shown here rather than absorbed. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3829,11 +5955,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0321"></a>
 
 #### 0321 — Dispense Method
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Dispense Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dispenseMethod | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Dispense Method | dispenseMethod | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3844,11 +5985,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0322"></a>
 
 #### 0322 — Completion Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Completion Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-completionStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Completion Status | completionStatus | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3859,11 +6015,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0324"></a>
 
 #### 0324 — Location Characteristic ID
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Location Characteristic<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-locationCharacteristicId | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Location Characteristic | locationCharacteristic | Same text; only spacing differs. |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3871,20 +6042,43 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 12 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0325"></a>
 
 #### 0325 — Location Relationship ID
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Location Relationship<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-locationRelationshipId | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Location Relationship | locationRelationship | Same text; only spacing differs. |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
 | What | Count |
 |---|---:|
 | Concept definitions kept from THO | 7 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0326"></a>
 
@@ -3895,14 +6089,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
+| Disagreement | `title` | — | Visit Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-visitIndicator | 411 other tables |
 | Added here | `concept.property` (v2-concComment) | `A` | Usage Note: default | nothing | 8 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Visit Indicator | visitIndicator | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3923,11 +6124,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0329"></a>
 
 #### 0329 — Quantity Method
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Quantity Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-quantityMethod | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Quantity Method | quantityMethod | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3938,11 +6154,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0330"></a>
 
 #### 0330 — Marketing Basis
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Marketing Basis<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-marketingBasis | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Marketing Basis | marketingBasis | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3953,11 +6184,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0331"></a>
 
 #### 0331 — Facility Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Facility Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-facilityType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Facility Type | facilityType | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3968,11 +6214,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0332"></a>
 
 #### 0332 — Source Type
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Network Source Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | sourceType | 411 other tables |
+| Disagreement | `title` | — | Network Source Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-networkSourceType | 411 other tables |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3980,14 +6236,28 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 2 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0334"></a>
 
 #### 0334 — Disabled Person Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Disabled Person Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | disabilityInformationRelationship | 411 other tables |
+| Disagreement | `title` | — | Disabled Person Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-disabledPerson | 411 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3996,17 +6266,33 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 4 |
 | Translations kept from THO | 3 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0335"></a>
 
 #### 0335 — Repeat Pattern
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Repeat Pattern<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-repeatPattern | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Repeat Pattern | repeatPattern | Same text; only spacing differs. |
 
 **Kept from THO (37).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4026,11 +6312,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0336"></a>
 
 #### 0336 — Referral Reason
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Referral Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralReason | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Referral Reason | referralReason | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4041,11 +6342,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0337"></a>
 
 #### 0337 — Certification Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Certification Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-certificationStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Certification Status | certificationStatus | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4062,9 +6378,9 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: value set only.*
 
-- Value set **4.0.0** — Changed: compose.include.
+- Value set **4.0.0** — Changed: compose.include, title.
 
-**Differences from THO (12).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (13).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -4080,15 +6396,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `compose.include.concept.display` | `TAX` | Tax ID number | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `TRL` | Training license number | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `UPIN` | Unique physician ID no. | — | 3 other tables |
+| Disagreement | `title` | — | Practitioner ID Number Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-practitionerIdNumberType | 411 other tables |
 
 <a id="tbl-0339"></a>
 
 #### 0339 — Advanced Beneficiary Notice Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Advanced Beneficiary Notice Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | advancedBeneficiaryNotice | 411 other tables |
+| Disagreement | `title` | — | Advanced Beneficiary Notice Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-advancedBeneficiaryNoticeCode | 411 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4096,6 +6423,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 4 |
 | Translations kept from THO | 3 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0340"></a>
 
@@ -4114,11 +6445,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0344"></a>
 
 #### 0344 — Patient's Relationship to Insured
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Patient's Relationship to Insured<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | patientsRelationshipToInsured | 411 other tables |
+| Disagreement | `title` | — | Patient's Relationship to Insured<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patient’sRelationshipToInsured | 411 other tables |
 
 **Kept from THO (29).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4156,13 +6497,19 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0350"></a>
 
 #### 0350 — Occurrence Code
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: value set only.*
 
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Occurrence Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-occurrenceCode | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4176,6 +6523,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-0350-0351-not-domain-only` — Tables 0350 and 0351 are not concept domain only — *V2 Management, 2026-10-14*<br/><span class="tl-note">0350 and 0351 are **not** concept domain only. The value sets exist in THO, which makes them v2 content and therefore fair game for revision in this IG. This corrects the error in Chapter 2C that declares the tables concept domain only.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 **Identifiers.**
 
@@ -4185,13 +6533,19 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0351"></a>
 
 #### 0351 — Occurrence Span
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: value set only.*
 
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Occurrence Span<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-occurrenceSpan | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4214,11 +6568,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0353"></a>
 
 #### 0353 — CWE statuses
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | CWE Statuses<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cweStatuses | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | CWE Statuses | cweStatuses | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4235,16 +6604,17 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 16 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 17 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.display` | `ADT_A30` | A30 | A30, A34, A35, A36, A46, A47, A48, A49 | 14 other tables |
+| Disagreement | `title` | — | Message Structure<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-messageStructure | 411 other tables |
 
-**Written differently, saying the same thing (16).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (17).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -4264,6 +6634,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | `concept.property` (status) | `SET_S45` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `SET_S50` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `SET_S52` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Message Structure | messageStructure | Same text; only spacing differs. |
 
 **Kept from THO (346).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4285,11 +6656,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0355"></a>
 
 #### 0355 — Primary Key Value Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Primary Key Value Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-primaryKeyValueType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Primary Key Value Type | primaryKeyValueType | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4307,14 +6693,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Alternate Character Set Handling Scheme<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-alternateCharacterSetHandlingScheme | 411 other tables |
+
+**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `concept.display` | `ISO 2022-1994` | This standard is titled "Information Technology - Character Code Structure and Extension Technique". | This standard is titled "Information Technology - Character Code Structure and Extension Technique". . | Same words in the same order; only punctuation differs. |
+| `title` | — | Alternate Character Set Handling Scheme | alternateCharacterSetHandlingScheme | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4332,10 +6725,16 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Written differently, saying the same thing (5).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 6 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Message Error Condition Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-messageErrorConditionCodes | 411 other tables |
+
+**Written differently, saying the same thing (6).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -4344,6 +6743,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | `concept.property` (status) | `204` | deprecated | B | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `205` | deprecated | B | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `206` | deprecated | B | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Message Error Condition | messageErrorCondition | Same text; only spacing differs. |
 
 **Kept from THO (37).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4366,10 +6766,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (5).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -4377,6 +6777,13 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `2 ...` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. "2 ..." is a candidate for retirem…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `2 and higher` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. "2 ..." is a candidate for retirem…</span> | active | 30 other tables |
+| Disagreement | `title` | — | Diagnosis Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-diagnosisPriority | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Diagnosis Priority | diagnosisPriority | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4397,11 +6804,21 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0360"></a>
 
 #### 0360 — Degree/License/Certificate
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Degree/License/Certificate<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | degreeLicenseCertificate | 411 other tables |
+| Disagreement | `title` | — | Degree/License/Certificate<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-degreeLicenseCertificate | 411 other tables |
 
 **Kept from THO (61).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4412,11 +6829,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0364"></a>
 
 #### 0364 — Comment Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Comment Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-commentType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Comment Type | commentType | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4433,10 +6865,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (5).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -4444,6 +6876,13 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `title` | — | Equipment State<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-equipmentState | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Equipment State | equipmentState | Same text; only spacing differs. |
 
 **Kept from THO (11).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4466,10 +6905,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (6).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -4477,6 +6916,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `title` | — | Local/Remote Control State (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | local-remoteControlState | 411 other tables |
+| Disagreement | `title` | — | Local/Remote Control State (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-local-remoteControlState | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4488,7 +6929,12 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Both ellipsis codes are retired and inactive.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0367"></a>
 
@@ -4499,10 +6945,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept, description.
-- Value set **4.0.0** — Changed: description.
+- Code system **4.0.0** — Changed: concept, description, title.
+- Value set **4.0.0** — Changed: description, title.
 
-**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (5).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 3 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -4510,13 +6956,15 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `title` | — | Alert Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-alertLevel | 411 other tables |
 
-**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `description` | — | …ated equipment (e.g., processing event, inventory event, QC event). Used in the Equipment Detail (EQU) and Notification Detail (NDS) segments in HL7… | …ated equipment (e.g. processing event, inventory event, QC event). Used in the Equipment Detail (EQU) and Notification Detail (NDS) segments in HL7 V… | Same words in the same order; only punctuation differs. |
 | `description` | — | …ated equipment (e.g., processing event, inventory event, QC event). | …ated equipment (e.g. processing event, inventory event, QC event). | Same words in the same order; only punctuation differs. |
+| `title` | — | Alert Level | alertLevel | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4534,11 +6982,26 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0368"></a>
 
 #### 0368 — Remote Control Command
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Remote Control Command<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-remoteControlCommand | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Remote Control Command | remoteControlCommand | Same text; only spacing differs. |
 
 **Kept from THO (23).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4550,40 +7013,74 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0369"></a>
 
 #### 0369 — Specimen Role
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
+
+*Route: code system + value set.*
+
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Specimen Role (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenRole | 411 other tables |
+
+**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `concept.property` (status) | `H` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Specimen Role | specimenRole | Same text; only spacing differs. |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+<a id="tbl-0370"></a>
+
+#### 0370 — Container Status
 {: .tl-hd .tl-hd-diff}
 
 <p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Container Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-containerStatus | 411 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
-| `concept.property` (status) | `H` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
-
-<a id="tbl-0370"></a>
-
-#### 0370 — Container Status
-
-*Route: code system + value set.*
-
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-
-Nothing to report: what this guide publishes matches THO on every element compared.
+| `title` | — | Container Status | containerStatus | Same text; only spacing differs. |
 
 <a id="tbl-0371"></a>
 
 #### 0371 — Additive/Preservative
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Additive/Preservative<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | additivePreservative | 411 other tables |
+| Disagreement | `title` | — | Additive/Preservative<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-additivePreservative | 411 other tables |
 
 **Kept from THO (114).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4595,11 +7092,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0372"></a>
 
 #### 0372 — Specimen Component
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Specimen Component<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenComponent | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Specimen Component | specimenComponent | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4610,11 +7122,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0373"></a>
 
 #### 0373 — Treatment
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Treatment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-treatment | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Treatment | treatment | Same words; only capitalisation differs. <b>THO is the less capitalised side</b> — which may be correct style or may be a lost capital, so it is shown here rather than absorbed. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4625,11 +7152,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0374"></a>
 
 #### 0374 — System Induced Contaminants
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | System Induced Contaminants<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-systemInducedContaminants | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | System Induced Contaminants | systemInducedContaminants | Same text; only spacing differs. |
 
 **Kept from THO (1).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4640,11 +7182,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0375"></a>
 
 #### 0375 — Artificial Blood
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Artificial Blood<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-artificialBlood | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Artificial Blood | artificialBlood | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4655,11 +7212,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0376"></a>
 
 #### 0376 — Special Handling Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Special Handling Considerations<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | specialHandling | 411 other tables |
+| Disagreement | `title` | — | Special Handling Considerations<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specialHandlingConsiderations | 411 other tables |
 
 **Kept from THO (34).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4668,14 +7235,28 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 17 |
 | Comments-as-published kept from THO | 17 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0377"></a>
 
 #### 0377 — Other Environmental Factors
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Other Environmental Factors<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | environmentalFactors | 411 other tables |
+| Disagreement | `title` | — | Other Environmental Factors<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-otherEnvironmentalFactors | 411 other tables |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4683,14 +7264,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 2 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0383"></a>
 
 #### 0383 — Substance Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Substance Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-substanceStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Substance Status | substanceStatus | Same text; only spacing differs. |
 
 **Kept from THO (11).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4701,11 +7301,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0384"></a>
 
 #### 0384 — Substance Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Substance Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-substanceType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Substance Type | substanceType | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4717,11 +7332,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0387"></a>
 
 #### 0387 — Command Response
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Command Response<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-commandResponse | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Command Response | commandResponse | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4733,11 +7363,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0388"></a>
 
 #### 0388 — Processing Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Processing Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Processing Type | processingType | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4754,15 +7399,22 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: description.
-- Value set **4.0.0** — Changed: description.
+- Code system **4.0.0** — Changed: description, title.
+- Value set **4.0.0** — Changed: description, title.
 
-**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 3 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Analyte Repeat Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-analyteRepeatStatus | 411 other tables |
+
+**Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `description` | — | …analyte/result (e.g., original, rerun, repeat, reflex). The following are assumptions regarding the table values: Repeated without dilution — perform… | …analyte/result (e.g. original, rerun, repeat, reflex). The following are assumptions regarding the table values: Repeated without dilution — performe… | Same words in the same order; only punctuation differs. |
 | `description` | — | …analyte/result (e.g., original, rerun, repeat, reflex). The following are assumptions regarding the table values: Repeated without dilution — perform… | …analyte/result (e.g. original, rerun, repeat, reflex). The following are assumptions regarding the table values: Repeated without dilution — performe… | Same words in the same order; only punctuation differs. |
+| `title` | — | Analyte Repeat Status | analyteRepeatStatus | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4787,10 +7439,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (24).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (25).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -4818,6 +7470,13 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Disagreement | `concept.property:status (ruling)` | `RXEG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `RXOG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `etc` | retired<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | deprecated | 30 other tables |
+| Disagreement | `title` | — | Segment Group<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-segmentGroup | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Segment Group | segmentGroup | Same text; only spacing differs. |
 
 **Kept from THO (16).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4832,14 +7491,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0392"></a>
 
 #### 0392 — Match Reason
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Match Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-matchReason | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Match Reason | matchReason | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4858,11 +7529,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0393"></a>
 
 #### 0393 — Match Algorithms
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Match Algorithms<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-matchAlgorithms | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Match Algorithms | matchAlgorithms | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4873,11 +7559,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0394"></a>
 
 #### 0394 — Response Modality
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Response Modality (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | responseModality | 411 other tables |
+| Disagreement | `title` | — | Response Modality (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-responseModality | 411 other tables |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4885,20 +7581,46 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 3 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0395"></a>
 
 #### 0395 — Modify Indicator
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Modify Indicator (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | modifyIndicator | 411 other tables |
+| Disagreement | `title` | — | Modify Indicator (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-modifyIndicator | 411 other tables |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
 | What | Count |
 |---|---:|
 | Concept definitions kept from THO | 2 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0396"></a>
 
@@ -4909,10 +7631,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **6.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **6.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (117).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 29 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (118).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 30 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -4972,6 +7694,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Disagreement | `concept.property:v2-table-deprecated` | `OPS2014` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
 | Disagreement | `concept.property:v2-table-deprecated` | `OPS2015` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
 | Disagreement | `concept.property:v2-table-deprecated` | `OPS2016` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
+| Disagreement | `title` | — | Coding System<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-codingSystem | 411 other tables |
 | Added here | `concept` | `ALPHAID2017` | German Alpha-ID v2017 | nothing | 2 other tables |
 | Added here | `concept` | `ALPHAID2018` | German Alpha-ID v2018 | nothing | 2 other tables |
 | Added here | `concept` | `ALPHAID2019` | German Alpha-ID v2019 | nothing | 2 other tables |
@@ -5034,7 +7757,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Added here | `concept.property` (v2-concComment) | `OPS2016` | Source: OPS Operationen- und Prozedurenschlussel 2016 | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `SPCU` | HL7 International maintained code system for parameter values that provide guidance on how a receiver should apply settings or reference ranges that… | nothing | 8 other tables |
 
-**Written differently, saying the same thing (29).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (30).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -5067,6 +7790,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | `concept.property` (status) | `UB04FL42` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `UB04FL67` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (v2-concComment) | `cdcgs1vis` | … document type (e.g., influenza, MMR) and the edition date of the VIS, as required by the National Childhood Vaccine Injury Act (NCVIA). For more inf… | … document type (e.g. influenza, MMR) and the edition date of the VIS, as required by the National Childhood Vaccine Injury Act (NCVIA). For more info… | Same words in the same order; only punctuation differs. |
+| `title` | — | Coding System | codingSystem | Same text; only spacing differs. |
 
 **Kept from THO (285).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5085,15 +7809,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Future Jira tickets.**
 
 - J7 — Deprecate ISO and ISO+ in table 0396 — *to file*
+- J27 — Table 0396: list every code system in THO, and break out the HL7nnnn and ISO families into their own code systems — *to file* <span class="tl-note">After this IG is prepared.</span>
 
 <a id="tbl-0397"></a>
 
 #### 0397 — Sequencing
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Sequencing (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | sequencing | 411 other tables |
+| Disagreement | `title` | — | Sequencing (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sequencing | 411 other tables |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5101,14 +7836,37 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 5 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0398"></a>
 
 #### 0398 — Continuation Style Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Continuation Style<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-continuationStyleCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Continuation Style | continuationStyle | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5138,11 +7896,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0401"></a>
 
 #### 0401 — Government Reimbursement Program
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Government Reimbursement Program<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-governmentReimbursementProgram | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Government Reimbursement Program | governmentReimbursementProgram | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5153,11 +7926,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0402"></a>
 
 #### 0402 — School Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | School Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-schoolType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | School Type | schoolType | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5168,11 +7956,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0403"></a>
 
 #### 0403 — Language Ability
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Language Ability<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-languageAbility | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Language Ability | languageAbility | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5183,11 +7986,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0404"></a>
 
 #### 0404 — Language Proficiency
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Language Proficiency<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-languageProficiency | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Language Proficiency | languageProficiency | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5211,8 +8029,8 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | participantOrganizationUnitType<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Participant Organization Unit…</span> | organizationUnitType | 8 other tables |
-| Disagreement | `title` | — | hl7VS-participantOrganizationUnitType<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Participant Organization Unit…</span> | hl7VS-organizationUnitType | 8 other tables |
+| Disagreement | `title` | — | Participant Organization Unit Type<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Participant Organization Unit…</span> | organizationUnitType | 411 other tables |
+| Disagreement | `title` | — | Participant Organization Unit Type<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Participant Organization Unit…</span> | hl7VS-organizationUnitType | 411 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5231,15 +8049,31 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Future Jira tickets.**
 
 - J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0409"></a>
 
 #### 0409 — Application Change Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Application Change Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-applicationChangeType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Application Change Type | applicationChangeType | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5263,11 +8097,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0415"></a>
 
 #### 0415 — Transfer Type
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | DRG Transfer Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgTransferType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | DRG Transfer Type | drgTransferType | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5275,14 +8124,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 2 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0416"></a>
 
 #### 0416 — Procedure DRG Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Procedure DRG Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-procedureDrgType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Procedure DRG Type | procedureDrgType | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5293,11 +8161,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0417"></a>
 
 #### 0417 — Tissue Type Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Tissue Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-tissueTypeCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Tissue Type | tissueType | Same text; only spacing differs. |
 
 **Kept from THO (13).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5314,15 +8197,22 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `title` | — | Procedure Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-procedurePriority | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Procedure Priority | procedurePriority | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5344,11 +8234,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0421"></a>
 
 #### 0421 — Severity of Illness Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Severity of Illness<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-severityOfIllnessCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Severity of Illness | severityOfIllness | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5359,11 +8264,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0422"></a>
 
 #### 0422 — Triage Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Triage Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | triageType | 411 other tables |
+| Disagreement | `title` | — | Triage Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-triageCode | 411 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5371,14 +8286,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 6 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0423"></a>
 
 #### 0423 — Case Category Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Case Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-caseCategoryCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Case Category | caseCategory | Same text; only spacing differs. |
 
 **Kept from THO (1).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5389,11 +8323,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0424"></a>
 
 #### 0424 — Gestation Category Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Gestation Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-gestationCategoryCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Gestation Category | gestationCategory | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5405,11 +8354,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0425"></a>
 
 #### 0425 — Newborn Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Newborn Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-newbornCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Newborn Type | newbornType | Same text; only spacing differs. |
 
 **Kept from THO (9).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5418,14 +8382,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 5 |
 | Translations kept from THO | 4 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0426"></a>
 
 #### 0426 — Blood Product Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Blood Product<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodProductCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Blood Product | bloodProduct | Same text; only spacing differs. |
 
 **Kept from THO (15).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5436,11 +8419,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0427"></a>
 
 #### 0427 — Risk Management Incident Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Risk Management Incident<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-riskManagementIncidentCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Risk Management Incident | riskManagementIncident | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5451,11 +8449,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0428"></a>
 
 #### 0428 — Incident Type Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Incident Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-incidentTypeCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Incident Type | incidentType | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5466,11 +8479,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0429"></a>
 
 #### 0429 — Production Class Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Production Class<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-productionClassCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Production Class | productionClass | Same text; only spacing differs. |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5481,11 +8509,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0430"></a>
 
 #### 0430 — Mode of Arrival Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Mode of Arrival<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | arrivalMode | 411 other tables |
+| Disagreement | `title` | — | Mode of Arrival<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-modeOfArrivalCode | 411 other tables |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5493,15 +8531,29 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 7 |
 | Translations kept from THO | 7 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0431"></a>
 
 #### 0431 — Recreational Drug Use Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Recreational Drug Use<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | recreationalDrugType | 411 other tables |
+| Disagreement | `title` | — | Recreational Drug Use<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-recreationalDrugUseCode | 411 other tables |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5510,14 +8562,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 7 |
 | Translations kept from THO | 7 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0432"></a>
 
 #### 0432 — Admission Level of Care Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Admission Level of Care<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-admissionLevelOfCareCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Admission Level of Care | admissionLevelOfCare | Same text; only spacing differs. |
 
 **Kept from THO (11).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5529,14 +8600,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0433"></a>
 
 #### 0433 — Precaution Code
-{: .tl-hd .tl-hd-diff}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-diff">Differs from THO</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Precaution Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | precaution | 411 other tables |
+| Disagreement | `title` | — | Precaution Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-precautionCode | 411 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5551,6 +8629,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 8 |
 | Translations kept from THO | 6 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0434"></a>
 
 #### 0434 — Patient Condition Code
@@ -5560,15 +8642,22 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: description.
-- Value set **4.0.0** — Changed: description.
+- Code system **4.0.0** — Changed: description, title.
+- Value set **4.0.0** — Changed: description, title.
 
-**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 3 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Patient Condition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientConditionCode | 411 other tables |
+
+**Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `description` | — | …utside parties, e.g., family, employer, religious minister, media, etc. Used in HL7 Version 2.x messaging in the PV2 segment. | …utside parties, e.g. family, employer, religious minister, media, etc. Used in HL7 Version 2.x messaging in the PV2 segment. | Same words in the same order; only punctuation differs. |
 | `description` | — | …utside parties, e.g., family, employer, religious minister, media, etc. | …utside parties, e.g. family, employer, religious minister, media, etc. | Same words in the same order; only punctuation differs. |
+| `title` | — | Patient Condition | patientCondition | Same text; only spacing differs. |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5580,11 +8669,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0435"></a>
 
 #### 0435 — Advance Directive Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Advance Directive<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-advanceDirectiveCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Advance Directive | advanceDirective | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5595,11 +8699,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0436"></a>
 
 #### 0436 — Sensitivity to Causative Agent Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Sensitivity to Causative Agent<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sensitivityToCausativeAgentCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Sensitivity to Causative Agent | sensitivityToCausativeAgent | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5611,11 +8730,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0437"></a>
 
 #### 0437 — Alert Device Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Allergy Alert Device<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | alertDevice | 411 other tables |
+| Disagreement | `title` | — | Allergy Alert Device<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-alertDeviceCode | 411 other tables |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5624,14 +8753,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 3 |
 | Translations kept from THO | 2 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0438"></a>
 
 #### 0438 — Allergy Clinical Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Allergy Clinical Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-allergyClinicalStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Allergy Clinical Status | allergyClinicalStatus | Same text; only spacing differs. |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5648,10 +8796,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (14).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 5 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (15).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 6 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -5669,8 +8817,9 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Disagreement | `concept.property` (status) | `TN` | deprecated | active | 25 other tables |
 | Disagreement | `concept.property` (status) | `TQ` | deprecated | active | 25 other tables |
 | Disagreement | `concept.property` (status) | `TS` | deprecated | active | 25 other tables |
+| Disagreement | `title` | — | Data Types<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dataTypes | 411 other tables |
 
-**Written differently, saying the same thing (5).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (6).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -5679,6 +8828,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | `concept.property` (v2-concComment) | `MOC` | Replaces the CM data type used in sections 4.5.3.23 OBR-23 and 7.4.1.23 - OBR-23 as of v 2.5. | Replaces the CM data type used in sections 4.5.3.23 OBR-23 and 7.4.1.23- OBR-23 as of v 2.5. | Same text; only spacing differs. |
 | `concept.property` (v2-concComment) | `NDL` | Replaces the CM data type used in sections 4.5.3.32 and 7.4.1.32 - (OBR-32), 4.5.3.33 and 7.4.1.33 - (OBR-33) 4.5.3.34 and 7.4.1.34 - (OBR-34) 4.5.3.… | Replaces the CM data type used in sections 4.5.3.32 and 7.4.1.32-( OBR-32) , 4.5.3.33 and 7.4.1.33 - ( OBR-33) 4.5.3.34 and 7.4.1.34 - ( OBR-34) 4.5.… | Same text; only spacing differs. |
 | `concept.property` (v2-concComment) | `NR` | Replaces the CM data type used in sections 8.8.4.6.1 - OM2-6.1, 8.8.4.6.3 - OM2-6.3and 8.8.4.6.4 - OM2-6.4, as of v 2.5. | Replaces the CM data type used in sections 8.8.4.6.1- OM2-6.1, 8.8.4.6.3- OM2-6.3and 8.8.4.6.4- OM2-6.4, as of v 2.5. | Same text; only spacing differs. |
+| `title` | — | Data Types | dataTypes | Same text; only spacing differs. |
 
 **Kept from THO (154).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5699,11 +8849,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0441"></a>
 
 #### 0441 — Immunization Registry Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Immunization Registry Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-immunizationRegistryStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Immunization Registry Status | immunizationRegistryStatus | Same text; only spacing differs. |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5714,17 +8879,36 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0442"></a>
 
 #### 0442 — Location Service Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Location Service Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-locationServiceCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Location Service Type | locationServiceType | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
 | What | Count |
 |---|---:|
 | Concept definitions kept from THO | 4 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0443"></a>
 
@@ -5742,8 +8926,8 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | providerInvolvementRole<br/><span class="tl-note">Chapter 2C names 0286 and 0443 both Provider Role, with the same titles. 0443 describes functional involvement with an activity, so it is renamed; 02…</span> | providerRole | 8 other tables |
-| Disagreement | `title` | — | hl7VS-providerInvolvementRole<br/><span class="tl-note">Chapter 2C names 0286 and 0443 both Provider Role, with the same titles. 0443 describes functional involvement with an activity, so it is renamed; 02…</span> | hl7VS-providerRole | 8 other tables |
+| Disagreement | `title` | — | Provider Involvement Role<br/><span class="tl-note">Chapter 2C names 0286 and 0443 both Provider Role, with the same titles. 0443 describes functional involvement with an activity, so it is renamed; 02…</span> | providerRole | 411 other tables |
+| Disagreement | `title` | — | Provider Involvement Role<br/><span class="tl-note">Chapter 2C names 0286 and 0443 both Provider Role, with the same titles. 0443 describes functional involvement with an activity, so it is renamed; 02…</span> | hl7VS-providerRole | 411 other tables |
 
 **Kept from THO (49).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5757,14 +8941,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0444"></a>
 
 #### 0444 — Name Assembly Order
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Name Assembly Order<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-nameAssemblyOrder | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Name Assembly Order | nameAssemblyOrder | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5776,11 +8979,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0445"></a>
 
 #### 0445 — Identity Reliability Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Identity Reliability<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-identityReliabilityCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Identity Reliability | identityReliability | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5791,11 +9009,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0450"></a>
 
 #### 0450 — Event Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Event Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Event Type | eventType | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5838,11 +9071,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0457"></a>
 
 #### 0457 — Overall Claim Disposition Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Overall Claim Disposition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-overallClaimDispositionCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Overall Claim Disposition | overallClaimDisposition | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5865,6 +9113,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-0459-unresolvable-oid` — Tables 0458 and 0459 name a CMS code system by an OID that THO does not yet register — *V2 Management, 2026-11-06*<br/><span class="tl-note">The codes for both tables come from the CMS Integrated Outpatient Code Editor specification, which CMS defines and maintains. Jira tickets have been raised to create external code system records in THO: `CodeSystem/oce-edit-codes` for 0458, and `CodeSystem/oce-reimbursement-action-codes` for 0459. Publish a value set for each over its canonical, with the supplied description. Create no CodeSystem for either, and extract nothing from the I/OCE specification PDF — the canonical from the THO record is all that is needed.</span>
 - `esc-full-name-copy-paste` — The copy-pasted Full Name is not confined to the UCUM tables — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 **Future Jira tickets.**
 
@@ -5903,6 +9152,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Answered by a committee.**
 
 - `esc-0460-oce-realignment` — Table 0460's codes are CMS I/OCE content, and this guide was minting an HL7 code system for them — *V2 Management, 2026-11-06*<br/><span class="tl-note">Align 0460 with the other I/OCE tables. The codes are CMS's Line-item Denial or Rejection Flag. The external metadata record URL is `CodeSystem/oce-denial-or-rejection-flag`. Publish the value set over that canonical with the supplied description, and stop minting a v2 CodeSystem.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 **Future Jira tickets.**
 
@@ -5911,11 +9161,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0465"></a>
 
 #### 0465 — Name/Address Representation
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Name/Address Representation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | name-addressRepresentation | 411 other tables |
+| Disagreement | `title` | — | Name/Address Representation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-name-addressRepresentation | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5924,17 +9184,38 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 3 |
 | Translations kept from THO | 1 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Retitled Name/Address Representation; THO's v2-4000 duplicates it and is left alone (Jira J28, possible retirement).</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+- J28 — Possibly retire THO's CodeSystem and ValueSet v2-4000 — *to file* <span class="tl-note">Waiting on the reply to the project lead's email asking what v2-4000 is and why it exists.</span>
+
 <a id="tbl-0466"></a>
 
 #### 0466 — Ambulatory Payment Classification Code
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Ambulatory Payment Classification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-ambulatoryPaymentClassificationCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Ambulatory Payment Classification | ambulatoryPaymentClassification | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5971,6 +9252,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Answered by a committee.**
 
 - `esc-0467-oce-modifier-edit` — Table 0467's code system is an OCE arc OID that THO does not yet register — *V2 Management, 2026-11-05*<br/><span class="tl-note">A Jira ticket has been raised to create an external code system record for this code system. Its URL and OID will be the ones Chapter 2C already lists. Publish the value set over that canonical with a content logical definition of all codes from the system.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 **Future Jira tickets.**
 
@@ -5979,14 +9261,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0468"></a>
 
 #### 0468 — Payment Adjustment Code
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Payment Adjustment Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | paymentAdjustmentInformation | 411 other tables |
+| Disagreement | `title` | — | Payment Adjustment Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-paymentAdjustmentCode | 411 other tables |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5998,6 +9287,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-gp2-oce-siblings` — Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them — *Financial Management WG*
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 **Future Jira tickets.**
 
 - J25 — Realign 0466, 0468, 0469 and 0470 if they are CMS I/OCE content — *to file* <span class="tl-note">Waiting on the Financial Management WG's reply; file only for the tables they say are CMS content.</span>
@@ -6005,14 +9298,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0469"></a>
 
 #### 0469 — Packaging Status Code
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Packaging Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-packagingStatusCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Packaging Status | packagingStatus | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6031,14 +9336,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0470"></a>
 
 #### 0470 — Reimbursement Type Code
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Reimbursement Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reimbursementTypeCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Reimbursement Type | reimbursementType | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6057,11 +9374,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0472"></a>
 
 #### 0472 — TQ Conjunction ID
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | TQ Conjunction ID<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-tqConjunctionId | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | TQ Conjunction ID | tqConjunctionId | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6073,14 +9405,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0473"></a>
 
 #### 0473 — Formulary Status
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Formulary Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-formularyStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Formulary Status | formularyStatus | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6091,6 +9435,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Open issues.**
 
 - `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0474"></a>
 
@@ -6110,8 +9458,8 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:status (ruling)` | `L` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `M` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
-| Disagreement | `title` | — | practitionerOrganizationUnitType<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Practitioner Organization Unit…</span> | organizationUnitType | 8 other tables |
-| Disagreement | `title` | — | hl7VS-practitionerOrganizationUnitType<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Practitioner Organization Unit…</span> | hl7VS-organizationUnitType-Org | 8 other tables |
+| Disagreement | `title` | — | Practitioner Organization Unit Type<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Practitioner Organization Unit…</span> | organizationUnitType | 411 other tables |
+| Disagreement | `title` | — | Practitioner Organization Unit Type<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Practitioner Organization Unit…</span> | hl7VS-organizationUnitType-Org | 411 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6128,14 +9476,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">L and M are deprecated.</span>
 
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0475"></a>
 
 #### 0475 — Charge Type Reason
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Charge Type Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-chargeTypeReason | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Charge Type Reason | chargeTypeReason | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6146,11 +9513,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0477"></a>
 
 #### 0477 — Controlled Substance Schedule
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Controlled Substance Schedule<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-controlledSubstanceSchedule | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Controlled Substance Schedule | controlledSubstanceSchedule | Same text; only spacing differs. |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6175,8 +9557,8 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | localFormularyStatus<br/><span class="tl-note">Chapter 2C names 0473 and 0478 both Formulary Status, with the same titles. 0478 is about the local formulary, so it is renamed; 0473 keeps formulary…</span> | formularyStatus | 8 other tables |
-| Disagreement | `title` | — | hl7VS-localFormularyStatus<br/><span class="tl-note">Chapter 2C names 0473 and 0478 both Formulary Status, with the same titles. 0478 is about the local formulary, so it is renamed; 0473 keeps formulary…</span> | hl7VS-formularyStatus | 8 other tables |
+| Disagreement | `title` | — | Local Formulary Status<br/><span class="tl-note">Chapter 2C names 0473 and 0478 both Formulary Status, with the same titles. 0478 is about the local formulary, so it is renamed; 0473 keeps formulary…</span> | formularyStatus | 411 other tables |
+| Disagreement | `title` | — | Local Formulary Status<br/><span class="tl-note">Chapter 2C names 0473 and 0478 both Formulary Status, with the same titles. 0478 is about the local formulary, so it is renamed; 0473 keeps formulary…</span> | hl7VS-formularyStatus | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6188,14 +9570,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0480"></a>
 
 #### 0480 — Pharmacy Order Types
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Pharmacy Order Types<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-pharmacyOrderTypes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Pharmacy Order Types | pharmacyOrderTypes | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6207,11 +9608,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0482"></a>
 
 #### 0482 — Order Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Order Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Order Type | orderType | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6222,11 +9638,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0483"></a>
 
 #### 0483 — Authorization Mode
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Authorization Mode<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-authorizationMode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Authorization Mode | authorizationMode | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6237,11 +9668,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0484"></a>
 
 #### 0484 — Dispense Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Dispense Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dispenseType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Dispense Type | dispenseType | Same text; only spacing differs. |
 
 **Kept from THO (9).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6252,11 +9698,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0485"></a>
 
 #### 0485 — Extended Priority Codes
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Extended Priority Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-extendedPriorityCodes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Extended Priority Codes | extendedPriorityCodes | Same text; only spacing differs. |
 
 **Kept from THO (23).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6274,16 +9735,18 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (5).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `BONE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
+| Disagreement | `title` | — | Specimen Type (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | specimenType | 411 other tables |
+| Disagreement | `title` | — | Specimen Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenType | 411 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6303,16 +9766,36 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Answered by a committee.**
 
 - `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">BONE is deprecated; the ellipsis is retired and inactive.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0488"></a>
 
 #### 0488 — Specimen Collection Method
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Specimen Collection Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenCollectionMethod | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Specimen Collection Method | specimenCollectionMethod | Same text; only spacing differs. |
 
 **Kept from THO (42).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6323,14 +9806,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0489"></a>
 
 #### 0489 — Risk Codes
-{: .tl-hd .tl-hd-diff}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-diff">Differs from THO</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Specimen Risk<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | risks | 411 other tables |
+| Disagreement | `title` | — | Specimen Risk<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-riskCodes | 411 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6345,14 +9835,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 11 |
 | Comments-as-published kept from THO | 11 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0490"></a>
 
 #### 0490 — Specimen Reject Reason
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Specimen Reject Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenRejectReason | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Specimen Reject Reason | specimenRejectReason | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6363,11 +9872,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0491"></a>
 
 #### 0491 — Specimen Quality
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Specimen Quality<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenQuality | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Specimen Quality | specimenQuality | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6384,15 +9908,22 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:inactive` | `??` | True<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `??` | retired<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | active | 30 other tables |
+| Disagreement | `title` | — | Specimen Appropriateness<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenAppropriateness | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Specimen Appropriateness | specimenAppropriateness | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6409,11 +9940,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0493"></a>
 
 #### 0493 — Specimen Condition
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Specimen Condition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenCondition | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Specimen Condition | specimenCondition | Same text; only spacing differs. |
 
 **Kept from THO (11).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6425,11 +9971,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0494"></a>
 
 #### 0494 — Specimen Child Role
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Specimen Child Role<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenChildRole | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Specimen Child Role | specimenChildRole | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6440,11 +10001,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0495"></a>
 
 #### 0495 — Body Site Modifier
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Body Site Modifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bodySiteModifier | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Body Site Modifier | bodySiteModifier | Same text; only spacing differs. |
 
 **Kept from THO (17).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6462,16 +10038,23 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept, description.
-- Value set **4.0.0** — Changed: description.
+- Code system **4.0.0** — Changed: concept, description, title.
+- Value set **4.0.0** — Changed: description, title.
 
-**Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 4 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Consent Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentType | 411 other tables |
+
+**Written differently, saying the same thing (4).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `concept.display` | `116` | Sterilization - Federally Funded | Sterilization -Federally Funded | Same text; only spacing differs. |
 | `description` | — | Code system of concepts specifying to what the subject is consenting, i.e., what type of service, surgical procedure, information access/release or o… | Code system of concepts specifying to what the subject is consenting, i.e. what type of service, surgical procedure, information access/release or ot… | Same words in the same order; only punctuation differs. |
 | `description` | — | Value Set of codes that specify to what the subject is consenting, i.e., what type of service, surgical procedure, information access/release or othe… | Value Set of codes that specify to what the subject is consenting, i.e. what type of service, surgical procedure, information access/release or other… | Same words in the same order; only punctuation differs. |
+| `title` | — | Consent Type | consentType | Same text; only spacing differs. |
 
 **Kept from THO (273).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6483,11 +10066,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0497"></a>
 
 #### 0497 — Consent Mode
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Consent Mode<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentMode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Consent Mode | consentMode | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6498,11 +10096,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0498"></a>
 
 #### 0498 — Consent Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Consent Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Consent Status | consentStatus | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6513,11 +10126,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0499"></a>
 
 #### 0499 — Consent Bypass Reason
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Consent Bypass Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentBypassReason | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Consent Bypass Reason | consentBypassReason | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6528,11 +10156,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0500"></a>
 
 #### 0500 — Consent Disclosure Level
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Consent Disclosure Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentDisclosureLevel | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Consent Disclosure Level | consentDisclosureLevel | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6543,11 +10186,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0501"></a>
 
 #### 0501 — Consent Non-Disclosure Reason
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Consent Non-Disclosure Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentNon-disclosureReason | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Consent Non-Disclosure Reason | consentNon-disclosureReason | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6558,11 +10216,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0502"></a>
 
 #### 0502 — Non-Subject Consenter Reason
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Non-Subject Consenter Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-non-subjectConsenterReason | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Non-Subject Consenter Reason | non-subjectConsenterReason | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6573,11 +10246,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0503"></a>
 
 #### 0503 — Sequence/Results Flag
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Sequence/Results Flag<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | sequenceResultsFlag | 411 other tables |
+| Disagreement | `title` | — | Sequence/Results Flag<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sequenceResultsFlag | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6589,17 +10272,40 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0504"></a>
 
 #### 0504 — Sequence Condition Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Sequence Condition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sequenceConditionCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Sequence Condition | sequenceCondition | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
 | What | Count |
 |---|---:|
 | Concept definitions kept from THO | 4 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Sequence Condition. THO's v2-0524 is republished by this IG as Order Sequence Condition.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0505"></a>
 
@@ -6610,13 +10316,15 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
+| Disagreement | `title` | — | Cyclic Entry/Exit Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | cyclicEntryExitIndicator | 411 other tables |
+| Disagreement | `title` | — | Cyclic Entry/Exit Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cyclicEntryExitIndicator | 411 other tables |
 | Added here | `concept.property` (v2-concComment) | `#` | Usage Note: Retired March 2016. Use code L instead | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `*` | Usage Note: Retired March 2016. Use code F instead | nothing | 8 other tables |
 
@@ -6634,11 +10342,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0506"></a>
 
 #### 0506 — Service Request Relationship
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Service Request Relationship<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-serviceRequestRelationship | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Service Request Relationship | serviceRequestRelationship | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6650,11 +10373,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0507"></a>
 
 #### 0507 — Observation Result Handling
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Observation Result Handling<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-observationResultHandling | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Observation Result Handling | observationResultHandling | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6665,14 +10403,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0508"></a>
 
 #### 0508 — Blood Product Processing Requirements
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Blood Product Processing Requirements<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodProductProcessingRequirements | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Blood Product Processing Requirements | bloodProductProcessingRequirements | Same text; only spacing differs. |
 
 **Kept from THO (11).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6691,14 +10441,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0510"></a>
 
 #### 0510 — Blood Product Dispense Status
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Blood Product Dispense Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodProductDispenseStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Blood Product Dispense Status | bloodProductDispenseStatus | Same text; only spacing differs. |
 
 **Kept from THO (22).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6718,14 +10480,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0511"></a>
 
 #### 0511 — BP Observation Status Codes Interpretation
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | BP Observation Status Codes Interpretation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bpObservationStatusCodesInterpretation | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | BP Observation Status Codes Interpretation | bpObservationStatusCodesInterpretation | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6750,8 +10524,15 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Blood Product Transfusion/Disposition Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | bloodProductTransfusion-dispositionStatus | 411 other tables |
+| Disagreement | `title` | — | Blood Product Transfusion/Disposition Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodProductTransfusion-dispositionStatus | 411 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6771,11 +10552,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0514"></a>
 
 #### 0514 — Transfusion Adverse Reaction
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Transfusion Adverse Reaction<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-transfusionAdverseReaction | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Transfusion Adverse Reaction | transfusionAdverseReaction | Same text; only spacing differs. |
 
 **Kept from THO (19).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6786,11 +10582,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0516"></a>
 
 #### 0516 — Error Severity
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Error Severity<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-errorSeverity | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Error Severity | errorSeverity | Same text; only spacing differs. |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6802,11 +10613,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0517"></a>
 
 #### 0517 — Inform Person Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Inform Person Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | informInstructions | 411 other tables |
+| Disagreement | `title` | — | Inform Person Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-informPersonCode | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6814,14 +10635,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 4 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0518"></a>
 
 #### 0518 — Override Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Override Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-overrideType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Override Type | overrideType | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6833,14 +10673,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0520"></a>
 
 #### 0520 — Message Waiting Priority
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Message Waiting Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | messageWaitingPriority | 411 other tables |
+| Disagreement | `title` | — | Message Waiting Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-messageWaitingPriority | 411 other tables |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6850,23 +10697,37 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 **Answered by a committee.**
 
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 - `esc-truncated-value-set-descriptions` — Sixteen Value Set descriptions stop mid-word, all at about 250 characters — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">Leave the descriptions as they are for now. One more attempt will be made to recover the full text from the source database; failing that, fixing them goes on the list of Jira tickets to submit after this IG's content is incorporated into THO.</span>
 
 **Future Jira tickets.**
 
 - J1 — Recover the full text of 15 truncated ValueSet descriptions — *to file* <span class="tl-note">Waiting on Frank: if he finds the full text, fix it in this IG and drop the ticket.</span>
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0523"></a>
 
 #### 0523 — Computation Type
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Computation Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-computationType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Computation Type | computationType | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6881,11 +10742,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0527"></a>
 
 #### 0527 — Calendar Alignment
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Calendar Alignment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-calendarAlignment | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Calendar Alignment | calendarAlignment | Same text; only spacing differs. |
 
 **Kept from THO (16).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6897,11 +10773,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0528"></a>
 
 #### 0528 — Event Related Period
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Event Related Period<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventRelatedPeriod | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Event Related Period | eventRelatedPeriod | Same text; only spacing differs. |
 
 **Kept from THO (17).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6913,11 +10804,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0530"></a>
 
 #### 0530 — Organization, Agency, Department
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Organization Agency Department<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-organization-Agency-Department | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Organization Agency Department | organization-Agency-Department | Same words in the same order; only punctuation differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6929,11 +10835,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0532"></a>
 
 #### 0532 — Expanded Yes/no Indicator
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Expanded Yes/No Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | expandedYes-NoIndicator | 411 other tables |
+| Disagreement | `title` | — | Expanded Yes/No Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-expandedYes-NoIndicator | 411 other tables |
 
 **Kept from THO (24).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6946,11 +10862,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0534"></a>
 
 #### 0534 — Notify Clergy Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Notify Clergy<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | clergyNotificationType | 411 other tables |
+| Disagreement | `title` | — | Notify Clergy<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-notifyClergyCode | 411 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6959,14 +10885,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 5 |
 | Translations kept from THO | 3 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0535"></a>
 
 #### 0535 — Signature Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Signature Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-signatureCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Signature Type | signatureType | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6974,14 +10919,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 4 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0536"></a>
 
 #### 0536 — Certificate Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Certificate Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-certificateStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Certificate Status | certificateStatus | Same text; only spacing differs. |
 
 **Kept from THO (9).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6993,11 +10957,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0538"></a>
 
 #### 0538 — Institution Relationship Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Institution Relationship Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-institutionRelationshipType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Institution Relationship Type | institutionRelationshipType | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7009,17 +10988,31 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0540"></a>
 
 #### 0540 — Inactive Reason Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Inactive Reason Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | inactiveReason | 411 other tables |
+| Disagreement | `title` | — | Inactive Reason Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-inactiveReasonCode | 411 other tables |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
 | What | Count |
 |---|---:|
 | Concept definitions kept from THO | 3 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0544"></a>
 
@@ -7030,15 +11023,22 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
+| Disagreement | `title` | — | Container Condition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-containerCondition | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Container Condition | containerCondition | Same text; only spacing differs. |
 
 **Kept from THO (43).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7061,11 +11061,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0547"></a>
 
 #### 0547 — Jurisdictional Breadth
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Jurisdictional Breadth<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-jurisdictionalBreadth | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Jurisdictional Breadth | jurisdictionalBreadth | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7083,8 +11098,15 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Signatory's Relationship to Subject<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | signatorysRelationshipToSubject | 411 other tables |
+| Disagreement | `title` | — | Signatory's Relationship to Subject<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-signatory'sRelationshipToSubject | 411 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7102,11 +11124,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0550"></a>
 
 #### 0550 — Body Parts
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **5.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Body Parts<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bodyParts | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Body Parts | bodyParts | Same text; only spacing differs. |
 
 **Kept from THO (442).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7117,11 +11154,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0553"></a>
 
 #### 0553 — Invoice Control Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Invoice Control Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | invoiceControl | 411 other tables |
+| Disagreement | `title` | — | Invoice Control Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-invoiceControlCode | 411 other tables |
 
 **Kept from THO (22).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7130,14 +11177,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 17 |
 | Comments-as-published kept from THO | 5 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0554"></a>
 
 #### 0554 — Invoice Reason Codes
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Invoice Reason Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-invoiceReasonCodes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Invoice Reason | invoiceReason | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7155,14 +11221,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Invoice Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-invoiceType | 411 other tables |
+
+**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `concept.property` (v2-concComment) | `NP` | Invoice without a patient. E.g., bulk invoicing for Pharmacy for a care facility. | Invoice without a patient. E.g. bulk invoicing for Pharmacy for a care facility. | Same words in the same order; only punctuation differs. |
+| `title` | — | Invoice Type | invoiceType | Same text; only spacing differs. |
 
 **Kept from THO (15).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7174,11 +11247,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0556"></a>
 
 #### 0556 — Benefit Group
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Benefit Group<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-benefitGroup | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Benefit Group | benefitGroup | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7189,11 +11277,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0557"></a>
 
 #### 0557 — Payee Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Payee Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-payeeType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Payee Type | payeeType | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7205,11 +11308,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0558"></a>
 
 #### 0558 — Payee Relationship to Invoice
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Payee Relationship to Invoice<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-payeeRelationshipToInvoice | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Payee Relationship to Invoice | payeeRelationshipToInvoice | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7220,11 +11338,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0559"></a>
 
 #### 0559 — Product/Service Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Product/Service Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | product-serviceStatus | 411 other tables |
+| Disagreement | `title` | — | Product/Service Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-product-serviceStatus | 411 other tables |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7242,12 +11370,13 @@ Nothing to report: what this guide publishes matches THO on every element compar
 *Route: code system + value set.*
 
 - Code system **4.0.0** — Changed: concept, hierarchyMeaning.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
+| Disagreement | `title` | — | Quantity Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-quantityUnits | 411 other tables |
 | Added here | `hierarchyMeaning` | — | is-a | nothing | only here |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
@@ -7272,11 +11401,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0561"></a>
 
 #### 0561 — Product/Services Clarification Codes
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Product/Services Clarification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | product-servicesClarification | 411 other tables |
+| Disagreement | `title` | — | Product/Services Clarification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-product-servicesClarification | 411 other tables |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7288,11 +11427,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0562"></a>
 
 #### 0562 — Processing Consideration Codes
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Processing Consideration Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingConsiderationCodes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Processing Consideration | processingConsideration | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7304,11 +11458,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0564"></a>
 
 #### 0564 — Adjustment Category Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Adjustment Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-adjustmentCategoryCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Adjustment Category | adjustmentCategory | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7320,11 +11489,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0565"></a>
 
 #### 0565 — Provider Adjustment Reason Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Provider Adjustment Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-providerAdjustmentReasonCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Provider Adjustment Reason | providerAdjustmentReason | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7335,11 +11519,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0566"></a>
 
 #### 0566 — Blood Unit Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Blood Unit Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodUnitType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Blood Unit Type | bloodUnitType | Same text; only spacing differs. |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7402,11 +11601,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0569"></a>
 
 #### 0569 — Adjustment Action
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Adjustment Action<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-adjustmentAction | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Adjustment Action | adjustmentAction | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7418,11 +11632,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0570"></a>
 
 #### 0570 — Payment Method Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Payment Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-paymentMethodCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Payment Method | paymentMethod | Same text; only spacing differs. |
 
 **Kept from THO (11).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7434,11 +11663,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0571"></a>
 
 #### 0571 — Invoice Processing Results Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Invoice Processing Results Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-invoiceProcessingResultsStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Invoice Processing Results Status | invoiceProcessingResultsStatus | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7451,11 +11695,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0572"></a>
 
 #### 0572 — Tax status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Tax Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-taxStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Tax Status | taxStatus | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7466,11 +11725,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0615"></a>
 
 #### 0615 — User Authentication Credential Type Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | User Authentication Credential Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-userAuthenticationCredentialTypeCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | User Authentication Credential Type | userAuthenticationCredentialType | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7482,11 +11756,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0616"></a>
 
 #### 0616 — Address Expiration Reason
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Address Expiration Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-addressExpirationReason | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Address Expiration Reason | addressExpirationReason | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7498,11 +11787,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0617"></a>
 
 #### 0617 — Address Usage
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Address Usage<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-addressUsage | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Address Usage | addressUsage | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7514,17 +11818,31 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0618"></a>
 
 #### 0618 — Protection Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Address Protection Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | protection | 411 other tables |
+| Disagreement | `title` | — | Address Protection Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-protectionCode | 411 other tables |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
 | What | Count |
 |---|---:|
 | Concept definitions kept from THO | 3 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0625"></a>
 
@@ -7542,8 +11860,8 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | itemAvailability<br/><span class="tl-note">Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. 0625 identifies the state of an inventory item, so it is renamed; 0776 keeps ite…</span> | itemStatus | 8 other tables |
-| Disagreement | `title` | — | hl7VS-itemAvailability<br/><span class="tl-note">Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. 0625 identifies the state of an inventory item, so it is renamed; 0776 keeps ite…</span> | hl7VS-itemStatusCodes | 8 other tables |
+| Disagreement | `title` | — | Item Availability<br/><span class="tl-note">Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. 0625 identifies the state of an inventory item, so it is renamed; 0776 keeps ite…</span> | itemStatus | 411 other tables |
+| Disagreement | `title` | — | Item Availability<br/><span class="tl-note">Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. 0625 identifies the state of an inventory item, so it is renamed; 0776 keeps ite…</span> | hl7VS-itemStatusCodes | 411 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7555,6 +11873,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Open issues.**
 
 - `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0626"></a>
 
@@ -7572,11 +11894,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0634"></a>
 
 #### 0634 — Item Importance Codes
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Item Importance Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-itemImportanceCodes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Item Importance | itemImportance | Same text; only spacing differs. |
 
 **Kept from THO (1).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7587,11 +11924,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0642"></a>
 
 #### 0642 — Reorder Theory Codes
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Reorder Theory Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reorderTheoryCodes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Reorder Theory | reorderTheory | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7603,11 +11955,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0651"></a>
 
 #### 0651 — Labor Calculation Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Labor Calculation Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-laborCalculationType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Labor Calculation Type | laborCalculationType | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7618,11 +11985,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0653"></a>
 
 #### 0653 — Date Format
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Date Format<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dateFormat | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Date Format | dateFormat | Same text; only spacing differs. |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7634,6 +12016,9 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0657"></a>
 
 #### 0657 — Device Type
+{: .tl-hd .tl-hd-issue}
+
+<p class="tl-why tl-why-issue">Open register item</p>
 
 *Route: code system + value set.*
 
@@ -7646,14 +12031,37 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 3 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Left alone; Jira J29 to retire the code system and value set (an example, not a usable code system).</span>
+
+**Future Jira tickets.**
+
+- J29 — Retire CodeSystem and ValueSet v2-0657 (Device Type) — *to file*
+
 <a id="tbl-0659"></a>
 
 #### 0659 — Lot Control
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Lot Control<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-lotControl | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Lot Control | lotControl | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7664,11 +12072,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0667"></a>
 
 #### 0667 — Device Data State
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Device Data State<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-deviceDataState | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Device Data State | deviceDataState | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7680,11 +12103,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0669"></a>
 
 #### 0669 — Load Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Load Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-loadStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Load Status | loadStatus | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7709,11 +12147,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0682"></a>
 
 #### 0682 — Device Status
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Sterilization Device Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | deviceStatus | 411 other tables |
+| Disagreement | `title` | — | Sterilization Device Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-deviceStatus | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7721,6 +12169,14 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 2 |
 | Comments-as-published kept from THO | 2 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Sterilization Device Status (0682's context is specific); Jira J31 to review it against 0962.</span>
+
+**Future Jira tickets.**
+
+- J31 — Review CodeSystem and ValueSet v2-0682 (Sterilization Device Status) against ValueSet v2-0962 (Device Status) — *to file*
 
 <a id="tbl-0685"></a>
 
@@ -7738,11 +12194,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0702"></a>
 
 #### 0702 — Cycle Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Cycle Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cycleType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Cycle Type | cycleType | Same text; only spacing differs. |
 
 **Kept from THO (47).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7760,16 +12231,17 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 65 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 66 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.definition` | `PersLDS` | Personal policy on collection, access, use, or disclosure of information in a limited data set by the information subject. | Personal policy personal policy on collection, access, use, or disclosure of information in a limited data set by the information subject. | 4 other tables |
+| Disagreement | `title` | — | Access Restriction Value<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-accessRestrictionValue | 411 other tables |
 
-**Written differently, saying the same thing (65).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (66).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -7838,6 +12310,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | `concept.property` (status) | `PersNSI` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `PersPI` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `Title38Section7332` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Access Restriction Value | accessRestrictionValue | Same text; only spacing differs. |
 
 **Kept from THO (13).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7866,8 +12339,13 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Answered by a committee.**
 
 - `esc-0719-superseded-by-v3` — Table 0719's value set is superseded by a v3 one, and this guide was republishing it as active — *V2 Management, 2026-10-15*<br/><span class="tl-note">The correct value set is `v3-ActInformationSensitivityPolicy`. The v2 value set stays retired, and the only thing to do with it is update its text to point at the v3 one.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Left alone: a retired value set superseded by v3-ActInformationSensitivityPolicy.</span>
 - `esc-oid-conflicts` — Three artifacts where one OID would end up naming two things, which versioning cannot reconcile — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. 0001 publishes THO's OID, since an identifier is identity and the canonical is THO's. 0719 is retired and pointed at `v3-ActInformationSensitivityPolicy` (`esc-0719-superseded-by-v3`), and 0078 is no longer written (`esc-0078-alias-of-v3`). Which OID is registered for 0001 is a Chapter 2C question.</span>
 - `esc-tho-descriptions-say-more` — Two THO descriptions carry text the chapter's do not, including THO documenting its own error — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. 0227 publishes THO 4.0.0's full description. 0719 is retired and points at `v3-ActInformationSensitivityPolicy` (`esc-0719-superseded-by-v3`).</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 **Identifiers.**
 
@@ -7896,11 +12374,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0728"></a>
 
 #### 0728 — CCL Value
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | CCL Value<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cclValue | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | CCL Value | cclValue | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7911,11 +12404,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0731"></a>
 
 #### 0731 — DRG Diagnosis Determination Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | DRG Diagnosis Determination Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgDiagnosisDeterminationStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | DRG Diagnosis Determination Status | drgDiagnosisDeterminationStatus | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7926,11 +12434,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0734"></a>
 
 #### 0734 — Grouper Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Grouper Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-grouperStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Grouper Status | grouperStatus | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7941,11 +12464,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0739"></a>
 
 #### 0739 — DRG Status Patient
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | DRG Status Patient<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-statusPatient | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | DRG Status Patient | drgStatusPatient | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7953,14 +12491,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 3 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0742"></a>
 
 #### 0742 — DRG Status Financial Calculation
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | DRG Status Financial Calculation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgStatusFinancialCalculation | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | DRG Status Financial Calculation | drgStatusFinancialCalculation | Same text; only spacing differs. |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7971,11 +12528,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0749"></a>
 
 #### 0749 — DRG Grouping Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | DRG Grouping Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgGroupingStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | DRG Grouping Status | drgGroupingStatus | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7986,26 +12558,60 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0755"></a>
 
 #### 0755 — Status Weight At Birth
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | DRG Status Weight at Birth<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-statusWeightAtBirth | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | DRG Status Weight at Birth | drgstatusWeightAtBirth | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
 | What | Count |
 |---|---:|
 | Concept definitions kept from THO | 3 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0757"></a>
 
 #### 0757 — DRG Status Respiration Minutes
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | DRG Status Respiration Minutes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-statusRespirationMinutes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | DRG Status Respiration Minutes | drgStatusRespirationMinutes | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8013,14 +12619,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 3 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0759"></a>
 
 #### 0759 — Status Admission
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | DRG Status Admission<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-statusAdmission | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | DRG Status Admission | drgstatusAdmission | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8028,14 +12653,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 4 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0761"></a>
 
 #### 0761 — DRG Procedure Determination Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | DRG Procedure Determination Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgProcedureDeterminationStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | DRG Procedure Determination Status | drgProcedureDeterminationStatus | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8046,11 +12690,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0763"></a>
 
 #### 0763 — DRG Procedure Relevance
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | DRG Procedure Relevance<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgProcedureRelevance | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | DRG Procedure Relevance | drgProcedureRelevance | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8074,14 +12733,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0776"></a>
 
 #### 0776 — Item Status
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Item Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-itemStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Item Status | itemStatus | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8094,14 +12765,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-duplicate-resource-titles` — Code systems and value sets that share a title: confirm the tentative renames — *V2 Management*
 
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0778"></a>
 
 #### 0778 — Item Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Item Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-itemType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Item Type | itemType | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8112,11 +12802,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0790"></a>
 
 #### 0790 — Approving Regulatory Agency
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Approving Regulatory Agency<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-approvingRegulatoryAgency | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Approving Regulatory Agency | approvingRegulatoryAgency | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8127,11 +12832,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0793"></a>
 
 #### 0793 — Ruling Act
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Ruling Act<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-rulingAct | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Ruling Act | rulingAct | Same text; only spacing differs. |
 
 **Kept from THO (1).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8142,11 +12862,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0806"></a>
 
 #### 0806 — Sterilization Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Sterilization Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sterilizationType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Sterilization Type | sterilizationType | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8157,11 +12892,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0818"></a>
 
 #### 0818 — Package
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Package<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-package | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Package | package | Same words; only capitalisation differs. <b>THO is the less capitalised side</b> — which may be correct style or may be a lost capital, so it is shown here rather than absorbed. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8184,6 +12934,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 - `esc-0820-gender-harmony-canonical` — Table 0820's value set is real content, published at a canonical built from the table number — *V2 Management, 2026-11-05*<br/><span class="tl-note">Create the value set, with no code system, since the codes are LOINC's. Publish it at `http://terminology.hl7.org/ValueSet/gender-harmony-attributes` and carry Chapter 2C's value set OID `2.16.840.1.113883.21.480` on it.</span>
 - `esc-full-name-copy-paste` — The copy-pasted Full Name is not confined to the UCUM tables — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0821"></a>
 
@@ -8280,10 +13031,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **4.0.0** — Changed: compose.include.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: compose.include, title.
 
-**Differences from THO (7).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (8).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -8294,6 +13045,13 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Disagreement | `compose.include.concept.display` | `multipart` | MIME multipart package | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `text` | Text data | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `video` | Video data | — | 3 other tables |
+| Disagreement | `title` | — | MIME Types<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-mimeTypes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | MIME Types | mimeTypes | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8305,11 +13063,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0868"></a>
 
 #### 0868 — Telecommunication Expiration Reason
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Telecommunication Expiration Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-telecommunicationExpirationReason | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Telecommunication Expiration Reason | telecommunicationExpirationReason | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8321,11 +13094,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0871"></a>
 
 #### 0871 — Supply Risk Codes
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Supply Risk Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-supplyRiskCodes | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Supply Risk | supplyRisk | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8337,11 +13125,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0881"></a>
 
 #### 0881 — Role Executing Physician
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Role Executing Physician<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-roleExecutingPhysician | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Role Executing Physician | roleExecutingPhysician | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8352,11 +13155,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0882"></a>
 
 #### 0882 — Medical Role Executing Physician
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Medical Role Executing Physician<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-medicalRoleExecutingPhysician | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Medical Role Executing Physician | medicalRoleExecutingPhysician | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8367,11 +13185,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0894"></a>
 
 #### 0894 — Side of body
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Side of Body<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sideOfBody | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Side of Body | sideOfBody | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8382,27 +13215,49 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0895"></a>
 
 #### 0895 — Present On Admission (POA) Indicator
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: value set only.*
 
-- Value set **4.0.0** — Changed: compose.include.
+- Value set **4.0.0** — Changed: compose.include, title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Present on Admission (POA) Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-presentOnAdmission(poa)Indicator | 411 other tables |
 
 **Answered by a committee.**
 
 - `esc-0895-wrong-system-url` — THO's ValueSet/v2-0895 composes over the wrong code system URL, and THO's own records say so — *V2 Management, 2026-10-15*<br/><span class="tl-note">THO's value set is wrong about the system URL. The correct one is the CMS coding page, which the external code systems page carries with the v2 code system URL as an additional identifier and the same OID as Chapter 2C. This IG fixes the THO artifact. No CodeSystem is created, because THO's record is already correct.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 - `esc-tho-dangling-value-sets` — Withdrawn — the “dangling” value sets are not dangling — *V2 Management, 2026-10-14*<br/><span class="tl-note">The current content logical definitions are right. THO does publish the URIs of these external code systems as `http://terminology.hl7.org/CodeSystem/v2-0350` and `…/v2-0351`, per its external code systems page.</span>
 
 <a id="tbl-0904"></a>
 
 #### 0904 — Security Check Scheme
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Security Check Scheme<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-securityCheckScheme | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Security Check Scheme | securityCheckScheme | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8414,11 +13269,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0905"></a>
 
 #### 0905 — Shipment Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Shipment Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-shipmentStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Shipment Status | shipmentStatus | Same text; only spacing differs. |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8429,14 +13299,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0906"></a>
 
 #### 0906 — ActPriority
-{: .tl-hd .tl-hd-diff}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-diff">Differs from THO</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Act Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | actpriority | 411 other tables |
+| Disagreement | `title` | — | Act Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-actpriority | 411 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8451,17 +13328,28 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 14 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0907"></a>
 
 #### 0907 — Confidentiality
-{: .tl-hd .tl-hd-diff}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-diff">Differs from THO</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Confidentiality (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | confidentiality | 411 other tables |
+| Disagreement | `title` | — | Confidentiality (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-confidentiality | 411 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8475,6 +13363,14 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 12 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0909"></a>
 
 #### 0909 — Patient Results Release Categorization Scheme
@@ -8484,10 +13380,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (8).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (9).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -8499,6 +13395,13 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Disagreement | `concept.display` | `SWTH` | Share Withhold - Withhold result regardless of reference/therapeutic ranges | Share Withhold -<p>Withhold result regardless of reference/therapeutic ranges | 14 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `SIDC` | 1 day Withhold | 1 day<p>Withhold | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `SWNL` | immediate 1 day | immediate<p>1 day | 22 other tables |
+| Disagreement | `title` | — | Patient Results Release Categorization Scheme<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientResultsReleaseCategorizationScheme | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Patient Results Release Categorization Scheme | patientResultsReleaseCategorizationScheme | Same text; only spacing differs. |
 
 **Kept from THO (12).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8529,18 +13432,19 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 16 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 17 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property` (v2-concComment) | `PPH` | …d medication orders. Usage Note: Most likely to be used in ADT messages for outpatient care. | …d medication orders. | 22 other tables |
+| Disagreement | `title` | — | Participation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-participation | 411 other tables |
 | Added here | `concept.property` (v2-concComment) | `VPS` | Usage Note: Use of this code is deprecated; depending on the role of the person use either PH or VP. | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `VTS` | Usage Note: Use of this code is deprecated; depending on the role of the person use either PH or VP. | nothing | 8 other tables |
 
-**Written differently, saying the same thing (16).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (17).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -8560,6 +13464,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | `concept.property` (status) | `RIE` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `RPO` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `TL` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Participation | participation | Same words; only capitalisation differs. <b>THO is the less capitalised side</b> — which may be correct style or may be a lost capital, so it is shown here rather than absorbed. |
 
 **Kept from THO (48).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8578,10 +13483,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (5).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (6).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
@@ -8590,6 +13495,13 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Disagreement | `concept.property` (v2-concComment) | `L` | Enter (L) when LABORATORY is the reason due to: • Data Entry error • Testing/Technical error • Repeat testing causing change to test result Usage Not… | Enter (L) when LABORATORY is the reason due to:<p>• Data Entry error<p>• Testing/Technical error<p>• Repeat testing causing change to test result | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `NA` | …orrection (revision) Usage Note: Enter (NA) when NOT-APPLICABLE is the reason due to: • If no revisions performed or • unable to determine reason for… | …orrection (revision) | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `PD` | …ng order entry (i.e., Previous Biopsy Date, Clinical Information, Source, etc...) Usage Note: Enter (PD) when new or changed PLACER DATA information… | …ng order entry (i.e. Previous Biopsy Date, Clinical Information, Source, etc...) | 22 other tables |
+| Disagreement | `title` | — | Root Cause<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-rootCause | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Root Cause | rootCause | Same text; only spacing differs. |
 
 **Kept from THO (15).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8608,15 +13520,17 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept, purpose.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, purpose, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:v2-table-deprecated` | `FNA` | —<br/><span class="tl-note">A regular active code; THO's deprecation flag is an error and is removed.</span> | 2.9 | 1 other table |
 | Disagreement | `purpose` | — | Underlying Master Code System for V2 table 0916 (Relevant Clinicial Information) | Underlying Master Code System for V2 table 0916 (Relevant Clincial Information) | 2 other tables |
+| Disagreement | `title` | — | Relevant Clinical Information<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | relevantClincialInformation | 411 other tables |
+| Disagreement | `title` | — | Relevant Clinical Information<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relevantClincialInformation | 411 other tables |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8628,15 +13542,31 @@ Nothing to report: what this guide publishes matches THO on every element compar
 **Answered by a committee.**
 
 - `esc-deprecation-flag-contradicts-status` — 191 concepts say they are active and deprecated as of 2.9 at the same time — *V2 Management (V2+ tooling group); project lead, 2026-11-24*<br/><span class="tl-note">FNA is a regular active code; THO's deprecation flag is removed.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0917"></a>
 
 #### 0917 — Bolus Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Bolus Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bolusType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Bolus Type | bolusType | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8647,11 +13577,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0918"></a>
 
 #### 0918 — PCA Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | PCA Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-pcaType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | PCA Type | pcaType | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8662,11 +13607,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0919"></a>
 
 #### 0919 — Exclusive Test
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Exclusive Test<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-exclusiveTest | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Exclusive Test | exclusiveTest | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8678,11 +13638,21 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0920"></a>
 
 #### 0920 — Preferred Specimen/Attribute Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Preferred Specimen/Attribute Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | preferredSpecimen-AttributeStatus | 411 other tables |
+| Disagreement | `title` | — | Preferred Specimen/Attribute Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-preferredSpecimen-AttributeStatus | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8694,11 +13664,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0921"></a>
 
 #### 0921 — Certification Type Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Certification Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-certificationTypeCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Certification Type | certificationType | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8709,11 +13694,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0922"></a>
 
 #### 0922 — Certification Category Code
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Certification Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-certificationCategoryCode | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Certification Category | certificationCategory | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8724,11 +13724,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0923"></a>
 
 #### 0923 — Process Interruption
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Process Interruption<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processInterruption | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Process Interruption | processInterruption | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8739,11 +13754,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0924"></a>
 
 #### 0924 — Cumulative Dosage Limit UoM
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Cumulative Dosage Limit UOM<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cumulativeDosageLimitUom | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Cumulative Dosage Limit UOM | cumulativeDosageLimitUom | Same text; only spacing differs. |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8755,11 +13785,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0925"></a>
 
 #### 0925 — Phlebotomy Issue
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Phlebotomy Issue<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-phlebotomyIssue | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Phlebotomy Issue | phlebotomyIssue | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8771,11 +13816,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0926"></a>
 
 #### 0926 — Phlebotomy Status
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Phlebotomy Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-phlebotomyStatus | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Phlebotomy Status | phlebotomyStatus | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8787,11 +13847,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0927"></a>
 
 #### 0927 — Arm Stick
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Arm Stick<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-armStick | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Arm Stick | armStick | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8802,13 +13877,19 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0929"></a>
 
 #### 0929 — Weight Units
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: value set only.*
 
-- Value set **4.0.0** — Changed: compose.include.
+- Value set **4.0.0** — Changed: compose.include, title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Weight Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-weightUnits | 411 other tables |
 
 **Answered by a committee.**
 
@@ -8817,17 +13898,27 @@ Nothing to report: what this guide publishes matches THO on every element compar
 - `esc-cld-inconsistent` — “All codes” is used where a value set enumerates a handful of UCUM codes — *V2 Management (V2+ tooling group), 2026-11-20*<br/><span class="tl-note">For the UCUM tables, define the value sets by filtering UCUM to the relevant units rather than by the chapter's inconsistent wording.</span>
 - `esc-duplicate-tables` — Two pairs of tables are duplicates of each other — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled by `esc-0567-0568-deprecation` (2026-09-23). 0567 and 0568 should never have been created; THO retires their value sets by a separate Jira ticket, and this guide does nothing with them.</span>
 - `esc-ucum-full-name` — All six UCUM-backed tables name the code system “Donation Duration Units Code System” — *Project lead, 2026-11-20*<br/><span class="tl-note">Obviously wrong in Chapter 2C, already discussed, and dropped: it changes nothing that goes into THO.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0930"></a>
 
 #### 0930 — Volume Units
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: value set only.*
 
-- Value set **3.0.0** — Changed: compose.include.
+- Value set **3.0.0** — Changed: compose.include, title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Volume Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-volumeUnits | 411 other tables |
 
 **Answered by a committee.**
 
@@ -8837,16 +13928,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 - `esc-duplicate-tables` — Two pairs of tables are duplicates of each other — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled by `esc-0567-0568-deprecation` (2026-09-23). 0567 and 0568 should never have been created; THO retires their value sets by a separate Jira ticket, and this guide does nothing with them.</span>
 - `esc-ucum-full-name` — All six UCUM-backed tables name the code system “Donation Duration Units Code System” — *Project lead, 2026-11-20*<br/><span class="tl-note">Obviously wrong in Chapter 2C, already discussed, and dropped: it changes nothing that goes into THO.</span>
 
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+
 <a id="tbl-0931"></a>
 
 #### 0931 — Temperature Units
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: value set only.*
 
-- Value set **3.0.0** — Changed: compose.include.
+- Value set **3.0.0** — Changed: compose.include, title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Temperature Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-temperatureUnits | 411 other tables |
 
 **Answered by a committee.**
 
@@ -8857,13 +13958,19 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0932"></a>
 
 #### 0932 — Donation Duration Units
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: value set only.*
 
-- Value set **3.0.0** — Changed: compose.include.
+- Value set **3.0.0** — Changed: compose.include, title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Donation Duration Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-donationDurationUnits | 411 other tables |
 
 **Answered by a committee.**
 
@@ -8873,11 +13980,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0933"></a>
 
 #### 0933 — Intended Procedure Type
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Intended Procedure Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-intendedProcedureType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Intended Procedure Type | intendedProcedureType | Same text; only spacing differs. |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8889,11 +14011,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0935"></a>
 
 #### 0935 — Process Interruption Reason
+{: .tl-hd .tl-hd-diff}
+
+<p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Process Interruption Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processInterruptionReason | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Process Interruption Reason | processInterruptionReason | Same text; only spacing differs. |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8905,11 +14042,26 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0936"></a>
 
 #### 0936 — Observation Type
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Observation Type (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-observationType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Observation Type | observationType | Same text; only spacing differs. |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8918,19 +14070,29 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 3 |
 | Comments-as-published kept from THO | 2 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0937"></a>
 
 #### 0937 — Observation Sub-Type
-{: .tl-hd .tl-hd-diff}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-diff">Differs from THO</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Written differently, saying the same thing (5).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 6 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Observation Subtype<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-observationSubtype | 411 other tables |
+
+**Written differently, saying the same thing (6).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -8939,6 +14101,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | `concept.property` (status) | `MIG` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `MIN` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `MOD` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Observation Subtype | observationSubtype | Same text; only spacing differs. |
 
 **Kept from THO (16).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8947,17 +14110,28 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 8 |
 | Comments-as-published kept from THO | 8 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0938"></a>
 
 #### 0938 — Collection Event/Process Step Limit
-{: .tl-hd .tl-hd-diff}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-diff">Differs from THO</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Collection Event/Process Step Limit<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | collectionEvent | 411 other tables |
+| Disagreement | `title` | — | Collection Event/Process Step Limit<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-collectionEvent | 411 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8972,14 +14146,28 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 2 |
 | Comments-as-published kept from THO | 2 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0939"></a>
 
 #### 0939 — Communication Location
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Communication Location for OMC<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | communicationLocation | 411 other tables |
+| Disagreement | `title` | — | Communication Location for OMC<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-communicationLocation | 411 other tables |
 
 **Kept from THO (37).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8988,14 +14176,28 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 21 |
 | Comments-as-published kept from THO | 16 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0940"></a>
 
 #### 0940 — Limitation Type Codes
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Limitation Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | limitationTypeCode | 411 other tables |
+| Disagreement | `title` | — | Limitation Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-limitationTypeCode | 411 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -9003,14 +14205,33 @@ Nothing to report: what this guide publishes matches THO on every element compar
 |---|---:|
 | Concept definitions kept from THO | 4 |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0942"></a>
 
 #### 0942 — Equipment State Indicator Type Code
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: code system + value set.*
 
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Equipment State Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | V2 Table 0942 Version Master | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Equipment State Indicator | equipmentStateIndicator | Same text; only spacing differs. |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -9019,6 +14240,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Concept definitions kept from THO | 1 |
 | Resource names kept from THO | 1 |
 | Resource titles kept from THO | 1 |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0945"></a>
 
@@ -9029,17 +14254,24 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (4).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (5).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
+| Disagreement | `title` | — | Auto-Dilution Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-auto-DilutionType | 411 other tables |
 | Added here | `concept.property` (v2-concComment) | `D1` | Usage Note: corresponds to ^1^:^1.23 in TCD-2 | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `D2` | Usage Note: corresponds to ^1^:^1.45 in TCD-2 | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `X2` | Usage Note: corresponds to ^1^:^2 in TCD-2 | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `X5` | Usage Note: corresponds to ^1^:^5 in TCD-2 | nothing | 8 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Auto-Dilution Type | auto-DilutionType | Same text; only spacing differs. |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -9050,25 +14282,45 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0946"></a>
 
 #### 0946 — Supplier Type
-
-*Route: code system + value set.*
-
-- Code system **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
-
-Nothing to report: what this guide publishes matches THO on every element compared.
-
-<a id="tbl-0948"></a>
-
-#### 0948 — Relationship Type
 {: .tl-hd .tl-hd-diff}
 
 <p class="tl-why tl-why-diff">Differs from THO</p>
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 1 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Supplier Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-supplierType | 411 other tables |
+
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Supplier Type | supplierType | Same text; only spacing differs. |
+
+<a id="tbl-0948"></a>
+
+#### 0948 — Relationship Type
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
+
+*Route: code system + value set.*
+
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 9 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Relationship Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | v2CS-relationshipType | 411 other tables |
+| Disagreement | `title` | — | Relationship Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationshipType | 411 other tables |
 
 **Written differently, saying the same thing (9).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9084,6 +14336,10 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | `concept.property` (status) | `SVTGT` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `TRIG` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
 <a id="tbl-0949"></a>
 
 #### 0949 — Order Control Code Reason
@@ -9093,17 +14349,18 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 4 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 5 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property` (v2-concComment) | `ST` | Order placer may accept, cancel and replace, or choose other testing. Usage Note: Recommend testing that can use the submitted specimen type | Order placer may accept, cancel and replace, or choose other testing. | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `SV` | …ent subset of tests. Usage Note: Recommend a subset of ordered tests appropriate for volume | …ent subset of tests. | 22 other tables |
+| Disagreement | `title` | — | Order Control Code Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderControlCodeReason | 411 other tables |
 
-**Written differently, saying the same thing (4).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (5).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -9111,6 +14368,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | `concept.property` (status) | `ST` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `SV` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `UN` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Order Control Code Reason | orderControlCodeReason | Same text; only spacing differs. |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -9127,21 +14385,23 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 2 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 3 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property` (v2-concComment) | `EOT` | …cessing will resume. Usage Note: Filler Applications: In an order replacement setting, sent in recommendation for order replacement message (OML), wh… | …cessing will resume. | 22 other tables |
+| Disagreement | `title` | — | Order Status Modifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderStatusModifier | 411 other tables |
 
-**Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `concept.property` (status) | `EOE` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `EOT` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Order Status Modifier | orderStatusModifier | Same text; only spacing differs. |
 
 **Kept from THO (1).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -9158,13 +14418,14 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Differences from THO (11).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 12 differ only in how the same content is written; those are listed separately below.
+**Differences from THO (12).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 13 differ only in how the same content is written; those are listed separately below.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
+| Disagreement | `title` | — | Reason for Study<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-ReasonForStudy | 411 other tables |
 | Added here | `concept.property` (v2-concComment) | `CR` | Usage Note: Used to indicate why review is requested | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `IN` | Usage Note: Used to indicate why review is requested | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `IR` | Usage Note: Used to indicate why review is requested | nothing | 8 other tables |
@@ -9177,7 +14438,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | Added here | `concept.property` (v2-concComment) | `TT` | Usage Note: Used to indicate why review is requested | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `XR` | Usage Note: Used to indicate why review is requested | nothing | 8 other tables |
 
-**Written differently, saying the same thing (12).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Written differently, saying the same thing (13).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -9193,6 +14454,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | `concept.property` (status) | `TP` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `TT` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `XR` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Reason for Study | reasonForStudy | Same text; only spacing differs. |
 
 **Kept from THO (11).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -9209,19 +14471,25 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: retired on a ruling, superseded.*
 
-- Value set **4.0.0** — Changed: description, status.
+- Value set **4.0.0** — Changed: description, status, title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `description` | — | **This value set has been retired. The correct value set to use is [v3-Confidentiality](http://terminology.hl7.org/ValueSet/v3-Confidentiality).** Co… | Concepts drawn from the HL7 V3 Confidentiality code system . Used in Version 2 messaging in the Security Classification elements in the Message Heade… | 2 other tables |
 | Disagreement | `status` | — | retired | active | 1 other table |
+| Disagreement | `title` | — | Confidentiality Classification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | Confidentiality | 411 other tables |
 
 **Answered by a committee.**
 
 - `esc-0952-0959-superseded-by-v3` — Tables 0952 and 0959 duplicate v3 value sets that already exist, and their OIDs say so — *V2 Management, 2026-10-15*<br/><span class="tl-note">The v3 URI for the code system is correct and the v3 resource should be used for the value set too. The v2 value sets have to be kept, because they already exist in THO, but they are to be retired with a note at the top of the description naming the correct v3 value set and linking to it — a link that will keep resolving in future versions of THO, so not a version-specific one.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 - `esc-tho-definition-differences` — Five concept domain definitions differ between Chapter 2C and THO — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: this is a defect in Chapter 2C's text only and changes no published resource. This guide cares about what goes into THO, not Chapter 2C as a document (stance of 2026-11-20).</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0953"></a>
 
@@ -9253,10 +14521,17 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0955"></a>
 
 #### 0955 — Industry
+{: .tl-hd .tl-hd-issue}
+
+<p class="tl-why tl-why-issue">Open register item</p>
 
 *Route: value set only.*
 
 - Value set **1.0.0** — THO publishes no such artifact, so this is a first publication.
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 **Future Jira tickets.**
 
@@ -9298,10 +14573,17 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0958"></a>
 
 #### 0958 — Occupation
+{: .tl-hd .tl-hd-issue}
+
+<p class="tl-why tl-why-issue">Open register item</p>
 
 *Route: value set only.*
 
 - Value set **1.0.0** — THO publishes no such artifact, so this is a first publication.
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 **Future Jira tickets.**
 
@@ -9317,18 +14599,24 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: retired on a ruling, superseded.*
 
-- Value set **4.0.0** — Changed: description, status.
+- Value set **4.0.0** — Changed: description, status, title.
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+**Differences from THO (3).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `description` | — | **This value set has been retired. The correct value set to use is [v3-WorkClassificationODH](http://terminology.hl7.org/ValueSet/v3-WorkClassificati… | A person’s employment type as defined by compensation and sector (e.g. paid vs. unpaid, self-employed vs. not self-employed, government vs. private,… | 2 other tables |
 | Disagreement | `status` | — | retired | active | 1 other table |
+| Disagreement | `title` | — | Work Classification ODH (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | workClassificationODH | 411 other tables |
 
 **Answered by a committee.**
 
 - `esc-0952-0959-superseded-by-v3` — Tables 0952 and 0959 duplicate v3 value sets that already exist, and their OIDs say so — *V2 Management, 2026-10-15*<br/><span class="tl-note">The v3 URI for the code system is correct and the v3 resource should be used for the value set too. The v2 value sets have to be kept, because they already exist in THO, but they are to be retired with a note at the top of the description naming the correct v3 value set and linking to it — a link that will keep resolving in future versions of THO, so not a version-specific one.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
 
 <a id="tbl-0960"></a>
 
@@ -9346,27 +14634,49 @@ Nothing to report: what this guide publishes matches THO on every element compar
 <a id="tbl-0961"></a>
 
 #### 0961 — Device Type
+{: .tl-hd .tl-hd-both}
+
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: value set only.*
 
-- Value set **3.0.0** — Changed: compose.include.
+- Value set **3.0.0** — Changed: compose.include, title.
 
-Nothing to report: what this guide publishes matches THO on every element compared.
+**Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+
+| Element | Code | This guide publishes | THO has | Why it is not a disagreement |
+|---|---|---|---|---|
+| `title` | — | Device Type | DeviceType | Same text; only spacing differs. |
+
+**Answered by a committee.**
+
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
 <a id="tbl-0962"></a>
 
 #### 0962 — Device Status
-{: .tl-hd .tl-hd-issue}
+{: .tl-hd .tl-hd-both}
 
-<p class="tl-why tl-why-issue">Open register item</p>
+<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
 *Route: value set only.*
 
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Value set **4.0.0** — Changed: title.
+
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Device Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | FHIRdeviceStatus | 411 other tables |
 
 **Answered by a committee.**
 
 - `esc-0962-already-in-tho` — Table 0962 resolved itself when a cached package appeared, which is a reproducibility problem rather than a ruling — *This project, 2026-11-10*<br/><span class="tl-note">Yes. The FHIR core package is pinned and vendored. It was never a question for a committee — the ask said so — and it is recorded here because the finding was raised here.</span>
+- `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J31 — Review CodeSystem and ValueSet v2-0682 (Sterilization Device Status) against ValueSet v2-0962 (Device Status) — *to file*
 
 <a id="tbl-0963"></a>
 
@@ -9403,16 +14713,23 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 4 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Online Verification Result<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-onlineVerificationResult | 411 other tables |
+
+**Written differently, saying the same thing (4).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
 | `concept.property` (status) | `1` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `2` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `3` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Online Verification Result | onlineVerificationResult | Same text; only spacing differs. |
 
 <a id="tbl-0971"></a>
 
@@ -9423,10 +14740,16 @@ Nothing to report: what this guide publishes matches THO on every element compar
 
 *Route: code system + value set.*
 
-- Code system **4.0.0** — Changed: concept.
-- Value set **3.0.0** — Nothing the policy counts as a change, so THO's version stands.
+- Code system **4.0.0** — Changed: concept, title.
+- Value set **4.0.0** — Changed: title.
 
-**Written differently, saying the same thing (4).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
+**Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently. A further 5 differ only in how the same content is written; those are listed separately below.
+
+| Difference | Element | Code | This guide publishes | THO has | Also affects |
+|---|---|---|---|---|---|
+| Disagreement | `title` | — | Online Verification Result Error Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-onlineVerificationResultErrorCodes | 411 other tables |
+
+**Written differently, saying the same thing (5).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
 | Element | Code | This guide publishes | THO has | Why it is not a disagreement |
 |---|---|---|---|---|
@@ -9434,6 +14757,7 @@ Nothing to report: what this guide publishes matches THO on every element compar
 | `concept.property` (status) | `2` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `3` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
 | `concept.property` (status) | `4` | active | N | THO carries the V2 status letter; this guide publishes the FHIR status it maps to. The mapping is settled. |
+| `title` | — | Online Verification Result Error Codes | onlineVerificationResultErrorCodes | Same text; only spacing differs. |
 
 **Kept from THO (1).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 

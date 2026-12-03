@@ -708,7 +708,9 @@ def tho_code_system(**overrides):
                         "value": "urn:oid:2.16.840.1.113883.18.2"}],
         "version": "3.0.0",
         "name": "TestSystem",
-        "title": "testSystem",
+        # What vocabulary_titles makes of make_record()'s table name, so that
+        # an unchanged resource really does match THO.
+        "title": "Test Table",
         "status": "active",
         "experimental": False,
         "description": "A test code system.",
@@ -1566,17 +1568,76 @@ def test_without_a_title_ruling_nothing_changes(monkeypatch):
     assert fields == {"name": "Hl7VSOld", "title": "hl7VS-old"}
 
 
-def test_the_published_corpus_has_no_duplicate_titles():
-    """IG Publisher 3.x rejects two resources with the same title (it would
-    duplicate a table-of-contents entry). Checks the generated corpus."""
-    corpus = writer.PROJECT_ROOT / "v291-fhir" / "utg"
-    if not corpus.is_dir():
+def published_titles():
+    """(resource type, title, file name) for every resource the IG publishes."""
+    import json
+    corpus = writer.PROJECT_ROOT / "v291-fhir"
+    if not (corpus / "utg").is_dir():
         pytest.skip("generated corpus not present")
-    seen = {}
-    for path in sorted(corpus.glob("*/*.xml")):
-        title = ElementTree.parse(path).getroot().find(
-            "{http://hl7.org/fhir}title")
+    found = []
+    for path in sorted((corpus / "utg").glob("*/*.xml")):
+        root = ElementTree.parse(path).getroot()
+        title = root.find("{http://hl7.org/fhir}title")
         if title is not None:
-            seen.setdefault(title.get("value"), []).append(path.name)
-    duplicates = {t: files for t, files in seen.items() if len(files) > 1}
+            found.append((root.tag.split("}")[1], title.get("value"), path.name))
+    for path in sorted((corpus / "imported").glob("*.json")):
+        resource = json.loads(path.read_text())
+        found.append((resource["resourceType"], resource.get("title"), path.name))
+    return found
+
+
+def test_no_two_published_resources_of_one_type_share_a_title():
+    """The stock IG template's QA rejects duplicate titles. A code system and
+    value set may share one (project lead, 2026-12-02); two of a kind may not."""
+    seen = {}
+    for resource_type, title, name in published_titles():
+        seen.setdefault((resource_type, title), []).append(name)
+    duplicates = {k: v for k, v in seen.items() if len(v) > 1}
     assert not duplicates, duplicates
+
+
+# Same-type title matches against THO that were reviewed and accepted
+# (docs/review_titles_decisions.md): THO's v2-4000 duplicates 0465 and is left
+# alone (Jira J28); 0719 is left alone, retired, superseded by v3.
+ACCEPTED_THO_TITLE_MATCHES = {
+    ("CodeSystem", "nameaddressrepresentation"),
+    ("ValueSet", "hl7vsnameaddressrepresentation"),
+    ("ValueSet", "informationsensitivitypolicy"),
+}
+
+
+def test_no_title_matches_another_tho_resource_of_the_same_type():
+    """Ignoring case, spaces and punctuation, no published title may match a
+    different THO resource of the same type, apart from the accepted list."""
+    import json
+    snapshot = writer.PROJECT_ROOT / "tho-r5"
+    if not snapshot.is_dir():
+        pytest.skip("THO snapshot not present")
+
+    def norm(text):
+        return re.sub(r"[^a-z0-9]", "", (text or "").lower())
+
+    ours = published_titles()
+    our_urls = set()
+    for path in (writer.PROJECT_ROOT / "v291-fhir" / "utg").glob("*/*.xml"):
+        url = ElementTree.parse(path).getroot().find("{http://hl7.org/fhir}url")
+        our_urls.add(url.get("value"))
+    for path in (writer.PROJECT_ROOT / "v291-fhir" / "imported").glob("*.json"):
+        our_urls.add(json.loads(path.read_text())["url"])
+
+    theirs = {}
+    for path in snapshot.glob("*.json"):
+        if not path.name.startswith(("CodeSystem-", "ValueSet-")):
+            continue
+        resource = json.loads(path.read_text())
+        if resource["url"] in our_urls:
+            continue
+        key = (resource["resourceType"], norm(resource.get("title")))
+        theirs.setdefault(key, []).append(resource["id"])
+
+    clashes = {}
+    for resource_type, title, name in ours:
+        key = (resource_type, norm(title))
+        if key in theirs and key not in ACCEPTED_THO_TITLE_MATCHES:
+            clashes[name] = (title, theirs[key])
+    assert not clashes, clashes

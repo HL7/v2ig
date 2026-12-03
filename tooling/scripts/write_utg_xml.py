@@ -113,6 +113,7 @@ from xml.etree import ElementTree
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import tho_merge  # noqa: E402
 import tho_versioning_policy as versioning  # noqa: E402
+import vocabulary_titles  # noqa: E402
 from utg_xml import Node, render_document  # noqa: E402
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -516,48 +517,66 @@ def _tentative_title(table, code_system_title, value_set_title, note):
 
 RULED_RESOURCE_TITLES = {
     **_tentative_title(
-        "0065", None, "hl7VS-specimenAction",
+        "0065", None, "Specimen Action",
         "Chapter 2C titles the value sets of 0065 and 0287 both "
         "hl7VS-actionCode. Renamed to match the code system's title."),
     **_tentative_title(
-        "0287", None, "hl7VS-problem-goalAction",
+        "0287", None, "Problem/Goal Action",
         "Chapter 2C titles the value sets of 0065 and 0287 both "
         "hl7VS-actionCode. Renamed to match the code system's title."),
     **_tentative_title(
-        "0279", "allowAppointmentSubstitution",
-        "hl7VS-allowAppointmentSubstitution",
+        "0279", "Allow Appointment Substitution",
+        "Allow Appointment Substitution",
         "Chapter 2C titles the code systems of 0161 and 0279 both "
         "allowSubstitution, and disambiguates the value sets only by a "
         "trailing 'Codes'. 0279 is about appointment resources, so both are "
         "renamed to say so; 0161 keeps allowSubstitution."),
     **_tentative_title(
-        "0443", "providerInvolvementRole", "hl7VS-providerInvolvementRole",
+        "0443", "Provider Involvement Role", "Provider Involvement Role",
         "Chapter 2C names 0286 and 0443 both Provider Role, with the same "
         "titles. 0443 describes functional involvement with an activity, so "
         "it is renamed; 0286 keeps providerRole."),
     **_tentative_title(
-        "0478", "localFormularyStatus", "hl7VS-localFormularyStatus",
+        "0478", "Local Formulary Status", "Local Formulary Status",
         "Chapter 2C names 0473 and 0478 both Formulary Status, with the same "
         "titles. 0478 is about the local formulary, so it is renamed; 0473 "
         "keeps formularyStatus."),
     **_tentative_title(
-        "0625", "itemAvailability", "hl7VS-itemAvailability",
+        "0625", "Item Availability", "Item Availability",
         "Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. "
         "0625 identifies the state of an inventory item, so it is renamed; "
         "0776 keeps itemStatus."),
     **_tentative_title(
-        "0406", "participantOrganizationUnitType",
-        "hl7VS-participantOrganizationUnitType",
+        "0406", "Participant Organization Unit Type",
+        "Participant Organization Unit Type",
         "Chapter 2C titles the code systems of 0406 and 0474 both "
         "organizationUnitType. Renamed after the chapter's table name, "
         "Participant Organization Unit Type."),
     **_tentative_title(
-        "0474", "practitionerOrganizationUnitType",
-        "hl7VS-practitionerOrganizationUnitType",
+        "0474", "Practitioner Organization Unit Type",
+        "Practitioner Organization Unit Type",
         "Chapter 2C titles the code systems of 0406 and 0474 both "
         "organizationUnitType. Renamed after the chapter's table name, "
         "Practitioner Organization Unit Type."),
 }
+
+
+def apply_human_title(fields, table, resource_type, table_name, context):
+    """Give *fields* its human-friendly title; return the context to compare with.
+
+    See `vocabulary_titles` for how the title is worked out. Runs before
+    `apply_title_ruling`, so a tentative ruling still has the last word. The
+    returned context carries the reason and register item, so the title's
+    discrepancy against THO says why; with no change, *context* is returned
+    as is.
+    """
+    title = vocabulary_titles.resource_title(
+        table, resource_type, table_name, fields.get("title"))
+    if title is None or title == fields.get("title"):
+        return context
+    fields["title"] = title
+    return {**context, "registerItem": vocabulary_titles.REGISTER_ITEM,
+            "reason": vocabulary_titles.REASON}
 
 
 def apply_title_ruling(fields, table, resource_type, context):
@@ -2713,7 +2732,10 @@ def plan_code_system(record, plan, utg, published_urls=None, snapshot=None,
 
     oid, changed = tho_merge.merge_identifier(
         system.get("Code System OID"), tho, observe, context)
-    title_context = apply_title_ruling(fields, table, "CodeSystem", context)
+    human_context = apply_human_title(
+        fields, table, "CodeSystem", record.get("tableName", ""), context)
+    title_context = apply_title_ruling(fields, table, "CodeSystem",
+                                       human_context)
     changed += compare_fields(
         fields, tho, tho_merge.COMPARED_CODE_SYSTEM_FIELDS, observe, context,
         title_context)
@@ -3020,7 +3042,10 @@ def plan_value_set(record, plan, utg, published_urls=None, snapshot=None,
     ruled = ruled_canonical(table)
     if ruled is not None and ruled.withhold_oid and identity["url"] == ruled.url:
         oid = None
-    title_context = apply_title_ruling(fields, table, "ValueSet", context)
+    human_context = apply_human_title(
+        fields, table, "ValueSet", record.get("tableName", ""), context)
+    title_context = apply_title_ruling(fields, table, "ValueSet",
+                                       human_context)
     changed += compare_fields(
         fields, tho, tho_merge.COMPARED_VALUE_SET_FIELDS, observe, context,
         title_context)

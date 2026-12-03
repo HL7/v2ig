@@ -7,9 +7,9 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.16.840.1.114222.4.11.934"/>
   </identifier>
-  <version value="3.0.0"/>
+  <version value="4.0.0"/>
   <name value="PHVSVaccinesAdministeredCVXCDCNIP"/>
-  <title value="PHVS_VaccinesAdministeredCVX_CDC_NIP"/>
+  <title value="Vaccines Administered (CVX)"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

@@ -143,6 +143,13 @@
     <parameter>
       <code>
         <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/resources/imported"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
         <code value="apply-version"/>
       </code>
       <value value="false"/>

@@ -7,9 +7,9 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.16.840.1.113883.21.450"/>
   </identifier>
-  <version value="3.0.0"/>
+  <version value="4.0.0"/>
   <name value="Hl7VSPhlebotomyStatus"/>
-  <title value="hl7VS-phlebotomyStatus"/>
+  <title value="Phlebotomy Status"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>
