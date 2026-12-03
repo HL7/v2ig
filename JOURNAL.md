@@ -32,12 +32,10 @@ Everything else relevant to picking up work — paths, build commands, architect
   `python3 tooling/scripts/sync_vocab_ig_repo.py` (runs the chain, replaces
   `ig.ini` + `input/` in v2vocabIG), commit there, push. Never edit
   v2vocabIG's `ig.ini`/`input/` by hand.
-- **First CI build after the fixes was pushed 2026-12-03 ~21:10 UTC.** Check
-  its result first thing (the session ended before it finished). The last
-  local CI-mode build: 0 broken links, 388 errors = 380 code system/value set
-  pairs sharing a title (accepted, the user does not care), 2 template
-  `path-image-source` (upstream), 4 OCE/v2-0467 (known), and 2 narrative
-  errors since fixed (`7db3d000`).
+- **CI is green (2026-12-03 21:05 UTC):** build.fhir.org built `main` in
+  3.5 min, 0 broken links, 384 errors, all accepted kinds (code system/value
+  set pairs sharing a title; template `path-image-source`, upstream; OCE /
+  v2-0467). Pages live at `.../branches/main/`.
 - **Reproduce CI locally:** `input-cache/publisher.jar` is now 3.0.8 (old one
   at `publisher-2.1.1.jar.bak`); run it from v2vocabIG with `-auto-ig-build
   -package-cache-folder <dir> -tx https://tx.fhir.org -target
