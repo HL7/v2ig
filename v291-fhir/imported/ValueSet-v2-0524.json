@@ -1,10 +1,6 @@
 {
   "resourceType": "ValueSet",
   "id": "v2-0524",
-  "text": {
-    "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet v2-0524</b></p><a name=\"v2-0524\"> </a><a name=\"hcv2-0524\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-v2-0524.html\"><code>http://terminology.hl7.org/CodeSystem/v2-0524</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;3.0.0</span></li></ul></div>"
-  },
   "url": "http://terminology.hl7.org/ValueSet/v2-0524",
   "identifier": [
     {

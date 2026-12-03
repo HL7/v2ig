@@ -1,10 +1,6 @@
 {
   "resourceType": "CodeSystem",
   "id": "v2-0524",
-  "text": {
-    "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem v2-0524</b></p><a name=\"v2-0524\"> </a><a name=\"hcv2-0524\"> </a><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>URI</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>Status</td><td>status</td><td>http://hl7.org/fhir/concept-properties#status</td><td>code</td><td>A code that indicates the status of the concept</td></tr><tr><td>deprecated</td><td>v2-table-deprecated</td><td>http://terminology.hl7.org/CodeSystem/utg-concept-properties#v2-table-deprecated</td><td>code</td><td>Version of HL7 in which the code was deprecated</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>http://terminology.hl7.org/CodeSystem/v2-0524</code> defines the following codes in a Is-A hierarchy:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td><td><b>Status</b></td></tr><tr><td style=\"white-space:nowrap\">S<a name=\"v2-0524-S\"> </a></td><td>Sequence conditions</td><td>Sequence conditions</td><td>active</td></tr><tr><td style=\"white-space:nowrap\">C<a name=\"v2-0524-C\"> </a></td><td>Repeating cycle of orders</td><td>Repeating cycle of orders</td><td>active</td></tr><tr><td style=\"white-space:nowrap\">R<a name=\"v2-0524-R\"> </a></td><td>Reserved for possible future use</td><td>Reserved for possible future use</td><td>active</td></tr></table></div>"
-  },
   "url": "http://terminology.hl7.org/CodeSystem/v2-0524",
   "identifier": [
     {

@@ -41,12 +41,14 @@ def test_the_rule_sets_do_not_overlap():
         "only 0270 and 0468 are deliberately in both, with the same answer")
 
 
-def test_an_import_changes_only_title_and_version():
+def test_an_import_changes_only_title_version_and_narrative():
     tho = {"resourceType": "CodeSystem", "id": "v2-0524", "name": "SequenceCondition",
-           "title": "sequenceCondition", "version": "3.0.0", "status": "active"}
+           "title": "sequenceCondition", "version": "3.0.0", "status": "active",
+           "text": {"status": "generated", "div": "<div>stale</div>"}}
     resource, note = importer.import_resource(tho, "Order Sequence Condition")
     assert resource["title"] == "Order Sequence Condition"
     assert resource["name"] == "SequenceCondition"
     assert resource["version"] != "3.0.0" and note["incremented"]
+    assert "text" not in resource
     assert {k: v for k, v in resource.items() if k not in ("title", "version")} == {
-        k: v for k, v in tho.items() if k not in ("title", "version")}
+        k: v for k, v in tho.items() if k not in ("title", "version", "text")}

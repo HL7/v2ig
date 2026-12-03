@@ -45,7 +45,8 @@ RULED_IMPORTS = {
 
 
 def import_resource(tho_resource, title):
-    """Return a copy of *tho_resource* with the new title and its new version.
+    """Return a copy of *tho_resource* with the new title, its new version and
+    no narrative (the publisher generates one).
 
     Returns:
         A ``(resource, version_note)`` pair; ``version_note`` is what
@@ -54,6 +55,11 @@ def import_resource(tho_resource, title):
     resource = copy.deepcopy(tho_resource)
     changed = ["title"] if resource.get("title") != title else []
     resource["title"] = title
+    # THO's narrative was generated from THO's resource and is marked
+    # `generated`; the publisher rejects a supplied narrative that claims to
+    # be generated, and this one would describe the old title. Dropping it
+    # lets the publisher generate a correct one; narrative is not versioned.
+    resource.pop("text", None)
     note = versioning.next_version(resource["resourceType"],
                                    tho_resource.get("version"), changed)
     resource["version"] = note["version"]
