@@ -18,66 +18,84 @@ Everything else relevant to picking up work — paths, build commands, architect
 
 ---
 
-## ACTIVE — 2026-12-03 (session 15: standalone vocab IG repo on build.fhir.org; human-friendly titles)
+## ACTIVE — 2026-12-04 (session 16: V2 Management ruled; register closed; next is the UTG branch)
 
 ### Where things are
 
-- **Two repos now.** Tooling stays in v2ig (`dev/v291-vocabulary-ig`, pushed
-  2026-12-03 at `7db3d000`). The publishable IG lives in
-  **https://github.com/mfaughn/v2vocabIG** (local `/workspace/v2vocabIG`,
-  `main`, pushed at `5c134fa`), with the FHIR IG Builder app installed. CI
-  output: `https://build.fhir.org/ig/mfaughn/v2vocabIG` (log at
-  `.../branches/main/build.log`; a failed run writes `.../failure/build.log`).
-- **To publish a change:** edit and build in v2ig, then
-  `python3 tooling/scripts/sync_vocab_ig_repo.py` (runs the chain, replaces
-  `ig.ini` + `input/` in v2vocabIG), commit there, push. Never edit
-  v2vocabIG's `ig.ini`/`input/` by hand.
-- **CI is green (2026-12-03 21:05 UTC):** build.fhir.org built `main` in
-  3.5 min, 0 broken links, 384 errors, all accepted kinds (code system/value
-  set pairs sharing a title; template `path-image-source`, upstream; OCE /
-  v2-0467). Pages live at `.../branches/main/`.
-- **Reproduce CI locally:** `input-cache/publisher.jar` is now 3.0.8 (old one
-  at `publisher-2.1.1.jar.bak`); run it from v2vocabIG with `-auto-ig-build
-  -package-cache-folder <dir> -tx https://tx.fhir.org -target
-  https://build.fhir.org/ig/mfaughn/v2vocabIG/ -no-sushi`, 12 GB heap, ~11 min.
-  CI rejects `fhir.base.template` (HL7 security notice 2026-03); the IG uses
-  `fhir2.base.template`.
+- **The register has no open items.** V2 Management answered all three on
+  2026-12-04 (see session 16 below). Both repos are committed and pushed:
+  v2ig `dev/v291-vocabulary-ig` at `63a894dc`, v2vocabIG `main` at
+  `418f6ce`. CI rebuilt 2026-12-04 17:03 UTC: 384 errors (the accepted
+  kinds), 0 broken links, new titles live.
+- **Three repos now.** Tooling and source: v2ig. Publishable IG:
+  **https://github.com/mfaughn/v2vocabIG** (`/workspace/v2vocabIG`), output at
+  `https://build.fhir.org/ig/mfaughn/v2vocabIG/branches/main/`. THO
+  submission: **UTG on gitlab.hl7.org, branch
+  `UP-904-Align-THO-v2-terminology-content-with-v2-9-1-Ch2c-`** (the Pro
+  Forma ticket UP-904), created by the user 2026-12-04.
+- **To publish a change:** edit and build in v2ig, commit there, then
+  `python3 tooling/scripts/sync_vocab_ig_repo.py`, commit in v2vocabIG, push
+  both. v2ig is the source; never edit v2vocabIG's `ig.ini`/`input/` by hand.
+  (The user asked on 12-04 not to "duplicate work"; the v2ig commit is the
+  source of record, the v2vocabIG commit is the generated copy.)
 
-### Standing reminders: ASK EVERY SESSION
+### The first move: the UTG branch (UP-904)
+
+The user is starting a new mosh session with **their own host clone of UTG
+mounted in the workspace** beside v2ig and v2vocabIG, the UP-904 branch
+checked out.
+
+- **The user does all pushing to gitlab.hl7.org.** The container has no
+  GitLab credentials (`git ls-remote` gets "HTTP Basic: Access denied"); do
+  not try. Commit locally if asked; the user pushes.
+- **`v2ig/UTG` is a different clone**: gitignored, on `master`, last commit
+  2026-08-04, and it is the build's THO baseline (`DEFAULT_UTG_REPO` in
+  `write_utg_xml.py`; also `render_field_mapping.py`). Don't check the UP-904
+  branch out there. Whether to repoint the build at the mounted clone and
+  drop `v2ig/UTG` is the user's call (not yet discussed).
+- **Before writing to the branch:** the corpus was merged against THO 7.3.0
+  and `v2ig/UTG` is four months behind. Re-merging against the branch's base
+  (decision E3, previously on hold) is now likely the first question. Then
+  work out how `v291-fhir/utg/` maps onto UTG's
+  `input/sourceOfTruth/v2/` and what else the UTG process needs (release
+  notes, versioning). Propose a plan; the user makes the architectural calls.
+
+### Standing reminder: ASK EVERY SESSION
 
 1. **Has the user raised terminology name uniqueness at TSMG?** (Should UTG
    require CodeSystem/ValueSet names to be unique, within type or globally?
-   Evidence: Jira record J26, 36 duplicate-name groups.) Keep asking until
+   Evidence: Jira item J26, 36 duplicate-name groups.) Keep asking until
    they say yes.
-2. **Any replies from V2 Management** on the two emails (below)?
 
-### Waiting on others before the finish line
+### Waiting on others (none blocks the UTG branch)
 
 | From | What | Where it's tracked |
 |---|---|---|
-| V2 Management | Reply: should the THO codes Chapter 2C omits (0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223) be retired? Email sent 2026-11-24/30 | register `esc-concepts-absent-from-chapter` (interim statuses published) |
-| V2 Management | Reply: confirm the tentative retitlings of six duplicate-titled pairs; 0161/0279 most need names. Email sent 2026-12-01 (its claim that THO's build would error was wrong; THO's template suppresses that check) | register `esc-duplicate-resource-titles` |
-| Financial Management WG | Are 0466, 0468, 0469, 0470 CMS I/OCE content? | register `esc-gp2-oce-siblings`, Jira J25 |
 | Recipient of the user's v2-4000 email | What is THO's v2-4000 and why does it exist? | Jira J28 |
 | Frank | Full text of 15 truncated value set descriptions | Jira J1 |
-| TSMG | OIDs for new artifacts (J2); PHIN VADS homes (J6, then J24); name uniqueness policy (J26) | Jira records |
+| TSMG | OIDs for new artifacts (J2); PHIN VADS homes (J6, then J24); name uniqueness policy (J26) | Jira items |
+
+The FM WG never answered on the GP2 tables; that is now J25, to review after
+the Pro Forma work.
 
 ### Decisions still with the user
 
 - E2 rewrite or drop the stale V2 Management briefing prose
-  (`render_v2mgmt_briefing.py`); E3 re-merge against a newer THO than 7.3.0
-  before submission (on hold); E4 upstream reports (on hold); E6 the
-  structural workstream's untracked files.
-- OK to read Jira createmeta (contacts jira.hl7.org) before filing the 29
-  tickets, which wait until the IG is done.
+  (`render_v2mgmt_briefing.py`, still dated 2026-09-23; its hand-stated
+  defect-class count is now 0); E3 re-merge against a newer THO (see
+  above); E4 upstream reports (on hold); E6 the structural workstream's
+  untracked files.
+- OK to read Jira createmeta (contacts jira.hl7.org) before filing.
+- How to group the Jira items into tickets, when filing.
 
 ### Our own remaining work
 
-1. Point the briefings, review pages and two tests that link to
-   `../vocab-ig/output` at the build.fhir.org URL.
-2. Apply V2 Management's answers when they arrive (rulings are tentative and
-   keyed to the open register items).
-3. THO submission via the UTG process once the waits above clear.
+1. The UTG branch (above).
+2. Point the briefings, review pages and tests that link to
+   `../vocab-ig/output` at the build.fhir.org URL: `build_vocab_ig.py`,
+   `render_v2mgmt_briefing.py`, `test_build_vocab_ig.py`,
+   `test_render_v2mgmt_briefing.py`, `test_render_ti_briefing.py`.
+3. File the Jira items once the content is in THO.
 
 ### Where the corpus is
 
@@ -85,25 +103,10 @@ Everything else relevant to picking up work — paths, build commands, architect
 |---|---|
 | Tables | 798 |
 | CodeSystems / ValueSets | 397 / 423, + conceptdomains, + 2 imported (v2-0524 CS/VS) |
-| Register | 62 items: **3 open** (above), 59 answered |
-| Future Jira tickets | 31 records (J1-J31), 29 to file |
+| Register | 62 items, **0 open** |
+| Jira items | 34 records (J1-J34), 32 to file. **Items, not tickets**: several may become one ticket (user, 2026-12-04) |
 | Tests | 652 pass, 1 skips |
 | Versions | only 2 of 820 keep THO's version (0657, left alone); every title changed |
-
-### Mechanisms added this session
-
-- **`vocabulary_titles.py`** (applied by `apply_human_title` in
-  `write_utg_xml.py`): rules + `TITLE_OVERRIDES`, `PLURAL_CODES_TABLES`,
-  `NO_CODE_TABLES`, `V2_SUFFIX`, `LEFT_ALONE`. Names never change. Tests
-  forbid same-type duplicate titles, and same-type matches against THO apart
-  from an accepted list.
-- **`RULED_RESOURCE_TITLES`** (tentative retitlings, register
-  `esc-duplicate-resource-titles`) runs after the human-title rule.
-- **`import_tho_resources.py`** (build step): republishes THO resources
-  Chapter 2C lacks (`RULED_IMPORTS`; only v2-0524 so far), title changed,
-  narrative dropped, staged to `input/resources/imported/`.
-- **`sync_vocab_ig_repo.py`**: v2ig -> v2vocabIG.
-- conceptdomains: inherited narrative dropped; "abd" typo fixed.
 
 ### The stance (from the user, emphatically)
 
@@ -157,6 +160,36 @@ Six untracked files belong to the **structural** workstream: three
 and `vocabulary-comparison-report.html`.
 
 ## Session History
+
+## 2026-12-04 — Session 16: V2 Management ruled on all three open items
+
+The user brought the V2 Management call's outcomes (the agenda was
+`v291-extracted/vocabulary-v2mgmt-items.md`, the same register as the IG's
+Open items page; the "executive briefing" is stale and was not used).
+
+- **Codes Chapter 2C omits** (0065, 0066, 0074, 0076, 0131, 0175, 0191,
+  0211, 0223): the general rule applies (THO active -> deprecated, THO
+  deprecated -> retired). The interim rulings became settled
+  (`_absent_from_chapter` in `write_utg_xml.py`); nothing published changed.
+  J30 (retire 0191 whole) kept; J32 retires 0223 D.
+- **Duplicate titles:** the user's retitlings accepted, except 0161/0279,
+  where V2 Management chose `allowMedicationSubstitution` and
+  `allowResourceSubstition` (read as a typo for Substitution; published in
+  the house style as Allow Medication / Allow Resource Substitution; the
+  user was told of both readings and has not objected). J33: 0473/0478 code
+  systems are identical, retire one. J34: review 0625/0776 (Craig Newman's
+  comment, quoted in the item).
+- **GP2 (0466, 0468-0470):** no FM WG reply, so conservative: everything
+  stays; J25 now waits on the Pro Forma work.
+- **Jira items are not one ticket each**; noted in auto-memory, the
+  `future_jira_tickets.py` docstring and `vocabulary-future-corrections.md`.
+
+`render_defect_review.CLASSIFICATION` is now empty (no open items), which
+moved the stale briefing's hand-stated defect-class count from 2 to 0.
+
+The user then created the UTG branch for UP-904. The container cannot
+authenticate to gitlab.hl7.org, so the user pushes there and is mounting their
+own UTG clone in a new mosh session rather than cloning into v2ig.
 
 ## 2026-11-30 → 2026-12-03 — Session 15: standalone repo, CI fixed, human-friendly titles
 
