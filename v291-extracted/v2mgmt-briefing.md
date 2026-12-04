@@ -188,4 +188,4 @@ Mentioned only so it is on the record that the chapter's published text needed r
 
 **The full detail** is in a register of 37 open items written for V2 Management and TSMG, which lists every affected table. This page is the executive cut; the register has the evidence for each item, and the register itself is now a page in the guide rather than a separate document, so every item can be followed to the artifact it is about. The field-by-field mapping behind the design question is still a separate document and can be circulated on request.
 
-_Generated 2026-12-03 by `tooling/scripts/render_v2mgmt_briefing.py`. Edit the module, not this file._
+_Generated 2026-12-04 by `tooling/scripts/render_v2mgmt_briefing.py`. Edit the module, not this file._

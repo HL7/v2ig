@@ -1625,6 +1625,17 @@ ESCALATIONS = [
             "They continue to publish a CodeSystem and a ValueSet at their "
             "existing canonicals exactly as before, so no answer is urgent "
             "and no artifact is at risk while the question is open.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "V2 Management call",
+            "date": "2026-12-04",
+            "ruling": "No reply from the Financial Management WG, so the "
+                      "conservative approach from a UTG standpoint: the code "
+                      "systems and value sets of 0466, 0468, 0469 and 0470 "
+                      "stay as they are, and a Jira item reviews them "
+                      "downstream of the Pro Forma work.",
+            "effect": "Nothing published changes. Jira item J25.",
+        },
     },
     {
         "id": "esc-0460-oce-realignment",
@@ -3481,15 +3492,15 @@ ESCALATIONS = [
                 "0104": "2.3.2 stays deprecated; Jira J8 to retire it.",
                 "0163": "LNB and LV stay deprecated; Jira J9 to retire them.",
                 "0200": "O is deprecated and still active (possible Jira J10); the ellipsis is retired and inactive.",
-                "0065": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.",
-                "0066": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. The ellipsis is retired under the general rule.",
-                "0074": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.",
-                "0076": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.",
-                "0131": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.",
-                "0175": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. OM1-OM6 stays deprecated until Jira J12.",
-                "0191": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. Also asked: should the whole code system and value set be retired?",
-                "0211": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive.",
-                "0223": "Sent to V2 Management (esc-concepts-absent-from-chapter). Meanwhile the interim rule: THO active -> deprecated; THO deprecated -> retired and inactive. D duplicates S apart from capitalisation.",
+                "0065": "V2 Management ruled 2026-12-04 (esc-concepts-absent-from-chapter): THO active -> deprecated; THO deprecated -> retired and inactive.",
+                "0066": "V2 Management ruled 2026-12-04 (esc-concepts-absent-from-chapter): THO active -> deprecated; THO deprecated -> retired and inactive. The ellipsis is retired under the general rule.",
+                "0074": "V2 Management ruled 2026-12-04 (esc-concepts-absent-from-chapter): THO active -> deprecated; THO deprecated -> retired and inactive.",
+                "0076": "V2 Management ruled 2026-12-04 (esc-concepts-absent-from-chapter): THO active -> deprecated; THO deprecated -> retired and inactive.",
+                "0131": "V2 Management ruled 2026-12-04 (esc-concepts-absent-from-chapter): THO active -> deprecated; THO deprecated -> retired and inactive.",
+                "0175": "V2 Management ruled 2026-12-04 (esc-concepts-absent-from-chapter): THO active -> deprecated; THO deprecated -> retired and inactive. OM1-OM6 stays deprecated until Jira J12.",
+                "0191": "V2 Management ruled 2026-12-04 (esc-concepts-absent-from-chapter): THO active -> deprecated; THO deprecated -> retired and inactive. Jira J30 retires the whole code system and value set.",
+                "0211": "V2 Management ruled 2026-12-04 (esc-concepts-absent-from-chapter): THO active -> deprecated; THO deprecated -> retired and inactive.",
+                "0223": "V2 Management ruled 2026-12-04 (esc-concepts-absent-from-chapter): THO active -> deprecated; THO deprecated -> retired and inactive. D duplicates S apart from capitalisation; Jira J32 retires it.",
             },
         },
     },
@@ -3522,6 +3533,25 @@ ESCALATIONS = [
             "guide publishes <code>retired</code> with <code>inactive</code> "
             "true. Leaving them deprecated is the easy path, but retiring "
             "them is not hard and is a viable option.",
+        "resolution": {
+            "who": "V2 Management",
+            "forum": "V2 Management call",
+            "date": "2026-12-04",
+            "ruling": "For now the general rule for these situations applies: "
+                      "a code THO says is <code>active</code> and Chapter 2C "
+                      "does not list becomes <code>deprecated</code> (still "
+                      "active); a code THO says is <code>deprecated</code> "
+                      "and Chapter 2C does not list becomes "
+                      "<code>retired</code> and inactive. The interim rule "
+                      "becomes the ruling. Retiring 0191's code system and "
+                      "value set in their entirety stays a separate Jira "
+                      "item, and so does retiring 0223's D <i>Spouse "
+                      "dependent</i>.",
+            "effect": "The concept rulings in <code>RULED_CONCEPT_STATUSES</code> "
+                      "(<code>write_utg_xml.py</code>) are no longer "
+                      "tentative; nothing published changes. Jira items J30 "
+                      "(0191) and J32 (0223 D).",
+        },
     },
     {
         "id": "esc-duplicate-resource-titles",
@@ -3560,6 +3590,29 @@ ESCALATIONS = [
             "most need a view: 0279 as "
             "<code>allowAppointmentSubstitution</code> is a guess from its "
             "description.",
+        "resolution": {
+            "who": "V2 Management (feedback from at least one member)",
+            "forum": "V2 Management call",
+            "date": "2026-12-04",
+            "ruling": "The project lead's retitlings are accepted for "
+                      "0065/0287, 0286/0443, 0473/0478, 0625/0776 and "
+                      "0406/0474. For 0161/0279 both tables are retitled: "
+                      "0161 <code>allowMedicationSubstitution</code> and "
+                      "0279 <code>allowResourceSubstitution</code>, published "
+                      "in this guide's title style as Allow Medication "
+                      "Substitution and Allow Resource Substitution. Two "
+                      "Jira items follow: 0473 and 0478's code systems have "
+                      "the same content, so one should be retired and both "
+                      "value sets should compose over the other; and 0625 "
+                      "and 0776 should be reviewed, after Craig Newman's "
+                      "comment: &ldquo;Again, these two are virtually "
+                      "identical (different codes but exact same concepts). "
+                      "Why do we have 2 user defined tables?&rdquo;",
+            "effect": "<code>RULED_RESOURCE_TITLES</code> in "
+                      "<code>write_utg_xml.py</code>: settled, with 0161 "
+                      "added and 0279 retitled. Jira items J33 (0473/0478) "
+                      "and J34 (0625/0776).",
+        },
     },
     {
         "id": "esc-human-friendly-titles",

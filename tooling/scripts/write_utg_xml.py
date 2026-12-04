@@ -300,12 +300,13 @@ ELLIPSIS_RULING = ConceptRuling(
     "Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, "
     "never a concept (project lead, 2026-11-30).")
 
-# The interim rule for codes V2 Management is being asked about, stated by the
-# project lead on 2026-11-20.
-INTERIM_RULE_NOTE = (
-    "Not in Chapter 2C; V2 Management is being asked whether it should be "
-    "retired. Interim rule meanwhile: THO active -> deprecated (still "
-    "active); THO deprecated -> retired and inactive.")
+# The rule for the codes V2 Management was asked about (register item
+# esc-concepts-absent-from-chapter). The project lead stated it as an interim
+# rule on 2026-11-20; V2 Management adopted it on 2026-12-04.
+ABSENT_RULE_NOTE = (
+    "Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general "
+    "rule applies: THO active -> deprecated (still active); THO deprecated "
+    "-> retired and inactive.")
 
 # The normal rule for codes not in Chapter 2C that THO flags deprecated in 2.9
 # and says are active: publish them deprecated, which is still active.
@@ -328,8 +329,8 @@ def _concept_rulings(table, codes, status, note, *, inactive=False,
     return {(table, code): ruling for code in codes}
 
 
-def _tentative_absent(table, active_codes, deprecated_codes):
-    """The interim rule for concepts V2 Management is being asked about.
+def _absent_from_chapter(table, active_codes, deprecated_codes):
+    """V2 Management's rule for THO concepts that Chapter 2C does not list.
 
     * THO says `active`     -> publish `deprecated` (still active)
     * THO says `deprecated` -> publish `retired`, with `inactive` true
@@ -337,13 +338,11 @@ def _tentative_absent(table, active_codes, deprecated_codes):
     Ellipsis codes are left out: the general ellipsis rule covers them.
     """
     rulings = _concept_rulings(table, active_codes, "deprecated",
-                               INTERIM_RULE_NOTE,
-                               register_item=ABSENT_CONCEPTS_ITEM,
-                               tentative=True)
+                               ABSENT_RULE_NOTE,
+                               register_item=ABSENT_CONCEPTS_ITEM)
     rulings.update(_concept_rulings(table, deprecated_codes, "retired",
-                                    INTERIM_RULE_NOTE, inactive=True,
-                                    register_item=ABSENT_CONCEPTS_ITEM,
-                                    tentative=True))
+                                    ABSENT_RULE_NOTE, inactive=True,
+                                    register_item=ABSENT_CONCEPTS_ITEM))
     return rulings
 
 
@@ -402,23 +401,24 @@ RULED_CONCEPT_STATUSES = {
                        "Not in Chapter 2C. Deprecated but still active, the "
                        "safer choice; possible Jira J10 to retire it."),
 
-    # 2026-11-24, tentative while V2 Management is asked (email attachment
-    # v291-extracted/absent-concepts-v2mgmt-2026-11-24.html).
-    **_tentative_absent("0065", ["C"], []),
-    **_tentative_absent("0066", ["F", "P", "D"], []),
-    **_tentative_absent("0074", ["IMG", "PAR", "PAT", "URN"], []),
-    **_tentative_absent("0076", ["ARD", "CNQ", "ERQ", "EDR", "EQQ", "ERP",
-                                 "MCF", "ROC", "ROD", "RQQ", "SPQ", "VQQ"],
-                        []),
-    **_tentative_absent("0131", ["BP", "CP", "EP", "PR"], []),
+    # Sent to V2 Management on 2026-11-24 (email attachment
+    # v291-extracted/absent-concepts-v2mgmt-2026-11-24.html); ruled
+    # 2026-12-04. Jira J30 retires 0191 as a whole; J32 retires 0223 D.
+    **_absent_from_chapter("0065", ["C"], []),
+    **_absent_from_chapter("0066", ["F", "P", "D"], []),
+    **_absent_from_chapter("0074", ["IMG", "PAR", "PAT", "URN"], []),
+    **_absent_from_chapter("0076", ["ARD", "CNQ", "ERQ", "EDR", "EQQ",
+                                    "ERP", "MCF", "ROC", "ROD", "RQQ",
+                                    "SPQ", "VQQ"], []),
+    **_absent_from_chapter("0131", ["BP", "CP", "EP", "PR"], []),
     # OM1-OM6 (THO: deprecated) is deliberately absent: it stays deprecated
     # until Jira J12 makes it inactive (project lead, 2026-11-30).
-    **_tentative_absent("0175", ["OM1", "OM2", "OM3", "OM4", "OM5", "OM6",
-                                 "CM0", "CM1", "CM2"], []),
-    **_tentative_absent("0191", [], ["Image", "Audio", "Application"]),
-    **_tentative_absent("0211", ["JAS2020", "JIS X 0202", "UNICODE UTF-16",
-                                 "UNICODE UTF-32"], []),
-    **_tentative_absent("0223", ["D", "WU", "CB"], []),
+    **_absent_from_chapter("0175", ["OM1", "OM2", "OM3", "OM4", "OM5",
+                                    "OM6", "CM0", "CM1", "CM2"], []),
+    **_absent_from_chapter("0191", [], ["Image", "Audio", "Application"]),
+    **_absent_from_chapter("0211", ["JAS2020", "JIS X 0202",
+                                    "UNICODE UTF-16", "UNICODE UTF-32"], []),
+    **_absent_from_chapter("0223", ["D", "WU", "CB"], []),
 
     # 2026-11-30, the project lead's review of the remaining tables. 0207,
     # 0354 and 0440 are left as they are (Jira J13, J20, J21), and every
@@ -485,10 +485,10 @@ RULED_VALUE_SET_MEMBER_REMOVALS = {
 # Ruled renames of a CodeSystem's or ValueSet's title. Chapter 2C, and THO
 # after it, give the same title to the code systems or value sets of two
 # different tables, and the stock IG template's QA rejects duplicate titles
-# (THO's own build suppresses that check). The project lead chose titles that
-# say what each table is for (2026-12-01), tentatively, pending V2 Management
-# (register item `esc-duplicate-resource-titles`). Keyed by (table, resource
-# type).
+# (THO's own build suppresses that check). The project lead proposed titles
+# that say what each table is for (2026-12-01); V2 Management accepted them
+# on 2026-12-04 and chose the titles for 0161 and 0279 itself (register item
+# `esc-duplicate-resource-titles`). Keyed by (table, resource type).
 #
 # Only `title` changes. `name` is left as it was, even where it is a
 # duplicate: tooling such as FSH can reference a resource by name, so
@@ -501,8 +501,8 @@ TitleRuling = namedtuple("TitleRuling", "title register_item tentative note")
 DUPLICATE_TITLES_ITEM = "esc-duplicate-resource-titles"
 
 
-def _tentative_title(table, code_system_title, value_set_title, note):
-    """Rulings renaming a table's CodeSystem and/or ValueSet, pending V2 Management.
+def _ruled_title(table, code_system_title, value_set_title, note):
+    """Settled rulings renaming a table's CodeSystem and/or ValueSet.
 
     Pass None for a resource whose title stays as it is.
     """
@@ -511,53 +511,67 @@ def _tentative_title(table, code_system_title, value_set_title, note):
                                  ("ValueSet", value_set_title)):
         if title is not None:
             rulings[(table, resource_type)] = TitleRuling(
-                title, DUPLICATE_TITLES_ITEM, True, note)
+                title, DUPLICATE_TITLES_ITEM, False, note)
     return rulings
 
 
 RULED_RESOURCE_TITLES = {
-    **_tentative_title(
+    **_ruled_title(
         "0065", None, "Specimen Action",
         "Chapter 2C titles the value sets of 0065 and 0287 both "
-        "hl7VS-actionCode. Renamed to match the code system's title."),
-    **_tentative_title(
+        "hl7VS-actionCode. Renamed to match the code system's title "
+        "(accepted by V2 Management, 2026-12-04)."),
+    **_ruled_title(
         "0287", None, "Problem/Goal Action",
         "Chapter 2C titles the value sets of 0065 and 0287 both "
-        "hl7VS-actionCode. Renamed to match the code system's title."),
-    **_tentative_title(
-        "0279", "Allow Appointment Substitution",
-        "Allow Appointment Substitution",
+        "hl7VS-actionCode. Renamed to match the code system's title "
+        "(accepted by V2 Management, 2026-12-04)."),
+    **_ruled_title(
+        "0161", "Allow Medication Substitution",
+        "Allow Medication Substitution",
         "Chapter 2C titles the code systems of 0161 and 0279 both "
         "allowSubstitution, and disambiguates the value sets only by a "
-        "trailing 'Codes'. 0279 is about appointment resources, so both are "
-        "renamed to say so; 0161 keeps allowSubstitution."),
-    **_tentative_title(
+        "trailing 'Codes'. V2 Management chose allowMedicationSubstitution "
+        "for 0161 (2026-12-04)."),
+    **_ruled_title(
+        "0279", "Allow Resource Substitution",
+        "Allow Resource Substitution",
+        "Chapter 2C titles the code systems of 0161 and 0279 both "
+        "allowSubstitution, and disambiguates the value sets only by a "
+        "trailing 'Codes'. V2 Management chose allowResourceSubstitution "
+        "for 0279 (2026-12-04)."),
+    **_ruled_title(
         "0443", "Provider Involvement Role", "Provider Involvement Role",
         "Chapter 2C names 0286 and 0443 both Provider Role, with the same "
         "titles. 0443 describes functional involvement with an activity, so "
-        "it is renamed; 0286 keeps providerRole."),
-    **_tentative_title(
+        "it is renamed; 0286 keeps providerRole (accepted by V2 Management, "
+        "2026-12-04)."),
+    **_ruled_title(
         "0478", "Local Formulary Status", "Local Formulary Status",
         "Chapter 2C names 0473 and 0478 both Formulary Status, with the same "
         "titles. 0478 is about the local formulary, so it is renamed; 0473 "
-        "keeps formularyStatus."),
-    **_tentative_title(
+        "keeps formularyStatus (accepted by V2 Management, 2026-12-04). The "
+        "two code systems have the same content; Jira J33 retires one."),
+    **_ruled_title(
         "0625", "Item Availability", "Item Availability",
         "Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. "
         "0625 identifies the state of an inventory item, so it is renamed; "
-        "0776 keeps itemStatus."),
-    **_tentative_title(
+        "0776 keeps itemStatus (accepted by V2 Management, 2026-12-04). Jira "
+        "J34 reviews whether both tables are needed."),
+    **_ruled_title(
         "0406", "Participant Organization Unit Type",
         "Participant Organization Unit Type",
         "Chapter 2C titles the code systems of 0406 and 0474 both "
         "organizationUnitType. Renamed after the chapter's table name, "
-        "Participant Organization Unit Type."),
-    **_tentative_title(
+        "Participant Organization Unit Type (accepted by V2 Management, "
+        "2026-12-04)."),
+    **_ruled_title(
         "0474", "Practitioner Organization Unit Type",
         "Practitioner Organization Unit Type",
         "Chapter 2C titles the code systems of 0406 and 0474 both "
         "organizationUnitType. Renamed after the chapter's table name, "
-        "Practitioner Organization Unit Type."),
+        "Practitioner Organization Unit Type (accepted by V2 Management, "
+        "2026-12-04)."),
 }
 
 
@@ -3385,8 +3399,8 @@ OBSERVATION_CLASSES = {
     ("discrepancy", "concept.property:status (ruling)"):
         ("Concept status set by ruling",
          "Individual concepts whose status a ruling decides, from the "
-         "2026-11-20 deprecation review. Entries marked tentative follow the "
-         "interim rule while V2 Management is asked."),
+         "2026-11-20 deprecation review. Entries marked tentative are "
+         "published while a question to V2 Management is open."),
     ("discrepancy", "concept.property:inactive"):
         ("Concepts marked inactive by ruling",
          "Retired by a ruling in RULED_CONCEPT_STATUSES, so they carry the "

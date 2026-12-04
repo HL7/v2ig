@@ -39,7 +39,7 @@ Both carry a value and the two differ by more than whitespace. The chapter's val
 |---|---:|---|
 | Resource titles where the chapter and THO disagree | 796 | 412 |
 | Concept status where the chapter and THO disagree<br/><span class="tl-note">Most of these are codes THO still marks 'N' -- new, in some past release -- that the 2.9.1 chapter no longer flags, so ours reads 'active'.</span> | 263 | 26 |
-| Concept status set by ruling<br/><span class="tl-note">Individual concepts whose status a ruling decides, from the 2026-11-20 deprecation review. Entries marked tentative follow the interim rule while V2 Management is asked.</span> | 141 | 31 |
+| Concept status set by ruling<br/><span class="tl-note">Individual concepts whose status a ruling decides, from the 2026-11-20 deprecation review. Entries marked tentative are published while a question to V2 Management is open.</span> | 141 | 31 |
 | Concept comments where the chapter and THO disagree | 98 | 23 |
 | Displays where the chapter and THO disagree<br/><span class="tl-note">Both carry a display and they differ beyond whitespace.</span> | 44 | 15 |
 | Concepts marked inactive by ruling<br/><span class="tl-note">Retired by a ruling in RULED_CONCEPT_STATUSES, so they carry the FHIR `inactive` property set to true. THO does not mark them.</span> | 38 | 16 |

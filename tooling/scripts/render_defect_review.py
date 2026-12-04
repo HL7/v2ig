@@ -163,23 +163,9 @@ CLASSES = OrderedDict([
 #
 # `esc-retain-known-errors` is absent deliberately: it is the blanket policy
 # question this list replaces. See SUPERSEDED below.
-CLASSIFICATION = {
-    "esc-gp2-oce-siblings": (
-        "wrong-identifier",
-        "Four GP2 tables publishing CMS I/OCE content, if that is what it "
-        "is, at HL7 canonicals. The same shape as 0460, which was "
-        "realigned once somebody read its own description."),
-    "esc-duplicate-resource-titles": (
-        "wrong-identifier",
-        "Six pairs of tables whose code systems or value sets share a title "
-        "and name. The chapter omits the name that tells them apart; the "
-        "guide publishes tentative renames meanwhile."),
-    "esc-concepts-absent-from-chapter": (
-        "tho-divergence",
-        "Codes THO carries that Chapter 2C does not list, in nine tables. "
-        "Whether they are retired decides what both bodies publish; the "
-        "guide applies an interim status meanwhile."),
-}
+# Empty since 2026-12-04, when V2 Management answered the last three open
+# items. Add an entry here when a new item is opened.
+CLASSIFICATION = {}
 
 # The blanket question this list replaces, and what was said about it. Kept
 # visible rather than deleted: a reader who remembers the policy ask needs to

@@ -92,7 +92,7 @@ METRICS = [
     ("7,587", "THO-only values preserved", "good"),
     ("0", "broken links", "good"),
     ("1", "blocking question", "escalate"),
-    ("2", "classes of chapter defect", "flag"),
+    ("0", "classes of chapter defect", "flag"),
 ]
 
 # --------------------------------------------------------------------------

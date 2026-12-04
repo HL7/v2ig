@@ -21,6 +21,15 @@ register item that was renamed.
 
 Edit tickets here, then run the renderer.
 
+Each record is an item for Jira, not necessarily a ticket of its own
+---------------------------------------------------------------------
+
+Several records may sensibly be grouped into one Jira ticket when they are
+filed: for example the upper-case duplicate reviews J15-J19, or the
+near-duplicate tables J33 and J34 (project lead, 2026-12-04). The ids below
+number the items; when filing, decide the grouping and record the same
+`jira_key` on every item a ticket covers.
+
 Fields of a ticket
 ------------------
 
@@ -289,20 +298,22 @@ TICKETS = [
         source="Project lead, 2026-11-30",
         condition="After J6: TSMG must settle the PHIN VADS home first."),
     _ticket(
-        "J25", "Realign 0466, 0468, 0469 and 0470 if they are CMS I/OCE "
+        "J25", "Review whether 0466, 0468, 0469 and 0470 are CMS I/OCE "
                "content",
-        "Asked of the Financial Management WG: are these tables' codes "
-        "CMS's, from the I/OCE specification, like 0458, 0459, 0460 and "
-        "0467? If so, each needs an external code system record in THO and "
-        "a value set over it, and the v2 CodeSystem should not be "
-        "published. The project lead expects 0470's codes to have genuinely "
-        "originated in HL7, in which case 0470 stays as it is. This IG "
-        "publishes all four unchanged, at THO's 3.0.0, meanwhile.",
+        "Are these tables' codes CMS's, from the I/OCE specification, like "
+        "0458, 0459, 0460 and 0467? If so, each needs an external code "
+        "system record in THO and a value set over it, and the v2 "
+        "CodeSystem should be retired. The project lead expects 0470's codes "
+        "to have genuinely originated in HL7, in which case 0470 stays as it "
+        "is. The Financial Management WG was asked and did not reply, so "
+        "the V2.9.1 vocabulary IG took the conservative approach from a UTG "
+        "standpoint: all four code systems and value sets stay as they are, "
+        "at THO's 3.0.0.",
         tables=["0466", "0468", "0469", "0470"],
         register_item="esc-gp2-oce-siblings",
-        source="Register, 2026-11; FM WG email sent",
-        condition="Waiting on the Financial Management WG's reply; file only "
-                  "for the tables they say are CMS content."),
+        source="Register, 2026-11; decided at the V2 Management call, "
+               "2026-12-04",
+        condition="Downstream of the Pro Forma work."),
     _ticket(
         "J26",
         "Duplicate CodeSystem.name and ValueSet.name values across THO: "
@@ -394,12 +405,13 @@ TICKETS = [
         "at the MIME types code system",
         "Table 0191 (Type of Referenced Data) was replaced by IANA MIME types "
         "after v2.6. Retire the code system; then either retire the value "
-        "set or redirect its compose to the MIME types code system. (V2 "
-        "Management has also been asked whether 0191 should be retired; see "
-        "register item esc-concepts-absent-from-chapter.)",
+        "set or redirect its compose to the MIME types code system. V2 "
+        "Management kept this as a separate item when it ruled on the codes "
+        "0191 omits (2026-12-04).",
         tables=["0191"],
         register_item="esc-concepts-absent-from-chapter",
-        source="Project lead, 2026-12-03"),
+        source="Project lead, 2026-12-03; kept by V2 Management, "
+               "2026-12-04"),
     _ticket(
         "J31",
         "Review CodeSystem and ValueSet v2-0682 (Sterilization Device "
@@ -414,6 +426,37 @@ TICKETS = [
         "0682.",
         tables=["0682", "0962"],
         source="Project lead, 2026-12-03"),
+    _ticket(
+        "J32",
+        "Retire D (Spouse dependent) in table 0223",
+        "D duplicates S (Spouse Dependent) apart from capitalisation. It is "
+        "not in Chapter 2C; THO says active, so the V2.9.1 vocabulary IG "
+        "publishes it deprecated under V2 Management's rule for codes the "
+        "chapter omits.",
+        tables=["0223"], codes=[("0223", "D")],
+        register_item="esc-concepts-absent-from-chapter",
+        source="V2 Management, 2026-12-04"),
+    _ticket(
+        "J33",
+        "Retire one of the identical code systems of tables 0473 and 0478 "
+        "(Formulary Status)",
+        "CodeSystem v2-0473 (Formulary Status) and v2-0478 (Local Formulary "
+        "Status) appear to have exactly the same content. Retire one, and "
+        "have both value sets, v2-0473 and v2-0478, compose over the one "
+        "that remains.",
+        tables=["0473", "0478"],
+        register_item="esc-duplicate-resource-titles",
+        source="V2 Management, 2026-12-04"),
+    _ticket(
+        "J34",
+        "Review tables 0625 (Item Availability) and 0776 (Item Status): "
+        "two user-defined tables for the same concepts",
+        "Craig Newman: \"Again, these two are virtually identical (different "
+        "codes but exact same concepts). Why do we have 2 user defined "
+        "tables?\" Decide whether both are needed.",
+        tables=["0625", "0776"],
+        register_item="esc-duplicate-resource-titles",
+        source="V2 Management, 2026-12-04"),
 ]
 
 

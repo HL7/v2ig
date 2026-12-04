@@ -9,7 +9,7 @@
   </identifier>
   <version value="4.0.0"/>
   <name value="Hl7VSAllowSubstitution"/>
-  <title value="Allow Substitution"/>
+  <title value="Allow Medication Substitution"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2019-12-01"/>

@@ -19,44 +19,8 @@ this file.
 
 ## Contents
 
-1. [Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them](#1) — 0466, 0468, 0469, 0470
-2. [Codes THO carries that Chapter 2C does not list: should they be retired?](#2) — 0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223
-3. [Code systems and value sets that share a title: confirm the tentative renames](#3) — 0065, 0161, 0279, 0286, 0287, 0406, 0443, 0473, 0474, 0478, 0625, 0776
 
 ---
-
-<a id="1"></a>
-
-## 1. Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them
-
-**Tables:** 0466, 0468, 0469, 0470  
-**Goes to:** Financial Management WG
-
-Between 2026-11-05 and 2026-11-06 four tables in the GP1/GP2 pair were realigned as CMS Integrated Outpatient Code Editor content: `0458`, `0459`, `0460` and `0467`. Each now publishes a value set over an external code system record CMS owns, and `0460` stopped minting a v2 CodeSystem it never should have had. **A sweep of the corpus for I/OCE and APC references found four more tables in the same segment that were not part of that batch**, all stewarded by FM, all `Type: User`, all with `all codes` content logical definitions over canonicals this guide or UTG constructed: `0466` _Ambulatory Payment Classification Code_ (GP2-7), `0468` _Payment Adjustment Code_ (GP2-9), `0469` _Packaging Status Code_ (GP2-10) and `0470` _Reimbursement Type Code_ (GP2-12). **The evidence is not equally strong across the four.** `0468`'s own code displays name I/OCE return-buffer concepts — “payment adjustment applies to APC (status indicator G)”, “(status indicator H)”, “(status indicator J)”, and “specific list of HCPCS codes”. `0470`'s codes are APC payment categories outright: `OPPS`, `Pckg`, `Lab`, `Thrpy`, `Mamm`, `PartH`. `0466` is APC by name and its description says “the derived Ambulatory Payment Classification (APC) code”. `0469` is the weakest: the inference is field adjacency rather than content, and nothing in its own text names CMS or the I/OCE. **For comparison, the precedent that makes this worth asking:** `0460`'s code system description had said the codes specify “the OCE status of the line item” all along, and the table was still being published with a freshly minted HL7 canonical. The same mistake, if it is one, would not announce itself in these four either.
-
-**The ask:** **This is a question for the Financial Management Work Group**, which stewards both this vocabulary and the GP1/GP2 segments that use it, rather than for V2 Management. For each of the four: are the codes CMS's, published in the I/OCE specification, in the way 0458, 0459, 0460 and 0467's are? If so each needs an external code system record in THO and a value set composing over it, and this guide should stop publishing a CodeSystem for it — the same treatment the other four just received. If the codes are genuinely HL7's, nothing changes and this item closes with that on the record. **Nothing is being changed for these four in the meantime.** They continue to publish a CodeSystem and a ValueSet at their existing canonicals exactly as before, so no answer is urgent and no artifact is at risk while the question is open.
-
-<a id="2"></a>
-
-## 2. Codes THO carries that Chapter 2C does not list: should they be retired?
-
-**Tables:** 0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223  
-**Goes to:** V2 Management
-
-Each of these nine tables has codes in THO, flagged `v2-table-deprecated` 2.9, that Chapter 2C does not list at all. It is hard to believe that, for example, `0074`'s IMG, PAR, PAT and URN really should be missing. Table `0191` raises a larger question: its text says it was replaced by IANA MIME types after v2.6, so the whole code system and value set may be candidates for retirement. In `0223`, D _Spouse dependent_ duplicates S _Spouse Dependent_ apart from capitalisation. The question has been sent to V2 Management with the attachment `v291-extracted/absent-concepts-v2mgmt-2026-11-24.html`.
-
-**The ask:** For each code: should it really be missing from Chapter 2C, and if so, is it retired and inactive in THO? For 0191: should the code system and value set be retired? **What this guide publishes meanwhile** (the project lead's interim rule, 2026-11-20): where THO says `active`, the guide publishes `deprecated`, which is still active; where THO already says `deprecated`, the guide publishes `retired` with `inactive` true. Leaving them deprecated is the easy path, but retiring them is not hard and is a viable option.
-
-<a id="3"></a>
-
-## 3. Code systems and value sets that share a title: confirm the tentative renames
-
-**Tables:** 0065, 0161, 0279, 0286, 0287, 0406, 0443, 0473, 0474, 0478, 0625, 0776  
-**Goes to:** V2 Management
-
-Chapter 2C, and THO after it, give the same title to the code systems or value sets of two different tables: `hl7VS-actionCode` (0065, 0287), `allowSubstitution` (0161, 0279), `formularyStatus` (0473, 0478), `providerRole` (0286, 0443), `itemStatus` (0625, 0776) and `organizationUnitType` (0406, 0474). The stock IG template's QA rejects duplicate titles as an error (THO's own build suppresses that check). The project lead retitled one of each pair on 2026-12-01, tentatively: value sets 0065 `hl7VS-specimenAction` and 0287 `hl7VS-problem-goalAction`; and code system and value set together for 0279 `allowAppointmentSubstitution`, 0443 `providerInvolvementRole`, 0478 `localFormularyStatus`, 0625 `itemAvailability`, 0406 `participantOrganizationUnitType` and 0474 `practitionerOrganizationUnitType`. Only titles change: `name` stays as it was, because tooling can reference a resource by name (2026-12-02); duplicate names are Jira ticket J26. The question went to V2 Management by email on 2026-12-01. The renames are `RULED_RESOURCE_TITLES` in `write_utg_xml.py`.
-
-**The ask:** Confirm each retitling or suggest a better title. 0161 and 0279 most need a view: 0279 as `allowAppointmentSubstitution` is a guess from its description.
 
 ---
 
@@ -393,6 +357,19 @@ Each of these seven tables names, in its own Value Set URI field or its content 
 **Effect here:** The 448 `CodeSystem-*.json` files of `hl7.fhir.r5.core#5.0.0` are vendored in `fhir-r5-core/` with the package manifest beside them, and `code_system_directories` reads that copy instead of `~/.fhir/packages`. There is deliberately **no fallback** to the cache: a fallback would restore the same silent drift the first time the vendored copy went missing. The package name, version and date now appear as `fhirCore` in `tho-fill-report.json`, so a change of input shows up as a change in the report rather than as an unexplained change in the corpus. Five tests hold it: that the vendored copy is read, that the publisher's cache is not, that THO still outranks it, that the version is recorded, and that a missing copy is reported rather than assumed. Verified neutral — all 821 XML files are byte-identical across the change, and `0962` keeps publishing `ValueSet/v2-0962`, now because a pinned input says so rather than because a build happened to download something.
 
 `0962` _Device Status_ routes `needs-decision` because its code system block gives a FHIR core _page_ URL, `http://hl7.org/fhir/codesystem-device-status.html`, and an OID `2.16.840.1.113883.4.642.1.200` that nothing in THO or FHIR core resolves. So the writer cannot say what the value set composes over and emits nothing. **THO nevertheless publishes `ValueSet/v2-0962`**, active at 3.0.0, carrying this table's value set OID `2.16.840.1.113883.4.642.3.209` and composing over `http://hl7.org/fhir/device-status` — the real canonical the chapter's page link was pointing at. The artifact exists, it is correct, and nothing about it is in doubt. **There is a loose end in this repository because of it.** `vs-v2-0962.xml` is tracked and staged from an earlier run, when the table still routed to an artifact. It is byte-equivalent in substance to THO's. Nothing prunes it, because the prune deliberately removes only the exact paths of suppressed tables — a broader sweep would be wrong under `--table`. So the writer warns about it on every run, and it is the only artifact in the IG that no route accounts for.
+
+<a id="esc-gp2-oce-siblings"></a>
+
+### Four more GP2 tables look like CMS I/OCE content and are published as though HL7 owned them
+
+**Tables:** 0466, 0468, 0469, 0470  
+**Answered by:** Project lead — V2 Management call, 2026-12-04
+
+**Ruling:** No reply from the Financial Management WG, so the conservative approach from a UTG standpoint: the code systems and value sets of 0466, 0468, 0469 and 0470 stay as they are, and a Jira item reviews them downstream of the Pro Forma work.
+
+**Effect here:** Nothing published changes. Jira item J25.
+
+Between 2026-11-05 and 2026-11-06 four tables in the GP1/GP2 pair were realigned as CMS Integrated Outpatient Code Editor content: `0458`, `0459`, `0460` and `0467`. Each now publishes a value set over an external code system record CMS owns, and `0460` stopped minting a v2 CodeSystem it never should have had. **A sweep of the corpus for I/OCE and APC references found four more tables in the same segment that were not part of that batch**, all stewarded by FM, all `Type: User`, all with `all codes` content logical definitions over canonicals this guide or UTG constructed: `0466` _Ambulatory Payment Classification Code_ (GP2-7), `0468` _Payment Adjustment Code_ (GP2-9), `0469` _Packaging Status Code_ (GP2-10) and `0470` _Reimbursement Type Code_ (GP2-12). **The evidence is not equally strong across the four.** `0468`'s own code displays name I/OCE return-buffer concepts — “payment adjustment applies to APC (status indicator G)”, “(status indicator H)”, “(status indicator J)”, and “specific list of HCPCS codes”. `0470`'s codes are APC payment categories outright: `OPPS`, `Pckg`, `Lab`, `Thrpy`, `Mamm`, `PartH`. `0466` is APC by name and its description says “the derived Ambulatory Payment Classification (APC) code”. `0469` is the weakest: the inference is field adjacency rather than content, and nothing in its own text names CMS or the I/OCE. **For comparison, the precedent that makes this worth asking:** `0460`'s code system description had said the codes specify “the OCE status of the line item” all along, and the table was still being published with a freshly minted HL7 canonical. The same mistake, if it is one, would not announce itself in these four either.
 
 <a id="esc-0460-oce-realignment"></a>
 
@@ -770,6 +747,32 @@ Chapter 2C carries its own legend for the status column: blank means an active c
 **Effect here:** New mechanism `RULED_CONCEPT_STATUSES` in `write_utg_xml.py`, applied after the THO merge. 0396's 22 codes and 0916 FNA publish `active` with THO's `v2-table-deprecated` removed. 0003 varies, 0006 (10 codes) and 0200 ... publish `retired` plus the FHIR `inactive` property set to true. 0104 2.3.2 and 0200 O move from active to `deprecated`; 0163 LNB/LV were already deprecated. ISO is unchanged. THO declares no `deprecated` concept property on any v2 code system, so the instruction to replace it with `status` had nothing to act on. Future Jira entries added for ISO/ISO+, 0104, 0163, 0200 O, 0359 `2 ...` and 0175 OM1-OM6.
 
 **The contradiction.** **241 concepts across 36 code systems** carry the concept property `v2-table-deprecated` with the value `2.9`. Of those, **191 carry a concept `status` that is neither `deprecated` nor `retired`** — 169 say `active` and 22 say `N`. (`N` is now mapped to `active`, per the item above, so all 191 read `active`.) The other 50 do say `deprecated`, which is what the flag implies. So the two properties agree on 50 concepts and contradict each other on 191, and both values are the chapter's, reproduced faithfully. **The property is defined twice, at one URI, to mean two different things.** `CodeSystem/utg-concept-properties` defines `v2-table-deprecated` as a _table-level_ assertion — “Indicates that although still being published in the V2 international standard, **the table** has been deprecated in favor of alternative codes, and will be withdrawn in the future” — with the comment “used only in v2-tables.xml”. THO's individual v2 CodeSystems declare the same code at that same URI, `…utg-concept-properties#v2-table-deprecated`, describe it as “**Version of HL7** in which **the code** was deprecated”, and use it on concepts. Two definitions, one identifier. **The data settles which definition the values follow.** All 241 values are the string `2.9`, which is a version and not a yes. And `v2-tables` itself — the file the first definition says is the property's only user — carries it on **zero** of its 628 entries. The concept-level reading is the one in use; the table-level definition is the stale one. **What this does not say, because it bounds the ask.** **None of the 36 code systems has all of its concepts flagged.** It is 241 concepts out of the 2,230 those 36 contain, or 10.8%; the most affected is `0272` _Document Confidentiality Status_ at 6 of 9, the least `0487` _Specimen Type_ at 2 of 315. So this is a claim about individual codes, and `CodeSystem.status = active` is correct on all 36. Nothing here generalises to 0567 and 0568, where the whole table is deprecated and a different mechanism is needed.
+
+<a id="esc-concepts-absent-from-chapter"></a>
+
+### Codes THO carries that Chapter 2C does not list: should they be retired?
+
+**Tables:** 0065, 0066, 0074, 0076, 0131, 0175, 0191, 0211, 0223  
+**Answered by:** V2 Management — V2 Management call, 2026-12-04
+
+**Ruling:** For now the general rule for these situations applies: a code THO says is `active` and Chapter 2C does not list becomes `deprecated` (still active); a code THO says is `deprecated` and Chapter 2C does not list becomes `retired` and inactive. The interim rule becomes the ruling. Retiring 0191's code system and value set in their entirety stays a separate Jira item, and so does retiring 0223's D _Spouse dependent_.
+
+**Effect here:** The concept rulings in `RULED_CONCEPT_STATUSES` (`write_utg_xml.py`) are no longer tentative; nothing published changes. Jira items J30 (0191) and J32 (0223 D).
+
+Each of these nine tables has codes in THO, flagged `v2-table-deprecated` 2.9, that Chapter 2C does not list at all. It is hard to believe that, for example, `0074`'s IMG, PAR, PAT and URN really should be missing. Table `0191` raises a larger question: its text says it was replaced by IANA MIME types after v2.6, so the whole code system and value set may be candidates for retirement. In `0223`, D _Spouse dependent_ duplicates S _Spouse Dependent_ apart from capitalisation. The question has been sent to V2 Management with the attachment `v291-extracted/absent-concepts-v2mgmt-2026-11-24.html`.
+
+<a id="esc-duplicate-resource-titles"></a>
+
+### Code systems and value sets that share a title: confirm the tentative renames
+
+**Tables:** 0065, 0161, 0279, 0286, 0287, 0406, 0443, 0473, 0474, 0478, 0625, 0776  
+**Answered by:** V2 Management (feedback from at least one member) — V2 Management call, 2026-12-04
+
+**Ruling:** The project lead's retitlings are accepted for 0065/0287, 0286/0443, 0473/0478, 0625/0776 and 0406/0474. For 0161/0279 both tables are retitled: 0161 `allowMedicationSubstitution` and 0279 `allowResourceSubstitution`, published in this guide's title style as Allow Medication Substitution and Allow Resource Substitution. Two Jira items follow: 0473 and 0478's code systems have the same content, so one should be retired and both value sets should compose over the other; and 0625 and 0776 should be reviewed, after Craig Newman's comment: “Again, these two are virtually identical (different codes but exact same concepts). Why do we have 2 user defined tables?”
+
+**Effect here:** `RULED_RESOURCE_TITLES` in `write_utg_xml.py`: settled, with 0161 added and 0279 retitled. Jira items J33 (0473/0478) and J34 (0625/0776).
+
+Chapter 2C, and THO after it, give the same title to the code systems or value sets of two different tables: `hl7VS-actionCode` (0065, 0287), `allowSubstitution` (0161, 0279), `formularyStatus` (0473, 0478), `providerRole` (0286, 0443), `itemStatus` (0625, 0776) and `organizationUnitType` (0406, 0474). The stock IG template's QA rejects duplicate titles as an error (THO's own build suppresses that check). The project lead retitled one of each pair on 2026-12-01, tentatively: value sets 0065 `hl7VS-specimenAction` and 0287 `hl7VS-problem-goalAction`; and code system and value set together for 0279 `allowAppointmentSubstitution`, 0443 `providerInvolvementRole`, 0478 `localFormularyStatus`, 0625 `itemAvailability`, 0406 `participantOrganizationUnitType` and 0474 `practitionerOrganizationUnitType`. Only titles change: `name` stays as it was, because tooling can reference a resource by name (2026-12-02); duplicate names are Jira ticket J26. The question went to V2 Management by email on 2026-12-01. The renames are `RULED_RESOURCE_TITLES` in `write_utg_xml.py`.
 
 <a id="esc-human-friendly-titles"></a>
 
