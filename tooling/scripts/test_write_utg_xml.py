@@ -43,14 +43,15 @@ def test_ampersand_is_escaped_once():
     assert escape_attribute("a & b < c") == "a &amp; b &lt; c"
 
 
-def test_non_ascii_stays_literal():
-    """Literal UTF-8 is valid and reads better in a diff than `&#xA9;`."""
-    assert escape_attribute("copyright ©1989+") == "copyright ©1989+"
+def test_non_ascii_is_written_as_an_entity():
+    """IG sources use entities, not literal UTF-8 (project lead, 2026-12-04)."""
+    assert escape_attribute("copyright ©1989+") == "copyright &#xA9;1989+"
+    assert escape_attribute("männlich “x”") == "m&#xE4;nnlich &#x201C;x&#x201D;"
 
 
 def test_newlines_in_an_attribute_are_escaped_numerically():
     """A raw newline in an attribute is normalized to a space by any parser."""
-    assert escape_attribute("one\ntwo") == "one&#10;two"
+    assert escape_attribute("one\ntwo") == "one&#xA;two"
 
 
 def test_an_element_without_children_is_self_closing():
@@ -1066,6 +1067,7 @@ def test_the_four_ruling_mechanisms_are_disjoint():
         "RULED_SUPPRESSIONS": set(writer.RULED_SUPPRESSIONS),
         "RULED_RECLASSIFICATIONS": set(writer.RULED_RECLASSIFICATIONS),
         "RULED_SUPERSESSIONS": set(writer.RULED_SUPERSESSIONS),
+        "RULED_RETIREMENTS": set(writer.RULED_RETIREMENTS),
     }
     names = sorted(mechanisms)
     for i, first in enumerate(names):
@@ -1176,6 +1178,117 @@ def test_a_superseded_value_set_is_retired_and_points_at_its_replacement():
         "the description must name the replacement")
     assert "/7.4.0/" not in document, (
         "the pointer must not pin a THO version")
+
+
+RETIRABLE_CODE_SYSTEM = """<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="v2-0133"/>
+  <url value="http://terminology.hl7.org/CodeSystem/v2-0133"/>
+  <version value="3.0.0"/>
+  <name value="ProcedurePractitionerIdentifierCodeType"/>
+  <title value="procedurePractitionerIdentifierCodeType"/>
+  <status value="active"/>
+  <description value="Old text."/>
+  <copyright value="THO is copyright \u00a91989+"/>
+  <concept>
+    <code value="AN"/>
+    <display value="Anesthesiologist/Anesthetist"/>
+  </concept>
+</CodeSystem>"""
+
+RETIRABLE_VALUE_SET = """<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="v2-0133"/>
+  <url value="http://terminology.hl7.org/ValueSet/v2-0133"/>
+  <version value="3.0.0"/>
+  <name value="Hl7VSProcedurePractitionerType"/>
+  <title value="hl7VS-procedurePractitionerType"/>
+  <status value="active"/>
+  <description value="Old value set text."/>
+  <compose>
+    <include>
+      <system value="http://terminology.hl7.org/CodeSystem/v2-0133"/>
+    </include>
+  </compose>
+</ValueSet>"""
+
+
+def _utg_checkout(tmp_path):
+    """A UTG checkout holding only table 0133's two files."""
+    v2 = tmp_path / writer.UTG_V2_SUBPATH
+    (v2 / "codeSystems").mkdir(parents=True)
+    (v2 / "valueSets").mkdir(parents=True)
+    (v2 / "codeSystems" / "cs-v2-0133.xml").write_text(
+        RETIRABLE_CODE_SYSTEM, encoding="utf-8")
+    (v2 / "valueSets" / "vs-v2-0133.xml").write_text(
+        RETIRABLE_VALUE_SET, encoding="utf-8")
+    return writer.UtgRepo(tmp_path)
+
+
+def test_every_retirement_names_an_answered_register_item():
+    """Same invariant as the supersessions: retiring THO's resources must
+    rest on a recorded ruling."""
+    import vocabulary_escalations
+
+    by_id = {item["id"]: item for item in vocabulary_escalations.ESCALATIONS}
+    for table, entry in writer.RULED_RETIREMENTS.items():
+        item = by_id.get(entry.register_item)
+        assert item is not None, f"{table}: {entry.register_item} missing"
+        assert item.get("resolution"), f"{table}: nothing has been ruled"
+
+
+def test_a_retired_table_is_written_from_the_utg_checkout(tmp_path):
+    """0133: status, title, version and the note change; nothing else does."""
+    utg = _utg_checkout(tmp_path)
+    record = make_record(table="0133", codeSystems=[], valueSets=[],
+                         codedContent=[])
+    record["tableName"] = "Procedure Practitioner Identifier Code Type"
+    files, report = writer.process([record], utg, {})
+
+    entry = next(e for e in report if e["table"] == "0133")
+    assert entry["action"] == "retired-by-ruling"
+    assert entry["ruledRetirement"]["registerItem"] == "esc-0133-retire"
+    assert sorted(entry["written"]) == ["codeSystems/cs-v2-0133.xml",
+                                        "valueSets/vs-v2-0133.xml"]
+    assert entry["codeSystemVersion"]["version"] == "4.0.0"
+    assert entry["valueSetVersion"]["version"] == "4.0.0"
+
+    cs = files["codeSystems/cs-v2-0133.xml"]
+    assert '<status value="retired"/>' in cs
+    assert '<version value="4.0.0"/>' in cs
+    assert ('<title value="Procedure Practitioner Identifier Code Type"/>'
+            in cs)
+    assert "[v2-0443](http://terminology.hl7.org/CodeSystem/v2-0443)" in cs
+    assert "&#xA;&#xA;Old text." in cs, "THO's description is kept"
+    assert '<code value="AN"/>' in cs, "concepts are left as THO has them"
+    assert '<name value="ProcedurePractitionerIdentifierCodeType"/>' in cs
+    assert "&#xA9;1989+" in cs
+
+    vs = files["valueSets/vs-v2-0133.xml"]
+    assert '<status value="retired"/>' in vs
+    assert "[v2-0443](http://terminology.hl7.org/ValueSet/v2-0443)" in vs
+
+
+def test_a_retired_table_without_a_checkout_writes_nothing():
+    """No UTG checkout means nothing to retire from; say so, do not crash."""
+    record = make_record(table="0133", codeSystems=[], valueSets=[],
+                         codedContent=[])
+    files, report = writer.process([record], empty_repo(), {})
+    entry = next(e for e in report if e["table"] == "0133")
+    assert entry["action"] == "retired-by-ruling"
+    assert entry["written"] == [] and not files
+    assert "No UTG checkout" in entry["note"]
+
+
+def test_node_from_element_round_trips_a_utg_file():
+    """Parsing a house-style file and rendering it again changes nothing
+    but the encoding of non-ASCII characters."""
+    from utg_xml import node_from_element
+
+    root = ElementTree.fromstring(RETIRABLE_VALUE_SET.encode("utf-8"))
+    assert render_document(node_from_element(root)) == RETIRABLE_VALUE_SET
 
 
 def test_an_ordinary_value_set_is_still_active():

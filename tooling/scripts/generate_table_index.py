@@ -85,6 +85,7 @@ ROUTE_LABEL = {
     "nothing-to-write": "Nothing",
     "suppressed-by-ruling": "Withheld",
     "superseded-by-ruling": "Retired, superseded",
+    "retired-by-ruling": "Retired",
 }
 
 # What each route is expected to look like once loaded into THO. A row is an
@@ -106,6 +107,9 @@ ROUTE_NORM = {
     # could not simply be withheld -- so "both" is the norm, same as any
     # other value-set-only table.
     "superseded-by-ruling": (None, "both"),
+    # Retired on a ruling: THO's own code system and value set, written
+    # back out retired. Both exist in THO and here, so "both" is the norm.
+    "retired-by-ruling": ("both", "both"),
 }
 
 PRESENCE = {(1, 1): "both", (1, 0): "ig-only", (0, 1): "tho-only", (0, 0): "neither"}

@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts which specify message types. Used in HL7 Version 2.x messaging in the MSH segment."/>
   <purpose value="Underlying Master Code System for V2 table 0076 (Message Type)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0076"/>
   <hierarchyMeaning value="is-a"/>
@@ -70,7 +70,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Empfangsbestätigung"/>
+      <value value="Empfangsbest&#xE4;tigung"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -95,7 +95,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Antwort auf Anfrage bezüglich Aufnahme / Verlegung / Entlassung von Patienten"/>
+      <value value="Antwort auf Anfrage bez&#xFC;glich Aufnahme / Verlegung / Entlassung von Patienten"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -145,7 +145,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Hinzufügen / Ändern von Abrechnungsdaten"/>
+      <value value="Hinzuf&#xFC;gen / &#xC4;ndern von Abrechnungsdaten"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -747,7 +747,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Verzögerte Empfangsbestätigung für Stammdateiänderung"/>
+      <value value="Verz&#xF6;gerte Empfangsbest&#xE4;tigung f&#xFC;r Stammdatei&#xE4;nderung"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -772,7 +772,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Empfangsbestätigung für Stammdateiänderung"/>
+      <value value="Empfangsbest&#xE4;tigung f&#xFC;r Stammdatei&#xE4;nderung"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -797,7 +797,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stammdateiänderung"/>
+      <value value="Stammdatei&#xE4;nderung"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -998,7 +998,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Auftrag für bildgebende Untersuchung"/>
+      <value value="Auftrag f&#xFC;r bildgebende Untersuchung"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -1353,7 +1353,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Empfangsbestätigung von der Anwendung für einen Auftrag"/>
+      <value value="Empfangsbest&#xE4;tigung von der Anwendung f&#xFC;r einen Auftrag"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -1844,7 +1844,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Antwort auf Anfrage bezüglich Verabreichung von Medikamenten"/>
+      <value value="Antwort auf Anfrage bez&#xFC;glich Verabreichung von Medikamenten"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -1953,7 +1953,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Antwort auf Anfrage bezüglich Abgabe von Medikamenten"/>
+      <value value="Antwort auf Anfrage bez&#xFC;glich Abgabe von Medikamenten"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -2020,7 +2020,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Überweisung eines Patienten"/>
+      <value value="&#xDC;berweisung eines Patienten"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -2045,7 +2045,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Antwort auf Anfrage bezüglich Medikamentenverordnung (Apotheke)"/>
+      <value value="Antwort auf Anfrage bez&#xFC;glich Medikamentenverordnung (Apotheke)"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -2070,7 +2070,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Antwort auf Anfrage bezüglich Verabreichungsvorschrift für Medikamente"/>
+      <value value="Antwort auf Anfrage bez&#xFC;glich Verabreichungsvorschrift f&#xFC;r Medikamente"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -2095,7 +2095,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Verabreichungsvorschrift für Medikamente"/>
+      <value value="Verabreichungsvorschrift f&#xFC;r Medikamente"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -2120,7 +2120,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Antwort auf Anfrage bezüglich Medikamentenverordnung"/>
+      <value value="Antwort auf Anfrage bez&#xFC;glich Medikamentenverordnung"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -2281,7 +2281,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Empfangsbestätigung für Verabreichungsmeldung"/>
+      <value value="Empfangsbest&#xE4;tigung f&#xFC;r Verabreichungsmeldung"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -2306,7 +2306,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Empfangsbestätigung für Abgabemeldung"/>
+      <value value="Empfangsbest&#xE4;tigung f&#xFC;r Abgabemeldung"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -2331,7 +2331,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Empfangsbestätigung für Verordnung (Apotheke)"/>
+      <value value="Empfangsbest&#xE4;tigung f&#xFC;r Verordnung (Apotheke)"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -2356,7 +2356,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Empfangsbestätigung für Verabreichungsvorschrift"/>
+      <value value="Empfangsbest&#xE4;tigung f&#xFC;r Verabreichungsvorschrift"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -2951,7 +2951,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Verzögerte Empfangsbestätigung (veraltet; ACK benutzen)"/>
+      <value value="Verz&#xF6;gerte Empfangsbest&#xE4;tigung (veraltet; ACK benutzen)"/>
     </designation>
     <property>
       <code value="v2-table-deprecated"/>

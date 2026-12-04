@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts used to further define the status identified in ORC-5. Used in HL7 Version 2 messaging in the ORC segment."/>
   <purpose value="Underlying Master Code System for V2 table 0950 (Order Status Modifier)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0950"/>
   <hierarchyMeaning value="is-a"/>
@@ -69,7 +69,7 @@
     <definition value="The order status is timed and will auto-expire once the prescribed time interval has passed"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="For example this code would be used to indicate that the order is not currently being worked on but has been placed on a time limited hold awaiting a replacement order. If the hold time expires, default processing will resume.&#10;&#10;Usage Note: Filler Applications:&#10;In an order replacement setting, sent in recommendation for order replacement message (OML), where ORC-5 = HD, indicating that the hold for a response to the recommendation is timed."/>
+      <valueString value="For example this code would be used to indicate that the order is not currently being worked on but has been placed on a time limited hold awaiting a replacement order. If the hold time expires, default processing will resume.&#xA;&#xA;Usage Note: Filler Applications:&#xA;In an order replacement setting, sent in recommendation for order replacement message (OML), where ORC-5 = HD, indicating that the hold for a response to the recommendation is timed."/>
     </property>
     <property>
       <code value="status"/>
@@ -77,7 +77,7 @@
     </property>
     <property>
       <code value="HL7usageNotes"/>
-      <valueString value="Filler Applications:&#10;In an order replacement setting, sent in recommendation for order replacement message (OML), where ORC-5 = HD, indicating that the hold for a response to the recommendation is timed."/>
+      <valueString value="Filler Applications:&#xA;In an order replacement setting, sent in recommendation for order replacement message (OML), where ORC-5 = HD, indicating that the hold for a response to the recommendation is timed."/>
     </property>
   </concept>
 </CodeSystem>

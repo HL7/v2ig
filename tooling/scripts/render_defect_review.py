@@ -207,6 +207,7 @@ ACTION_PHRASE = {
     "needs-decision": "BLOCKED — no artifact, pipeline cannot settle it",
     "suppressed-by-ruling": "withheld on a ruling",
     "superseded-by-ruling": "retired on a ruling, superseded",
+    "retired-by-ruling": "retired on a ruling",
 }
 
 

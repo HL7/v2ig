@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts specifying type of identifier. Used in HL7 Version 2.x messaging data types CX, PLN, PPN, XCN and XON."/>
   <purpose value="Underlying Master Code System for V2 table 0203 (Identifier Type)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0203"/>
   <hierarchyMeaning value="is-a"/>
@@ -164,7 +164,7 @@
     <definition value="A more precise definition of an account number"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Financial&#10;Sometimes two distinct account numbers must be transmitted in the same message, one as the creditor, the other as the debitor.&#10;Kreditorenkontonummer"/>
+      <valueString value="Class: Financial&#xA;Sometimes two distinct account numbers must be transmitted in the same message, one as the creditor, the other as the debitor.&#xA;Kreditorenkontonummer"/>
     </property>
     <property>
       <code value="status"/>
@@ -181,7 +181,7 @@
     <definition value="A more precise definition of an account number"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Financial&#10;Sometimes two distinct account numbers must be transmitted in the same message, one as the creditor, the other as the debitor.&#10;Debitorenkontonummer"/>
+      <valueString value="Class: Financial&#xA;Sometimes two distinct account numbers must be transmitted in the same message, one as the creditor, the other as the debitor.&#xA;Debitorenkontonummer"/>
     </property>
     <property>
       <code value="status"/>
@@ -206,7 +206,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="An identifier for a living subject whose real identity is protected or suppressed&#13;&#10;Justification: For public health reporting purposes, anonymous identifiers are occasionally used for protecting patient identity in reporting certain results. For instance, a state health department may choose to use a scheme for generating an anonymous identifier for reporting a patient that has had a positive human immunodeficiency virus antibody test. Anonymous identifiers can be used in PID 3 by replacing the medical record number or other non-anonymous identifier. The assigning authority for an anonymous identifier would be the state/local health department."/>
+      <valueString value="An identifier for a living subject whose real identity is protected or suppressed&#xD;&#xA;Justification: For public health reporting purposes, anonymous identifiers are occasionally used for protecting patient identity in reporting certain results. For instance, a state health department may choose to use a scheme for generating an anonymous identifier for reporting a patient that has had a positive human immunodeficiency virus antibody test. Anonymous identifiers can be used in PID 3 by replacing the medical record number or other non-anonymous identifier. The assigning authority for an anonymous identifier would be the state/local health department."/>
     </property>
   </concept>
   <concept id="1977">
@@ -215,7 +215,7 @@
     <definition value="Temporary version of an Account Number"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Financial&#10;Use Case: An ancillary system that does not normally assign account numbers is the first time to register a patient. This ancillary system will generate a temporary account number that will only be used until an official account number is assigned."/>
+      <valueString value="Class: Financial&#xA;Use Case: An ancillary system that does not normally assign account numbers is the first time to register a patient. This ancillary system will generate a temporary account number that will only be used until an official account number is assigned."/>
     </property>
     <property>
       <code value="status"/>
@@ -223,7 +223,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Class: Financial&#13;&#10;Temporary version of an Account Number.&#13;&#10;Use Case: An ancillary system that does not normally assign account numbers is the first time to register a patient. This ancillary system will generate a temporary account number that will only be used until an official account number is assigned."/>
+      <valueString value="Class: Financial&#xD;&#xA;Temporary version of an Account Number.&#xD;&#xA;Use Case: An ancillary system that does not normally assign account numbers is the first time to register a patient. This ancillary system will generate a temporary account number that will only be used until an official account number is assigned."/>
     </property>
   </concept>
   <concept id="1978">
@@ -279,7 +279,7 @@
     <definition value="An identifier that is unique to a person&#39;s bank card"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Financial&#10;Replaces AM, DI, DS, MS, and VS beginning in v 2.5."/>
+      <valueString value="Class: Financial&#xA;Replaces AM, DI, DS, MS, and VS beginning in v 2.5."/>
     </property>
     <property>
       <code value="status"/>
@@ -348,7 +348,7 @@
     <definition value="Primary physician office number"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Betriebsstättennummer - for use in the German realm."/>
+      <valueString value="Betriebsst&#xE4;ttennummer - for use in the German realm."/>
     </property>
     <property>
       <code value="status"/>
@@ -356,7 +356,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Betriebsstättennummer - for use in the German realm."/>
+      <valueString value="Betriebsst&#xE4;ttennummer - for use in the German realm."/>
     </property>
   </concept>
   <concept id="1987">
@@ -378,7 +378,7 @@
     <definition value="Cost Center number"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Financial&#10;Use Case: needed especially for transmitting information about invoices."/>
+      <valueString value="Class: Financial&#xA;Use Case: needed especially for transmitting information about invoices."/>
     </property>
     <property>
       <code value="status"/>
@@ -461,7 +461,7 @@
     <definition value="An identifier for an individual or organization relative to controlled substance regulation and transactions."/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Use case: This is a registration number that identifies an individual or organization relative to controlled substance regulation and transactions. &#10;A DEA number has a very precise and widely accepted meaning within the United States. Surprisingly, the US Drug Enforcement Administration does not solely assign DEA numbers in the United States. Hospitals have the authority to issue DEA numbers to their medical residents. These DEA numbers are based upon the hospital’s DEA number, but the authority rests with the hospital on the assignment to the residents. Thus, DEA as an Identifier Type is necessary in addition to DEA as an Assigning Authority."/>
+      <valueString value="Use case: This is a registration number that identifies an individual or organization relative to controlled substance regulation and transactions. &#xA;A DEA number has a very precise and widely accepted meaning within the United States. Surprisingly, the US Drug Enforcement Administration does not solely assign DEA numbers in the United States. Hospitals have the authority to issue DEA numbers to their medical residents. These DEA numbers are based upon the hospital&#x2019;s DEA number, but the authority rests with the hospital on the assignment to the residents. Thus, DEA as an Identifier Type is necessary in addition to DEA as an Assigning Authority."/>
     </property>
     <property>
       <code value="status"/>
@@ -469,7 +469,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="An identifier for an individual or organization relative to controlled substance regulation and transactions.&#13;&#10;Use case: This is a registration number that identifies an individual or organization relative to controlled substance regulation and transactions. &#13;&#10;A DEA number has a very precise and widely accepted meaning within the United States. Surprisingly, the US Drug Enforcement Administration does not solely assign DEA numbers in the United States. Hospitals have the authority to issue DEA numbers to their medical residents. These DEA numbers are based upon the hospital’s DEA number, but the authority rests with the hospital on the assignment to the residents. Thus, DEA as an Identifier Type is necessary in addition to DEA as an Assigning Authority."/>
+      <valueString value="An identifier for an individual or organization relative to controlled substance regulation and transactions.&#xD;&#xA;Use case: This is a registration number that identifies an individual or organization relative to controlled substance regulation and transactions. &#xD;&#xA;A DEA number has a very precise and widely accepted meaning within the United States. Surprisingly, the US Drug Enforcement Administration does not solely assign DEA numbers in the United States. Hospitals have the authority to issue DEA numbers to their medical residents. These DEA numbers are based upon the hospital&#x2019;s DEA number, but the authority rests with the hospital on the assignment to the residents. Thus, DEA as an Identifier Type is necessary in addition to DEA as an Assigning Authority."/>
     </property>
   </concept>
   <concept id="1996">
@@ -524,7 +524,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Führerscheinnummer"/>
+      <value value="F&#xFC;hrerscheinnummer"/>
     </designation>
     <property>
       <code value="status"/>
@@ -855,7 +855,7 @@
     <definition value="Jurisdictional health number"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Insurance&#10;2 uses: a) UK jurisdictional CHI number; b) Canadian provincial health card number:"/>
+      <valueString value="Class: Insurance&#xA;2 uses: a) UK jurisdictional CHI number; b) Canadian provincial health card number:"/>
     </property>
     <property>
       <code value="status"/>
@@ -1077,7 +1077,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="An identifier that is unique to a medical doctor within the jurisdiction of a licensing board.&#13;&#10;Use Case: These license numbers are sometimes used as identifiers. In some states, the same authority issues all three identifiers, e.g., medical, osteopathic, and physician assistant licenses all issued by one state medical board. For this case, the CX data type requires distinct identifier types to accurately interpret component 1. Additionally, the distinction among these license types is critical in most health care settings (this is not to convey full licensing information, which requires a segment to support all related attributes)."/>
+      <valueString value="An identifier that is unique to a medical doctor within the jurisdiction of a licensing board.&#xD;&#xA;Use Case: These license numbers are sometimes used as identifiers. In some states, the same authority issues all three identifiers, e.g., medical, osteopathic, and physician assistant licenses all issued by one state medical board. For this case, the CX data type requires distinct identifier types to accurately interpret component 1. Additionally, the distinction among these license types is critical in most health care settings (this is not to convey full licensing information, which requires a segment to support all related attributes)."/>
     </property>
   </concept>
   <concept id="2034">
@@ -1128,7 +1128,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Temporary version of a Medical Record Number&#13;&#10;Use Case: An ancillary system that does not normally assign medical record numbers is the first time to register a patient. This ancillary system will generate a temporary medical record number that will only be used until an official medical record number is assigned."/>
+      <valueString value="Temporary version of a Medical Record Number&#xD;&#xA;Use Case: An ancillary system that does not normally assign medical record numbers is the first time to register a patient. This ancillary system will generate a temporary medical record number that will only be used until an official medical record number is assigned."/>
     </property>
   </concept>
   <concept id="2037">
@@ -1162,7 +1162,7 @@
     <definition value="Secondary physician office number"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Nebenbetriebsstättennummer - for use in the German realm."/>
+      <valueString value="Nebenbetriebsst&#xE4;ttennummer - for use in the German realm."/>
     </property>
     <property>
       <code value="status"/>
@@ -1170,7 +1170,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Nebenbetriebsstättennummer - for use in the German realm."/>
+      <valueString value="Nebenbetriebsst&#xE4;ttennummer - for use in the German realm."/>
     </property>
   </concept>
   <concept id="2039">
@@ -1209,7 +1209,7 @@
     <definition value="National Health Plan Identifier"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Insurance&#10;Used for the UK NHS national identifier."/>
+      <valueString value="Class: Insurance&#xA;Used for the UK NHS national identifier."/>
     </property>
     <property>
       <code value="status"/>
@@ -1226,7 +1226,7 @@
     <definition value="National unique individual identifier"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Insurance&#10;In the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions."/>
+      <valueString value="Class: Insurance&#xA;In the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions."/>
     </property>
     <property>
       <code value="status"/>
@@ -1234,7 +1234,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Class: Insurance&#13;&#10;In the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions."/>
+      <valueString value="Class: Insurance&#xD;&#xA;In the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions."/>
     </property>
   </concept>
   <concept id="2043">
@@ -1251,7 +1251,7 @@
     </designation>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Insurance&#10;In Germany a national identifier for an insurance company. It is printed on the insurance card (health card). It is not to be confused with the health card number itself.&#10;Krankenkassen-ID der KV-Karte"/>
+      <valueString value="Class: Insurance&#xA;In Germany a national identifier for an insurance company. It is printed on the insurance card (health card). It is not to be confused with the health card number itself.&#xA;Krankenkassen-ID der KV-Karte"/>
     </property>
     <property>
       <code value="status"/>
@@ -1259,7 +1259,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Class: Insurance&#13;&#10;In Germany a national identifier for an insurance company. It is printed on the insurance card (health card). It is not to be confused with the health card number itself.&lt;p&gt;Krankenkassen-ID der KV-Karte"/>
+      <valueString value="Class: Insurance&#xD;&#xA;In Germany a national identifier for an insurance company. It is printed on the insurance card (health card). It is not to be confused with the health card number itself.&lt;p&gt;Krankenkassen-ID der KV-Karte"/>
     </property>
   </concept>
   <concept id="2044">
@@ -1276,7 +1276,7 @@
     </designation>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Insurance&#10;In Germany the insurance identifier addressed as the payor.&#10;Krankenkassen-ID des Rechnungsempfängers&#10;Use case: a subdivision issues the card with their identifier, but the main division is going to pay the invoices."/>
+      <valueString value="Class: Insurance&#xA;In Germany the insurance identifier addressed as the payor.&#xA;Krankenkassen-ID des Rechnungsempf&#xE4;ngers&#xA;Use case: a subdivision issues the card with their identifier, but the main division is going to pay the invoices."/>
     </property>
     <property>
       <code value="status"/>
@@ -1284,7 +1284,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Class: Insurance&#13;&#10;In Germany the insurance identifier addressed as the payor.&lt;p&gt;Krankenkassen-ID des Rechnungsempfängers&lt;p&gt;Use case: a subdivision issues the card with their identifier, but the main division is going to pay the invoices."/>
+      <valueString value="Class: Insurance&#xD;&#xA;In Germany the insurance identifier addressed as the payor.&lt;p&gt;Krankenkassen-ID des Rechnungsempf&#xE4;ngers&lt;p&gt;Use case: a subdivision issues the card with their identifier, but the main division is going to pay the invoices."/>
     </property>
   </concept>
   <concept id="2045">
@@ -1315,7 +1315,7 @@
     <definition value="National provider identifier"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Insurance&#10;In the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions."/>
+      <valueString value="Class: Insurance&#xA;In the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions."/>
     </property>
     <property>
       <code value="status"/>
@@ -1323,7 +1323,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Class: Insurance&#13;&#10;In the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions."/>
+      <valueString value="Class: Insurance&#xD;&#xA;In the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions."/>
     </property>
   </concept>
   <concept id="2048">
@@ -1453,7 +1453,7 @@
     <definition value="Identifier assigned to an event of interest to public health"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="For example an outbreak of Norovirus on a cruise ship – this is assigned by a public health jurisdiction at the local, state or federal level"/>
+      <valueString value="For example an outbreak of Norovirus on a cruise ship &#x2013; this is assigned by a public health jurisdiction at the local, state or federal level"/>
     </property>
     <property>
       <code value="status"/>
@@ -1500,7 +1500,7 @@
     <definition value="Identifier that uniquely identifies a geographic location in the US."/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="The owner of the premises, or a person designated by the owner of the premises, can register his/her location. A premises identification number, or PIN, is then permanently assigned to that location associating it with the mailing address. If there is no mailing address at the property, geographic coordinates—latitude and longitude—can be used instead to describe the location. A premises identification number (PIN) is a unique, 7-digit code that includes both letters and numbers. Example: A123R69"/>
+      <valueString value="The owner of the premises, or a person designated by the owner of the premises, can register his/her location. A premises identification number, or PIN, is then permanently assigned to that location associating it with the mailing address. If there is no mailing address at the property, geographic coordinates&#x2014;latitude and longitude&#x2014;can be used instead to describe the location. A premises identification number (PIN) is a unique, 7-digit code that includes both letters and numbers. Example: A123R69"/>
     </property>
     <property>
       <code value="status"/>
@@ -1569,7 +1569,7 @@
     <definition value="Medicare/CMS Performing Provider Identification Number"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Insurance&#10;&#10;Usage Note: Class: Insurance"/>
+      <valueString value="Class: Insurance&#xA;&#xA;Usage Note: Class: Insurance"/>
     </property>
     <property>
       <code value="status"/>
@@ -1675,7 +1675,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="A generalized resource identifier.&#13;&#10;Use Case: An identifier type is needed to accommodate what are commonly known as resources. The resources can include human (e.g. a respiratory therapist), non-human (e.g., a companion animal), inanimate object (e.g., an exam room), organization (e.g., diabetic education class) or any other physical or logical entity."/>
+      <valueString value="A generalized resource identifier.&#xD;&#xA;Use Case: An identifier type is needed to accommodate what are commonly known as resources. The resources can include human (e.g. a respiratory therapist), non-human (e.g., a companion animal), inanimate object (e.g., an exam room), organization (e.g., diabetic education class) or any other physical or logical entity."/>
     </property>
   </concept>
   <concept id="2071">
@@ -1805,7 +1805,7 @@
     <definition value="An identifier for a subscriber of an insurance policy which is unique for, and usually assigned by, the insurance carrier."/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Class: Insurance&#10;Use Case: A person is the subscriber of an insurance policy. The person’s family may be plan members, but are not the subscriber."/>
+      <valueString value="Class: Insurance&#xA;Use Case: A person is the subscriber of an insurance policy. The person&#x2019;s family may be plan members, but are not the subscriber."/>
     </property>
     <property>
       <code value="status"/>
@@ -1813,7 +1813,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Class: Insurance&#13;&#10;An identifier for a subscriber of an insurance policy which is unique for, and usually assigned by, the insurance carrier.&#13;&#10;Use Case: A person is the subscriber of an insurance policy. The person’s family may be plan members, but are not the subscriber."/>
+      <valueString value="Class: Insurance&#xD;&#xA;An identifier for a subscriber of an insurance policy which is unique for, and usually assigned by, the insurance carrier.&#xD;&#xA;Use Case: A person is the subscriber of an insurance policy. The person&#x2019;s family may be plan members, but are not the subscriber."/>
     </property>
   </concept>
   <concept id="2081">
@@ -1866,7 +1866,7 @@
     <definition value="The accession number generated by the Sequence Read Archive (SRA) at the National Center for Biotechnology Information (NCBI) when sequence data are uploaded to NCBI."/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="This provides both the sequence data and metadata on how the sample was sequenced. – This accession is a permanent record locator for the submitted un-assembled sequence data."/>
+      <valueString value="This provides both the sequence data and metadata on how the sample was sequenced. &#x2013; This accession is a permanent record locator for the submitted un-assembled sequence data."/>
     </property>
     <property>
       <code value="status"/>
@@ -2107,7 +2107,7 @@
     <definition value="National unique health plan identifier required by the US Department of Health and Human Services, Centers for Medicare and Medicaid Services (CMS) in the US Realm."/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Also referred to as HPID (Health Plan Identifier).&#10;&#10;Usage Note: The code value ‘XV’ is used in CMS mandated Health Insurance Portability and Accountability Act (HIPAA) transactions."/>
+      <valueString value="Also referred to as HPID (Health Plan Identifier).&#xA;&#xA;Usage Note: The code value &#x2018;XV&#x2019; is used in CMS mandated Health Insurance Portability and Accountability Act (HIPAA) transactions."/>
     </property>
     <property>
       <code value="status"/>
@@ -2115,7 +2115,7 @@
     </property>
     <property>
       <code value="HL7usageNotes"/>
-      <valueString value="The code value ‘XV’ is used in CMS mandated Health Insurance Portability and Accountability Act (HIPAA) transactions."/>
+      <valueString value="The code value &#x2018;XV&#x2019; is used in CMS mandated Health Insurance Portability and Accountability Act (HIPAA) transactions."/>
     </property>
   </concept>
   <concept id="2103">

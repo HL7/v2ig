@@ -26,7 +26,7 @@
   </contact>
   <description value="HL7-defined code system of concepts specifying the observation sub-type. Used in HL7 Version 2.x messaging in the OBX segment."/>
   <purpose value="Underlying Master Code System for V2 table 0937 (Observation Sub-Type)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0937"/>
   <hierarchyMeaning value="is-a"/>
@@ -114,7 +114,7 @@
   <concept id="6712">
     <code value="MIG"/>
     <display value="Micro Isolate Growth Quantity"/>
-    <definition value="Sub-type of RSLT (Result) This term identifies growth levels of an isolate – can be numeric or categorical."/>
+    <definition value="Sub-type of RSLT (Result) This term identifies growth levels of an isolate &#x2013; can be numeric or categorical."/>
     <property>
       <code value="v2-concComment"/>
       <valueString value="Examples: &lt;10,000 CFU, &gt;100,00 CFU, Few, Moderate, Many, etc."/>

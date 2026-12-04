@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts used to specify the character set(s) in use. Includes both single-byte and double-byte characters sets, and used in Version 2.x messaging in the MSH segment."/>
   <purpose value="Underlying Master Code System for V2 table 0211 (Alternate Character Sets)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0211"/>
   <hierarchyMeaning value="is-a"/>
@@ -213,7 +213,7 @@
     <definition value="Code for the Japanese Graphic Character set for information interchange (JIS X 0208-1990),"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Note that the code contains a space, i.e., “ISO IR87”.&#10;&#10;The JIS X 0208 needs an escape sequence. In Japan, the escape technique is ISO 2022. From basic ASCII, escape sequence “escape” $ B (in HEX, 1B 24 42) lets the parser know that following bytes should be handled 2-byte wise. Back to ASCII is 1B 28 42."/>
+      <valueString value="Note that the code contains a space, i.e., &#x201C;ISO IR87&#x201D;.&#xA;&#xA;The JIS X 0208 needs an escape sequence. In Japan, the escape technique is ISO 2022. From basic ASCII, escape sequence &#x201C;escape&#x201D; $ B (in HEX, 1B 24 42) lets the parser know that following bytes should be handled 2-byte wise. Back to ASCII is 1B 28 42."/>
     </property>
     <property>
       <code value="status"/>
@@ -221,7 +221,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Note that the code contains a space, i.e., “ISO IR87”.&#13;&#10;&#13;&#10;The JIS X 0208 needs an escape sequence. In Japan, the escape technique is ISO 2022. From basic ASCII, escape sequence “escape” $ B (in HEX, 1B 24 42) lets the parser know that following bytes should be handled 2-byte wise. Back to ASCII is 1B 28 42."/>
+      <valueString value="Note that the code contains a space, i.e., &#x201C;ISO IR87&#x201D;.&#xD;&#xA;&#xD;&#xA;The JIS X 0208 needs an escape sequence. In Japan, the escape technique is ISO 2022. From basic ASCII, escape sequence &#x201C;escape&#x201D; $ B (in HEX, 1B 24 42) lets the parser know that following bytes should be handled 2-byte wise. Back to ASCII is 1B 28 42."/>
     </property>
   </concept>
   <concept id="2158">
@@ -290,7 +290,7 @@
     <definition value="Code for Taiwanese Character Set (BIG-5)"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Does not need an escape sequence.&#10;&#10;BIG-5 does not need an escape sequence. ASCII is a 7 bit character set, which means that the top bit of the byte is “0”. The parser knows that when the top bit of the byte is “0”, the character set is ASCII. When it is “1”, the following bytes should be handled as 2 bytes (or more). No escape technique is needed. However, since some servers do not correctly interpret when they receive a top bit “1”, it is advised, in internet RFC, to not use these kind of non-safe non-escape extension."/>
+      <valueString value="Does not need an escape sequence.&#xA;&#xA;BIG-5 does not need an escape sequence. ASCII is a 7 bit character set, which means that the top bit of the byte is &#x201C;0&#x201D;. The parser knows that when the top bit of the byte is &#x201C;0&#x201D;, the character set is ASCII. When it is &#x201C;1&#x201D;, the following bytes should be handled as 2 bytes (or more). No escape technique is needed. However, since some servers do not correctly interpret when they receive a top bit &#x201C;1&#x201D;, it is advised, in internet RFC, to not use these kind of non-safe non-escape extension."/>
     </property>
     <property>
       <code value="status"/>
@@ -298,7 +298,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Does not need an escape sequence.&#13;&#10;&#13;&#10;BIG-5 does not need an escape sequence. ASCII is a 7 bit character set, which means that the top bit of the byte is “0”. The parser knows that when the top bit of the byte is “0”, the character set is ASCII. When it is “1”, the following bytes should be handled as 2 bytes (or more). No escape technique is needed. However, since some servers do not correctly interpret when they receive a top bit “1”, it is advised, in internet RFC, to not use these kind of non-safe non-escape extension."/>
+      <valueString value="Does not need an escape sequence.&#xD;&#xA;&#xD;&#xA;BIG-5 does not need an escape sequence. ASCII is a 7 bit character set, which means that the top bit of the byte is &#x201C;0&#x201D;. The parser knows that when the top bit of the byte is &#x201C;0&#x201D;, the character set is ASCII. When it is &#x201C;1&#x201D;, the following bytes should be handled as 2 bytes (or more). No escape technique is needed. However, since some servers do not correctly interpret when they receive a top bit &#x201C;1&#x201D;, it is advised, in internet RFC, to not use these kind of non-safe non-escape extension."/>
     </property>
   </concept>
   <concept id="2163">
@@ -307,7 +307,7 @@
     <definition value="The world wide character standard from ISO/IEC 10646-1-1993"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Deprecated. Retained for backward compatibility only as v 2.5. Replaced by specific Unicode encoding codes.&#10;&#10;Usage Note: Available from The Unicode Consortium, P.O. Box 700519, San Jose, CA 95170-0519. See http://www.unicode.org/unicode/consortium/consort.html"/>
+      <valueString value="Deprecated. Retained for backward compatibility only as v 2.5. Replaced by specific Unicode encoding codes.&#xA;&#xA;Usage Note: Available from The Unicode Consortium, P.O. Box 700519, San Jose, CA 95170-0519. See http://www.unicode.org/unicode/consortium/consort.html"/>
     </property>
     <property>
       <code value="status"/>
@@ -328,7 +328,7 @@
     <definition value="UCS Transformation Format, 8-bit form"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="UTF-8 is a variable-length encoding, each code value is represented by 1,2 or 3 bytes, depending on the code value. 7 bit ASCII is a proper subset of UTF-8. Note that the code contains a space before UTF but not before and after the hyphen. Since UTF-8 represents the full UNICODE character set, the following restriction apply to its use: &#10;1. UTF-8 must be the default encoding of the message, UTF-8 cannot be specified as an additional character set in MSH-18&#10;2. There are no other character sets allowed in a message where UTF-8 is the default encoding in the message.&#10;In other words, UNICODE UTF-8 can only be specified as a single value in MSH-18&#10;3. A message encoded in UTF-8 must not use a Byte Order Mark (BOM)."/>
+      <valueString value="UTF-8 is a variable-length encoding, each code value is represented by 1,2 or 3 bytes, depending on the code value. 7 bit ASCII is a proper subset of UTF-8. Note that the code contains a space before UTF but not before and after the hyphen. Since UTF-8 represents the full UNICODE character set, the following restriction apply to its use: &#xA;1. UTF-8 must be the default encoding of the message, UTF-8 cannot be specified as an additional character set in MSH-18&#xA;2. There are no other character sets allowed in a message where UTF-8 is the default encoding in the message.&#xA;In other words, UNICODE UTF-8 can only be specified as a single value in MSH-18&#xA;3. A message encoded in UTF-8 must not use a Byte Order Mark (BOM)."/>
     </property>
     <property>
       <code value="status"/>
@@ -336,7 +336,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="UTF-8 is a variable-length encoding, each code value is represented by 1,2 or 3 bytes, depending on the code value. 7 bit ASCII is a proper subset of UTF-8. Note that the code contains a space before UTF but not before and after the hyphen. Since UTF-8 represents the full UNICODE character set, the following restriction apply to its use: &#13;&#10;1. UTF-8 must be the default encoding of the message, UTF-8 cannot be specified as an additional character set in MSH-18&#13;&#10;2. There are no other character sets allowed in a message where UTF-8 is the default encoding in the message.&#13;&#10;In other words, UNICODE UTF-8 can only be specified as a single value in MSH-18&#13;&#10;3. A message encoded in UTF-8 must not use a Byte Order Mark (BOM)."/>
+      <valueString value="UTF-8 is a variable-length encoding, each code value is represented by 1,2 or 3 bytes, depending on the code value. 7 bit ASCII is a proper subset of UTF-8. Note that the code contains a space before UTF but not before and after the hyphen. Since UTF-8 represents the full UNICODE character set, the following restriction apply to its use: &#xD;&#xA;1. UTF-8 must be the default encoding of the message, UTF-8 cannot be specified as an additional character set in MSH-18&#xD;&#xA;2. There are no other character sets allowed in a message where UTF-8 is the default encoding in the message.&#xD;&#xA;In other words, UNICODE UTF-8 can only be specified as a single value in MSH-18&#xD;&#xA;3. A message encoded in UTF-8 must not use a Byte Order Mark (BOM)."/>
     </property>
   </concept>
   <concept id="2142">

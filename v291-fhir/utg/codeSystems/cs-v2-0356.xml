@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concept that specify the scheme used when any alternative character sets are specified in the second or later iterations of MSH-18 Character Set, and if any special handling scheme is needed. Used in HL7 Version 2.x messaging in the MSH segment."/>
   <purpose value="Underlying Master Code System for V2 table 0356 (Alternate Character Set Handling Scheme)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0356"/>
   <hierarchyMeaning value="is-a"/>
@@ -60,7 +60,7 @@
     <definition value="This standard is titled &quot;Information Technology - Character Code Structure and Extension Technique&quot;. ."/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Note that the escape sequences used in this mode do not use the ASCII “esc” character, as defined in ISO 2022-1994. They are “HL7 escape sequences” as first defined in HL7 2.3, sec. 2.9.2. (Also, note that sections 2.8.28.6.1and 2.9.2 in HL7 2.3 correspond to sections 2.16.93 and 2.7.2 in HL7 2. 5.)"/>
+      <valueString value="Note that the escape sequences used in this mode do not use the ASCII &#x201C;esc&#x201D; character, as defined in ISO 2022-1994. They are &#x201C;HL7 escape sequences&#x201D; as first defined in HL7 2.3, sec. 2.9.2. (Also, note that sections 2.8.28.6.1and 2.9.2 in HL7 2.3 correspond to sections 2.16.93 and 2.7.2 in HL7 2. 5.)"/>
     </property>
     <property>
       <code value="status"/>
@@ -68,7 +68,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Note that the escape sequences used in this mode do not use the ASCII “esc” character, as defined in ISO 2022-1994. They are “HL7 escape sequences” as first defined in HL7 2.3, sec. 2.9.2. (Also, note that sections 2.8.28.6.1and 2.9.2 in HL7 2.3 correspond to sections 2.16.93 and 2.7.2 in HL7 2. 5.)"/>
+      <valueString value="Note that the escape sequences used in this mode do not use the ASCII &#x201C;esc&#x201D; character, as defined in ISO 2022-1994. They are &#x201C;HL7 escape sequences&#x201D; as first defined in HL7 2.3, sec. 2.9.2. (Also, note that sections 2.8.28.6.1and 2.9.2 in HL7 2.3 correspond to sections 2.16.93 and 2.7.2 in HL7 2. 5.)"/>
     </property>
   </concept>
   <concept id="3568">
@@ -77,7 +77,7 @@
     <definition value="The character set switching mode specified in HL7 2.5, section 2.7.2 and section 2.A.46, &quot;XPN - extended person name&quot;."/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Note that the escape sequences used in this mode do not use the ASCII “esc” character, as defined in ISO 2022-1994. They are “HL7 escape sequences” as first defined in HL7 2.3, sec. 2.9.2. (Also, note that sections 2.8.28.6.1and 2.9.2 in HL7 2.3 correspond to sections 2.16.93 and 2.7.2 in HL7 2. 5.)"/>
+      <valueString value="Note that the escape sequences used in this mode do not use the ASCII &#x201C;esc&#x201D; character, as defined in ISO 2022-1994. They are &#x201C;HL7 escape sequences&#x201D; as first defined in HL7 2.3, sec. 2.9.2. (Also, note that sections 2.8.28.6.1and 2.9.2 in HL7 2.3 correspond to sections 2.16.93 and 2.7.2 in HL7 2. 5.)"/>
     </property>
     <property>
       <code value="status"/>
@@ -85,7 +85,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Note that the escape sequences used in this mode do not use the ASCII “esc” character, as defined in ISO 2022-1994. They are “HL7 escape sequences” as first defined in HL7 2.3, sec. 2.9.2. (Also, note that sections 2.8.28.6.1and 2.9.2 in HL7 2.3 correspond to sections 2.16.93 and 2.7.2 in HL7 2. 5.)"/>
+      <valueString value="Note that the escape sequences used in this mode do not use the ASCII &#x201C;esc&#x201D; character, as defined in ISO 2022-1994. They are &#x201C;HL7 escape sequences&#x201D; as first defined in HL7 2.3, sec. 2.9.2. (Also, note that sections 2.8.28.6.1and 2.9.2 in HL7 2.3 correspond to sections 2.16.93 and 2.7.2 in HL7 2. 5.)"/>
     </property>
   </concept>
   <concept id="3569">

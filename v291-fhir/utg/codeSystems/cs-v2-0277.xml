@@ -26,7 +26,7 @@
   </contact>
   <description value="Code system of concepts used in an appointment request to describe the kind of appointment. Used in HL7 Version 2.x messaging in the ARQ segment."/>
   <purpose value="Underlying Master Code System for V2 table 0277 (Appointment Type Codes)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0277"/>
   <hierarchyMeaning value="is-a"/>
@@ -47,8 +47,8 @@
   </property>
   <concept id="2677">
     <code value="Normal"/>
-    <display value="Routine schedule request type – default if not valued"/>
-    <definition value="Routine schedule request type – default if not valued"/>
+    <display value="Routine schedule request type &#x2013; default if not valued"/>
+    <definition value="Routine schedule request type &#x2013; default if not valued"/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>
@@ -56,8 +56,8 @@
   </concept>
   <concept id="2678">
     <code value="Tentative"/>
-    <display value="A request for a tentative (e.g., “penciled in”) appointment"/>
-    <definition value="A request for a tentative (e.g., “penciled in”) appointment"/>
+    <display value="A request for a tentative (e.g., &#x201C;penciled in&#x201D;) appointment"/>
+    <definition value="A request for a tentative (e.g., &#x201C;penciled in&#x201D;) appointment"/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>
@@ -100,8 +100,8 @@
   </concept>
   <concept id="2676">
     <code value="TENTATIVE"/>
-    <display value="A request for a tentative (e.g., “penciled in”) appointment"/>
-    <definition value="A request for a tentative (e.g., “penciled in”) appointment"/>
+    <display value="A request for a tentative (e.g., &#x201C;penciled in&#x201D;) appointment"/>
+    <definition value="A request for a tentative (e.g., &#x201C;penciled in&#x201D;) appointment"/>
     <property>
       <code value="v2-table-deprecated"/>
       <valueCode value="2.9"/>

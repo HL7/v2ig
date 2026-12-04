@@ -267,6 +267,19 @@ THO publishes `ValueSet/v2-0895` composing over `http://terminology.hl7.org/Code
 
 Chapter 2C gives table 0719's Value Set URI as `ValueSet-v3-ActInformationSensitivityPolicy.html` — a v3 value set, not a v2 canonical. **THO already publishes `ValueSet/v2-0719` with `status: retired`, and this guide was writing it back out as `active`.** It is the only artifact in the corpus where this guide's status disagreed with THO's. The cause is structural rather than specific to 0719: `status` sits in `COMPARED_VALUE_SET_FIELDS` and not in `FILLABLE_VALUE_SET_FIELDS`, so a difference against THO was reported and bumped the version — the 4.0.0 increment names `status` among its triggers — but never filled. Everywhere else that is the right behaviour, because the chapter is the authority on content. For a retirement it is not, because retirement is a statement about the artifact rather than about its content. **The shared OID is not repairable and is recorded only so nobody re-opens it.** THO's retired `v2-0719` carries `2.16.840.1.113883.1.11.20428`, which is also the identifier on THO's `v3-InformationSensitivityPolicy` — the _parent_ of the value set the chapter names. An identifier on a published artifact cannot be changed or removed under the THO versioning policy, and this one is on an artifact that is already retired. There is nothing to decide.
 
+<a id="esc-0719-content-logical-definition"></a>
+
+### Table 0719's retired value set carries the chapter's content logical definition, not THO's
+
+**Tables:** 0719  
+**Answered by:** Project lead — Review of the UTG submission plan, 2026-12-04
+
+**Ruling:** The chapter's CLD for 0719 is “Include codes from htp://terminology.hl7.org/CodeSystem/v3-ActCode where concept is-a _ActInformationSensitivityPolicy”. Make changes that reflect this accurately, including in the CLD of the value set.
+
+**Effect here:** Nothing changes in the output: `ValueSet/v2-0719` already composes over `v3-ActCode` with `concept is-a _ActInformationSensitivityPolicy`, unpinned, and stays `retired` with the pointer to the v3 value set. This records that the compose change is decided rather than a side effect of the supersession.
+
+Found while planning the UTG submission (UP-904). `esc-0719-superseded-by-v3` ruled that the only thing to do with `ValueSet/v2-0719` is update its text to point at `v3-ActInformationSensitivityPolicy`. But this guide also writes the chapter's content logical definition into it, and that differs from THO's. **THO's compose includes the whole of `CodeSystem/v3-ActCode`, pinned to version 2.139.0.** Chapter 2C's CLD is “Include codes from http://terminology.hl7.org/CodeSystem/v3-ActCode where concept is-a _ActInformationSensitivityPolicy” (the chapter prints the scheme as `htp://`), which this guide writes as an `is-a` filter with no version pin. So the published value set went further than the ruling's wording.
+
 <a id="esc-0952-0959-superseded-by-v3"></a>
 
 ### Tables 0952 and 0959 duplicate v3 value sets that already exist, and their OIDs say so
@@ -631,6 +644,19 @@ Both tables are consequently absent from the document's own table of contents, a
 
 Split from `esc-tho-dangling-value-sets`, which has since been withdrawn as a mistaken finding — see below. **The chapter and THO disagree about what these tables are.** Chapter 2C flags both `Concept Domain Only: yes` and prints no code system block, no value set block and no codes. THO's own `CodeSystem/v2-tables` types both `Externally defined` and records a code system OID, a value set OID and a content-logical-definition flag for each — none of which a concept-domain-only table carries. The chapter contradicts itself in the same section: its table descriptions name the National Uniform Billing Committee and print the code system OIDs `2.16.840.1.113883.6.301.7` and `….301.8`. **THO publishes both value sets as active resources**, composing over `http://terminology.hl7.org/CodeSystem/v2-0350` and `…/v2-0351`. Those are the HL7-endorsed URIs for the two NUBC code systems, registered as `NamingSystem/v2-0350` and `NamingSystem/v2-0351` with `responsible: NUBC` and listed on THO's _external code systems_ page. **THO mints a canonical under its own hostname for a code system whose content belongs to somebody else, and publishes no content at it.** The value sets are correct as they stand.
 
+<a id="esc-0456-not-domain-only"></a>
+
+### Table 0456 is not concept domain only
+
+**Tables:** 0456  
+**Answered by:** Project lead — Review of the UTG submission plan, 2026-12-04
+
+**Ruling:** 0456 is not just a concept domain. It is a value set backed by an external code system, whose URL is `http://terminology.hl7.org/CodeSystem/v2-0456` (as weird as that seems).
+
+**Effect here:** Table 0456 is reclassified `value-set-only` over that URL in `RULED_RECLASSIFICATIONS`, as 0350 and 0351 were, and this guide now publishes `ValueSet/v2-0456`, carrying THO's identity, description and compose. Its title becomes _Revenue Code_ in the house style, which changes its version from 3.0.0 to 4.0.0. The concept domain stays in `CodeSystem/conceptdomains`.
+
+The same shape as 0350 and 0351, found while planning the UTG submission (UP-904). Chapter 2C flags table 0456 _Revenue code_ `Concept Domain Only: yes` and prints no code system block, no value set block and no codes, so this guide wrote nothing for it and left THO's `ValueSet/v2-0456` untouched. But the chapter's own table description cites the NUBC revenue code system by OID, `2.16.840.1.113883.6.301.3`. THO registers that OID in `NamingSystem/v2-0456` (responsible: NUBC) together with the URI `http://terminology.hl7.org/CodeSystem/v2-0456`, and publishes `ValueSet/v2-0456` as active, composing over that URI, with the value set OID `2.16.840.1.113883.21.476`. `CodeSystem/v2-tables` records a code system OID, a value set OID and a CLD flag for the table. `esc-tho-dangling-value-sets` had already found that this value set composes over the right identity; it did not ask whether the table is concept domain only.
+
 <a id="esc-v2tables-domain-gaps"></a>
 
 ### THO's `v2-tables` names 35 concept domains that `conceptdomains` does not define
@@ -682,6 +708,19 @@ Split from `esc-tho-dangling-value-sets`, which has since been withdrawn as a mi
 **Effect here:** The table description now carries a bolded statement ahead of the chapter's own sentence — _“This table was discontinued as of v2.6 and replaced by table 0443, used in the ROL segment.”_ — as markdown, which the publisher renders as bold. It is recorded in `vocabulary_text_policy.py` under a new `EMPHASIS_ADDED` table rather than among the corrections, because adding emphasis on a committee's instruction is a different act from repairing a typo and the change log should not conflate them. The chapter's original sentence is kept after the added one, so nothing published is removed and the two can be compared. **What the ruling does not change:** the table is still `Concept Domain Only: yes`, so this guide publishes no code system and no value set for it, and THO still publishes nine active concepts at `CodeSystem/v2-0133` with `content: complete`. The contradiction between the two bodies is unresolved — the description now warns a reader about it. Whether THO's pair should be retired is a TSMG question that has not been put to them.
 
 Table 0133 _Procedure practitioner identifier code type_ carries three statements that cannot all hold. **One:** its concept domain block sets `Concept Domain Only: yes`, and it publishes no code system, no value set and no codes — so this project writes nothing for it, which is the correct reading of that flag. **Two:** its own table metadata describes it as a code set: “HL7-defined table of concepts which specify the different types of practitioners associated with this procedure. _This set of codes is known to be incomplete._” A table that is concept-domain-only has no set of codes to be incomplete. **Three:** the same description says the table is obsolete — “as of v2.6, this table and the field(s) it was used in was replaced by table 443 used in the ROL segment” — yet its `Type` is `undefined` rather than anything marking it withdrawn, and it is still published in 2.9.1. **Meanwhile THO publishes `CodeSystem/v2-0133` with nine codes, `content: complete` and `status: active`,** plus a matching value set. So the chapter says there are no codes, says the codes are incomplete, and says the table was superseded in v2.6, while THO says there are nine active ones. **To be clear about what is not anomalous here, so this does not read as a fourth contradiction:** a CodeSystem holding the concepts plus a ValueSet whose compose is a single bare include of it is THO's _standard_ pair shape for a v2 table that owns its codes, and this guide generates the same pair for 399 tables. The pair is not the problem. The problem is that THO has anything at all for a table the chapter flags concept domain only and says 0443 replaced in v2.6, and that both resources are `active` with `content: complete`. This is why 0133 shows as _In THO, not here_ on the table index: the divergence is real and is not ours to resolve.
+
+<a id="esc-0133-retire"></a>
+
+### Retire THO's code system and value set for table 0133
+
+**Tables:** 0133  
+**Answered by:** Project lead — Review of the UTG submission plan, 2026-12-04
+
+**Ruling:** 0133 CS and VS get retired.
+
+**Effect here:** This guide now writes `CodeSystem/v2-0133` and `ValueSet/v2-0133` with `status: retired`, by a new mechanism, `RULED_RETIREMENTS` in `write_utg_xml.py`: THO's resources are taken from the UTG checkout and changed only in status, title (house style), version (3.0.0 to 4.0.0) and a markdown note at the front of each description pointing at `v2-0443`. The nine concepts are left as THO has them. In the UTG submission both files move to `retired/`, where UTG keeps retired resources.
+
+`esc-0133-contradictory` (answered 2026-10-14) put a warning at the front of table 0133's description but left THO's `CodeSystem/v2-0133` (nine concepts, `content: complete`) and `ValueSet/v2-0133` active at 3.0.0, recording whether to retire them as a question nobody had been asked. Chapter 2C flags the table `Concept Domain Only: yes`, publishes no codes, and says it was discontinued as of v2.6 and replaced by table 0443. The question came up again while planning the UTG submission (UP-904).
 
 <a id="esc-0078-alias-of-v3"></a>
 

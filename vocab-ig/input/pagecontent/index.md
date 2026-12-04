@@ -1,5 +1,5 @@
 This guide carries the code tables of **HL7 V2.9.1 Chapter 2C** as FHIR R5
-terminology resources: **397 CodeSystems**, **423 ValueSets**, and an extended
+terminology resources: **398 CodeSystems**, **425 ValueSets**, and an extended
 `conceptdomains` CodeSystem.
 
 > **This is a draft for committee review, not a publication.** It exists so
@@ -21,10 +21,11 @@ out of this guide entirely:
 | Route | Tables | What was written |
 |---|---|---|
 | Code system and value set | 397 | Both, at the table's own THO canonical |
-| Concept domain only | 356 | No resource — the table names a domain, not a code set |
-| Value set only | 23 | The codes belong to another authority; only the value set is ours |
+| Concept domain only | 354 | No resource — the table names a domain, not a code set |
+| Value set only | 24 | The codes belong to another authority; only the value set is ours |
 | Withheld on a ruling | 17 | A committee ruled this guide should not publish them |
 | Retired and superseded | 3 | Published retired, pointing at the value set that replaces them |
+| Retired on a ruling | 1 | THO's code system and value set, published retired (table 0133) |
 | Nothing to write | 2 | Tables 0010 and 0188 |
 
 ### Concept domains

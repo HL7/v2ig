@@ -29,7 +29,7 @@
   </contact>
   <description value="Code system of concepts used to specify the type of payee (e.g., organization, person). Used in the Payee Information (PYE) segment in HL7 Version 2.x messaging."/>
   <purpose value="Underlying Master Code System for V2 table 0557 (Payee Type)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0557"/>
   <hierarchyMeaning value="is-a"/>
@@ -111,7 +111,7 @@
     <definition value="Employer"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="A legal entity that controls and directs a worker under an express or implied contract of employment and a salary or wages in compensation.&#10;&#10;In worker’s compensation cases, the Employer may be the “organization” responsible for paying the healthcare charges for employment related illness or injury."/>
+      <valueString value="A legal entity that controls and directs a worker under an express or implied contract of employment and a salary or wages in compensation.&#xA;&#xA;In worker&#x2019;s compensation cases, the Employer may be the &#x201C;organization&#x201D; responsible for paying the healthcare charges for employment related illness or injury."/>
     </property>
     <property>
       <code value="status"/>
@@ -119,7 +119,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="A legal entity that controls and directs a worker under an express or implied contract of employment and a salary or wages in compensation.&#13;&#10;&#13;&#10;In worker’s compensation cases, the Employer may be the “organization” responsible for paying the healthcare charges for employment related illness or injury."/>
+      <valueString value="A legal entity that controls and directs a worker under an express or implied contract of employment and a salary or wages in compensation.&#xD;&#xA;&#xD;&#xA;In worker&#x2019;s compensation cases, the Employer may be the &#x201C;organization&#x201D; responsible for paying the healthcare charges for employment related illness or injury."/>
     </property>
   </concept>
 </CodeSystem>

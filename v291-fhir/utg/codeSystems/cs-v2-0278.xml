@@ -26,7 +26,7 @@
   </contact>
   <description value="Code system of concepts used to describe an appointment status from the perspective of the entity assigned to fulfill the appointment. Used in HL7 Version 2.x messaging in the SCH segment."/>
   <purpose value="Underlying Master Code System for V2 table 0278 (Filler status codes)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0278"/>
   <hierarchyMeaning value="is-a"/>
@@ -125,8 +125,8 @@
   </concept>
   <concept id="2695">
     <code value="DC"/>
-    <display value="The indicated appointment was discontinued (DC’ed while in progress, discontinued parent appointment, or discontinued child appointment)"/>
-    <definition value="The indicated appointment was discontinued (DC’ed while in progress, discontinued parent appointment, or discontinued child appointment)"/>
+    <display value="The indicated appointment was discontinued (DC&#x2019;ed while in progress, discontinued parent appointment, or discontinued child appointment)"/>
+    <definition value="The indicated appointment was discontinued (DC&#x2019;ed while in progress, discontinued parent appointment, or discontinued child appointment)"/>
     <property>
       <code value="v2-concComment"/>
       <valueString value="Replaced by code &#39;Discontinued&#39;"/>
@@ -142,8 +142,8 @@
   </concept>
   <concept id="2696">
     <code value="Discontinued"/>
-    <display value="The indicated appointment was discontinued (DC’ed while in progress, discontinued parent appointment, or discontinued child appointment)"/>
-    <definition value="The indicated appointment was discontinued (DC’ed while in progress, discontinued parent appointment, or discontinued child appointment)"/>
+    <display value="The indicated appointment was discontinued (DC&#x2019;ed while in progress, discontinued parent appointment, or discontinued child appointment)"/>
+    <definition value="The indicated appointment was discontinued (DC&#x2019;ed while in progress, discontinued parent appointment, or discontinued child appointment)"/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>

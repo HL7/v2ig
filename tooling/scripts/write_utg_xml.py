@@ -114,7 +114,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import tho_merge  # noqa: E402
 import tho_versioning_policy as versioning  # noqa: E402
 import vocabulary_titles  # noqa: E402
-from utg_xml import Node, render_document  # noqa: E402
+from utg_xml import Node, node_from_element, render_document  # noqa: E402
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 VOCAB_DIR = PROJECT_ROOT / "v291-extracted" / "vocabulary"
@@ -1480,6 +1480,28 @@ RULED_RECLASSIFICATIONS = {
             "code system OID 2.16.840.1.113883.6.301.8.",
         ),
     ),
+    "0456": Reclassification(
+        action="value-set-only",
+        system_url="http://terminology.hl7.org/CodeSystem/v2-0456",
+        unresolved=None,
+        ruling="Table 0456 is not just a concept domain. It is a value set "
+               "backed by an external code system, whose URL is "
+               "http://terminology.hl7.org/CodeSystem/v2-0456.",
+        register_item="esc-0456-not-domain-only",
+        rationale=(
+            "THO's NamingSystem/v2-0456 registers that URL, with the NUBC "
+            "as responsible party and the code system OID "
+            "2.16.840.1.113883.6.301.3, which is the OID the chapter's own "
+            "table description cites for the NUBC revenue codes.",
+            "THO publishes ValueSet/v2-0456 as an active resource composing "
+            "over that URL, carrying the value set OID "
+            "2.16.840.1.113883.21.476.",
+            "THO's CodeSystem/v2-tables records a code system OID, a value "
+            "set OID and a CLD flag for the table, none of which a "
+            "concept-domain-only table has. Tables 0350 and 0351, the other "
+            "NUBC tables of this shape, were reclassified the same way.",
+        ),
+    ),
     "0347": Reclassification(
         action="value-set-only",
         system_url="urn:iso:std:iso:3166:-2",
@@ -1646,6 +1668,11 @@ RULED_SUPERSESSIONS = {
             "is also on THO's v3-InformationSensitivityPolicy. An "
             "identifier on a published artifact cannot be changed, so this "
             "is a fact to record rather than a defect to repair.",
+            "The compose follows the chapter's content logical definition "
+            "(v3-ActCode, concept is-a _ActInformationSensitivityPolicy) "
+            "rather than THO's whole-code-system include, by the project "
+            "lead's decision of 2026-12-04 "
+            "(esc-0719-content-logical-definition).",
         ),
     ),
     "0952": Supersession(
@@ -1717,6 +1744,136 @@ def supersession_summary():
             {s.register_item for s in RULED_SUPERSESSIONS.values()}),
         "replacements": {table: s.replacement_url
                          for table, s in sorted(RULED_SUPERSESSIONS.items())},
+    }
+
+
+# --------------------------------------------------------------------------
+# Retirements by ruling
+# --------------------------------------------------------------------------
+#
+# THO resources for a table this guide otherwise writes nothing for, which a
+# ruling says to retire. The sibling of RULED_SUPERSESSIONS: a supersession
+# retires a value set the writer builds from the chapter anyway, while a
+# retirement acts on a table the chapter gives no content for (0133 is
+# `Concept Domain Only: yes`), so there is nothing to build from. The
+# resources are taken from the UTG checkout as they stand and rewritten with
+# the fewest changes that retire them:
+#
+#   * `status` becomes `retired`,
+#   * `title` gets the human-friendly title every other resource gets
+#     (`vocabulary_titles`),
+#   * `description` is prefixed with the retirement note, in markdown,
+#   * `version` moves by the THO versioning policy for those changes.
+#
+# Concepts are left exactly as THO has them. Retiring the code system says
+# nothing new about any one concept.
+#
+#   ruling         what was decided, in the words of the decision
+#   register_item  the id of the register item carrying the resolution
+#   note           the markdown note prefixed to each description
+#   rationale      why, with evidence
+Retirement = namedtuple("Retirement", "ruling register_item note rationale")
+
+RULED_RETIREMENTS = {
+    "0133": Retirement(
+        ruling="0133 CS and VS get retired.",
+        register_item="esc-0133-retire",
+        note="**Retired. Table 0133 was discontinued as of v2.6 and "
+             "replaced by table 0443, used in the ROL segment: use "
+             "[v2-0443]({replacement}) instead.**",
+        rationale=(
+            "Chapter 2C flags the table `Concept Domain Only: yes` and "
+            "publishes no codes, and its own description says it was "
+            "discontinued as of v2.6 and replaced by table 0443.",
+            "THO published CodeSystem/v2-0133 (nine concepts, content "
+            "complete) and ValueSet/v2-0133 as active at 3.0.0.",
+            "esc-0133-contradictory (2026-10-14) left the THO pair active "
+            "and recorded its retirement as an open question; this ruling "
+            "answers it.",
+        ),
+    ),
+}
+
+RETIREMENT_FILES = {
+    "CodeSystem": ("codeSystems", "cs-v2-{table}.xml",
+                   "http://terminology.hl7.org/CodeSystem/v2-{replacement}"),
+    "ValueSet": ("valueSets", "vs-v2-{table}.xml",
+                 "http://terminology.hl7.org/ValueSet/v2-{replacement}"),
+}
+
+
+def ruled_retirement(table):
+    """The retirement ruling for this table, or None."""
+    return RULED_RETIREMENTS.get(table)
+
+
+def _child(node, name):
+    """The first direct child of *node* called *name*; raises if absent."""
+    for child in node.children:
+        if child.name == name:
+            return child
+    raise ValueError(f"<{node.name}> has no <{name}>")
+
+
+def retire_resource(path, resource_type, table, table_name, retirement):
+    """Rewrite one UTG resource file as retired.
+
+    Args:
+        path: The resource's XML file in the UTG checkout.
+        resource_type: "CodeSystem" or "ValueSet".
+        table: The v2 table number.
+        table_name: Chapter 2C's name for the table, for the title.
+        retirement: The `Retirement` ruling.
+
+    Returns:
+        ``(document, version)``: the rendered XML and the versioning
+        decision, in the shape `versioning.next_version` returns.
+    """
+    root = node_from_element(ElementTree.parse(path).getroot())
+    changed = []
+
+    status = _child(root, "status")
+    if status.attributes["value"] != "retired":
+        status.attributes["value"] = "retired"
+        changed.append("status")
+
+    title_node = _child(root, "title")
+    title = vocabulary_titles.resource_title(
+        table, resource_type, table_name, title_node.attributes["value"])
+    if title and title != title_node.attributes["value"]:
+        title_node.attributes["value"] = title
+        changed.append("title")
+
+    replacement_url = RETIREMENT_FILES[resource_type][2].format(
+        replacement="0443")
+    note = retirement.note.format(replacement=replacement_url)
+    description = _child(root, "description")
+    if not description.attributes["value"].startswith(note):
+        description.attributes["value"] = (
+            f"{note}\n\n{description.attributes['value']}")
+        changed.append("description")
+
+    version_node = _child(root, "version")
+    version = versioning.next_version(
+        resource_type, version_node.attributes["value"], changed)
+    version_node.attributes["value"] = version["version"]
+    return render_document(root), version
+
+
+def retirement_report(table, retirement):
+    """The report entry for a retired table, before files are added."""
+    return {
+        "table": table,
+        "action": "retired-by-ruling",
+        "reason": retirement.ruling,
+        "written": [],
+        "ruledRetirement": {
+            "table": table,
+            "registerItem": retirement.register_item,
+            "ruling": retirement.ruling,
+            "rationale": list(retirement.rationale),
+            "status": "retired",
+        },
     }
 
 
@@ -1970,6 +2127,7 @@ class UtgRepo:
         self.value_sets = {}
         self.collisions = []     # (table, file name) pairs, reported not resolved
         self.next_concept_id = 100
+        self.root = Path(root) if root is not None else None
         if root is None:
             return
         v2_dir = Path(root) / UTG_V2_SUBPATH
@@ -3179,6 +3337,33 @@ def process(records, utg, oid_index, published_urls=None, snapshot=None,
         if suppression is not None:
             entry = suppression_report(table, suppression)
             entry["name"] = record.get("tableName", "")
+            report.append(entry)
+            continue
+
+        # A retired table's resources come from the UTG checkout, not the
+        # chapter, so it skips classification for the same reason a
+        # suppressed table does.
+        retirement = ruled_retirement(table)
+        if retirement is not None:
+            entry = retirement_report(table, retirement)
+            entry["name"] = record.get("tableName", "")
+            if not utg.available:
+                # Nothing to retire from. Reported, not raised, because the
+                # writer runs without a checkout elsewhere (see UtgRepo).
+                entry["note"] = ("No UTG checkout, so the THO resources to "
+                                 "retire could not be read; nothing written.")
+                report.append(entry)
+                continue
+            for resource_type, (folder, pattern, _) in RETIREMENT_FILES.items():
+                path = f"{folder}/{pattern.format(table=table)}"
+                document, version = retire_resource(
+                    Path(utg.root) / UTG_V2_SUBPATH / path, resource_type,
+                    table, record.get("tableName", ""), retirement)
+                files[path] = document
+                entry["written"].append(path)
+                key = ("codeSystemVersion" if resource_type == "CodeSystem"
+                       else "valueSetVersion")
+                entry[key] = version
             report.append(entry)
             continue
 

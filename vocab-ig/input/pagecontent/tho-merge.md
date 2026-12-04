@@ -7,13 +7,13 @@ The rule this guide follows, and what this page reports on:
 
 > Where THO has content and Chapter 2C has no opinion, **THO's content survives**. Where both have something and they differ, the **chapter wins** and the disagreement is recorded.
 
-Everything below is measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.5.0**, not against a live server. 9,270 observations in total.
+Everything below is measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.5.0**, not against a live server. 9,272 observations in total.
 
 ### Kept from THO
 
 Content THO publishes that Chapter 2C says nothing about. Without the merge each of these would have been deleted from an artifact published at THO's own canonical URL. None of them changes the artifact relative to THO, so none of them costs a version increment.
 
-**7,587 in total.**
+**7,591 in total.**
 
 | What | Count | Tables |
 |---|---:|---|
@@ -23,21 +23,21 @@ Content THO publishes that Chapter 2C says nothing about. Without the merge each
 | Codes kept from THO that the chapter does not list<br/><span class="tl-note">THO publishes these codes at this canonical. Dropping them would remove codes implementers may already be sending.</span> | 211 | 37 |
 | Usage notes kept from THO<br/><span class="tl-note">Guidance THO carries on individual concepts, with no counterpart in the chapter's grid.</span> | 122 | 15 |
 | Deprecation markers kept from THO<br/><span class="tl-note">The HL7 version in which a code was deprecated. The chapter's status column says that a code is deprecated but not when.</span> | 40 | 3 |
-| Resource descriptions kept from THO<br/><span class="tl-note">Where the chapter's description is missing or a placeholder such as 'tbd', THO's text stands.</span> | 7 | 7 |
-| Resource names kept from THO<br/><span class="tl-note">The chapter supplies no name.</span> | 5 | 5 |
-| Resource titles kept from THO<br/><span class="tl-note">The chapter supplies no title.</span> | 5 | 5 |
-| Identifiers kept from THO<br/><span class="tl-note">The chapter gives no OID. Publishing without THO's would be *removing* an identifier, which the policy says needs a whole new artifact rather than a new version.</span> | 4 | 4 |
+| Resource descriptions kept from THO<br/><span class="tl-note">Where the chapter's description is missing or a placeholder such as 'tbd', THO's text stands.</span> | 8 | 8 |
+| Resource names kept from THO<br/><span class="tl-note">The chapter supplies no name.</span> | 6 | 6 |
+| Resource titles kept from THO<br/><span class="tl-note">The chapter supplies no title.</span> | 6 | 6 |
+| Identifiers kept from THO<br/><span class="tl-note">The chapter gives no OID. Publishing without THO's would be *removing* an identifier, which the policy says needs a whole new artifact rather than a new version.</span> | 5 | 5 |
 | Value set members kept from THO<br/><span class="tl-note">Codes THO enumerates in the value set that the chapter's table does not.</span> | 1 | 1 |
 
 ### Where the chapter and THO disagree
 
 Both carry a value and the two differ by more than whitespace. The chapter's value is published, because publishing the chapter is what this guide is for, and the disagreement is listed here so that it is a decision rather than an accident.
 
-**1,479 in total.**
+**1,480 in total.**
 
 | What | Count | Tables |
 |---|---:|---|
-| Resource titles where the chapter and THO disagree | 796 | 412 |
+| Resource titles where the chapter and THO disagree | 797 | 413 |
 | Concept status where the chapter and THO disagree<br/><span class="tl-note">Most of these are codes THO still marks 'N' -- new, in some past release -- that the 2.9.1 chapter no longer flags, so ours reads 'active'.</span> | 263 | 26 |
 | Concept status set by ruling<br/><span class="tl-note">Individual concepts whose status a ruling decides, from the 2026-11-20 deprecation review. Entries marked tentative are published while a question to V2 Management is open.</span> | 141 | 31 |
 | Concept comments where the chapter and THO disagree | 98 | 23 |
@@ -72,11 +72,11 @@ Content in Chapter 2C that THO does not carry. These are real changes to the art
 
 THO publishes an artifact and this guide publishes nothing at that canonical. Nothing is destroyed — THO's artifact stands untouched — so the merge does not invent a replacement. They are listed because a reviewer should see the gaps deliberately rather than discover them.
 
-**46 in total.**
+**43 in total.**
 
 | What | Count | Tables |
 |---|---:|---|
-| Artifacts THO publishes that this guide does not<br/><span class="tl-note">Publishing nothing at a canonical destroys nothing -- THO's artifact stands -- so the merge does not invent one. Listed so that the silence is deliberate and visible.</span> | 46 | 26 |
+| Artifacts THO publishes that this guide does not<br/><span class="tl-note">Publishing nothing at a canonical destroys nothing -- THO's artifact stands -- so the merge does not invent one. Listed so that the silence is deliberate and visible.</span> | 43 | 24 |
 
 ### What it does to version numbers
 
@@ -90,15 +90,15 @@ The one rule behind these numbers that used to rest on a judgement rather than a
 
 | Outcome | Count |
 |---|---:|
-| codeSystem: incremented | 396 |
+| codeSystem: incremented | 397 |
 | codeSystem: unchanged, THO's version kept | 1 |
 | valueSet: first publication at 1.0.0 | 9 |
-| valueSet: incremented | 413 |
+| valueSet: incremented | 415 |
 | valueSet: unchanged, THO's version kept | 1 |
 
 ### The artifacts THO has and this guide does not
 
-46 of them, across 26 tables. Each is listed with the reason the writer gave for publishing nothing.
+43 of them, across 24 tables. Each is listed with the reason the writer gave for publishing nothing.
 
 | Table | Resource | Why this guide writes nothing |
 |---|---|---|
@@ -124,8 +124,6 @@ The one rule behind these numbers that used to rest on a judgement rather than a
 | [0108](table-ledger.html#tbl-0108) | ValueSet | The chapter has no section for it. |
 | [0109](table-ledger.html#tbl-0109) | CodeSystem | The chapter has no section for it. |
 | [0109](table-ledger.html#tbl-0109) | ValueSet | The chapter has no section for it. |
-| [0133](table-ledger.html#tbl-0133) | CodeSystem | Declared concept domain only. A binding to a domain needs no value set. |
-| [0133](table-ledger.html#tbl-0133) | ValueSet | Declared concept domain only. A binding to a domain needs no value set. |
 | [0156](table-ledger.html#tbl-0156) | CodeSystem | The chapter has no section for it. |
 | [0156](table-ledger.html#tbl-0156) | ValueSet | The chapter has no section for it. |
 | [0157](table-ledger.html#tbl-0157) | CodeSystem | The chapter has no section for it. |
@@ -138,7 +136,6 @@ The one rule behind these numbers that used to rest on a judgement rather than a
 | [0323](table-ledger.html#tbl-0323) | ValueSet | The chapter has no section for it. |
 | [0347](table-ledger.html#tbl-0347) | ValueSet | THO's v2-notAllCodes-0347 is wrong and is being retired under UP-901. This guide creates a new ValueSet/v2-0347 whose content logical definition is all codes from ISO 3166-2, referenced through THO's existing external code system record for it. |
 | [0399](table-ledger.html#tbl-0399) | ValueSet | The correct value set for table 0399 already exists in THO, ValueSet/v2-notAllCodes-0399. It is the one to use; this guide creates nothing for the table. |
-| [0456](table-ledger.html#tbl-0456) | ValueSet | Declared concept domain only. A binding to a domain needs no value set. |
 | [0524](table-ledger.html#tbl-0524) | CodeSystem | The chapter has no section for it. |
 | [0524](table-ledger.html#tbl-0524) | ValueSet | The chapter has no section for it. |
 | [0529](table-ledger.html#tbl-0529) | CodeSystem | The chapter has no section for it. |

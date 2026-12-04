@@ -24,8 +24,8 @@
       <value value="hq@HL7.org"/>
     </telecom>
   </contact>
-  <description value="**This value set has been retired. The correct value set to use is [v3-Confidentiality](http://terminology.hl7.org/ValueSet/v3-Confidentiality).**&#10;&#10;Concepts drawn from the HL7 V3 Confidentiality code system.&#10;Used in Version 2 messaging in the Security Classification elements in the Message Header segment (MSH) and the Access Restrictions segment (ARV)."/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <description value="**This value set has been retired. The correct value set to use is [v3-Confidentiality](http://terminology.hl7.org/ValueSet/v3-Confidentiality).**&#xA;&#xA;Concepts drawn from the HL7 V3 Confidentiality code system.&#xA;Used in Version 2 messaging in the Security Classification elements in the Message Header segment (MSH) and the Access Restrictions segment (ARV)."/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <compose>
     <include>
       <system value="http://terminology.hl7.org/CodeSystem/v3-Confidentiality"/>

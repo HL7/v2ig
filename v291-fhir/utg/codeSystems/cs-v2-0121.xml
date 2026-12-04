@@ -26,7 +26,7 @@
   </contact>
   <description value="HL7-defined code system of concepts allowing the placer (sending) application to determine the amount of information to be returned from the filler. Used in HL7 Version 2.x messaging in the ORC segment."/>
   <purpose value="Underlying Master Code System for V2 table 0121 (Response Flag)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0121"/>
   <hierarchyMeaning value="is-a"/>
@@ -49,7 +49,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Nur OK oder Fehlercode nach Auftragsprüfung / -bearbeitung"/>
+      <value value="Nur OK oder Fehlercode nach Auftragspr&#xFC;fung / -bearbeitung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -66,7 +66,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Wie E, zusätzlich ORC-Segmente von nachgeordneten und Ersatzaufträgen"/>
+      <value value="Wie E, zus&#xE4;tzlich ORC-Segmente von nachgeordneten und Ersatzauftr&#xE4;gen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -83,7 +83,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Wie R, zusätzlich Detail-Segmente (OBR usw.) von nachgeordneten und Ersatzaufträ"/>
+      <value value="Wie R, zus&#xE4;tzlich Detail-Segmente (OBR usw.) von nachgeordneten und Ersatzauftr&#xE4;"/>
     </designation>
     <property>
       <code value="status"/>
@@ -100,7 +100,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Wie D, zusätzlich ausdrückliche Bestätigungen"/>
+      <value value="Wie D, zus&#xE4;tzlich ausdr&#xFC;ckliche Best&#xE4;tigungen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -117,7 +117,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Nur Eingangsbestätigung"/>
+      <value value="Nur Eingangsbest&#xE4;tigung"/>
     </designation>
     <property>
       <code value="status"/>

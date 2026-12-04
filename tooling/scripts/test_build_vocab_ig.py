@@ -196,6 +196,7 @@ ROUTE_LABELS = {
     "needs-decision": "Needs a decision",
     "suppressed-by-ruling": "Withheld on a ruling",
     "superseded-by-ruling": "Retired and superseded",
+    "retired-by-ruling": "Retired on a ruling",
     "nothing-to-write": "Nothing to write",
 }
 

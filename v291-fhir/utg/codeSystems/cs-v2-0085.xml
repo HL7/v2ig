@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts which specify observation result status. These codes reflect the current completion status of the results for one Observation Identifier. Used in HL7 Version 2.x messaging in the OBX segment."/>
   <purpose value="Underlying Master Code System for V2 table 0085 (Observation Result Status Codes Interpretation)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0085"/>
   <hierarchyMeaning value="is-a"/>
@@ -99,7 +99,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Gemeldete Ergebnisse löschen"/>
+      <value value="Gemeldete Ergebnisse l&#xF6;schen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -150,7 +150,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="ungefragte Übertragung"/>
+      <value value="ungefragte &#xDC;bertragung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -184,7 +184,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Vorläufige Ergebnisse"/>
+      <value value="Vorl&#xE4;ufige Ergebnisse"/>
     </designation>
     <property>
       <code value="status"/>
@@ -252,7 +252,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Untersuchung führt zu keinem Ergebnis"/>
+      <value value="Untersuchung f&#xFC;hrt zu keinem Ergebnis"/>
     </designation>
     <property>
       <code value="status"/>
@@ -269,7 +269,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Vorläufiges Ergebnis wird Endergebnis, da keine Änderung"/>
+      <value value="Vorl&#xE4;ufiges Ergebnis wird Endergebnis, da keine &#xC4;nderung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -286,7 +286,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="fehlerhafte Übertragung"/>
+      <value value="fehlerhafte &#xDC;bertragung"/>
     </designation>
     <property>
       <code value="status"/>

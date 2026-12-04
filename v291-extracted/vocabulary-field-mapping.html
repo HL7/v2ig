@@ -291,8 +291,8 @@ the largest class writes almost nothing.</p>
 
 <table><tr><th>Class</th><th class='num'>Tables</th><th>What it means for the mapping</th></tr>
 <tr><td class='nowrap'><b>Own code system</b><br><code>code-system-and-value-set</code></td><td class='num'>397</td><td>The table owns its code system and publishes codes. A CodeSystem and a ValueSet are written, and the mapping below applies in full.</td></tr>
-<tr><td class='nowrap'><b>External code system</b><br><code>value-set-only</code></td><td class='num'>23</td><td>The codes belong to somebody else &mdash; UCUM, SNOMED, ISO 3166, a v3 code system, or another v2 table. Only a ValueSet is written. <b>Everything in the Code System Identification block except the OID therefore has no destination for these tables</b>, even the fields marked Carried above, because there is no CodeSystem to carry them.</td></tr>
-<tr><td class='nowrap'><b>Concept domain only</b><br><code>concept-domain-only</code></td><td class='num'>356</td><td>The table declares a domain and no code system. Nothing is written but a concept in the shared <code>conceptdomains</code> CodeSystem, so only the Concept Domain block has any destination at all.</td></tr>
+<tr><td class='nowrap'><b>External code system</b><br><code>value-set-only</code></td><td class='num'>24</td><td>The codes belong to somebody else &mdash; UCUM, SNOMED, ISO 3166, a v3 code system, or another v2 table. Only a ValueSet is written. <b>Everything in the Code System Identification block except the OID therefore has no destination for these tables</b>, even the fields marked Carried above, because there is no CodeSystem to carry them.</td></tr>
+<tr><td class='nowrap'><b>Concept domain only</b><br><code>concept-domain-only</code></td><td class='num'>354</td><td>The table declares a domain and no code system. Nothing is written but a concept in the shared <code>conceptdomains</code> CodeSystem, so only the Concept Domain block has any destination at all.</td></tr>
 <tr><td class='nowrap'><b>Nothing declared</b><br><code>nothing-to-write</code></td><td class='num'>2</td><td>The chapter declares the table and no terminology of any kind.</td></tr>
 <tr><td class='nowrap'><b>Blocked</b><br><code>needs-decision</code></td><td class='num'>0</td><td>Something about the table could not be settled mechanically, so nothing is written yet and no field has a destination.</td></tr>
 </table>
@@ -321,7 +321,7 @@ because every block except Concept Domain is written for a table that has
 terminology. In practice the loss is much smaller than that suggests.</p>
 
 <table class='narrow'><tr><th>Of those tables&hellip;</th><th class='num'>Count</th></tr>
-<tr><td>tables</td><td class='num'>358</td></tr>
+<tr><td>tables</td><td class='num'>356</td></tr>
 <tr><td>with a Code System block</td><td class='num'>1</td></tr>
 <tr><td>with a Value Set block</td><td class='num'>1</td></tr>
 <tr><td>with a Code System Version block</td><td class='num'>0</td></tr>

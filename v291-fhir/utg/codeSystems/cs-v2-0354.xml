@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of abstract message structure codes. Each code identifies a specific message structure abstract syntax as published in the HL7 Version 2 standard. Used in HL7 Version 2.x messaging in the MSH segment."/>
   <purpose value="Underlying Master Code System for V2 table 0354 (Message Structure)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0354"/>
   <hierarchyMeaning value="is-a"/>
@@ -1472,7 +1472,7 @@
   <concept id="3425">
     <code value="ORL_O54"/>
     <display value="O54"/>
-    <definition value="Identifier for the message structure for an ORL message with a trigger event of Laboratory Order Acknowledgment Message – Multiple Order Per Specimen (Patient Optional) (O54)"/>
+    <definition value="Identifier for the message structure for an ORL message with a trigger event of Laboratory Order Acknowledgment Message &#x2013; Multiple Order Per Specimen (Patient Optional) (O54)"/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>
@@ -1481,7 +1481,7 @@
   <concept id="3426">
     <code value="ORL_O55"/>
     <display value="O55"/>
-    <definition value="Identifier for the message structure for an ORL message with a trigger event of Laboratory Order Acknowledgment Message – Multiple Order Per Container of Specimen (Patient Optional) (O55)"/>
+    <definition value="Identifier for the message structure for an ORL message with a trigger event of Laboratory Order Acknowledgment Message &#x2013; Multiple Order Per Container of Specimen (Patient Optional) (O55)"/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>

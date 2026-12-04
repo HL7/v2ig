@@ -66,8 +66,8 @@ has been through it.</p>
 
 <p><b>It is additive with respect to THO.</b> We publish at THO's own canonical
 URLs, so a naive load would silently delete anything THO carries that
-Chapter 2C is silent about. It does not: <b>7,587 values that exist only in THO
-are preserved</b>. Only <b>2 of 820 artifacts keep THO's existing version
+Chapter 2C is silent about. It does not: <b>7,591 values that exist only in THO
+are preserved</b>. Only <b>2 of 823 artifacts keep THO's existing version
 number</b>: every other title was rewritten to be readable (proper
 capitalization and spacing, no <code>hl7VS-</code> prefix), and any change is a
 version change.</p>
@@ -88,8 +88,8 @@ since the last meeting.</p>
 
 METRICS = [
     ("799", "tables extracted", "good"),
-    ("821", "artifacts generated", "good"),
-    ("7,587", "THO-only values preserved", "good"),
+    ("824", "artifacts generated", "good"),
+    ("7,591", "THO-only values preserved", "good"),
     ("0", "broken links", "good"),
     ("1", "blocking question", "escalate"),
     ("0", "classes of chapter defect", "flag"),

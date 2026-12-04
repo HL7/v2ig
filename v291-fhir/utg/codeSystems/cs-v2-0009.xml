@@ -29,7 +29,7 @@
   </contact>
   <description value="Code system of concepts specifying permanent or transient handicapped conditions of a person. Used in HL7 Version 2.x messaging in the PV1 segment."/>
   <purpose value="Underlying Master Code System for V2 table 0009 (Ambulatory Status)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0009"/>
   <hierarchyMeaning value="is-a"/>
@@ -52,7 +52,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Keine funktionalen Einschränkungen"/>
+      <value value="Keine funktionalen Einschr&#xE4;nkungen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -69,7 +69,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Patient benötigt Hilfsmittel"/>
+      <value value="Patient ben&#xF6;tigt Hilfsmittel"/>
     </designation>
     <property>
       <code value="status"/>
@@ -103,7 +103,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Komatös; nicht ansprechbar"/>
+      <value value="Komat&#xF6;s; nicht ansprechbar"/>
     </designation>
     <property>
       <code value="status"/>
@@ -137,7 +137,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Sehstörung"/>
+      <value value="Sehst&#xF6;rung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -154,7 +154,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Schwerhörigkeit"/>
+      <value value="Schwerh&#xF6;rigkeit"/>
     </designation>
     <property>
       <code value="status"/>
@@ -171,7 +171,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Sprachstörung"/>
+      <value value="Sprachst&#xF6;rung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -188,7 +188,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="der Landessprache nicht mächtig"/>
+      <value value="der Landessprache nicht m&#xE4;chtig"/>
     </designation>
     <property>
       <code value="status"/>
@@ -290,7 +290,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="(Querschnitt-) Lähmung"/>
+      <value value="(Querschnitt-) L&#xE4;hmung"/>
     </designation>
     <property>
       <code value="status"/>

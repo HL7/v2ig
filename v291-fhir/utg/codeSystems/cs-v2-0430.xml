@@ -29,7 +29,7 @@
   </contact>
   <description value="Code system of concepts specifying how the patient was brought to the healthcare facility. Used in HL7 Version 2.x messaging in the PV2 segment."/>
   <purpose value="Underlying Master Code System for V2 table 0430 (Mode of Arrival Code)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0430"/>
   <hierarchyMeaning value="is-a"/>
@@ -86,7 +86,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="zu Fuß"/>
+      <value value="zu Fu&#xDF;"/>
     </designation>
     <property>
       <code value="status"/>
@@ -120,7 +120,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="öffentliche Verkehrsmittel"/>
+      <value value="&#xF6;ffentliche Verkehrsmittel"/>
     </designation>
     <property>
       <code value="status"/>

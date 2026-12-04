@@ -29,7 +29,7 @@
   </contact>
   <description value="Code system of concepts which specify the route of administration. Used in HL7 Version 2.x messaging in the RXR segment."/>
   <purpose value="Underlying Master Code System for V2 table 0162 (Route of Administration)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0162"/>
   <hierarchyMeaning value="is-a"/>
@@ -174,7 +174,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Magenspülung"/>
+      <value value="Magensp&#xFC;lung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -311,7 +311,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Intramuskulär"/>
+      <value value="Intramuskul&#xE4;r"/>
     </designation>
     <property>
       <code value="status"/>
@@ -430,7 +430,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Intravenös"/>
+      <value value="Intraven&#xF6;s"/>
     </designation>
     <property>
       <code value="status"/>
@@ -515,7 +515,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Nasenklemme (insbes.f.respirat.Ther.+Anästh.)"/>
+      <value value="Nasenklemme (insbes.f.respirat.Ther.+An&#xE4;sth.)"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -643,7 +643,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Beatmungsmaske (insbes.f.respirat.Ther.+Anästh.)"/>
+      <value value="Beatmungsmaske (insbes.f.respirat.Ther.+An&#xE4;sth.)"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -728,7 +728,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Tracheostomie (insbes.f.respirat.Ther.+Anästh.)"/>
+      <value value="Tracheostomie (insbes.f.respirat.Ther.+An&#xE4;sth.)"/>
     </designation>
     <property>
       <code value="v2-concComment"/>

@@ -1,10 +1,11 @@
 {
   "counts": {
     "code-system-and-value-set": 397,
-    "concept-domain-only": 356,
+    "concept-domain-only": 354,
     "nothing-to-write": 2,
     "suppressed-by-ruling": 17,
-    "value-set-only": 23,
+    "value-set-only": 24,
+    "retired-by-ruling": 1,
     "superseded-by-ruling": 3
   },
   "tentativeOverrides": {
@@ -47,12 +48,13 @@
     ]
   },
   "ruledReclassifications": {
-    "count": 11,
+    "count": 12,
     "tables": [
       "0292",
       "0347",
       "0350",
       "0351",
+      "0456",
       "0458",
       "0459",
       "0460",
@@ -65,6 +67,7 @@
       "esc-0292-cdo-contradiction",
       "esc-0347-iso3166",
       "esc-0350-0351-not-domain-only",
+      "esc-0456-not-domain-only",
       "esc-0459-unresolvable-oid",
       "esc-0460-oce-realignment",
       "esc-0467-oce-modifier-edit",
@@ -83,6 +86,7 @@
       "0347",
       "0350",
       "0351",
+      "0456",
       "0458",
       "0459",
       "0460",
@@ -1752,10 +1756,48 @@
     },
     {
       "table": "0133",
+      "action": "retired-by-ruling",
+      "reason": "0133 CS and VS get retired.",
+      "written": [
+        "codeSystems/cs-v2-0133.xml",
+        "valueSets/vs-v2-0133.xml"
+      ],
+      "ruledRetirement": {
+        "table": "0133",
+        "registerItem": "esc-0133-retire",
+        "ruling": "0133 CS and VS get retired.",
+        "rationale": [
+          "Chapter 2C flags the table `Concept Domain Only: yes` and publishes no codes, and its own description says it was discontinued as of v2.6 and replaced by table 0443.",
+          "THO published CodeSystem/v2-0133 (nine concepts, content complete) and ValueSet/v2-0133 as active at 3.0.0.",
+          "esc-0133-contradictory (2026-10-14) left the THO pair active and recorded its retirement as an open question; this ruling answers it."
+        ],
+        "status": "retired"
+      },
       "name": "Procedure practitioner identifier code type",
-      "action": "concept-domain-only",
-      "reason": "Declared concept domain only. A binding to a domain needs no value set.",
-      "written": []
+      "codeSystemVersion": {
+        "version": "4.0.0",
+        "reason": "Changed: description, status, title.",
+        "incremented": true,
+        "triggers": [
+          "description",
+          "status",
+          "title"
+        ],
+        "judgement": [],
+        "newArtifact": []
+      },
+      "valueSetVersion": {
+        "version": "4.0.0",
+        "reason": "Changed: description, status, title.",
+        "incremented": true,
+        "triggers": [
+          "description",
+          "status",
+          "title"
+        ],
+        "judgement": [],
+        "newArtifact": []
+      }
     },
     {
       "table": "0135",
@@ -9071,9 +9113,34 @@
     {
       "table": "0456",
       "name": "Revenue code",
-      "action": "concept-domain-only",
-      "reason": "Declared concept domain only. A binding to a domain needs no value set.",
-      "written": []
+      "action": "value-set-only",
+      "reason": "Table 0456 is not just a concept domain. It is a value set backed by an external code system, whose URL is http://terminology.hl7.org/CodeSystem/v2-0456.",
+      "written": [
+        "valueSets/vs-v2-0456.xml"
+      ],
+      "systemUrl": "http://terminology.hl7.org/CodeSystem/v2-0456",
+      "resolvedBy": "committee ruling, esc-0456-not-domain-only",
+      "ruledReclassification": {
+        "table": "0456",
+        "registerItem": "esc-0456-not-domain-only",
+        "ruling": "Table 0456 is not just a concept domain. It is a value set backed by an external code system, whose URL is http://terminology.hl7.org/CodeSystem/v2-0456.",
+        "rationale": [
+          "THO's NamingSystem/v2-0456 registers that URL, with the NUBC as responsible party and the code system OID 2.16.840.1.113883.6.301.3, which is the OID the chapter's own table description cites for the NUBC revenue codes.",
+          "THO publishes ValueSet/v2-0456 as an active resource composing over that URL, carrying the value set OID 2.16.840.1.113883.21.476.",
+          "THO's CodeSystem/v2-tables records a code system OID, a value set OID and a CLD flag for the table, none of which a concept-domain-only table has. Tables 0350 and 0351, the other NUBC tables of this shape, were reclassified the same way."
+        ],
+        "unresolvedSystem": null
+      },
+      "valueSetVersion": {
+        "version": "4.0.0",
+        "reason": "Changed: title.",
+        "incremented": true,
+        "triggers": [
+          "title"
+        ],
+        "judgement": [],
+        "newArtifact": []
+      }
     },
     {
       "table": "0457",
@@ -13365,7 +13432,8 @@
         "rationale": [
           "Chapter 2C's own Value Set URI field for 0719 names v3-ActInformationSensitivityPolicy, not a v2 canonical.",
           "THO already publishes ValueSet/v2-0719 with status `retired`, so the supersession is THO's existing position rather than a new one. This guide had been republishing it as `active`.",
-          "The OID on the retired artifact, 2.16.840.1.113883.1.11.20428, is also on THO's v3-InformationSensitivityPolicy. An identifier on a published artifact cannot be changed, so this is a fact to record rather than a defect to repair."
+          "The OID on the retired artifact, 2.16.840.1.113883.1.11.20428, is also on THO's v3-InformationSensitivityPolicy. An identifier on a published artifact cannot be changed, so this is a fact to record rather than a defect to repair.",
+          "The compose follows the chapter's content logical definition (v3-ActCode, concept is-a _ActInformationSensitivityPolicy) rather than THO's whole-code-system include, by the project lead's decision of 2026-12-04 (esc-0719-content-logical-definition)."
         ],
         "status": "retired"
       }

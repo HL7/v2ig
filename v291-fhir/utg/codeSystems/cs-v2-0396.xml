@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts specifying the coding system. This table is maintained outside of the published Version 2 standards, and may be found at http://www.hl7.org/Special/committees/vocab/table_0396/index.cfm. Used in HL7 Version 2.x messaging in the CWE segment."/>
   <purpose value="Underlying Master Code System for V2 table 0396 (Coding System)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0396"/>
   <hierarchyMeaning value="is-a"/>
@@ -101,8 +101,8 @@
   </concept>
   <concept id="4043">
     <code value="ACTRELSS"/>
-    <display value="Used to indicate that the target of the relationship will be a filtered subset of the total related set of targets.&#10;Used when there is a need to limit the number of components to the first, the last, the next, the total, the average or some other filtere"/>
-    <definition value="Used to indicate that the target of the relationship will be a filtered subset of the total related set of targets.&#13;&#10;Used when there is a need to limit the number of components to the first, the last, the next, the total, the average or some other filtere"/>
+    <display value="Used to indicate that the target of the relationship will be a filtered subset of the total related set of targets.&#xA;Used when there is a need to limit the number of components to the first, the last, the next, the total, the average or some other filtere"/>
+    <definition value="Used to indicate that the target of the relationship will be a filtered subset of the total related set of targets.&#xD;&#xA;Used when there is a need to limit the number of components to the first, the last, the next, the total, the average or some other filtere"/>
     <property>
       <code value="v2-concComment"/>
       <valueString value="V3 coding system. Download with V3 materials."/>
@@ -353,7 +353,7 @@
     <definition value="Australian Medicines Terminology (v2)"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="The national terminology to identify medicines used in Australia,&#10;using unique codes to deliver unambiguous, accurate and standardised&#10;names for both branded (trade) and generic (medicinal) products."/>
+      <valueString value="The national terminology to identify medicines used in Australia,&#xA;using unique codes to deliver unambiguous, accurate and standardised&#xA;names for both branded (trade) and generic (medicinal) products."/>
     </property>
     <property>
       <code value="status"/>
@@ -405,7 +405,7 @@
     <definition value="AS4 Neurophysiology Codes"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="ASTM’s diagnostic codes and test result coding/grading systems for clinical neurophysiology. See ASTM Specification E1467, Appendix 2."/>
+      <valueString value="ASTM&#x2019;s diagnostic codes and test result coding/grading systems for clinical neurophysiology. See ASTM Specification E1467, Appendix 2."/>
     </property>
     <property>
       <code value="status"/>
@@ -483,7 +483,7 @@
     <definition value="Clinical Care Classification system"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Clinical Care Classification System (formerly Home Health Care Classification system) codes.&#10;The Clinical Care Classification (CCC) consists of two terminologies: CCC of Nursing Diagnoses &#10;and CCC of Nursing Interventions both of which are classified by 21 Care Components.&#10;Virginia Saba, EdD, RN; Georgetown University School of Nursing; Washington, DC."/>
+      <valueString value="Clinical Care Classification System (formerly Home Health Care Classification system) codes.&#xA;The Clinical Care Classification (CCC) consists of two terminologies: CCC of Nursing Diagnoses &#xA;and CCC of Nursing Interventions both of which are classified by 21 Care Components.&#xA;Virginia Saba, EdD, RN; Georgetown University School of Nursing; Washington, DC."/>
     </property>
     <property>
       <code value="status"/>
@@ -496,7 +496,7 @@
     <definition value="CDT-2 Codes"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="American Dental Association’s Current Dental Terminology (CDT-2) code. American Dental Association, 211 E. Chicago Avenue,. Chicago, Illinois 60611."/>
+      <valueString value="American Dental Association&#x2019;s Current Dental Terminology (CDT-2) code. American Dental Association, 211 E. Chicago Avenue,. Chicago, Illinois 60611."/>
     </property>
     <property>
       <code value="status"/>
@@ -613,7 +613,7 @@
     <definition value="Occupational Data for Health (ODH)"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Code System Source URL: https://phinvads.cdc.gov/vads/ViewCodeSystem.action?id=2.16.840.1.114222.4.5.327&#10;Code System OID: 2.16.840.1.114222.4.5.327"/>
+      <valueString value="Code System Source URL: https://phinvads.cdc.gov/vads/ViewCodeSystem.action?id=2.16.840.1.114222.4.5.327&#xA;Code System OID: 2.16.840.1.114222.4.5.327"/>
     </property>
     <property>
       <code value="status"/>
@@ -665,7 +665,7 @@
     <definition value="CEN ECG diagnostic codes"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="CEN ECG diagnostic codes – (Obsolete, retained for backwards compatibility only. See the entry for the MDC coding system.)"/>
+      <valueString value="CEN ECG diagnostic codes &#x2013; (Obsolete, retained for backwards compatibility only. See the entry for the MDC coding system.)"/>
     </property>
     <property>
       <code value="status"/>
@@ -678,7 +678,7 @@
     <definition value="Cytogenetic (chromosome) location"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Chromosome location (AKA chromosome locus or cytogenetic location), is the standardized syntax for recording the position of genes and large mutations. It consists of three parts: the Chromosome number (e 1-22, X, Y), an indicator of which arm – either “p” for the short or “q” for the long, and then a series of numbers separated by dots that indicate the band, sub band and sub-sub band of the locus - e.g., 2p16.3. There are other conventions for reporting ranges and locations at the end of the chromosomes. The table of these chromosome locations was loaded initially with the all of the locations found in NCBI’s ClinVar variation tables. It will expand as additional sources become available."/>
+      <valueString value="Chromosome location (AKA chromosome locus or cytogenetic location), is the standardized syntax for recording the position of genes and large mutations. It consists of three parts: the Chromosome number (e 1-22, X, Y), an indicator of which arm &#x2013; either &#x201C;p&#x201D; for the short or &#x201C;q&#x201D; for the long, and then a series of numbers separated by dots that indicate the band, sub band and sub-sub band of the locus - e.g., 2p16.3. There are other conventions for reporting ranges and locations at the end of the chromosomes. The table of these chromosome locations was loaded initially with the all of the locations found in NCBI&#x2019;s ClinVar variation tables. It will expand as additional sources become available."/>
     </property>
     <property>
       <code value="status"/>
@@ -739,8 +739,8 @@
   </concept>
   <concept id="4084">
     <code value="COSMIC-Smpl"/>
-    <display value="COSMIC – Simple variants"/>
-    <definition value="COSMIC – Simple variants"/>
+    <display value="COSMIC &#x2013; Simple variants"/>
+    <definition value="COSMIC &#x2013; Simple variants"/>
     <property>
       <code value="v2-concComment"/>
       <valueString value="This table includes only simple somatic (cancer) mutations, one per unique mutation ID. The codes is the COSMIC mutation ID, and the name uses Ensembl RefSeqs and the single letter code for p.HGVS. It carries fields analogous to most of the key fields in ClinVar, but its reference sequences are Ensembl transcript reference sequences with prefixes of ENST; it specifies amino acid changes with the older, HGVS, single letter codes and it carries examples of primary cancers and primary tissues, fields that are not in ClinVar. COSMIC&#39;s source table includes multiple records per mutation - one per submission. The COSMIC-Simple Variants table carries only includes one record per unique mutation - more than 3 million of them. These contents are copyright COSMIC (http://cancer.sanger.ac.uk/cosmic/license) LHC has produced a look up table for these records, and for users to look up particular mutation IDs with permission from COSMIC. However, interested parties must contact COSMIC for permission to download these records."/>
@@ -808,7 +808,7 @@
     <definition value="Used to specify why the normally expected content of the data element is missing."/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="HL7 International maintained code system to specify why the normally expected content of the data element is missing.&#10;&lt;https://terminology.hl7.org/CodeSystem-data-absent-reason.html&gt;"/>
+      <valueString value="HL7 International maintained code system to specify why the normally expected content of the data element is missing.&#xA;&lt;https://terminology.hl7.org/CodeSystem-data-absent-reason.html&gt;"/>
     </property>
     <property>
       <code value="status"/>
@@ -1448,7 +1448,7 @@
     <definition value="CMS (formerly HCFA)  Common Procedure Coding System"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="HCPCS: contains codes for medical equipment, injectable drugs, transportation services, and other services not found in CPT4.&#10;http://www.cms.hhs.gov/MedHCPCSGenInfo/"/>
+      <valueString value="HCPCS: contains codes for medical equipment, injectable drugs, transportation services, and other services not found in CPT4.&#xA;http://www.cms.hhs.gov/MedHCPCSGenInfo/"/>
     </property>
     <property>
       <code value="status"/>
@@ -1461,7 +1461,7 @@
     <definition value="Health Care Provider Taxonomy"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Formerly the responsibility of Workgroup 15 (Provider Information) within ANSI ASC X12N, all maintenance is now done by NUCC (turned over in 2001). Primary distribution is the responsibility of Washington Publishing Company, through its World Wide Web Site http://www.wpc-edi.com. Requests for new codes or changes may be done through the same website. For further information, NUCC may be contacted at: &#10;Stephanie Moncada, NUCC Secretary&#10;American Medical Association&#10;515 N. State St.&#10;Chicago, IL 60610&#10;Email: stephanie.moncada@ama-assn.org"/>
+      <valueString value="Formerly the responsibility of Workgroup 15 (Provider Information) within ANSI ASC X12N, all maintenance is now done by NUCC (turned over in 2001). Primary distribution is the responsibility of Washington Publishing Company, through its World Wide Web Site http://www.wpc-edi.com. Requests for new codes or changes may be done through the same website. For further information, NUCC may be contacted at: &#xA;Stephanie Moncada, NUCC Secretary&#xA;American Medical Association&#xA;515 N. State St.&#xA;Chicago, IL 60610&#xA;Email: stephanie.moncada@ama-assn.org"/>
     </property>
     <property>
       <code value="status"/>
@@ -1474,7 +1474,7 @@
     <definition value="HGNC-symb"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="The HGNC gene table carries the GENE ID, gene symbol and full gene name. The GENE ID is specific to the species. The gene symbol and name will be shared by all species with the same gene. &#10;The HGNC-Symb table carries only human genes. The code for this coding system is the HGNC gene code, the &quot;name&quot; or print string is the HGNC gene symbol. &#10;More than 28,000 human gene symbols and names have been assigned so far, but some human genes lack an HGNC code and symbol. These are mostly non protein coding genes."/>
+      <valueString value="The HGNC gene table carries the GENE ID, gene symbol and full gene name. The GENE ID is specific to the species. The gene symbol and name will be shared by all species with the same gene. &#xA;The HGNC-Symb table carries only human genes. The code for this coding system is the HGNC gene code, the &quot;name&quot; or print string is the HGNC gene symbol. &#xA;More than 28,000 human gene symbols and names have been assigned so far, but some human genes lack an HGNC code and symbol. These are mostly non protein coding genes."/>
     </property>
     <property>
       <code value="status"/>
@@ -1526,7 +1526,7 @@
     <definition value="Home Health Care"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Home Health Care Classification System; Virginia Saba, EdD, RN; Georgetown University School of Nursing; Washington, DC.&#10;Superceded by &#39;CCC&#39; (see above); this entry is retained for backward-compatibility."/>
+      <valueString value="Home Health Care Classification System; Virginia Saba, EdD, RN; Georgetown University School of Nursing; Washington, DC.&#xA;Superceded by &#39;CCC&#39; (see above); this entry is retained for backward-compatibility."/>
     </property>
     <property>
       <code value="status"/>
@@ -2031,7 +2031,7 @@
     <definition value="International Classification of Disease for Oncology Second Edition"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Percy C, VanHolten V, and Muir C, editors. International Classification of Diseases for Oncology. Second Edition. Geneva: World Health Organization; 1990.&#10;&#10;The ICD-9 neoplasm structure did not include morphology and there was a growing interest by physicians to establish a coding system for morphology. ICD-O is used in cancer registries (and other related areas) for coding the topography (site) and morphology of a neoplasm. The topography code uses similar categories as ICD-10 for malignant neoplasms allowing greater specificity for the site of non-malignant neoplasms than in ICD-10. The topography code consists of an alphabetic character (the letter C) followed by two numeric digits, a decimal point, and a numeric digit. The morphology code consists of a 6-digit numeric code which consists of three parts: histologic type (4-digit), behavior code (1-digit), and grading or differentiation (1-digit). ICD-O-2 is used for tumors diagnosed prior to 2001."/>
+      <valueString value="Percy C, VanHolten V, and Muir C, editors. International Classification of Diseases for Oncology. Second Edition. Geneva: World Health Organization; 1990.&#xA;&#xA;The ICD-9 neoplasm structure did not include morphology and there was a growing interest by physicians to establish a coding system for morphology. ICD-O is used in cancer registries (and other related areas) for coding the topography (site) and morphology of a neoplasm. The topography code uses similar categories as ICD-10 for malignant neoplasms allowing greater specificity for the site of non-malignant neoplasms than in ICD-10. The topography code consists of an alphabetic character (the letter C) followed by two numeric digits, a decimal point, and a numeric digit. The morphology code consists of a 6-digit numeric code which consists of three parts: histologic type (4-digit), behavior code (1-digit), and grading or differentiation (1-digit). ICD-O-2 is used for tumors diagnosed prior to 2001."/>
     </property>
     <property>
       <code value="status"/>
@@ -2044,7 +2044,7 @@
     <definition value="International Classification of Disease for Oncology Third Edition"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Fritz A, Percy C, Jack A, Shanmugaratnam K, Sobin L, Parkin D, et al, editors. International Classification of Diseases for Oncology. Third Edition. Geneva: World Health Organization; 2000.&#10;&#10;The ICD-9 neoplasm structure did not include morphology and there was a growing interest by physicians to establish a coding system for morphology. ICD-O is used in cancer registries (and other related areas) for coding the topography (site) and morphology of a neoplasm. The topography code uses similar categories as ICD-10 for malignant neoplasms allowing greater specificity for the site of non-malignant neoplasms than in ICD-10. The topography code consists of an alphabetic character (the letter C) followed by two numeric digits, a decimal point, and a numeric digit. The morphology code consists of a 6-digit numeric code which consists of three parts: histologic type, behavior code, and grading or differentiation. In the third edition the morphology codes were revised, especially for leukemias and lymphomas. ICD-O-3 is used for tumors diagnosed in 2001 and later."/>
+      <valueString value="Fritz A, Percy C, Jack A, Shanmugaratnam K, Sobin L, Parkin D, et al, editors. International Classification of Diseases for Oncology. Third Edition. Geneva: World Health Organization; 2000.&#xA;&#xA;The ICD-9 neoplasm structure did not include morphology and there was a growing interest by physicians to establish a coding system for morphology. ICD-O is used in cancer registries (and other related areas) for coding the topography (site) and morphology of a neoplasm. The topography code uses similar categories as ICD-10 for malignant neoplasms allowing greater specificity for the site of non-malignant neoplasms than in ICD-10. The topography code consists of an alphabetic character (the letter C) followed by two numeric digits, a decimal point, and a numeric digit. The morphology code consists of a 6-digit numeric code which consists of three parts: histologic type, behavior code, and grading or differentiation. In the third edition the morphology codes were revised, especially for leukemias and lymphomas. ICD-O-3 is used for tumors diagnosed in 2001 and later."/>
     </property>
     <property>
       <code value="status"/>
@@ -2330,11 +2330,11 @@
   </concept>
   <concept id="4186">
     <code value="LN"/>
-    <display value="Logical Observation Identifier Names and Codes (LOINC®)"/>
-    <definition value="Logical Observation Identifier Names and Codes (LOINC®)"/>
+    <display value="Logical Observation Identifier Names and Codes (LOINC&#xAE;)"/>
+    <definition value="Logical Observation Identifier Names and Codes (LOINC&#xAE;)"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Logical Observation Identifiers Names and Codes (LOINC®) provides a set of universal codes and names for identifying laboratory and other clinical observations. One of the main goals of LOINC is to facilitate the exchange and pooling of results for clinical care, outcomes management, and research. LOINC was initiated by Regenstrief Institute research scientists who continue to develop it with the collaboration of the LOINC Committee. The LOINC table, LOINC codes, and LOINC panels and forms file are copyright © 1995-2011, Regenstrief Institute, Inc. and the LOINC Committee and available at no cost (http://loinc.org) under the license at http://loinc.org/terms-of-use.&#10;&#10;The laboratory portion of the LOINC database contains the usual clinical laboratory categories of chemistry, hematology, serology, microbiology (including parasitology and virology), toxicology; as well as categories for drugs and the cell counts, antibiotic susceptibilities, and more. The clinical portion of the LOINC database includes entries for vital signs, hemodynamics, intake/output, EKG, obstetric ultrasound, cardiac echo, radiology report titles, pulmonary ventilator management, document and section titles, patient assessment instruments (e.g., Glascow Coma Score, PHQ-9 depression scale, CMS-required patient assessment instruments), and other clinical observations."/>
+      <valueString value="Logical Observation Identifiers Names and Codes (LOINC&#xAE;) provides a set of universal codes and names for identifying laboratory and other clinical observations. One of the main goals of LOINC is to facilitate the exchange and pooling of results for clinical care, outcomes management, and research. LOINC was initiated by Regenstrief Institute research scientists who continue to develop it with the collaboration of the LOINC Committee. The LOINC table, LOINC codes, and LOINC panels and forms file are copyright &#xA9; 1995-2011, Regenstrief Institute, Inc. and the LOINC Committee and available at no cost (http://loinc.org) under the license at http://loinc.org/terms-of-use.&#xA;&#xA;The laboratory portion of the LOINC database contains the usual clinical laboratory categories of chemistry, hematology, serology, microbiology (including parasitology and virology), toxicology; as well as categories for drugs and the cell counts, antibiotic susceptibilities, and more. The clinical portion of the LOINC database includes entries for vital signs, hemodynamics, intake/output, EKG, obstetric ultrasound, cardiac echo, radiology report titles, pulmonary ventilator management, document and section titles, patient assessment instruments (e.g., Glascow Coma Score, PHQ-9 depression scale, CMS-required patient assessment instruments), and other clinical observations."/>
     </property>
     <property>
       <code value="status"/>
@@ -2347,7 +2347,7 @@
     <definition value="Locus Reference Genomic (LRG)"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="LRG is a manually curated record that contains stable and thus, un-versioned reference sequences designed specifically for reporting sequence variants with clinical implications. &#10;It provides a genomic DNA sequence representation of a single gene that is idealized, has a permanent ID (with no versioning), and core content that never changes. Their database includes maps to NCBI, Ensembl and USCS reference sequences."/>
+      <valueString value="LRG is a manually curated record that contains stable and thus, un-versioned reference sequences designed specifically for reporting sequence variants with clinical implications. &#xA;It provides a genomic DNA sequence representation of a single gene that is idealized, has a permanent ID (with no versioning), and core content that never changes. Their database includes maps to NCBI, Ensembl and USCS reference sequences."/>
     </property>
     <property>
       <code value="status"/>
@@ -2386,7 +2386,7 @@
     <definition value="Medical Device Communication"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="EN ISO/IEEE 11073-10101 Health informatics – Point-of-care medical device communication - Nomenclature"/>
+      <valueString value="EN ISO/IEEE 11073-10101 Health informatics &#x2013; Point-of-care medical device communication - Nomenclature"/>
     </property>
     <property>
       <code value="status"/>
@@ -2451,7 +2451,7 @@
     <definition value="Medical Dictionary for Drug Regulatory Affairs (MEDDRA)"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Patrick Revelle, Director MSSO&#10;12011 Sunset Hills Road, VAR1/7B52&#10;Reston, VA 20190&#10;Patrick.Revelle@ngc.com&#10;http://www.meddramsso.com/MSSOWeb/index.htm"/>
+      <valueString value="Patrick Revelle, Director MSSO&#xA;12011 Sunset Hills Road, VAR1/7B52&#xA;Reston, VA 20190&#xA;Patrick.Revelle@ngc.com&#xA;http://www.meddramsso.com/MSSOWeb/index.htm"/>
     </property>
     <property>
       <code value="status"/>
@@ -2516,7 +2516,7 @@
     <definition value="NCPDP code list for data element nnnn [as used in segment sss]"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="NCPDP maintain code list associated with the specified Data Element (nnnn) and Segment (sss). The Segment portion is optional if there is no specialization of the Data Element codes between segments. Examples:&#10;  NCPDP1131RES = code set defined for NCPDP data element 1131 as used in the RES segment (Code List Qualifier – Response Code)&#10;  NCPDP1131STS = code set defined for NCPDP data element 1131 as used in the STS segment (Code List Qualifier – Reject Code)&#10;  NCPDP9701 = code set defined for NCPDP data element 9701 (Individual Relationship, Coded). No specialization to a segment exists for this data element.&#10;&#10;National Council for Prescription Drug Programs, 924Ø East Raintree Drive, Scottsdale, AZ 8526Ø.&#10;Phone: (48Ø) 477-1ØØØ&#10;Fax: (48Ø) 767-1Ø42&#10;e-mail: ncpdp@ncpdp.org&#10;www.ncpdp.org"/>
+      <valueString value="NCPDP maintain code list associated with the specified Data Element (nnnn) and Segment (sss). The Segment portion is optional if there is no specialization of the Data Element codes between segments. Examples:&#xA;  NCPDP1131RES = code set defined for NCPDP data element 1131 as used in the RES segment (Code List Qualifier &#x2013; Response Code)&#xA;  NCPDP1131STS = code set defined for NCPDP data element 1131 as used in the STS segment (Code List Qualifier &#x2013; Reject Code)&#xA;  NCPDP9701 = code set defined for NCPDP data element 9701 (Individual Relationship, Coded). No specialization to a segment exists for this data element.&#xA;&#xA;National Council for Prescription Drug Programs, 924&#xD8; East Raintree Drive, Scottsdale, AZ 8526&#xD8;.&#xA;Phone: (48&#xD8;) 477-1&#xD8;&#xD8;&#xD8;&#xA;Fax: (48&#xD8;) 767-1&#xD8;42&#xA;e-mail: ncpdp@ncpdp.org&#xA;www.ncpdp.org"/>
     </property>
     <property>
       <code value="status"/>
@@ -2711,7 +2711,7 @@
     <definition value="Flavors of NULL"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="System of coded values for Flavors of Null, as used in HL7 Version 3 standards. Identical to the HL7 version 3 &#10;coding system 2.16.840.1.113883.5.1008 NullFlavor"/>
+      <valueString value="System of coded values for Flavors of Null, as used in HL7 Version 3 standards. Identical to the HL7 version 3 &#xA;coding system 2.16.840.1.113883.5.1008 NullFlavor"/>
     </property>
     <property>
       <code value="status"/>
@@ -3115,7 +3115,7 @@
     <definition value="NCBI - genomic and chromosome reference sequences"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Subset of NLM Human RefSeqs with prefix of “NG_ or NC_&quot;.&#10;Those prefixed with &quot;NC_&quot; represent the whole genomic RefSeq for individual chromosomes. Those prefixed with &quot;NG_&quot; represent genes with all of their introns and flanking regions and other larger or smaller genomic sequences."/>
+      <valueString value="Subset of NLM Human RefSeqs with prefix of &#x201C;NG_ or NC_&quot;.&#xA;Those prefixed with &quot;NC_&quot; represent the whole genomic RefSeq for individual chromosomes. Those prefixed with &quot;NG_&quot; represent genes with all of their introns and flanking regions and other larger or smaller genomic sequences."/>
     </property>
     <property>
       <code value="status"/>
@@ -3219,7 +3219,7 @@
     <definition value="SNOMED Clinical Terms"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="SNOMED-CT concept identifier codes.&#10;SNOMED International, I325 Waukegan Rd, Northfield, IL, 60093, +1 800-323-4040, mailto:snomed@cap.org http://www.snomed.org"/>
+      <valueString value="SNOMED-CT concept identifier codes.&#xA;SNOMED International, I325 Waukegan Rd, Northfield, IL, 60093, +1 800-323-4040, mailto:snomed@cap.org http://www.snomed.org"/>
     </property>
     <property>
       <code value="status"/>
@@ -3232,7 +3232,7 @@
     <definition value="SNOMED Clinical Terms alphanumeric codes"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Used to indicate that the code value is the legacy-style SNOMED alphanumeric codes, rather than the concept identifier codes. &#10;SNOMED International, I325 Waukegan Rd, Northfield, IL, 60093, +1 800-323-4040, mailto:snomed@cap.org http://www.snomed.org"/>
+      <valueString value="Used to indicate that the code value is the legacy-style SNOMED alphanumeric codes, rather than the concept identifier codes. &#xA;SNOMED International, I325 Waukegan Rd, Northfield, IL, 60093, +1 800-323-4040, mailto:snomed@cap.org http://www.snomed.org"/>
     </property>
     <property>
       <code value="status"/>
@@ -3323,7 +3323,7 @@
     <definition value="A summary parameter that provides guidance on how a receiver should apply settings or reference ranges that are derived from observable information such as an organ inventory, recent hormone lab tests, genetic testing, menstrual status, obstetric history, etc."/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="HL7 International maintained code system for parameter values that provide guidance on how a receiver should apply settings or reference ranges that are derived from observable information such as an organ inventory, recent hormone lab tests, genetic testing, menstrual status, obstetric history, etc.&#10;&lt;https://terminology.hl7.org/CodeSystem-sex-parameter-for-clinical-use.html&gt;"/>
+      <valueString value="HL7 International maintained code system for parameter values that provide guidance on how a receiver should apply settings or reference ranges that are derived from observable information such as an organ inventory, recent hormone lab tests, genetic testing, menstrual status, obstetric history, etc.&#xA;&lt;https://terminology.hl7.org/CodeSystem-sex-parameter-for-clinical-use.html&gt;"/>
     </property>
     <property>
       <code value="status"/>
@@ -3531,7 +3531,7 @@
     <definition value="United States Postal Service"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Two Letter State and Possession Abbreviations are listed in Publication 28, Postal Addressing Standards which can be obtained from Address Information Products, National Address Information Center, 6060 Primacy Parkway, Suite 101, Memphis, Tennessee 38188-0001&#10;&#10;Questions of comments regarding the publication should be addressed to the Office of Address and Customer Information Systems, Customer and Automation Service Department, US Postal Service, 475 Lenfant Plaza SW Rm 7801, Washington, DC 20260-5902"/>
+      <valueString value="Two Letter State and Possession Abbreviations are listed in Publication 28, Postal Addressing Standards which can be obtained from Address Information Products, National Address Information Center, 6060 Primacy Parkway, Suite 101, Memphis, Tennessee 38188-0001&#xA;&#xA;Questions of comments regarding the publication should be addressed to the Office of Address and Customer Information Systems, Customer and Automation Service Department, US Postal Service, 475 Lenfant Plaza SW Rm 7801, Washington, DC 20260-5902"/>
     </property>
     <property>
       <code value="status"/>
@@ -3596,7 +3596,7 @@
     <definition value="WHO ATC"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="WHO’s ATC codes provide a hierarchical classification of drugs by therapeutic class. They are linked to the record number codes listed above."/>
+      <valueString value="WHO&#x2019;s ATC codes provide a hierarchical classification of drugs by therapeutic class. They are linked to the record number codes listed above."/>
     </property>
     <property>
       <code value="status"/>
@@ -3609,7 +3609,7 @@
     <definition value="ASC X12 Code List nnnn"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Code list associated with X12 Data Element nnnn. Example:: &#10;  X12DE738 – code set defined for X12 data element 738 (Measurement Qualifier)&#10;&#10;The Accredited Standards Committee (ASC) X12&#10;&#10;www.x12.org"/>
+      <valueString value="Code list associated with X12 Data Element nnnn. Example:: &#xA;  X12DE738 &#x2013; code set defined for X12 data element 738 (Measurement Qualifier)&#xA;&#xA;The Accredited Standards Committee (ASC) X12&#xA;&#xA;www.x12.org"/>
     </property>
     <property>
       <code value="status"/>

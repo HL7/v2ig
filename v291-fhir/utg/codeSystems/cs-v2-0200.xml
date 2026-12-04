@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts for types of names for persons. Used in HL7 Version 2.x messaging in the XPN, PPN, XCN, PID and MRG segments."/>
   <purpose value="Underlying Master Code System for V2 table 0200 (Name Type)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0200"/>
   <hierarchyMeaning value="is-a"/>
@@ -105,7 +105,7 @@
     </designation>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="A name that a person had shortly after being born. Usually for family names but may be used to mark given names at birth that may have changed later.&#10;This is not for temporary names assigned at birth while a newborn is not yet named"/>
+      <valueString value="A name that a person had shortly after being born. Usually for family names but may be used to mark given names at birth that may have changed later.&#xA;This is not for temporary names assigned at birth while a newborn is not yet named"/>
     </property>
     <property>
       <code value="status"/>
@@ -126,7 +126,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="ungültiger Name"/>
+      <value value="ung&#xFC;ltiger Name"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -243,11 +243,11 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Geschäftsname"/>
+      <value value="Gesch&#xE4;ftsname"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="A name used in a Professional or Business context. Also includes writer’s pseudonym, artist’s name, stage name, street name, etc.&#10;&#10;An example of use is where a person with multiple proper names (i.e., married) uses one of the particular names in a professional"/>
+      <valueString value="A name used in a Professional or Business context. Also includes writer&#x2019;s pseudonym, artist&#x2019;s name, stage name, street name, etc.&#xA;&#xA;An example of use is where a person with multiple proper names (i.e., married) uses one of the particular names in a professional"/>
     </property>
     <property>
       <code value="status"/>
@@ -255,7 +255,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="A name used in a Professional or Business context. Also includes writer’s pseudonym, artist’s name, stage name, street name, etc.&#13;&#10;&#13;&#10;An example of use is where a person with multiple proper names (i.e. married) uses one of the particular names in a professional"/>
+      <valueString value="A name used in a Professional or Business context. Also includes writer&#x2019;s pseudonym, artist&#x2019;s name, stage name, street name, etc.&#xD;&#xA;&#xD;&#xA;An example of use is where a person with multiple proper names (i.e. married) uses one of the particular names in a professional"/>
     </property>
   </concept>
   <concept id="1934">
@@ -272,7 +272,7 @@
     </designation>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="The formal name as registered in an official (government) registry, but which name might not be commonly used. May correspond to legal name&#10;For many people, customary name is also their official name"/>
+      <valueString value="The formal name as registered in an official (government) registry, but which name might not be commonly used. May correspond to legal name&#xA;For many people, customary name is also their official name"/>
     </property>
     <property>
       <code value="status"/>
@@ -322,7 +322,7 @@
     </designation>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="There is information on this item available but it has not been provided by the sender due to security, privacy or other reasons. There may be an alternate mechanism for gaining access to this information.&#10;&#10;Note: using this null flavor does provide information that may be a breach of confidentiality, even though no detail data is provided. Its primary purpose is for those circumstances where it is necessary to inform the receiver that the information does exist without providing any detail."/>
+      <valueString value="There is information on this item available but it has not been provided by the sender due to security, privacy or other reasons. There may be an alternate mechanism for gaining access to this information.&#xA;&#xA;Note: using this null flavor does provide information that may be a breach of confidentiality, even though no detail data is provided. Its primary purpose is for those circumstances where it is necessary to inform the receiver that the information does exist without providing any detail."/>
     </property>
     <property>
       <code value="status"/>
@@ -330,7 +330,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="There is information on this item available but it has not been provided by the sender due to security, privacy or other reasons. There may be an alternate mechanism for gaining access to this information.&#13;&#10;&#13;&#10;Note: using this null flavor does provide information that may be a breach of confidentiality, even though no detail data is provided. Its primary purpose is for those circumstances where it is necessary to inform the receiver that the information does exist without providing any detail."/>
+      <valueString value="There is information on this item available but it has not been provided by the sender due to security, privacy or other reasons. There may be an alternate mechanism for gaining access to this information.&#xD;&#xA;&#xD;&#xA;Note: using this null flavor does provide information that may be a breach of confidentiality, even though no detail data is provided. Its primary purpose is for those circumstances where it is necessary to inform the receiver that the information does exist without providing any detail."/>
     </property>
   </concept>
   <concept id="1937">
@@ -368,11 +368,11 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Name zeitweise nicht verfügbar"/>
+      <value value="Name zeitweise nicht verf&#xFC;gbar"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Information is not available at this time but it is expected that it will be available later.&#10;Includes John or Jane Doe situations"/>
+      <valueString value="Information is not available at this time but it is expected that it will be available later.&#xA;Includes John or Jane Doe situations"/>
     </property>
     <property>
       <code value="status"/>
@@ -393,7 +393,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Name zeitweise nicht verfügbar"/>
+      <value value="Name zeitweise nicht verf&#xFC;gbar"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -418,7 +418,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="nicht länger in Benutzung"/>
+      <value value="nicht l&#xE4;nger in Benutzung"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -472,7 +472,7 @@
     </designation>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="(animals only)&#10;Retained for backwards compatibility only as of v2.7. Use &quot;L&quot; instead - has same meaning"/>
+      <valueString value="(animals only)&#xA;Retained for backwards compatibility only as of v2.7. Use &quot;L&quot; instead - has same meaning"/>
     </property>
     <property>
       <code value="status"/>
@@ -510,7 +510,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Pseudonym (z.B. für Studien)"/>
+      <value value="Pseudonym (z.B. f&#xFC;r Studien)"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -560,7 +560,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="temporärer Name"/>
+      <value value="tempor&#xE4;rer Name"/>
     </designation>
     <property>
       <code value="v2-concComment"/>

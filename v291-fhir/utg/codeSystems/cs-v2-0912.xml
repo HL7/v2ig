@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts that represent functional involvement of a caregiver or member of a care team with an activity being transmitted (e.g., Case Manager, Evaluator, Transcriber, Nurse Care Practitioner, Midwife, Physician Assistant, etc.). Used in HL7 Version 2.x messaging in the PRT segment."/>
   <purpose value="Underlying Master Code System for V2 table 0912 (Participation)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0912"/>
   <hierarchyMeaning value="is-a"/>
@@ -166,7 +166,7 @@
     <definition value="Attending Provider"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="This role is used in the PRT associated with the PV1 segment, when more information about &#10; PV1-7 Attending doctor is desired."/>
+      <valueString value="This role is used in the PRT associated with the PV1 segment, when more information about &#xA; PV1-7 Attending doctor is desired."/>
     </property>
     <property>
       <code value="status"/>
@@ -487,7 +487,7 @@
     <definition value="Pharmacy the patient would prefer to use for any future medication orders."/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="When a patient registers, this allows a system to indicate the default pharmacy to which the provider should send prescribed medication orders.&#10;&#10;Usage Note: Most likely to be used in ADT messages for outpatient care."/>
+      <valueString value="When a patient registers, this allows a system to indicate the default pharmacy to which the provider should send prescribed medication orders.&#xA;&#xA;Usage Note: Most likely to be used in ADT messages for outpatient care."/>
     </property>
     <property>
       <code value="status"/>

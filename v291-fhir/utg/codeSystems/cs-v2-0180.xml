@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts specifying an action for a master file record. Used in HL7 Version 2.x messaging in the MFE segment."/>
   <purpose value="Underlying Master Code System for V2 table 0180 (Masterfile Action Code)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0180"/>
   <hierarchyMeaning value="is-a"/>
@@ -52,7 +52,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Datensatz hinzufügen"/>
+      <value value="Datensatz hinzuf&#xFC;gen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -69,7 +69,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Datensatz löschen"/>
+      <value value="Datensatz l&#xF6;schen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -86,7 +86,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Datensatz ändern"/>
+      <value value="Datensatz &#xE4;ndern"/>
     </designation>
     <property>
       <code value="status"/>
@@ -103,7 +103,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Datensatz inaktivieren, aber nicht löschen"/>
+      <value value="Datensatz inaktivieren, aber nicht l&#xF6;schen"/>
     </designation>
     <property>
       <code value="status"/>

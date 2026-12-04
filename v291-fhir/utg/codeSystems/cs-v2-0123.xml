@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts which specify a status of results for an order. Used in HL7 Version 2.x messaging in the OBR segment."/>
   <purpose value="Underlying Master Code System for V2 table 0123 (Result Status)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0123"/>
   <hierarchyMeaning value="is-a"/>
@@ -81,7 +81,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Keine Ergebnisse - Probe liegt vor, Untersuchung unvollständig"/>
+      <value value="Keine Ergebnisse - Probe liegt vor, Untersuchung unvollst&#xE4;ndig"/>
     </designation>
     <property>
       <code value="status"/>
@@ -98,7 +98,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Keine Ergebnisse - Untersuchung eingeplant, aber noch nicht durchgeführt"/>
+      <value value="Keine Ergebnisse - Untersuchung eingeplant, aber noch nicht durchgef&#xFC;hrt"/>
     </designation>
     <property>
       <code value="status"/>
@@ -115,7 +115,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="einige, aber nicht alle Ergebnisse verfügbar"/>
+      <value value="einige, aber nicht alle Ergebnisse verf&#xFC;gbar"/>
     </designation>
     <property>
       <code value="status"/>
@@ -132,7 +132,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Vorläufig - Validiertes Zwischenergebnis liegt vor, aber noch keine endgültigen"/>
+      <value value="Vorl&#xE4;ufig - Validiertes Zwischenergebnis liegt vor, aber noch keine endg&#xFC;ltigen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -246,7 +246,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Keine Daten über diesen Patienten"/>
+      <value value="Keine Daten &#xFC;ber diesen Patienten"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -276,7 +276,7 @@
     <definition value="No result available; requested procedure done. To indicate that a requested test is performed but results are pending/not yet available."/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Usage Note: Transitions/Relationships: &#10;OBR-25 Valid preceding state (... to N): O, I, S. Succeeding state (N to ...): P, A, R, F, X&#10;OBX-11 No OBX segments can be present where OBX-29 = RSLT"/>
+      <valueString value="Usage Note: Transitions/Relationships: &#xA;OBR-25 Valid preceding state (... to N): O, I, S. Succeeding state (N to ...): P, A, R, F, X&#xA;OBX-11 No OBX segments can be present where OBX-29 = RSLT"/>
     </property>
     <property>
       <code value="status"/>
@@ -284,7 +284,7 @@
     </property>
     <property>
       <code value="HL7usageNotes"/>
-      <valueString value="Transitions/Relationships: &#10;OBR-25  Valid preceding state (... to N): O, I, S.  Succeeding state (N to ...): P, A, R, F, X&#10;OBX-11  No OBX segments can be present where OBX-29 = RSLT"/>
+      <valueString value="Transitions/Relationships: &#xA;OBR-25  Valid preceding state (... to N): O, I, S.  Succeeding state (N to ...): P, A, R, F, X&#xA;OBX-11  No OBX segments can be present where OBX-29 = RSLT"/>
     </property>
   </concept>
 </CodeSystem>

@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts which specify an employment status of a person. Used in HL7 Version 2 messaging in the GT1 segment."/>
   <purpose value="Underlying Master Code System for V2 table 0066 (Employment Status)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0066"/>
   <hierarchyMeaning value="is-a"/>
@@ -98,7 +98,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Selbständig"/>
+      <value value="Selbst&#xE4;ndig"/>
     </designation>
     <property>
       <code value="status"/>
@@ -150,7 +150,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Nicht erwerbstätig"/>
+      <value value="Nicht erwerbst&#xE4;tig"/>
     </designation>
     <property>
       <code value="status"/>
@@ -184,7 +184,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Militärdienst"/>
+      <value value="Milit&#xE4;rdienst"/>
     </designation>
     <property>
       <code value="status"/>

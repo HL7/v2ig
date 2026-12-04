@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts which specify actions to be taken with respect to the specimens that accompany or precede an order. The purpose of these are to further qualify (when appropriate) the general action indicated by the order control code (code system xxxx). Used in HL7 Version 2.x messaging in the OBR segment."/>
   <purpose value="Underlying Master Code System for V2 table 0065 (Specimen Action Code)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0065"/>
   <hierarchyMeaning value="is-a"/>
@@ -58,7 +58,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Zusätzliche Tests zur vorhandenen Probe"/>
+      <value value="Zus&#xE4;tzliche Tests zur vorhandenen Probe"/>
     </designation>
     <property>
       <code value="status"/>
@@ -92,7 +92,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Holauftrag für Labor"/>
+      <value value="Holauftrag f&#xFC;r Labor"/>
     </designation>
     <property>
       <code value="status"/>
@@ -109,7 +109,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Probe wird / wurde mit dem Auftrag zur Verfügung gestellt"/>
+      <value value="Probe wird / wurde mit dem Auftrag zur Verf&#xFC;gung gestellt"/>
     </designation>
     <property>
       <code value="status"/>
@@ -143,7 +143,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Geänderter Auftrag"/>
+      <value value="Ge&#xE4;nderter Auftrag"/>
     </designation>
     <property>
       <code value="status"/>

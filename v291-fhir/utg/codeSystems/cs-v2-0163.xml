@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts that specify a body site from which a specimen is obtained. Used in HL7 Version 2.x messaging in the OBX and CH7 segments."/>
   <purpose value="Underlying Master Code System for V2 table 0163 (Body Site)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0163"/>
   <hierarchyMeaning value="is-a"/>
@@ -98,7 +98,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Beide Nasenlöcher"/>
+      <value value="Beide Nasenl&#xF6;cher"/>
     </designation>
     <property>
       <code value="status"/>
@@ -115,7 +115,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Gesäß"/>
+      <value value="Ges&#xE4;&#xDF;"/>
     </designation>
     <property>
       <code value="status"/>
@@ -268,7 +268,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="linker Fuß"/>
+      <value value="linker Fu&#xDF;"/>
     </designation>
     <property>
       <code value="status"/>
@@ -285,7 +285,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Linker Glutäus maximus"/>
+      <value value="Linker Glut&#xE4;us maximus"/>
     </designation>
     <property>
       <code value="status"/>
@@ -710,7 +710,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Rechter Fuß"/>
+      <value value="Rechter Fu&#xDF;"/>
     </designation>
     <property>
       <code value="status"/>
@@ -727,7 +727,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Rechter Glutäus maximus"/>
+      <value value="Rechter Glut&#xE4;us maximus"/>
     </designation>
     <property>
       <code value="status"/>

@@ -457,6 +457,19 @@ TICKETS = [
         tables=["0625", "0776"],
         register_item="esc-duplicate-resource-titles",
         source="V2 Management, 2026-12-04"),
+    _ticket(
+        "J35",
+        "Retire THO's CodeSystem and ValueSet for tables 0012 and 0033",
+        "Neither table is in Chapter 2C (V2.9.1), and both left the standard "
+        "long ago: V2.2 marks table 0012 (Stock Location) \"NO LONGER "
+        "USED\", and table 0033 (Route) was replaced by another table. THO "
+        "still publishes all four resources as active: "
+        "`CodeSystem/v2-0012` and `ValueSet/v2-0012` (3.0.0, two codes), "
+        "`CodeSystem/v2-0033` and `ValueSet/v2-0033` (3.0.0, 28 codes). "
+        "Retire them. This IG does not touch them, because it publishes "
+        "only tables Chapter 2C carries.",
+        tables=["0012", "0033"],
+        source="Project lead, 2026-12-04"),
 ]
 
 

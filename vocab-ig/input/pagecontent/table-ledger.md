@@ -3,7 +3,7 @@ One section per table: **everything this guide publishes that differs from what 
 
 [What this guide keeps from THO](tho-merge.html) reports the same merge by *class* — what kinds of thing happened and how often. This page is the other axis. Use that page to understand the merge; use this one to check a table.
 
-Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.5.0**, not against a live server. 9,270 observations across 440 tables.
+Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.5.0**, not against a live server. 9,272 observations across 439 tables.
 
 ### How to read a section
 
@@ -37,7 +37,7 @@ THO uses those same two arcs for those same two resource types, so the compariso
 
 ### Tables with a difference from THO or an open item
 
-**439 tables differ from THO** in at least one element that survived into the published artifact, **195 carry an open register item**, and **0 are blocked on a decision** and have nothing published for them yet. Everything else either matches THO on every element compared, or is content THO has never seen.
+**438 tables differ from THO** in at least one element that survived into the published artifact, **195 carry an open register item**, and **0 are blocked on a decision** and have nothing published for them yet. Everything else either matches THO on every element compared, or is content THO has never seen.
 
 This is about **content and governance**. Whether the right kind of artifact exists at all is a separate question, answered by [the tables whose artifact is missing, unexpected, or cannot expand](table-index.html#coverage-anomalies) on the table index — a much shorter list. A table can appear on both lists, on one, or on neither.
 
@@ -47,19 +47,19 @@ Each of these tables has its section heading shaded below, so the same informati
 
 <p class="tl-jump">Blocked on a decision: </p>
 
-<p class="tl-jump">Differs from THO: <a href="#tbl-0001">0001</a> <a href="#tbl-0002">0002</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0004">0004</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0007">0007</a> <a href="#tbl-0008">0008</a> <a href="#tbl-0009">0009</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0017">0017</a> <a href="#tbl-0027">0027</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0048">0048</a> <a href="#tbl-0052">0052</a> <a href="#tbl-0061">0061</a> <a href="#tbl-0062">0062</a> <a href="#tbl-0063">0063</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0069">0069</a> <a href="#tbl-0070">0070</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0080">0080</a> <a href="#tbl-0083">0083</a> <a href="#tbl-0085">0085</a> <a href="#tbl-0091">0091</a> <a href="#tbl-0092">0092</a> <a href="#tbl-0098">0098</a> <a href="#tbl-0100">0100</a> <a href="#tbl-0102">0102</a> <a href="#tbl-0103">0103</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0105">0105</a> <a href="#tbl-0106">0106</a> <a href="#tbl-0107">0107</a> <a href="#tbl-0108">0108</a> <a href="#tbl-0109">0109</a> <a href="#tbl-0116">0116</a> <a href="#tbl-0119">0119</a> <a href="#tbl-0121">0121</a> <a href="#tbl-0122">0122</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0124">0124</a> <a href="#tbl-0125">0125</a> <a href="#tbl-0126">0126</a> <a href="#tbl-0127">0127</a> <a href="#tbl-0128">0128</a> <a href="#tbl-0130">0130</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0135">0135</a> <a href="#tbl-0136">0136</a> <a href="#tbl-0137">0137</a> <a href="#tbl-0140">0140</a> <a href="#tbl-0142">0142</a> <a href="#tbl-0144">0144</a> <a href="#tbl-0145">0145</a> <a href="#tbl-0146">0146</a> <a href="#tbl-0147">0147</a> <a href="#tbl-0148">0148</a> <a href="#tbl-0149">0149</a> <a href="#tbl-0150">0150</a> <a href="#tbl-0155">0155</a> <a href="#tbl-0156">0156</a> <a href="#tbl-0157">0157</a> <a href="#tbl-0158">0158</a> <a href="#tbl-0159">0159</a> <a href="#tbl-0160">0160</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0162">0162</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0164">0164</a> <a href="#tbl-0165">0165</a> <a href="#tbl-0166">0166</a> <a href="#tbl-0167">0167</a> <a href="#tbl-0168">0168</a> <a href="#tbl-0169">0169</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0173">0173</a> <a href="#tbl-0174">0174</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0177">0177</a> <a href="#tbl-0178">0178</a> <a href="#tbl-0179">0179</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0181">0181</a> <a href="#tbl-0183">0183</a> <a href="#tbl-0185">0185</a> <a href="#tbl-0187">0187</a> <a href="#tbl-0189">0189</a> <a href="#tbl-0190">0190</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0193">0193</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0201">0201</a> <a href="#tbl-0202">0202</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0204">0204</a> <a href="#tbl-0205">0205</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0208">0208</a> <a href="#tbl-0209">0209</a> <a href="#tbl-0210">0210</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0213">0213</a> <a href="#tbl-0214">0214</a> <a href="#tbl-0215">0215</a> <a href="#tbl-0216">0216</a> <a href="#tbl-0217">0217</a> <a href="#tbl-0220">0220</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0224">0224</a> <a href="#tbl-0225">0225</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0228">0228</a> <a href="#tbl-0230">0230</a> <a href="#tbl-0231">0231</a> <a href="#tbl-0232">0232</a> <a href="#tbl-0234">0234</a> <a href="#tbl-0235">0235</a> <a href="#tbl-0236">0236</a> <a href="#tbl-0237">0237</a> <a href="#tbl-0238">0238</a> <a href="#tbl-0239">0239</a> <a href="#tbl-0240">0240</a> <a href="#tbl-0241">0241</a> <a href="#tbl-0242">0242</a> <a href="#tbl-0243">0243</a> <a href="#tbl-0247">0247</a> <a href="#tbl-0248">0248</a> <a href="#tbl-0250">0250</a> <a href="#tbl-0251">0251</a> <a href="#tbl-0252">0252</a> <a href="#tbl-0253">0253</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0256">0256</a> <a href="#tbl-0257">0257</a> <a href="#tbl-0258">0258</a> <a href="#tbl-0260">0260</a> <a href="#tbl-0261">0261</a> <a href="#tbl-0262">0262</a> <a href="#tbl-0263">0263</a> <a href="#tbl-0265">0265</a> <a href="#tbl-0267">0267</a> <a href="#tbl-0268">0268</a> <a href="#tbl-0269">0269</a> <a href="#tbl-0270">0270</a> <a href="#tbl-0271">0271</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0273">0273</a> <a href="#tbl-0275">0275</a> <a href="#tbl-0276">0276</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0280">0280</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0282">0282</a> <a href="#tbl-0283">0283</a> <a href="#tbl-0284">0284</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0290">0290</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0292">0292</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0298">0298</a> <a href="#tbl-0299">0299</a> <a href="#tbl-0301">0301</a> <a href="#tbl-0305">0305</a> <a href="#tbl-0309">0309</a> <a href="#tbl-0311">0311</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0316">0316</a> <a href="#tbl-0317">0317</a> <a href="#tbl-0321">0321</a> <a href="#tbl-0322">0322</a> <a href="#tbl-0323">0323</a> <a href="#tbl-0324">0324</a> <a href="#tbl-0325">0325</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0329">0329</a> <a href="#tbl-0330">0330</a> <a href="#tbl-0331">0331</a> <a href="#tbl-0332">0332</a> <a href="#tbl-0334">0334</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0336">0336</a> <a href="#tbl-0337">0337</a> <a href="#tbl-0338">0338</a> <a href="#tbl-0339">0339</a> <a href="#tbl-0344">0344</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0350">0350</a> <a href="#tbl-0351">0351</a> <a href="#tbl-0353">0353</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0355">0355</a> <a href="#tbl-0356">0356</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0360">0360</a> <a href="#tbl-0364">0364</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0368">0368</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0370">0370</a> <a href="#tbl-0371">0371</a> <a href="#tbl-0372">0372</a> <a href="#tbl-0373">0373</a> <a href="#tbl-0374">0374</a> <a href="#tbl-0375">0375</a> <a href="#tbl-0376">0376</a> <a href="#tbl-0377">0377</a> <a href="#tbl-0383">0383</a> <a href="#tbl-0384">0384</a> <a href="#tbl-0387">0387</a> <a href="#tbl-0388">0388</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0393">0393</a> <a href="#tbl-0394">0394</a> <a href="#tbl-0395">0395</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0397">0397</a> <a href="#tbl-0398">0398</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0401">0401</a> <a href="#tbl-0402">0402</a> <a href="#tbl-0403">0403</a> <a href="#tbl-0404">0404</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0409">0409</a> <a href="#tbl-0415">0415</a> <a href="#tbl-0416">0416</a> <a href="#tbl-0417">0417</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0421">0421</a> <a href="#tbl-0422">0422</a> <a href="#tbl-0423">0423</a> <a href="#tbl-0424">0424</a> <a href="#tbl-0425">0425</a> <a href="#tbl-0426">0426</a> <a href="#tbl-0427">0427</a> <a href="#tbl-0428">0428</a> <a href="#tbl-0429">0429</a> <a href="#tbl-0430">0430</a> <a href="#tbl-0431">0431</a> <a href="#tbl-0432">0432</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0434">0434</a> <a href="#tbl-0435">0435</a> <a href="#tbl-0436">0436</a> <a href="#tbl-0437">0437</a> <a href="#tbl-0438">0438</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0441">0441</a> <a href="#tbl-0442">0442</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0444">0444</a> <a href="#tbl-0445">0445</a> <a href="#tbl-0450">0450</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0457">0457</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0472">0472</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0475">0475</a> <a href="#tbl-0477">0477</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0480">0480</a> <a href="#tbl-0482">0482</a> <a href="#tbl-0483">0483</a> <a href="#tbl-0484">0484</a> <a href="#tbl-0485">0485</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0488">0488</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0490">0490</a> <a href="#tbl-0491">0491</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0493">0493</a> <a href="#tbl-0494">0494</a> <a href="#tbl-0495">0495</a> <a href="#tbl-0496">0496</a> <a href="#tbl-0497">0497</a> <a href="#tbl-0498">0498</a> <a href="#tbl-0499">0499</a> <a href="#tbl-0500">0500</a> <a href="#tbl-0501">0501</a> <a href="#tbl-0502">0502</a> <a href="#tbl-0503">0503</a> <a href="#tbl-0504">0504</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0506">0506</a> <a href="#tbl-0507">0507</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0514">0514</a> <a href="#tbl-0516">0516</a> <a href="#tbl-0517">0517</a> <a href="#tbl-0518">0518</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0523">0523</a> <a href="#tbl-0524">0524</a> <a href="#tbl-0527">0527</a> <a href="#tbl-0528">0528</a> <a href="#tbl-0529">0529</a> <a href="#tbl-0530">0530</a> <a href="#tbl-0532">0532</a> <a href="#tbl-0534">0534</a> <a href="#tbl-0535">0535</a> <a href="#tbl-0536">0536</a> <a href="#tbl-0538">0538</a> <a href="#tbl-0540">0540</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0547">0547</a> <a href="#tbl-0548">0548</a> <a href="#tbl-0550">0550</a> <a href="#tbl-0553">0553</a> <a href="#tbl-0554">0554</a> <a href="#tbl-0555">0555</a> <a href="#tbl-0556">0556</a> <a href="#tbl-0557">0557</a> <a href="#tbl-0558">0558</a> <a href="#tbl-0559">0559</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0561">0561</a> <a href="#tbl-0562">0562</a> <a href="#tbl-0564">0564</a> <a href="#tbl-0565">0565</a> <a href="#tbl-0566">0566</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0569">0569</a> <a href="#tbl-0570">0570</a> <a href="#tbl-0571">0571</a> <a href="#tbl-0572">0572</a> <a href="#tbl-0615">0615</a> <a href="#tbl-0616">0616</a> <a href="#tbl-0617">0617</a> <a href="#tbl-0618">0618</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0634">0634</a> <a href="#tbl-0642">0642</a> <a href="#tbl-0651">0651</a> <a href="#tbl-0653">0653</a> <a href="#tbl-0659">0659</a> <a href="#tbl-0667">0667</a> <a href="#tbl-0669">0669</a> <a href="#tbl-0682">0682</a> <a href="#tbl-0702">0702</a> <a href="#tbl-0717">0717</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0728">0728</a> <a href="#tbl-0731">0731</a> <a href="#tbl-0734">0734</a> <a href="#tbl-0739">0739</a> <a href="#tbl-0742">0742</a> <a href="#tbl-0749">0749</a> <a href="#tbl-0755">0755</a> <a href="#tbl-0757">0757</a> <a href="#tbl-0759">0759</a> <a href="#tbl-0761">0761</a> <a href="#tbl-0763">0763</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0778">0778</a> <a href="#tbl-0790">0790</a> <a href="#tbl-0793">0793</a> <a href="#tbl-0806">0806</a> <a href="#tbl-0818">0818</a> <a href="#tbl-0834">0834</a> <a href="#tbl-0868">0868</a> <a href="#tbl-0871">0871</a> <a href="#tbl-0881">0881</a> <a href="#tbl-0882">0882</a> <a href="#tbl-0894">0894</a> <a href="#tbl-0895">0895</a> <a href="#tbl-0904">0904</a> <a href="#tbl-0905">0905</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0909">0909</a> <a href="#tbl-0912">0912</a> <a href="#tbl-0914">0914</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0917">0917</a> <a href="#tbl-0918">0918</a> <a href="#tbl-0919">0919</a> <a href="#tbl-0920">0920</a> <a href="#tbl-0921">0921</a> <a href="#tbl-0922">0922</a> <a href="#tbl-0923">0923</a> <a href="#tbl-0924">0924</a> <a href="#tbl-0925">0925</a> <a href="#tbl-0926">0926</a> <a href="#tbl-0927">0927</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0931">0931</a> <a href="#tbl-0932">0932</a> <a href="#tbl-0933">0933</a> <a href="#tbl-0935">0935</a> <a href="#tbl-0936">0936</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0939">0939</a> <a href="#tbl-0940">0940</a> <a href="#tbl-0942">0942</a> <a href="#tbl-0945">0945</a> <a href="#tbl-0946">0946</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0949">0949</a> <a href="#tbl-0950">0950</a> <a href="#tbl-0951">0951</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0961">0961</a> <a href="#tbl-0962">0962</a> <a href="#tbl-0970">0970</a> <a href="#tbl-0971">0971</a> <a href="#tbl-4000">4000</a></p>
+<p class="tl-jump">Differs from THO: <a href="#tbl-0001">0001</a> <a href="#tbl-0002">0002</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0004">0004</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0007">0007</a> <a href="#tbl-0008">0008</a> <a href="#tbl-0009">0009</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0017">0017</a> <a href="#tbl-0027">0027</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0048">0048</a> <a href="#tbl-0052">0052</a> <a href="#tbl-0061">0061</a> <a href="#tbl-0062">0062</a> <a href="#tbl-0063">0063</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0069">0069</a> <a href="#tbl-0070">0070</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0080">0080</a> <a href="#tbl-0083">0083</a> <a href="#tbl-0085">0085</a> <a href="#tbl-0091">0091</a> <a href="#tbl-0092">0092</a> <a href="#tbl-0098">0098</a> <a href="#tbl-0100">0100</a> <a href="#tbl-0102">0102</a> <a href="#tbl-0103">0103</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0105">0105</a> <a href="#tbl-0106">0106</a> <a href="#tbl-0107">0107</a> <a href="#tbl-0108">0108</a> <a href="#tbl-0109">0109</a> <a href="#tbl-0116">0116</a> <a href="#tbl-0119">0119</a> <a href="#tbl-0121">0121</a> <a href="#tbl-0122">0122</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0124">0124</a> <a href="#tbl-0125">0125</a> <a href="#tbl-0126">0126</a> <a href="#tbl-0127">0127</a> <a href="#tbl-0128">0128</a> <a href="#tbl-0130">0130</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0135">0135</a> <a href="#tbl-0136">0136</a> <a href="#tbl-0137">0137</a> <a href="#tbl-0140">0140</a> <a href="#tbl-0142">0142</a> <a href="#tbl-0144">0144</a> <a href="#tbl-0145">0145</a> <a href="#tbl-0146">0146</a> <a href="#tbl-0147">0147</a> <a href="#tbl-0148">0148</a> <a href="#tbl-0149">0149</a> <a href="#tbl-0150">0150</a> <a href="#tbl-0155">0155</a> <a href="#tbl-0156">0156</a> <a href="#tbl-0157">0157</a> <a href="#tbl-0158">0158</a> <a href="#tbl-0159">0159</a> <a href="#tbl-0160">0160</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0162">0162</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0164">0164</a> <a href="#tbl-0165">0165</a> <a href="#tbl-0166">0166</a> <a href="#tbl-0167">0167</a> <a href="#tbl-0168">0168</a> <a href="#tbl-0169">0169</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0173">0173</a> <a href="#tbl-0174">0174</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0177">0177</a> <a href="#tbl-0178">0178</a> <a href="#tbl-0179">0179</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0181">0181</a> <a href="#tbl-0183">0183</a> <a href="#tbl-0185">0185</a> <a href="#tbl-0187">0187</a> <a href="#tbl-0189">0189</a> <a href="#tbl-0190">0190</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0193">0193</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0201">0201</a> <a href="#tbl-0202">0202</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0204">0204</a> <a href="#tbl-0205">0205</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0208">0208</a> <a href="#tbl-0209">0209</a> <a href="#tbl-0210">0210</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0213">0213</a> <a href="#tbl-0214">0214</a> <a href="#tbl-0215">0215</a> <a href="#tbl-0216">0216</a> <a href="#tbl-0217">0217</a> <a href="#tbl-0220">0220</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0224">0224</a> <a href="#tbl-0225">0225</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0228">0228</a> <a href="#tbl-0230">0230</a> <a href="#tbl-0231">0231</a> <a href="#tbl-0232">0232</a> <a href="#tbl-0234">0234</a> <a href="#tbl-0235">0235</a> <a href="#tbl-0236">0236</a> <a href="#tbl-0237">0237</a> <a href="#tbl-0238">0238</a> <a href="#tbl-0239">0239</a> <a href="#tbl-0240">0240</a> <a href="#tbl-0241">0241</a> <a href="#tbl-0242">0242</a> <a href="#tbl-0243">0243</a> <a href="#tbl-0247">0247</a> <a href="#tbl-0248">0248</a> <a href="#tbl-0250">0250</a> <a href="#tbl-0251">0251</a> <a href="#tbl-0252">0252</a> <a href="#tbl-0253">0253</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0256">0256</a> <a href="#tbl-0257">0257</a> <a href="#tbl-0258">0258</a> <a href="#tbl-0260">0260</a> <a href="#tbl-0261">0261</a> <a href="#tbl-0262">0262</a> <a href="#tbl-0263">0263</a> <a href="#tbl-0265">0265</a> <a href="#tbl-0267">0267</a> <a href="#tbl-0268">0268</a> <a href="#tbl-0269">0269</a> <a href="#tbl-0270">0270</a> <a href="#tbl-0271">0271</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0273">0273</a> <a href="#tbl-0275">0275</a> <a href="#tbl-0276">0276</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0280">0280</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0282">0282</a> <a href="#tbl-0283">0283</a> <a href="#tbl-0284">0284</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0290">0290</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0292">0292</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0298">0298</a> <a href="#tbl-0299">0299</a> <a href="#tbl-0301">0301</a> <a href="#tbl-0305">0305</a> <a href="#tbl-0309">0309</a> <a href="#tbl-0311">0311</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0316">0316</a> <a href="#tbl-0317">0317</a> <a href="#tbl-0321">0321</a> <a href="#tbl-0322">0322</a> <a href="#tbl-0323">0323</a> <a href="#tbl-0324">0324</a> <a href="#tbl-0325">0325</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0329">0329</a> <a href="#tbl-0330">0330</a> <a href="#tbl-0331">0331</a> <a href="#tbl-0332">0332</a> <a href="#tbl-0334">0334</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0336">0336</a> <a href="#tbl-0337">0337</a> <a href="#tbl-0338">0338</a> <a href="#tbl-0339">0339</a> <a href="#tbl-0344">0344</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0350">0350</a> <a href="#tbl-0351">0351</a> <a href="#tbl-0353">0353</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0355">0355</a> <a href="#tbl-0356">0356</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0360">0360</a> <a href="#tbl-0364">0364</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0368">0368</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0370">0370</a> <a href="#tbl-0371">0371</a> <a href="#tbl-0372">0372</a> <a href="#tbl-0373">0373</a> <a href="#tbl-0374">0374</a> <a href="#tbl-0375">0375</a> <a href="#tbl-0376">0376</a> <a href="#tbl-0377">0377</a> <a href="#tbl-0383">0383</a> <a href="#tbl-0384">0384</a> <a href="#tbl-0387">0387</a> <a href="#tbl-0388">0388</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0393">0393</a> <a href="#tbl-0394">0394</a> <a href="#tbl-0395">0395</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0397">0397</a> <a href="#tbl-0398">0398</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0401">0401</a> <a href="#tbl-0402">0402</a> <a href="#tbl-0403">0403</a> <a href="#tbl-0404">0404</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0409">0409</a> <a href="#tbl-0415">0415</a> <a href="#tbl-0416">0416</a> <a href="#tbl-0417">0417</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0421">0421</a> <a href="#tbl-0422">0422</a> <a href="#tbl-0423">0423</a> <a href="#tbl-0424">0424</a> <a href="#tbl-0425">0425</a> <a href="#tbl-0426">0426</a> <a href="#tbl-0427">0427</a> <a href="#tbl-0428">0428</a> <a href="#tbl-0429">0429</a> <a href="#tbl-0430">0430</a> <a href="#tbl-0431">0431</a> <a href="#tbl-0432">0432</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0434">0434</a> <a href="#tbl-0435">0435</a> <a href="#tbl-0436">0436</a> <a href="#tbl-0437">0437</a> <a href="#tbl-0438">0438</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0441">0441</a> <a href="#tbl-0442">0442</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0444">0444</a> <a href="#tbl-0445">0445</a> <a href="#tbl-0450">0450</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0457">0457</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0472">0472</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0475">0475</a> <a href="#tbl-0477">0477</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0480">0480</a> <a href="#tbl-0482">0482</a> <a href="#tbl-0483">0483</a> <a href="#tbl-0484">0484</a> <a href="#tbl-0485">0485</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0488">0488</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0490">0490</a> <a href="#tbl-0491">0491</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0493">0493</a> <a href="#tbl-0494">0494</a> <a href="#tbl-0495">0495</a> <a href="#tbl-0496">0496</a> <a href="#tbl-0497">0497</a> <a href="#tbl-0498">0498</a> <a href="#tbl-0499">0499</a> <a href="#tbl-0500">0500</a> <a href="#tbl-0501">0501</a> <a href="#tbl-0502">0502</a> <a href="#tbl-0503">0503</a> <a href="#tbl-0504">0504</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0506">0506</a> <a href="#tbl-0507">0507</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0514">0514</a> <a href="#tbl-0516">0516</a> <a href="#tbl-0517">0517</a> <a href="#tbl-0518">0518</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0523">0523</a> <a href="#tbl-0524">0524</a> <a href="#tbl-0527">0527</a> <a href="#tbl-0528">0528</a> <a href="#tbl-0529">0529</a> <a href="#tbl-0530">0530</a> <a href="#tbl-0532">0532</a> <a href="#tbl-0534">0534</a> <a href="#tbl-0535">0535</a> <a href="#tbl-0536">0536</a> <a href="#tbl-0538">0538</a> <a href="#tbl-0540">0540</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0547">0547</a> <a href="#tbl-0548">0548</a> <a href="#tbl-0550">0550</a> <a href="#tbl-0553">0553</a> <a href="#tbl-0554">0554</a> <a href="#tbl-0555">0555</a> <a href="#tbl-0556">0556</a> <a href="#tbl-0557">0557</a> <a href="#tbl-0558">0558</a> <a href="#tbl-0559">0559</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0561">0561</a> <a href="#tbl-0562">0562</a> <a href="#tbl-0564">0564</a> <a href="#tbl-0565">0565</a> <a href="#tbl-0566">0566</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0569">0569</a> <a href="#tbl-0570">0570</a> <a href="#tbl-0571">0571</a> <a href="#tbl-0572">0572</a> <a href="#tbl-0615">0615</a> <a href="#tbl-0616">0616</a> <a href="#tbl-0617">0617</a> <a href="#tbl-0618">0618</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0634">0634</a> <a href="#tbl-0642">0642</a> <a href="#tbl-0651">0651</a> <a href="#tbl-0653">0653</a> <a href="#tbl-0659">0659</a> <a href="#tbl-0667">0667</a> <a href="#tbl-0669">0669</a> <a href="#tbl-0682">0682</a> <a href="#tbl-0702">0702</a> <a href="#tbl-0717">0717</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0728">0728</a> <a href="#tbl-0731">0731</a> <a href="#tbl-0734">0734</a> <a href="#tbl-0739">0739</a> <a href="#tbl-0742">0742</a> <a href="#tbl-0749">0749</a> <a href="#tbl-0755">0755</a> <a href="#tbl-0757">0757</a> <a href="#tbl-0759">0759</a> <a href="#tbl-0761">0761</a> <a href="#tbl-0763">0763</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0778">0778</a> <a href="#tbl-0790">0790</a> <a href="#tbl-0793">0793</a> <a href="#tbl-0806">0806</a> <a href="#tbl-0818">0818</a> <a href="#tbl-0834">0834</a> <a href="#tbl-0868">0868</a> <a href="#tbl-0871">0871</a> <a href="#tbl-0881">0881</a> <a href="#tbl-0882">0882</a> <a href="#tbl-0894">0894</a> <a href="#tbl-0895">0895</a> <a href="#tbl-0904">0904</a> <a href="#tbl-0905">0905</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0909">0909</a> <a href="#tbl-0912">0912</a> <a href="#tbl-0914">0914</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0917">0917</a> <a href="#tbl-0918">0918</a> <a href="#tbl-0919">0919</a> <a href="#tbl-0920">0920</a> <a href="#tbl-0921">0921</a> <a href="#tbl-0922">0922</a> <a href="#tbl-0923">0923</a> <a href="#tbl-0924">0924</a> <a href="#tbl-0925">0925</a> <a href="#tbl-0926">0926</a> <a href="#tbl-0927">0927</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0931">0931</a> <a href="#tbl-0932">0932</a> <a href="#tbl-0933">0933</a> <a href="#tbl-0935">0935</a> <a href="#tbl-0936">0936</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0939">0939</a> <a href="#tbl-0940">0940</a> <a href="#tbl-0942">0942</a> <a href="#tbl-0945">0945</a> <a href="#tbl-0946">0946</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0949">0949</a> <a href="#tbl-0950">0950</a> <a href="#tbl-0951">0951</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0961">0961</a> <a href="#tbl-0962">0962</a> <a href="#tbl-0970">0970</a> <a href="#tbl-0971">0971</a> <a href="#tbl-4000">4000</a></p>
 
 <p class="tl-jump">Open register item: <a href="#tbl-0001">0001</a> <a href="#tbl-0002">0002</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0008">0008</a> <a href="#tbl-0010">0010</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0078">0078</a> <a href="#tbl-0085">0085</a> <a href="#tbl-0091">0091</a> <a href="#tbl-0093">0093</a> <a href="#tbl-0100">0100</a> <a href="#tbl-0103">0103</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0125">0125</a> <a href="#tbl-0127">0127</a> <a href="#tbl-0130">0130</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0148">0148</a> <a href="#tbl-0150">0150</a> <a href="#tbl-0159">0159</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0162">0162</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0177">0177</a> <a href="#tbl-0178">0178</a> <a href="#tbl-0179">0179</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0181">0181</a> <a href="#tbl-0185">0185</a> <a href="#tbl-0188">0188</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0209">0209</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0215">0215</a> <a href="#tbl-0220">0220</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0242">0242</a> <a href="#tbl-0247">0247</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0270">0270</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0292">0292</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0298">0298</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0324">0324</a> <a href="#tbl-0325">0325</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0332">0332</a> <a href="#tbl-0334">0334</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0339">0339</a> <a href="#tbl-0340">0340</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0350">0350</a> <a href="#tbl-0351">0351</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0376">0376</a> <a href="#tbl-0377">0377</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0394">0394</a> <a href="#tbl-0395">0395</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0397">0397</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0411">0411</a> <a href="#tbl-0415">0415</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0422">0422</a> <a href="#tbl-0425">0425</a> <a href="#tbl-0430">0430</a> <a href="#tbl-0431">0431</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0437">0437</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0442">0442</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0451">0451</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0504">0504</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0517">0517</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0523">0523</a> <a href="#tbl-0534">0534</a> <a href="#tbl-0535">0535</a> <a href="#tbl-0540">0540</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0553">0553</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0618">0618</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0626">0626</a> <a href="#tbl-0657">0657</a> <a href="#tbl-0675">0675</a> <a href="#tbl-0682">0682</a> <a href="#tbl-0685">0685</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0739">0739</a> <a href="#tbl-0755">0755</a> <a href="#tbl-0757">0757</a> <a href="#tbl-0759">0759</a> <a href="#tbl-0767">0767</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0820">0820</a> <a href="#tbl-0821">0821</a> <a href="#tbl-0822">0822</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0824">0824</a> <a href="#tbl-0827">0827</a> <a href="#tbl-0828">0828</a> <a href="#tbl-0895">0895</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0910">0910</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0931">0931</a> <a href="#tbl-0932">0932</a> <a href="#tbl-0936">0936</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0939">0939</a> <a href="#tbl-0940">0940</a> <a href="#tbl-0942">0942</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0953">0953</a> <a href="#tbl-0954">0954</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0957">0957</a> <a href="#tbl-0958">0958</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0960">0960</a> <a href="#tbl-0961">0961</a> <a href="#tbl-0962">0962</a> <a href="#tbl-0963">0963</a> <a href="#tbl-0967">0967</a></p>
 
-<p class="tl-jump">Future Jira ticket queued: <a href="#tbl-0002">0002</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0091">0091</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0162">0162</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0179">0179</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0209">0209</a> <a href="#tbl-0220">0220</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0394">0394</a> <a href="#tbl-0395">0395</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0397">0397</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0504">0504</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0657">0657</a> <a href="#tbl-0682">0682</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0962">0962</a></p>
+<p class="tl-jump">Future Jira ticket queued: <a href="#tbl-0002">0002</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0091">0091</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0162">0162</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0179">0179</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0209">0209</a> <a href="#tbl-0220">0220</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0394">0394</a> <a href="#tbl-0395">0395</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0397">0397</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0504">0504</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0657">0657</a> <a href="#tbl-0682">0682</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0962">0962</a></p>
 
 <p class="tl-jump">Waiting on someone outside this IG: <a href="#tbl-0038">0038</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a></p>
 
 <p class="tl-legend">
 <span class="tl-hd tl-hd-attention">Needs special consideration (1)</span>
 <span class="tl-hd tl-hd-decision">Blocked on a decision (0)</span>
-<span class="tl-hd tl-hd-both">Differs from THO and carries an open register item (162)</span>
-<span class="tl-hd tl-hd-issue">Carries an open register item (32)</span>
+<span class="tl-hd tl-hd-both">Differs from THO and carries an open register item (161)</span>
+<span class="tl-hd tl-hd-issue">Carries an open register item (33)</span>
 <span class="tl-hd tl-hd-diff">Differs from THO (277)</span>
 </p>
 
@@ -106,7 +106,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `identifier` | — | 2.16.840.1.113883.18.458 | 2.16.840.1.113883.18.2 | 1 other table |
-| Disagreement | `title` | — | Administrative Sex<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-administrativeSex | 411 other tables |
+| Disagreement | `title` | — | Administrative Sex<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-administrativeSex | 412 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -149,8 +149,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Marital Status (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | maritalStatus | 411 other tables |
-| Disagreement | `title` | — | Marital Status (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-maritalStatus | 411 other tables |
+| Disagreement | `title` | — | Marital Status (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | maritalStatus | 412 other tables |
+| Disagreement | `title` | — | Marital Status (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-maritalStatus | 412 other tables |
 
 **Kept from THO (30).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -203,7 +203,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `varies` | retired<br/><span class="tl-note">Not in Chapter 2C. Retired and inactive.</span> | deprecated | 30 other tables |
 | Disagreement | `name` | — | Hl7VSEvent<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | Hl7VSEventCode | only here |
 | Disagreement | `purpose` | — | Underlying Master Code System for V2 table 0003 (Event) | Underlying Master Code System for V2 table 0003 (Event Type) | 2 other tables |
-| Disagreement | `title` | — | Event<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventCode | 411 other tables |
+| Disagreement | `title` | — | Event<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventCode | 412 other tables |
 
 **Written differently, saying the same thing (31).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -272,7 +272,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Patient Class<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientClass | 411 other tables |
+| Disagreement | `title` | — | Patient Class<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientClass | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -300,8 +300,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">Declared concept domain only. A binding to a domain needs no value set.</span> | http://terminology.hl7.org/CodeSystem/v2-0005 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">Declared concept domain only. A binding to a domain needs no value set.</span> | http://terminology.hl7.org/ValueSet/v2-0005 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">Declared concept domain only. A binding to a domain needs no value set.</span> | http://terminology.hl7.org/CodeSystem/v2-0005 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">Declared concept domain only. A binding to a domain needs no value set.</span> | http://terminology.hl7.org/ValueSet/v2-0005 | 23 other tables |
 
 **Answered by a committee.**
 
@@ -344,8 +344,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `N` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `P` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `QUA` | retired<br/><span class="tl-note">Not in Chapter 2C (the single-letter codes; QUA is in neither 2.9 nor 2.9.1). Retired and inactive.</span> | active | 30 other tables |
-| Disagreement | `title` | — | Religion<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | religion2 | 411 other tables |
-| Disagreement | `title` | — | Religion<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-religion2 | 411 other tables |
+| Disagreement | `title` | — | Religion<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | religion2 | 412 other tables |
+| Disagreement | `title` | — | Religion<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-religion2 | 412 other tables |
 
 **Kept from THO (107).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -376,7 +376,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Admission Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-admissionType | 411 other tables |
+| Disagreement | `title` | — | Admission Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-admissionType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -407,7 +407,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Acknowledgment Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-acknowledgmentCode | 411 other tables |
+| Disagreement | `title` | — | Acknowledgment Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-acknowledgmentCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -442,7 +442,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Ambulatory Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-ambulatoryStatus | 411 other tables |
+| Disagreement | `title` | — | Ambulatory Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-ambulatoryStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -486,7 +486,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Transaction Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-transactionType | 411 other tables |
+| Disagreement | `title` | — | Transaction Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-transactionType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -517,7 +517,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-priority | 411 other tables |
+| Disagreement | `title` | — | Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-priority | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -548,7 +548,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Order Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderStatus | 411 other tables |
+| Disagreement | `title` | — | Order Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -587,7 +587,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Diagnosis Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-diagnosisType | 411 other tables |
+| Disagreement | `title` | — | Diagnosis Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-diagnosisType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -618,7 +618,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Check Digit Scheme<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-checkDigitScheme | 411 other tables |
+| Disagreement | `title` | — | Check Digit Scheme<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-checkDigitScheme | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -650,7 +650,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Event Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventReason | 411 other tables |
+| Disagreement | `title` | — | Event Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventReason | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -681,7 +681,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Relationship<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationship | 411 other tables |
+| Disagreement | `title` | — | Relationship<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationship | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -713,7 +713,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:status (ruling)` | `C` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Specimen Action<br/><span class="tl-note">Chapter 2C titles the value sets of 0065 and 0287 both hl7VS-actionCode. Renamed to match the code system's title (accepted by V2 Management, 2026-12…</span> | hl7VS-actionCode | 411 other tables |
+| Disagreement | `title` | — | Specimen Action<br/><span class="tl-note">Chapter 2C titles the value sets of 0065 and 0287 both hl7VS-actionCode. Renamed to match the code system's title (accepted by V2 Management, 2026-12…</span> | hl7VS-actionCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -760,7 +760,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `D` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `F` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `P` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Employment Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-employmentStatus | 411 other tables |
+| Disagreement | `title` | — | Employment Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-employmentStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -800,7 +800,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Hospital Service<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-hospitalService | 411 other tables |
+| Disagreement | `title` | — | Hospital Service<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-hospitalService | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -834,7 +834,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `PAR` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `PAT` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `URN` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Diagnostic Service Section ID<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-diagnosticServiceSectionId | 411 other tables |
+| Disagreement | `title` | — | Diagnostic Service Section ID<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-diagnosticServiceSectionId | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -883,7 +883,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `RQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `SPQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `VQQ` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Message Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-messageType | 411 other tables |
+| Disagreement | `title` | — | Message Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-messageType | 412 other tables |
 
 **Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -936,7 +936,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Nature of Abnormal Testing<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-natureOfAbnormalTesting | 411 other tables |
+| Disagreement | `title` | — | Nature of Abnormal Testing<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-natureOfAbnormalTesting | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -967,7 +967,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Outlier Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-outlierType | 411 other tables |
+| Disagreement | `title` | — | Outlier Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-outlierType | 412 other tables |
 
 **Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -999,7 +999,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Observation Result Status Codes Interpretation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-observationResultStatus | 411 other tables |
+| Disagreement | `title` | — | Observation Result Status Codes Interpretation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-observationResultStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1035,8 +1035,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Query Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | queryPriority | 411 other tables |
-| Disagreement | `title` | — | Query Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-queryPriority | 411 other tables |
+| Disagreement | `title` | — | Query Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | queryPriority | 412 other tables |
+| Disagreement | `title` | — | Query Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-queryPriority | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1069,7 +1069,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Re-Admission Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-re-admissionIndicator | 411 other tables |
+| Disagreement | `title` | — | Re-Admission Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-re-admissionIndicator | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1115,7 +1115,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Type of Agreement<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-typeOfAgreement | 411 other tables |
+| Disagreement | `title` | — | Type of Agreement<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-typeOfAgreement | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1145,7 +1145,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Invocation Event<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-whenToCharge | 411 other tables |
+| Disagreement | `title` | — | Invocation Event<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-whenToCharge | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1180,8 +1180,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Processing ID (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | processingId | 411 other tables |
-| Disagreement | `title` | — | Processing ID (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingId | 411 other tables |
+| Disagreement | `title` | — | Processing ID (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | processingId | 412 other tables |
+| Disagreement | `title` | — | Processing ID (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingId | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1212,8 +1212,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.display` | `2.9` | Release 2.9 | Draft 2.9 | 14 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `2.9` | Sep. 2019 | Sep. 2017 | 22 other tables |
 | Disagreement | `concept.property:status (ruling)` | `2.3.2` | deprecated<br/><span class="tl-note">Not in Chapter 2C. Stays deprecated; Jira J8 to retire it.</span> | active | 30 other tables |
-| Disagreement | `title` | — | Version ID for HL7 v2<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | versionId | 411 other tables |
-| Disagreement | `title` | — | Version ID for HL7 v2<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-versionControlTable | 411 other tables |
+| Disagreement | `title` | — | Version ID for HL7 v2<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | versionId | 412 other tables |
+| Disagreement | `title` | — | Version ID for HL7 v2<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-versionControlTable | 412 other tables |
 | Added here | `concept` | `2.9.1` | Draft 2.9.1 | nothing | 2 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
@@ -1256,7 +1256,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Source of Comment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sourceOfComment | 411 other tables |
+| Disagreement | `title` | — | Source of Comment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sourceOfComment | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1287,7 +1287,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Bed Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bedStatus | 411 other tables |
+| Disagreement | `title` | — | Bed Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bedStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1332,7 +1332,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (v2-concComment) | `SN` | Placer Applications. Usage Note: See comments for NA - Number Assigned. | Placer Applications. | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `UF` | Filler Applications. Usage Note: Negative response to RF Refill order/service request, indicating that the receiving application was not able to comp… | Filler Applications. | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `UN` | Placer or Filler Applications. Usage Note: Refer to Chapter 12 Patient Care for complete discussion. | Placer or Filler Applications. | 22 other tables |
-| Disagreement | `title` | — | Order Control<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderControl | 411 other tables |
+| Disagreement | `title` | — | Order Control<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderControl | 412 other tables |
 
 **Written differently, saying the same thing (7).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1371,7 +1371,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Response Flag<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-responseFlag | 411 other tables |
+| Disagreement | `title` | — | Response Flag<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-responseFlag | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1402,7 +1402,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Charge Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-chargeType | 411 other tables |
+| Disagreement | `title` | — | Charge Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-chargeType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1433,8 +1433,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Observation Result Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | resultStatus | 411 other tables |
-| Disagreement | `title` | — | Observation Result Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-resultStatus-Obr | 411 other tables |
+| Disagreement | `title` | — | Observation Result Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | resultStatus | 412 other tables |
+| Disagreement | `title` | — | Observation Result Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-resultStatus-Obr | 412 other tables |
 | Added here | `concept.property` (v2-concComment) | `N` | Usage Note: Transitions/Relationships: OBR-25 Valid preceding state (... to N): O, I, S. Succeeding state (N to ...): P, A, R, F, X OBX-11 No OBX seg… | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `Y` | Usage Note: Used only on queries | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `Z` | Usage Note: Used only on queries | nothing | 8 other tables |
@@ -1467,7 +1467,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Transportation Mode<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-transportationMode | 411 other tables |
+| Disagreement | `title` | — | Transportation Mode<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-transportationMode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1497,7 +1497,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Value Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-valueType | 411 other tables |
+| Disagreement | `title` | — | Value Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-valueType | 412 other tables |
 
 **Answered by a committee.**
 
@@ -1520,7 +1520,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Quantity Limited Request<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-quantityLimitedRequest | 411 other tables |
+| Disagreement | `title` | — | Quantity Limited Request<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-quantityLimitedRequest | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1552,8 +1552,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Allergy Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | allergenType | 411 other tables |
-| Disagreement | `title` | — | Allergy Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-allergyType | 411 other tables |
+| Disagreement | `title` | — | Allergy Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | allergenType | 412 other tables |
+| Disagreement | `title` | — | Allergy Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-allergyType | 412 other tables |
 
 **Kept from THO (16).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1582,7 +1582,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Allergy Severity<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-allergySeverity | 411 other tables |
+| Disagreement | `title` | — | Allergy Severity<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-allergySeverity | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1613,7 +1613,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Visit User Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-visitUserCode | 411 other tables |
+| Disagreement | `title` | — | Visit User Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-visitUserCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1651,8 +1651,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `CP` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `EP` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `PR` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Contact Role<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | contactRole2 | 411 other tables |
-| Disagreement | `title` | — | Contact Role<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-contactRole2 | 411 other tables |
+| Disagreement | `title` | — | Contact Role<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | contactRole2 | 412 other tables |
+| Disagreement | `title` | — | Contact Role<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-contactRole2 | 412 other tables |
 
 **Kept from THO (20).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -1671,22 +1671,19 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 <a id="tbl-0133"></a>
 
 #### 0133 — Procedure practitioner identifier code type
-{: .tl-hd .tl-hd-both}
+{: .tl-hd .tl-hd-issue}
 
-<p class="tl-why tl-why-both">Differs from THO · Open register item</p>
+<p class="tl-why tl-why-issue">Open register item</p>
 
-*Route: concept domain only.*
+*Route: retired on a ruling.*
 
-**Differences from THO (2).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
-
-| Difference | Element | Code | This guide publishes | THO has | Also affects |
-|---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">Declared concept domain only. A binding to a domain needs no value set.</span> | http://terminology.hl7.org/CodeSystem/v2-0133 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">Declared concept domain only. A binding to a domain needs no value set.</span> | http://terminology.hl7.org/ValueSet/v2-0133 | 25 other tables |
+- Code system **4.0.0** — Changed: description, status, title.
+- Value set **4.0.0** — Changed: description, status, title.
 
 **Answered by a committee.**
 
 - `esc-0133-contradictory` — Table 0133 says three incompatible things about itself, and THO publishes nine codes for it — *V2 Management, 2026-10-14*<br/><span class="tl-note">Manipulate the markdown description so it jumps out that this is a discontinued code system as of v2.6 that was replaced.</span>
+- `esc-0133-retire` — Retire THO's code system and value set for table 0133 — *Project lead, 2026-12-04*<br/><span class="tl-note">0133 CS and VS get retired.</span>
 
 <a id="tbl-0135"></a>
 
@@ -1704,7 +1701,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Assignment of Benefits<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-assignmentOfBenefits | 411 other tables |
+| Disagreement | `title` | — | Assignment of Benefits<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-assignmentOfBenefits | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1736,7 +1733,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---|---|---|---|---|
 | Disagreement | `compose.include.concept.display` | `N` | No | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `Y` | Yes | — | 3 other tables |
-| Disagreement | `title` | — | Yes/No Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-yes-no-Indicator | 411 other tables |
+| Disagreement | `title` | — | Yes/No Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-yes-no-Indicator | 412 other tables |
 
 <a id="tbl-0137"></a>
 
@@ -1754,7 +1751,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Mail Claim Party<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-mailClaimParty | 411 other tables |
+| Disagreement | `title` | — | Mail Claim Party<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-mailClaimParty | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1785,7 +1782,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Military Service<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-militaryService | 411 other tables |
+| Disagreement | `title` | — | Military Service<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-militaryService | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1815,7 +1812,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Military Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-militaryStatus | 411 other tables |
+| Disagreement | `title` | — | Military Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-militaryStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1845,7 +1842,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Eligibility Source<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eligibilitySource | 411 other tables |
+| Disagreement | `title` | — | Eligibility Source<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eligibilitySource | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1876,7 +1873,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Room Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-roomType | 411 other tables |
+| Disagreement | `title` | — | Room Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-roomType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1907,7 +1904,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Amount Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-amountType | 411 other tables |
+| Disagreement | `title` | — | Amount Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-amountType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1939,7 +1936,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Policy Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-policyType | 411 other tables |
+| Disagreement | `title` | — | Policy Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-policyType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -1970,7 +1967,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Money or Percentage Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-penaltyType | 411 other tables |
+| Disagreement | `title` | — | Money or Percentage Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-penaltyType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2005,7 +2002,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Day Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dayType | 411 other tables |
+| Disagreement | `title` | — | Day Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dayType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2036,7 +2033,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Precertification Patient Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-precertificationPatientType | 411 other tables |
+| Disagreement | `title` | — | Precertification Patient Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-precertificationPatientType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2071,8 +2068,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Accept/Application Acknowledgment Conditions<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | accept-applicationAcknowledgmentConditions | 411 other tables |
-| Disagreement | `title` | — | Accept/Application Acknowledgment Conditions<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-accept-applicationAcknowledgmentConditions | 411 other tables |
+| Disagreement | `title` | — | Accept/Application Acknowledgment Conditions<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | accept-applicationAcknowledgmentConditions | 412 other tables |
+| Disagreement | `title` | — | Accept/Application Acknowledgment Conditions<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-accept-applicationAcknowledgmentConditions | 412 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2097,7 +2094,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Diet Code Specification Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dietType | 411 other tables |
+| Disagreement | `title` | — | Diet Code Specification Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dietType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2132,7 +2129,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Tray Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-trayType | 411 other tables |
+| Disagreement | `title` | — | Tray Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-trayType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2163,8 +2160,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Allow Medication Substitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. V2 Managemen…</span> | allowSubstitution | 411 other tables |
-| Disagreement | `title` | — | Allow Medication Substitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. V2 Managemen…</span> | hl7VS-allowSubstitution | 411 other tables |
+| Disagreement | `title` | — | Allow Medication Substitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. V2 Managemen…</span> | allowSubstitution | 412 other tables |
+| Disagreement | `title` | — | Allow Medication Substitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. V2 Managemen…</span> | hl7VS-allowSubstitution | 412 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2197,8 +2194,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Route of Administration (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | routeOfAdministration | 411 other tables |
-| Disagreement | `title` | — | Route of Administration (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-routeOfAdministration | 411 other tables |
+| Disagreement | `title` | — | Route of Administration (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | routeOfAdministration | 412 other tables |
+| Disagreement | `title` | — | Route of Administration (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-routeOfAdministration | 412 other tables |
 
 **Kept from THO (87).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2232,7 +2229,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Body Site<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-administriveSite | 411 other tables |
+| Disagreement | `title` | — | Body Site<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-administriveSite | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2273,7 +2270,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Administration Device<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-administrationDevice | 411 other tables |
+| Disagreement | `title` | — | Administration Device<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-administrationDevice | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2304,7 +2301,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Administration Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-administrationMethod | 411 other tables |
+| Disagreement | `title` | — | Administration Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-administrationMethod | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2335,7 +2332,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Rx Component Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-rxComponentType | 411 other tables |
+| Disagreement | `title` | — | Rx Component Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-rxComponentType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2366,7 +2363,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Substitution Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-substitutionStatus | 411 other tables |
+| Disagreement | `title` | — | Substitution Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-substitutionStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2397,7 +2394,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Processing Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingPriority | 411 other tables |
+| Disagreement | `title` | — | Processing Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingPriority | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2428,7 +2425,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Reporting Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reportingPriority | 411 other tables |
+| Disagreement | `title` | — | Reporting Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reportingPriority | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2459,7 +2456,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Derived Specimen<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-derivedSpecimen | 411 other tables |
+| Disagreement | `title` | — | Derived Specimen<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-derivedSpecimen | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2498,7 +2495,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Coordination of Benefits<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-coordinationOfBenefits | 411 other tables |
+| Disagreement | `title` | — | Coordination of Benefits<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-coordinationOfBenefits | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2534,8 +2531,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (v2-concComment) | `C` | can be associated with one or more OM4 (specimen) segments a derived quantity and would usually be associated with an OM6 segment | can be associated with one or more OM4 (specimen) segments<p>a derived quantity and would usually be associated with an OM6 segment | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `F` | can be associated with one or more OM4 (specimen) segments See comment for value S | can be associated with one or more OM4 (specimen) segments<p>See comment for value S | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `P` | can be associated with one or more OM4 (specimen) segments See comment for value S | can be associated with one or more OM4 (specimen) segments<p>See comment for value S | 22 other tables |
-| Disagreement | `title` | — | Nature of Service/Test/Observation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | natureOfServiceTestObservation | 411 other tables |
-| Disagreement | `title` | — | Nature of Service/Test/Observation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-natureOfServiceTestObservation | 411 other tables |
+| Disagreement | `title` | — | Nature of Service/Test/Observation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | natureOfServiceTestObservation | 412 other tables |
+| Disagreement | `title` | — | Nature of Service/Test/Observation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-natureOfServiceTestObservation | 412 other tables |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2570,8 +2567,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `OM4` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `OM5` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `OM6` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Master File Identifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | masterFileIdentifierCodes | 411 other tables |
-| Disagreement | `title` | — | Master File Identifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-masterFileIdentifierCode | 411 other tables |
+| Disagreement | `title` | — | Master File Identifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | masterFileIdentifierCodes | 412 other tables |
+| Disagreement | `title` | — | Master File Identifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-masterFileIdentifierCode | 412 other tables |
 
 **Kept from THO (32).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2607,7 +2604,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Confidentiality Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-confidentialityCode | 411 other tables |
+| Disagreement | `title` | — | Confidentiality Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-confidentialityCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2642,7 +2639,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | File-Level Event<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-file-levelEventCode | 411 other tables |
+| Disagreement | `title` | — | File-Level Event<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-file-levelEventCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2677,8 +2674,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Response Level (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | responseLevel | 411 other tables |
-| Disagreement | `title` | — | Response Level (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-responseLevel | 411 other tables |
+| Disagreement | `title` | — | Response Level (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | responseLevel | 412 other tables |
+| Disagreement | `title` | — | Response Level (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-responseLevel | 412 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2712,8 +2709,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `purpose` | — | Underlying Master Code System for V2 table 0180 (Masterfile Action Code) | Underlying Master Code System for V2 table 0180 (Record-level Event Code) | 2 other tables |
-| Disagreement | `title` | — | Masterfile Action<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | masterfileActionCode | 411 other tables |
-| Disagreement | `title` | — | Masterfile Action<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-masterfileActionCode | 411 other tables |
+| Disagreement | `title` | — | Masterfile Action<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | masterfileActionCode | 412 other tables |
+| Disagreement | `title` | — | Masterfile Action<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-masterfileActionCode | 412 other tables |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -2742,7 +2739,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | MFN Record-Level Error Return<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-mfnRecode-levelErrorReturn | 411 other tables |
+| Disagreement | `title` | — | MFN Record-Level Error Return<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-mfnRecode-levelErrorReturn | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2777,7 +2774,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Active/Inactive<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-active-inactive | 411 other tables |
+| Disagreement | `title` | — | Active/Inactive<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-active-inactive | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2808,7 +2805,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Preferred Method of Contact<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-preferredMethodOfContrct | 411 other tables |
+| Disagreement | `title` | — | Preferred Method of Contact<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-preferredMethodOfContrct | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2843,7 +2840,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Provider Billing<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-providerBilling | 411 other tables |
+| Disagreement | `title` | — | Provider Billing<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-providerBilling | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2887,7 +2884,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Ethnic Group<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-ethnicGroup | 411 other tables |
+| Disagreement | `title` | — | Ethnic Group<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-ethnicGroup | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2917,7 +2914,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Address Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-addressType | 411 other tables |
+| Disagreement | `title` | — | Address Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-addressType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2955,7 +2952,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `Application` | retired<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `Audio` | retired<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `Image` | retired<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | deprecated | 30 other tables |
-| Disagreement | `title` | — | Type of Referenced Data<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-typeOfData | 411 other tables |
+| Disagreement | `title` | — | Type of Referenced Data<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-typeOfData | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -2997,7 +2994,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Amount Class<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-amountClass | 411 other tables |
+| Disagreement | `title` | — | Amount Class<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-amountClass | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3036,8 +3033,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `O` | deprecated<br/><span class="tl-note">Not in Chapter 2C. Deprecated but still active, the safer choice; possible Jira J10 to retire it.</span> | active | 30 other tables |
-| Disagreement | `title` | — | Name Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | nameType2 | 411 other tables |
-| Disagreement | `title` | — | Name Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-nameType | 411 other tables |
+| Disagreement | `title` | — | Name Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | nameType2 | 412 other tables |
+| Disagreement | `title` | — | Name Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-nameType | 412 other tables |
 
 **Written differently, saying the same thing (4).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3085,7 +3082,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:status` | `DSM` | active<br/><span class="tl-note">The published letter is not a value of the FHIR concept status property.</span> | N | 25 other tables |
-| Disagreement | `title` | — | Telecommunication Use<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-telecommunicationUseCode | 411 other tables |
+| Disagreement | `title` | — | Telecommunication Use<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-telecommunicationUseCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3118,7 +3115,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Telecommunication Equipment Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-telecommunicationEquipmentType | 411 other tables |
+| Disagreement | `title` | — | Telecommunication Equipment Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-telecommunicationEquipmentType | 412 other tables |
 | Added here | `concept` | `DSM` | Direct Secure Messaging | nothing | 2 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
@@ -3164,7 +3161,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (v2-concComment) | `PPIN` | Class: Insurance Usage Note: Class: Insurance | Class: Insurance | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `XV` | Also referred to as HPID (Health Plan Identifier). Usage Note: The code value ‘XV’ is used in CMS mandated Health Insurance Portability and Accountab… | Also referred to as HPID (Health Plan Identifier). | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `ZANR` | Class: Insurance | ZANR is a dentist ID. | 22 other tables |
-| Disagreement | `title` | — | Identifier Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-identifierType | 411 other tables |
+| Disagreement | `title` | — | Identifier Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-identifierType | 412 other tables |
 
 **Written differently, saying the same thing (31).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3232,7 +3229,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Organizational Name Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-organizationalNameType | 411 other tables |
+| Disagreement | `title` | — | Organizational Name Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-organizationalNameType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3263,7 +3260,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Price Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-priceType | 411 other tables |
+| Disagreement | `title` | — | Price Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-priceType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3293,8 +3290,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Segment Action Code<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | segmentAction | 411 other tables |
-| Disagreement | `title` | — | Segment Action Code<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-segmentActionCode | 411 other tables |
+| Disagreement | `title` | — | Segment Action Code<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | segmentAction | 412 other tables |
+| Disagreement | `title` | — | Segment Action Code<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-segmentActionCode | 412 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3330,8 +3327,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Processing Mode (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | processingMode | 411 other tables |
-| Disagreement | `title` | — | Processing Mode (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingMode | 411 other tables |
+| Disagreement | `title` | — | Processing Mode (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | processingMode | 412 other tables |
+| Disagreement | `title` | — | Processing Mode (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingMode | 412 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3366,7 +3363,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Query Response Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-queryResponseStatus | 411 other tables |
+| Disagreement | `title` | — | Query Response Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-queryResponseStatus | 412 other tables |
 
 **Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3398,8 +3395,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Relational Operator (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | relationalOperator | 411 other tables |
-| Disagreement | `title` | — | Relational Operator (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationalOperator | 411 other tables |
+| Disagreement | `title` | — | Relational Operator (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | relationalOperator | 412 other tables |
+| Disagreement | `title` | — | Relational Operator (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationalOperator | 412 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3431,7 +3428,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Relational Conjunction<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationalConjunction | 411 other tables |
+| Disagreement | `title` | — | Relational Conjunction<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationalConjunction | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3466,7 +3463,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `JIS X 0202` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `UNICODE UTF-16` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `UNICODE UTF-32` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Alternate Character Sets<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-alternateCharacterSets | 411 other tables |
+| Disagreement | `title` | — | Alternate Character Sets<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-alternateCharacterSets | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3504,7 +3501,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Purge Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-purgeStatus | 411 other tables |
+| Disagreement | `title` | — | Purge Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-purgeStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3534,7 +3531,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Special Program<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specialProgramCode | 411 other tables |
+| Disagreement | `title` | — | Special Program<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specialProgramCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3564,8 +3561,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Publicity Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | publicity | 411 other tables |
-| Disagreement | `title` | — | Publicity Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-publicityCode | 411 other tables |
+| Disagreement | `title` | — | Publicity Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | publicity | 412 other tables |
+| Disagreement | `title` | — | Publicity Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-publicityCode | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3593,7 +3590,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Patient Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientStatusCode | 411 other tables |
+| Disagreement | `title` | — | Patient Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientStatusCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3623,7 +3620,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Visit Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-visitPriorityCode | 411 other tables |
+| Disagreement | `title` | — | Visit Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-visitPriorityCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3653,8 +3650,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Living Arrangement (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | livingArrangement | 411 other tables |
-| Disagreement | `title` | — | Living Arrangement (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-livingArrangement | 411 other tables |
+| Disagreement | `title` | — | Living Arrangement (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | livingArrangement | 412 other tables |
+| Disagreement | `title` | — | Living Arrangement (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-livingArrangement | 412 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3689,8 +3686,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `CB` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `D` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `WU` | deprecated<br/><span class="tl-note">Not in Chapter 2C. V2 Management ruled (2026-12-04) that the general rule applies: THO active -> deprecated (still active); THO deprecated -> retired…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Living Dependency<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | livingDependency2 | 411 other tables |
-| Disagreement | `title` | — | Living Dependency<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-livingDependency | 411 other tables |
+| Disagreement | `title` | — | Living Dependency<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | livingDependency2 | 412 other tables |
+| Disagreement | `title` | — | Living Dependency<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-livingDependency | 412 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3725,7 +3722,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Transport Arranged<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-transportArranged | 411 other tables |
+| Disagreement | `title` | — | Transport Arranged<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-transportArranged | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3755,7 +3752,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Escort Required<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-escortRequired | 411 other tables |
+| Disagreement | `title` | — | Escort Required<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-escortRequired | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3784,7 +3781,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Manufacturers of Vaccines (MVX)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | PHVS_ManufacturersOfVaccinesMVX_CDC_NIP | 411 other tables |
+| Disagreement | `title` | — | Manufacturers of Vaccines (MVX)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | PHVS_ManufacturersOfVaccinesMVX_CDC_NIP | 412 other tables |
 
 **Kept from THO (1).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -3818,7 +3815,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Diagnosis Classification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-diagnosisClassification | 411 other tables |
+| Disagreement | `title` | — | Diagnosis Classification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-diagnosisClassification | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3849,7 +3846,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Procedure Functional Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-procedureFunctionalType | 411 other tables |
+| Disagreement | `title` | — | Procedure Functional Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-procedureFunctionalType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3880,7 +3877,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Student Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-studentStatus | 411 other tables |
+| Disagreement | `title` | — | Student Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-studentStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3910,7 +3907,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Insurance Company Contact Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-insuranceCompanyContactReason | 411 other tables |
+| Disagreement | `title` | — | Insurance Company Contact Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-insuranceCompanyContactReason | 412 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3941,7 +3938,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Report Timing<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reportTiming | 411 other tables |
+| Disagreement | `title` | — | Report Timing<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reportTiming | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -3971,7 +3968,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Report Source<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reportSource | 411 other tables |
+| Disagreement | `title` | — | Report Source<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reportSource | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4001,7 +3998,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Event Reported to<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventReportedTo | 411 other tables |
+| Disagreement | `title` | — | Event Reported to<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventReportedTo | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4031,7 +4028,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Event Qualification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventQualification | 411 other tables |
+| Disagreement | `title` | — | Event Qualification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventQualification | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4061,7 +4058,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Event Seriousness<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventSeriousness | 411 other tables |
+| Disagreement | `title` | — | Event Seriousness<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventSeriousness | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4092,7 +4089,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Event Expected<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventExpected | 411 other tables |
+| Disagreement | `title` | — | Event Expected<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventExpected | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4123,7 +4120,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Event Consequence<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventConsequence | 411 other tables |
+| Disagreement | `title` | — | Event Consequence<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventConsequence | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4153,7 +4150,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Patient Outcome<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientOutcome | 411 other tables |
+| Disagreement | `title` | — | Patient Outcome<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientOutcome | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4183,8 +4180,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Primary Observer's Qualification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | primaryObserverQualification | 411 other tables |
-| Disagreement | `title` | — | Primary Observer's Qualification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-primaryObserver'sQualification | 411 other tables |
+| Disagreement | `title` | — | Primary Observer's Qualification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | primaryObserverQualification | 412 other tables |
+| Disagreement | `title` | — | Primary Observer's Qualification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-primaryObserver'sQualification | 412 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -4212,7 +4209,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Identity May Be Divulged<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-identityMayBeDivulged | 411 other tables |
+| Disagreement | `title` | — | Identity May Be Divulged<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-identityMayBeDivulged | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4243,7 +4240,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Status of Evaluation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-startOfEvaluation | 411 other tables |
+| Disagreement | `title` | — | Status of Evaluation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-startOfEvaluation | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4277,7 +4274,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Product Source<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-productSource | 411 other tables |
+| Disagreement | `title` | — | Product Source<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-productSource | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4307,7 +4304,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Relatedness Assessment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relatednessAssessment | 411 other tables |
+| Disagreement | `title` | — | Relatedness Assessment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relatednessAssessment | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4337,7 +4334,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Action Taken in Response to the Event<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-actionTakenInResponseToTheEvent | 411 other tables |
+| Disagreement | `title` | — | Action Taken in Response to the Event<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-actionTakenInResponseToTheEvent | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4367,7 +4364,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Causality Observations<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-causalityObservations | 411 other tables |
+| Disagreement | `title` | — | Causality Observations<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-causalityObservations | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4397,7 +4394,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Indirect Exposure Mechanism<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-indirectExposureMechanism | 411 other tables |
+| Disagreement | `title` | — | Indirect Exposure Mechanism<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-indirectExposureMechanism | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4427,7 +4424,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Kind of Quantity<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-kindOfQuantity | 411 other tables |
+| Disagreement | `title` | — | Kind of Quantity<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-kindOfQuantity | 412 other tables |
 | Added here | `concept.property` (v2-concComment) | `ACT` | Usage Note: Adopted from the IUPAC Silver Book 1995” to the code | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `ARB` | Usage Note: Adopted from the IUPAC Silver Book 1995” to the code | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `CACT` | Usage Note: Adopted from the IUPAC Silver Book 1995” to the code | nothing | 8 other tables |
@@ -4538,7 +4535,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property` (v2-concComment) | `*` | Used for blood products. Usage Note: Deprecated March 2016; use code LU instead. | Used for blood products. | 22 other tables |
-| Disagreement | `title` | — | Duration Categories<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-durationCategories | 411 other tables |
+| Disagreement | `title` | — | Duration Categories<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-durationCategories | 412 other tables |
 | Added here | `concept.property` (v2-concComment) | `LU` | Usage Note: In a master file update for blood products, no specific duration value can be specified (see OM1-43 “Point Versus Interval” field definit… | nothing | 8 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
@@ -4574,7 +4571,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Time Delay Post Challenge<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-timeDelayPostChallenge | 411 other tables |
+| Disagreement | `title` | — | Time Delay Post Challenge<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-timeDelayPostChallenge | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4604,7 +4601,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Nature of Challenge<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-natureOfChallenge | 411 other tables |
+| Disagreement | `title` | — | Nature of Challenge<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-natureOfChallenge | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4634,7 +4631,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Relationship Modifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationshipModifier | 411 other tables |
+| Disagreement | `title` | — | Relationship Modifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationshipModifier | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4664,7 +4661,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Patient Location Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientLocationType | 411 other tables |
+| Disagreement | `title` | — | Patient Location Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientLocationType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4694,7 +4691,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Location Equipment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-locationEquipment | 411 other tables |
+| Disagreement | `title` | — | Location Equipment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-locationEquipment | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4724,7 +4721,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Privacy Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-privacyLevel | 411 other tables |
+| Disagreement | `title` | — | Privacy Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-privacyLevel | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4754,7 +4751,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Level of Care<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-levelOfCare | 411 other tables |
+| Disagreement | `title` | — | Level of Care<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-levelOfCare | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4784,7 +4781,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Specialty Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specialtyType | 411 other tables |
+| Disagreement | `title` | — | Specialty Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specialtyType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4814,7 +4811,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Days of the Week<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-daysOfTheWeek | 411 other tables |
+| Disagreement | `title` | — | Days of the Week<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-daysOfTheWeek | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4844,7 +4841,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Override<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-override | 411 other tables |
+| Disagreement | `title` | — | Override<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-override | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4874,7 +4871,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Charge on Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-chargeOnIndicator | 411 other tables |
+| Disagreement | `title` | — | Charge on Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-chargeOnIndicator | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4904,7 +4901,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Document Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reportTypeCode | 411 other tables |
+| Disagreement | `title` | — | Document Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reportTypeCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4938,7 +4935,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Document Completion Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-documentCompletionStatus | 411 other tables |
+| Disagreement | `title` | — | Document Completion Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-documentCompletionStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -4975,8 +4972,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `RE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `UC` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `VR` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. Jira J14 to review for retirement.</span> | active | 30 other tables |
-| Disagreement | `title` | — | Document Confidentiality Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | documentConfidentialityStatus2 | 411 other tables |
-| Disagreement | `title` | — | Document Confidentiality Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-documentConfidentialityStatus | 411 other tables |
+| Disagreement | `title` | — | Document Confidentiality Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | documentConfidentialityStatus2 | 412 other tables |
+| Disagreement | `title` | — | Document Confidentiality Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-documentConfidentialityStatus | 412 other tables |
 
 **Kept from THO (9).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5010,7 +5007,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Document Availability Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-documentAvailabilityStatus | 411 other tables |
+| Disagreement | `title` | — | Document Availability Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-documentAvailabilityStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5041,7 +5038,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Document Storage Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-documentStorageStatus | 411 other tables |
+| Disagreement | `title` | — | Document Storage Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-documentStorageStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5072,7 +5069,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Appointment Reason Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-appointmentReasonCodes | 411 other tables |
+| Disagreement | `title` | — | Appointment Reason Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-appointmentReasonCodes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5105,7 +5102,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `COMPLETE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `NORMAL` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `TENTATIVE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Appointment Type Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-appointmentTypeCodes | 411 other tables |
+| Disagreement | `title` | — | Appointment Type Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-appointmentTypeCodes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5166,7 +5163,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `PENDING` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `STARTED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `WAITLIST` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Filler Status Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-fillerStatusCodes | 411 other tables |
+| Disagreement | `title` | — | Filler Status Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-fillerStatusCodes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5209,8 +5206,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `NO` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `NOTIFY` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `YES` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Allow Resource Substitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. V2 Managemen…</span> | allowSubstitution | 411 other tables |
-| Disagreement | `title` | — | Allow Resource Substitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. V2 Managemen…</span> | hl7VS-allowSubstitutionCodes | 411 other tables |
+| Disagreement | `title` | — | Allow Resource Substitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. V2 Managemen…</span> | allowSubstitution | 412 other tables |
+| Disagreement | `title` | — | Allow Resource Substitution<br/><span class="tl-note">Chapter 2C titles the code systems of 0161 and 0279 both allowSubstitution, and disambiguates the value sets only by a trailing 'Codes'. V2 Managemen…</span> | hl7VS-allowSubstitutionCodes | 412 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5245,7 +5242,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Referral Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralPriority | 411 other tables |
+| Disagreement | `title` | — | Referral Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralPriority | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5281,7 +5278,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `PSY` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `RAD` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `SKN` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Referral Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralType | 411 other tables |
+| Disagreement | `title` | — | Referral Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5320,7 +5317,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Referral Disposition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralDisposition | 411 other tables |
+| Disagreement | `title` | — | Referral Disposition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralDisposition | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5350,7 +5347,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Referral Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralStatus | 411 other tables |
+| Disagreement | `title` | — | Referral Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5380,7 +5377,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Referral Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralCategory | 411 other tables |
+| Disagreement | `title` | — | Referral Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralCategory | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5410,7 +5407,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Provider Role<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-providerRole | 411 other tables |
+| Disagreement | `title` | — | Provider Role<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-providerRole | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5448,8 +5445,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Problem/Goal Action<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | problem-goalAction | 411 other tables |
-| Disagreement | `title` | — | Problem/Goal Action<br/><span class="tl-note">Chapter 2C titles the value sets of 0065 and 0287 both hl7VS-actionCode. Renamed to match the code system's title (accepted by V2 Management, 2026-12…</span> | hl7VS-actionCode | 411 other tables |
+| Disagreement | `title` | — | Problem/Goal Action<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | problem-goalAction | 412 other tables |
+| Disagreement | `title` | — | Problem/Goal Action<br/><span class="tl-note">Chapter 2C titles the value sets of 0065 and 0287 both hl7VS-actionCode. Renamed to match the code system's title (accepted by V2 Management, 2026-12…</span> | hl7VS-actionCode | 412 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5509,7 +5506,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
-| Disagreement | `title` | — | Subtype of Referenced Data<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-subtypeOfReferencedData | 411 other tables |
+| Disagreement | `title` | — | Subtype of Referenced Data<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-subtypeOfReferencedData | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5546,7 +5543,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Vaccines Administered (CVX)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | PHVS_VaccinesAdministeredCVX_CDC_NIP | 411 other tables |
+| Disagreement | `title` | — | Vaccines Administered (CVX)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | PHVS_VaccinesAdministeredCVX_CDC_NIP | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -5599,7 +5596,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `THU` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `TUE` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `WED` | deprecated<br/><span class="tl-note">Upper-case copy of a code Chapter 2C prints in mixed case; not in Chapter 2C. Deprecated; a Jira ticket will review it for retirement, or setting cas…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Time Selection Criteria Parameter Class Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-timeSelectionCriteriaParameterClassCodes | 411 other tables |
+| Disagreement | `title` | — | Time Selection Criteria Parameter Class Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-timeSelectionCriteriaParameterClassCodes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5639,7 +5636,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | CP Range Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-rangeType | 411 other tables |
+| Disagreement | `title` | — | CP Range Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-rangeType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5673,7 +5670,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Encoding<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-encoding | 411 other tables |
+| Disagreement | `title` | — | Encoding<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-encoding | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5707,7 +5704,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---|---|---|---|---|
 | Disagreement | `concept.definition` | `Random` | Usually a base64 encoded string of random bits. Note: Random IDs are typically used for instance identifiers, rather than an identifier of an Assigni… | Usually a base64 encoded string of random bits.<p>Note: Random IDs are typically used for instance identifiers, rather than an identifier of an Assig… | 4 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `Random` | Usually a base64 encoded string of random bits. Retained for backward compatibility only as of v2.7; equivalent to a locally defined entity identifie… | Usually a base64 encoded string of random bits.Retained for backward compatibility only as of v2.7; equivalent to a locally defined entity identifier… | 22 other tables |
-| Disagreement | `title` | — | Universal ID Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-universalIdType | 411 other tables |
+| Disagreement | `title` | — | Universal ID Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-universalIdType | 412 other tables |
 
 **Written differently, saying the same thing (8).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5747,7 +5744,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Person Location Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-personLocationType | 411 other tables |
+| Disagreement | `title` | — | Person Location Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-personLocationType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5778,7 +5775,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Coverage Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-coverageType | 411 other tables |
+| Disagreement | `title` | — | Coverage Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-coverageType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5808,7 +5805,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Job Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-jobStatus | 411 other tables |
+| Disagreement | `title` | — | Job Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-jobStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5839,7 +5836,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Living Will<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-livingWill | 411 other tables |
+| Disagreement | `title` | — | Living Will<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-livingWill | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5877,7 +5874,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Organ Donor<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-organDonor | 411 other tables |
+| Disagreement | `title` | — | Organ Donor<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-organDonor | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5907,7 +5904,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Annotations<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-annotations | 411 other tables |
+| Disagreement | `title` | — | Annotations<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-annotations | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5937,7 +5934,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Dispense Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dispenseMethod | 411 other tables |
+| Disagreement | `title` | — | Dispense Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dispenseMethod | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5967,7 +5964,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Completion Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-completionStatus | 411 other tables |
+| Disagreement | `title` | — | Completion Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-completionStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -5997,7 +5994,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Location Characteristic<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-locationCharacteristicId | 411 other tables |
+| Disagreement | `title` | — | Location Characteristic<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-locationCharacteristicId | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6031,7 +6028,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Location Relationship<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-locationRelationshipId | 411 other tables |
+| Disagreement | `title` | — | Location Relationship<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-locationRelationshipId | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6065,7 +6062,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Visit Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-visitIndicator | 411 other tables |
+| Disagreement | `title` | — | Visit Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-visitIndicator | 412 other tables |
 | Added here | `concept.property` (v2-concComment) | `A` | Usage Note: default | nothing | 8 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
@@ -6106,7 +6103,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Quantity Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-quantityMethod | 411 other tables |
+| Disagreement | `title` | — | Quantity Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-quantityMethod | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6136,7 +6133,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Marketing Basis<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-marketingBasis | 411 other tables |
+| Disagreement | `title` | — | Marketing Basis<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-marketingBasis | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6166,7 +6163,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Facility Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-facilityType | 411 other tables |
+| Disagreement | `title` | — | Facility Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-facilityType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6196,8 +6193,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Network Source Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | sourceType | 411 other tables |
-| Disagreement | `title` | — | Network Source Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-networkSourceType | 411 other tables |
+| Disagreement | `title` | — | Network Source Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | sourceType | 412 other tables |
+| Disagreement | `title` | — | Network Source Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-networkSourceType | 412 other tables |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6225,8 +6222,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Disabled Person Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | disabilityInformationRelationship | 411 other tables |
-| Disagreement | `title` | — | Disabled Person Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-disabledPerson | 411 other tables |
+| Disagreement | `title` | — | Disabled Person Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | disabilityInformationRelationship | 412 other tables |
+| Disagreement | `title` | — | Disabled Person Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-disabledPerson | 412 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6255,7 +6252,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Repeat Pattern<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-repeatPattern | 411 other tables |
+| Disagreement | `title` | — | Repeat Pattern<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-repeatPattern | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6294,7 +6291,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Referral Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralReason | 411 other tables |
+| Disagreement | `title` | — | Referral Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-referralReason | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6324,7 +6321,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Certification Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-certificationStatus | 411 other tables |
+| Disagreement | `title` | — | Certification Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-certificationStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6365,7 +6362,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `compose.include.concept.display` | `TAX` | Tax ID number | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `TRL` | Training license number | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `UPIN` | Unique physician ID no. | — | 3 other tables |
-| Disagreement | `title` | — | Practitioner ID Number Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-practitionerIdNumberType | 411 other tables |
+| Disagreement | `title` | — | Practitioner ID Number Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-practitionerIdNumberType | 412 other tables |
 
 <a id="tbl-0339"></a>
 
@@ -6383,8 +6380,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Advanced Beneficiary Notice Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | advancedBeneficiaryNotice | 411 other tables |
-| Disagreement | `title` | — | Advanced Beneficiary Notice Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-advancedBeneficiaryNoticeCode | 411 other tables |
+| Disagreement | `title` | — | Advanced Beneficiary Notice Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | advancedBeneficiaryNotice | 412 other tables |
+| Disagreement | `title` | — | Advanced Beneficiary Notice Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-advancedBeneficiaryNoticeCode | 412 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6427,8 +6424,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Patient's Relationship to Insured<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | patientsRelationshipToInsured | 411 other tables |
-| Disagreement | `title` | — | Patient's Relationship to Insured<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patient’sRelationshipToInsured | 411 other tables |
+| Disagreement | `title` | — | Patient's Relationship to Insured<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | patientsRelationshipToInsured | 412 other tables |
+| Disagreement | `title` | — | Patient's Relationship to Insured<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patient’sRelationshipToInsured | 412 other tables |
 
 **Kept from THO (29).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6452,7 +6449,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">THO's v2-notAllCodes-0347 is wrong and is being retired under UP-901. This guide creates a new ValueSet/v2-0347 whose content logical definition is a…</span> | http://terminology.hl7.org/ValueSet/v2-notAllCodes-0347 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">THO's v2-notAllCodes-0347 is wrong and is being retired under UP-901. This guide creates a new ValueSet/v2-0347 whose content logical definition is a…</span> | http://terminology.hl7.org/ValueSet/v2-notAllCodes-0347 | 23 other tables |
 
 **Answered by a committee.**
 
@@ -6478,7 +6475,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Occurrence Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-occurrenceCode | 411 other tables |
+| Disagreement | `title` | — | Occurrence Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-occurrenceCode | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6514,7 +6511,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Occurrence Span<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-occurrenceSpan | 411 other tables |
+| Disagreement | `title` | — | Occurrence Span<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-occurrenceSpan | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6550,7 +6547,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | CWE Statuses<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cweStatuses | 411 other tables |
+| Disagreement | `title` | — | CWE Statuses<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cweStatuses | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6581,7 +6578,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.display` | `ADT_A30` | A30 | A30, A34, A35, A36, A46, A47, A48, A49 | 14 other tables |
-| Disagreement | `title` | — | Message Structure<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-messageStructure | 411 other tables |
+| Disagreement | `title` | — | Message Structure<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-messageStructure | 412 other tables |
 
 **Written differently, saying the same thing (17).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6638,7 +6635,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Primary Key Value Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-primaryKeyValueType | 411 other tables |
+| Disagreement | `title` | — | Primary Key Value Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-primaryKeyValueType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6669,7 +6666,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Alternate Character Set Handling Scheme<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-alternateCharacterSetHandlingScheme | 411 other tables |
+| Disagreement | `title` | — | Alternate Character Set Handling Scheme<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-alternateCharacterSetHandlingScheme | 412 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6701,7 +6698,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Message Error Condition Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-messageErrorConditionCodes | 411 other tables |
+| Disagreement | `title` | — | Message Error Condition Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-messageErrorConditionCodes | 412 other tables |
 
 **Written differently, saying the same thing (6).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6746,7 +6743,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `2 ...` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. "2 ..." is a candidate for retirem…</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `2 and higher` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active. "2 ..." is a candidate for retirem…</span> | active | 30 other tables |
-| Disagreement | `title` | — | Diagnosis Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-diagnosisPriority | 411 other tables |
+| Disagreement | `title` | — | Diagnosis Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-diagnosisPriority | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6786,8 +6783,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Degree/License/Certificate<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | degreeLicenseCertificate | 411 other tables |
-| Disagreement | `title` | — | Degree/License/Certificate<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-degreeLicenseCertificate | 411 other tables |
+| Disagreement | `title` | — | Degree/License/Certificate<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | degreeLicenseCertificate | 412 other tables |
+| Disagreement | `title` | — | Degree/License/Certificate<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-degreeLicenseCertificate | 412 other tables |
 
 **Kept from THO (61).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6811,7 +6808,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Comment Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-commentType | 411 other tables |
+| Disagreement | `title` | — | Comment Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-commentType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6845,7 +6842,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
-| Disagreement | `title` | — | Equipment State<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-equipmentState | 411 other tables |
+| Disagreement | `title` | — | Equipment State<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-equipmentState | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6885,8 +6882,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
-| Disagreement | `title` | — | Local/Remote Control State (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | local-remoteControlState | 411 other tables |
-| Disagreement | `title` | — | Local/Remote Control State (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-local-remoteControlState | 411 other tables |
+| Disagreement | `title` | — | Local/Remote Control State (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | local-remoteControlState | 412 other tables |
+| Disagreement | `title` | — | Local/Remote Control State (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-local-remoteControlState | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -6925,7 +6922,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
-| Disagreement | `title` | — | Alert Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-alertLevel | 411 other tables |
+| Disagreement | `title` | — | Alert Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-alertLevel | 412 other tables |
 
 **Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6964,7 +6961,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Remote Control Command<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-remoteControlCommand | 411 other tables |
+| Disagreement | `title` | — | Remote Control Command<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-remoteControlCommand | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -6995,7 +6992,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Specimen Role (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenRole | 411 other tables |
+| Disagreement | `title` | — | Specimen Role (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenRole | 412 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7024,7 +7021,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Container Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-containerStatus | 411 other tables |
+| Disagreement | `title` | — | Container Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-containerStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7048,8 +7045,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Additive/Preservative<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | additivePreservative | 411 other tables |
-| Disagreement | `title` | — | Additive/Preservative<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-additivePreservative | 411 other tables |
+| Disagreement | `title` | — | Additive/Preservative<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | additivePreservative | 412 other tables |
+| Disagreement | `title` | — | Additive/Preservative<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-additivePreservative | 412 other tables |
 
 **Kept from THO (114).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7074,7 +7071,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Specimen Component<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenComponent | 411 other tables |
+| Disagreement | `title` | — | Specimen Component<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenComponent | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7104,7 +7101,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Treatment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-treatment | 411 other tables |
+| Disagreement | `title` | — | Treatment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-treatment | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7134,7 +7131,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | System Induced Contaminants<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-systemInducedContaminants | 411 other tables |
+| Disagreement | `title` | — | System Induced Contaminants<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-systemInducedContaminants | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7164,7 +7161,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Artificial Blood<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-artificialBlood | 411 other tables |
+| Disagreement | `title` | — | Artificial Blood<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-artificialBlood | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7194,8 +7191,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Special Handling Considerations<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | specialHandling | 411 other tables |
-| Disagreement | `title` | — | Special Handling Considerations<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specialHandlingConsiderations | 411 other tables |
+| Disagreement | `title` | — | Special Handling Considerations<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | specialHandling | 412 other tables |
+| Disagreement | `title` | — | Special Handling Considerations<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specialHandlingConsiderations | 412 other tables |
 
 **Kept from THO (34).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7224,8 +7221,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Other Environmental Factors<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | environmentalFactors | 411 other tables |
-| Disagreement | `title` | — | Other Environmental Factors<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-otherEnvironmentalFactors | 411 other tables |
+| Disagreement | `title` | — | Other Environmental Factors<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | environmentalFactors | 412 other tables |
+| Disagreement | `title` | — | Other Environmental Factors<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-otherEnvironmentalFactors | 412 other tables |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7253,7 +7250,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Substance Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-substanceStatus | 411 other tables |
+| Disagreement | `title` | — | Substance Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-substanceStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7283,7 +7280,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Substance Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-substanceType | 411 other tables |
+| Disagreement | `title` | — | Substance Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-substanceType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7314,7 +7311,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Command Response<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-commandResponse | 411 other tables |
+| Disagreement | `title` | — | Command Response<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-commandResponse | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7345,7 +7342,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Processing Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingType | 411 other tables |
+| Disagreement | `title` | — | Processing Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7375,7 +7372,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Analyte Repeat Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-analyteRepeatStatus | 411 other tables |
+| Disagreement | `title` | — | Analyte Repeat Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-analyteRepeatStatus | 412 other tables |
 
 **Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7439,7 +7436,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:status (ruling)` | `RXEG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `RXOG` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `etc` | retired<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | deprecated | 30 other tables |
-| Disagreement | `title` | — | Segment Group<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-segmentGroup | 411 other tables |
+| Disagreement | `title` | — | Segment Group<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-segmentGroup | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7473,7 +7470,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Match Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-matchReason | 411 other tables |
+| Disagreement | `title` | — | Match Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-matchReason | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7511,7 +7508,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Match Algorithms<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-matchAlgorithms | 411 other tables |
+| Disagreement | `title` | — | Match Algorithms<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-matchAlgorithms | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7541,8 +7538,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Response Modality (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | responseModality | 411 other tables |
-| Disagreement | `title` | — | Response Modality (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-responseModality | 411 other tables |
+| Disagreement | `title` | — | Response Modality (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | responseModality | 412 other tables |
+| Disagreement | `title` | — | Response Modality (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-responseModality | 412 other tables |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7574,8 +7571,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Modify Indicator (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | modifyIndicator | 411 other tables |
-| Disagreement | `title` | — | Modify Indicator (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-modifyIndicator | 411 other tables |
+| Disagreement | `title` | — | Modify Indicator (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | modifyIndicator | 412 other tables |
+| Disagreement | `title` | — | Modify Indicator (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-modifyIndicator | 412 other tables |
 
 **Kept from THO (2).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7663,7 +7660,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:v2-table-deprecated` | `OPS2014` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
 | Disagreement | `concept.property:v2-table-deprecated` | `OPS2015` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
 | Disagreement | `concept.property:v2-table-deprecated` | `OPS2016` | —<br/><span class="tl-note">Chapter 2C lists it as current (flag N). Active; THO's deprecation in 2.9 looks like a bulk conversion of N codes and is removed.</span> | 2.9 | 1 other table |
-| Disagreement | `title` | — | Coding System<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-codingSystem | 411 other tables |
+| Disagreement | `title` | — | Coding System<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-codingSystem | 412 other tables |
 | Added here | `concept` | `ALPHAID2017` | German Alpha-ID v2017 | nothing | 2 other tables |
 | Added here | `concept` | `ALPHAID2018` | German Alpha-ID v2018 | nothing | 2 other tables |
 | Added here | `concept` | `ALPHAID2019` | German Alpha-ID v2019 | nothing | 2 other tables |
@@ -7796,8 +7793,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Sequencing (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | sequencing | 411 other tables |
-| Disagreement | `title` | — | Sequencing (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sequencing | 411 other tables |
+| Disagreement | `title` | — | Sequencing (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | sequencing | 412 other tables |
+| Disagreement | `title` | — | Sequencing (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sequencing | 412 other tables |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -7829,7 +7826,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Continuation Style<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-continuationStyleCode | 411 other tables |
+| Disagreement | `title` | — | Continuation Style<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-continuationStyleCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7856,7 +7853,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The correct value set for table 0399 already exists in THO, ValueSet/v2-notAllCodes-0399. It is the one to use; this guide creates nothing for the ta…</span> | http://terminology.hl7.org/ValueSet/v2-notAllCodes-0399 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The correct value set for table 0399 already exists in THO, ValueSet/v2-notAllCodes-0399. It is the one to use; this guide creates nothing for the ta…</span> | http://terminology.hl7.org/ValueSet/v2-notAllCodes-0399 | 23 other tables |
 
 **Answered by a committee.**
 
@@ -7878,7 +7875,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Government Reimbursement Program<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-governmentReimbursementProgram | 411 other tables |
+| Disagreement | `title` | — | Government Reimbursement Program<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-governmentReimbursementProgram | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7908,7 +7905,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | School Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-schoolType | 411 other tables |
+| Disagreement | `title` | — | School Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-schoolType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7938,7 +7935,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Language Ability<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-languageAbility | 411 other tables |
+| Disagreement | `title` | — | Language Ability<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-languageAbility | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7968,7 +7965,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Language Proficiency<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-languageProficiency | 411 other tables |
+| Disagreement | `title` | — | Language Proficiency<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-languageProficiency | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -7998,8 +7995,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Participant Organization Unit Type<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Participant Organization Unit…</span> | organizationUnitType | 411 other tables |
-| Disagreement | `title` | — | Participant Organization Unit Type<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Participant Organization Unit…</span> | hl7VS-organizationUnitType | 411 other tables |
+| Disagreement | `title` | — | Participant Organization Unit Type<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Participant Organization Unit…</span> | organizationUnitType | 412 other tables |
+| Disagreement | `title` | — | Participant Organization Unit Type<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Participant Organization Unit…</span> | hl7VS-organizationUnitType | 412 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8033,7 +8030,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Application Change Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-applicationChangeType | 411 other tables |
+| Disagreement | `title` | — | Application Change Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-applicationChangeType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8076,7 +8073,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | DRG Transfer Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgTransferType | 411 other tables |
+| Disagreement | `title` | — | DRG Transfer Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgTransferType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8110,7 +8107,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Procedure DRG Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-procedureDrgType | 411 other tables |
+| Disagreement | `title` | — | Procedure DRG Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-procedureDrgType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8140,7 +8137,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Tissue Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-tissueTypeCode | 411 other tables |
+| Disagreement | `title` | — | Tissue Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-tissueTypeCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8172,7 +8169,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:inactive` | `…` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `…` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
-| Disagreement | `title` | — | Procedure Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-procedurePriority | 411 other tables |
+| Disagreement | `title` | — | Procedure Priority<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-procedurePriority | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8213,7 +8210,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Severity of Illness<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-severityOfIllnessCode | 411 other tables |
+| Disagreement | `title` | — | Severity of Illness<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-severityOfIllnessCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8243,8 +8240,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Triage Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | triageType | 411 other tables |
-| Disagreement | `title` | — | Triage Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-triageCode | 411 other tables |
+| Disagreement | `title` | — | Triage Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | triageType | 412 other tables |
+| Disagreement | `title` | — | Triage Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-triageCode | 412 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8272,7 +8269,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Case Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-caseCategoryCode | 411 other tables |
+| Disagreement | `title` | — | Case Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-caseCategoryCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8302,7 +8299,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Gestation Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-gestationCategoryCode | 411 other tables |
+| Disagreement | `title` | — | Gestation Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-gestationCategoryCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8333,7 +8330,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Newborn Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-newbornCode | 411 other tables |
+| Disagreement | `title` | — | Newborn Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-newbornCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8368,7 +8365,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Blood Product<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodProductCode | 411 other tables |
+| Disagreement | `title` | — | Blood Product<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodProductCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8398,7 +8395,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Risk Management Incident<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-riskManagementIncidentCode | 411 other tables |
+| Disagreement | `title` | — | Risk Management Incident<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-riskManagementIncidentCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8428,7 +8425,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Incident Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-incidentTypeCode | 411 other tables |
+| Disagreement | `title` | — | Incident Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-incidentTypeCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8458,7 +8455,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Production Class<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-productionClassCode | 411 other tables |
+| Disagreement | `title` | — | Production Class<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-productionClassCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8488,8 +8485,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Mode of Arrival<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | arrivalMode | 411 other tables |
-| Disagreement | `title` | — | Mode of Arrival<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-modeOfArrivalCode | 411 other tables |
+| Disagreement | `title` | — | Mode of Arrival<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | arrivalMode | 412 other tables |
+| Disagreement | `title` | — | Mode of Arrival<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-modeOfArrivalCode | 412 other tables |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8518,8 +8515,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Recreational Drug Use<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | recreationalDrugType | 411 other tables |
-| Disagreement | `title` | — | Recreational Drug Use<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-recreationalDrugUseCode | 411 other tables |
+| Disagreement | `title` | — | Recreational Drug Use<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | recreationalDrugType | 412 other tables |
+| Disagreement | `title` | — | Recreational Drug Use<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-recreationalDrugUseCode | 412 other tables |
 
 **Kept from THO (14).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8548,7 +8545,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Admission Level of Care<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-admissionLevelOfCareCode | 411 other tables |
+| Disagreement | `title` | — | Admission Level of Care<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-admissionLevelOfCareCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8579,8 +8576,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Precaution Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | precaution | 411 other tables |
-| Disagreement | `title` | — | Precaution Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-precautionCode | 411 other tables |
+| Disagreement | `title` | — | Precaution Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | precaution | 412 other tables |
+| Disagreement | `title` | — | Precaution Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-precautionCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8615,7 +8612,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Patient Condition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientConditionCode | 411 other tables |
+| Disagreement | `title` | — | Patient Condition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientConditionCode | 412 other tables |
 
 **Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8648,7 +8645,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Advance Directive<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-advanceDirectiveCode | 411 other tables |
+| Disagreement | `title` | — | Advance Directive<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-advanceDirectiveCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8678,7 +8675,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Sensitivity to Causative Agent<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sensitivityToCausativeAgentCode | 411 other tables |
+| Disagreement | `title` | — | Sensitivity to Causative Agent<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sensitivityToCausativeAgentCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8709,8 +8706,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Allergy Alert Device<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | alertDevice | 411 other tables |
-| Disagreement | `title` | — | Allergy Alert Device<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-alertDeviceCode | 411 other tables |
+| Disagreement | `title` | — | Allergy Alert Device<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | alertDevice | 412 other tables |
+| Disagreement | `title` | — | Allergy Alert Device<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-alertDeviceCode | 412 other tables |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8739,7 +8736,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Allergy Clinical Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-allergyClinicalStatus | 411 other tables |
+| Disagreement | `title` | — | Allergy Clinical Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-allergyClinicalStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8783,7 +8780,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (status) | `TN` | deprecated | active | 25 other tables |
 | Disagreement | `concept.property` (status) | `TQ` | deprecated | active | 25 other tables |
 | Disagreement | `concept.property` (status) | `TS` | deprecated | active | 25 other tables |
-| Disagreement | `title` | — | Data Types<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dataTypes | 411 other tables |
+| Disagreement | `title` | — | Data Types<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dataTypes | 412 other tables |
 
 **Written differently, saying the same thing (6).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8828,7 +8825,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Immunization Registry Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-immunizationRegistryStatus | 411 other tables |
+| Disagreement | `title` | — | Immunization Registry Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-immunizationRegistryStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8858,7 +8855,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Location Service Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-locationServiceCode | 411 other tables |
+| Disagreement | `title` | — | Location Service Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-locationServiceCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8892,8 +8889,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Provider Involvement Role<br/><span class="tl-note">Chapter 2C names 0286 and 0443 both Provider Role, with the same titles. 0443 describes functional involvement with an activity, so it is renamed; 02…</span> | providerRole | 411 other tables |
-| Disagreement | `title` | — | Provider Involvement Role<br/><span class="tl-note">Chapter 2C names 0286 and 0443 both Provider Role, with the same titles. 0443 describes functional involvement with an activity, so it is renamed; 02…</span> | hl7VS-providerRole | 411 other tables |
+| Disagreement | `title` | — | Provider Involvement Role<br/><span class="tl-note">Chapter 2C names 0286 and 0443 both Provider Role, with the same titles. 0443 describes functional involvement with an activity, so it is renamed; 02…</span> | providerRole | 412 other tables |
+| Disagreement | `title` | — | Provider Involvement Role<br/><span class="tl-note">Chapter 2C names 0286 and 0443 both Provider Role, with the same titles. 0443 describes functional involvement with an activity, so it is renamed; 02…</span> | hl7VS-providerRole | 412 other tables |
 
 **Kept from THO (49).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -8927,7 +8924,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Name Assembly Order<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-nameAssemblyOrder | 411 other tables |
+| Disagreement | `title` | — | Name Assembly Order<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-nameAssemblyOrder | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8958,7 +8955,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Identity Reliability<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-identityReliabilityCode | 411 other tables |
+| Disagreement | `title` | — | Identity Reliability<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-identityReliabilityCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -8988,7 +8985,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Event Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventType | 411 other tables |
+| Disagreement | `title` | — | Event Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9022,17 +9019,34 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 <p class="tl-why tl-why-both">Differs from THO · Open register item</p>
 
-*Route: concept domain only.*
+*Route: value set only.*
+
+- Value set **4.0.0** — Changed: title.
 
 **Differences from THO (1).** Everything this guide publishes at THO's canonical that THO does not say, or says differently.
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">Declared concept domain only. A binding to a domain needs no value set.</span> | http://terminology.hl7.org/ValueSet/v2-0456 | 25 other tables |
+| Disagreement | `title` | — | Revenue Code<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-revenueCode | 412 other tables |
+
+**Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
+
+| What | Count |
+|---|---:|
+| Resource descriptions kept from THO | 1 |
+| Resource names kept from THO | 1 |
+| Resource titles kept from THO | 1 |
+| Identifiers kept from THO | 1 |
 
 **Answered by a committee.**
 
+- `esc-0456-not-domain-only` — Table 0456 is not concept domain only — *Project lead, 2026-12-04*<br/><span class="tl-note">0456 is not just a concept domain. It is a value set backed by an external code system, whose URL is `http://terminology.hl7.org/CodeSystem/v2-0456` (as weird as that seems).</span>
 - `esc-tho-dangling-value-sets` — Withdrawn — the “dangling” value sets are not dangling — *V2 Management, 2026-10-14*<br/><span class="tl-note">The current content logical definitions are right. THO does publish the URIs of these external code systems as `http://terminology.hl7.org/CodeSystem/v2-0350` and `…/v2-0351`, per its external code systems page.</span>
+
+**Identifiers.**
+
+- Chapter 2C gives no OID for this ValueSet, so THO's `2.16.840.1.113883.21.476` is kept. Dropping it would be removing a published identifier.
+- Chapter 2C also gives the table itself the OID `2.16.840.1.113883.12.456`, which this guide publishes nowhere.
 
 <a id="tbl-0457"></a>
 
@@ -9050,7 +9064,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Overall Claim Disposition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-overallClaimDispositionCode | 411 other tables |
+| Disagreement | `title` | — | Overall Claim Disposition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-overallClaimDispositionCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9140,8 +9154,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Name/Address Representation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | name-addressRepresentation | 411 other tables |
-| Disagreement | `title` | — | Name/Address Representation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-name-addressRepresentation | 411 other tables |
+| Disagreement | `title` | — | Name/Address Representation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | name-addressRepresentation | 412 other tables |
+| Disagreement | `title` | — | Name/Address Representation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-name-addressRepresentation | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -9175,7 +9189,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Ambulatory Payment Classification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-ambulatoryPaymentClassificationCode | 411 other tables |
+| Disagreement | `title` | — | Ambulatory Payment Classification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-ambulatoryPaymentClassificationCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9237,8 +9251,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Payment Adjustment Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | paymentAdjustmentInformation | 411 other tables |
-| Disagreement | `title` | — | Payment Adjustment Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-paymentAdjustmentCode | 411 other tables |
+| Disagreement | `title` | — | Payment Adjustment Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | paymentAdjustmentInformation | 412 other tables |
+| Disagreement | `title` | — | Payment Adjustment Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-paymentAdjustmentCode | 412 other tables |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -9271,7 +9285,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Packaging Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-packagingStatusCode | 411 other tables |
+| Disagreement | `title` | — | Packaging Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-packagingStatusCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9309,7 +9323,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Reimbursement Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reimbursementTypeCode | 411 other tables |
+| Disagreement | `title` | — | Reimbursement Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reimbursementTypeCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9347,7 +9361,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | TQ Conjunction ID<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-tqConjunctionId | 411 other tables |
+| Disagreement | `title` | — | TQ Conjunction ID<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-tqConjunctionId | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9378,7 +9392,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Formulary Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-formularyStatus | 411 other tables |
+| Disagreement | `title` | — | Formulary Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-formularyStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9419,8 +9433,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:status (ruling)` | `L` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `M` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
-| Disagreement | `title` | — | Practitioner Organization Unit Type<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Practitioner Organization Unit…</span> | organizationUnitType | 411 other tables |
-| Disagreement | `title` | — | Practitioner Organization Unit Type<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Practitioner Organization Unit…</span> | hl7VS-organizationUnitType-Org | 411 other tables |
+| Disagreement | `title` | — | Practitioner Organization Unit Type<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Practitioner Organization Unit…</span> | organizationUnitType | 412 other tables |
+| Disagreement | `title` | — | Practitioner Organization Unit Type<br/><span class="tl-note">Chapter 2C titles the code systems of 0406 and 0474 both organizationUnitType. Renamed after the chapter's table name, Practitioner Organization Unit…</span> | hl7VS-organizationUnitType-Org | 412 other tables |
 
 **Kept from THO (7).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -9454,7 +9468,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Charge Type Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-chargeTypeReason | 411 other tables |
+| Disagreement | `title` | — | Charge Type Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-chargeTypeReason | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9484,7 +9498,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Controlled Substance Schedule<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-controlledSubstanceSchedule | 411 other tables |
+| Disagreement | `title` | — | Controlled Substance Schedule<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-controlledSubstanceSchedule | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9515,8 +9529,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Local Formulary Status<br/><span class="tl-note">Chapter 2C names 0473 and 0478 both Formulary Status, with the same titles. 0478 is about the local formulary, so it is renamed; 0473 keeps formulary…</span> | formularyStatus | 411 other tables |
-| Disagreement | `title` | — | Local Formulary Status<br/><span class="tl-note">Chapter 2C names 0473 and 0478 both Formulary Status, with the same titles. 0478 is about the local formulary, so it is renamed; 0473 keeps formulary…</span> | hl7VS-formularyStatus | 411 other tables |
+| Disagreement | `title` | — | Local Formulary Status<br/><span class="tl-note">Chapter 2C names 0473 and 0478 both Formulary Status, with the same titles. 0478 is about the local formulary, so it is renamed; 0473 keeps formulary…</span> | formularyStatus | 412 other tables |
+| Disagreement | `title` | — | Local Formulary Status<br/><span class="tl-note">Chapter 2C names 0473 and 0478 both Formulary Status, with the same titles. 0478 is about the local formulary, so it is renamed; 0473 keeps formulary…</span> | hl7VS-formularyStatus | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -9549,7 +9563,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Pharmacy Order Types<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-pharmacyOrderTypes | 411 other tables |
+| Disagreement | `title` | — | Pharmacy Order Types<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-pharmacyOrderTypes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9580,7 +9594,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Order Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderType | 411 other tables |
+| Disagreement | `title` | — | Order Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9610,7 +9624,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Authorization Mode<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-authorizationMode | 411 other tables |
+| Disagreement | `title` | — | Authorization Mode<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-authorizationMode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9640,7 +9654,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Dispense Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dispenseType | 411 other tables |
+| Disagreement | `title` | — | Dispense Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dispenseType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9670,7 +9684,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Extended Priority Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-extendedPriorityCodes | 411 other tables |
+| Disagreement | `title` | — | Extended Priority Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-extendedPriorityCodes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9704,8 +9718,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
 | Disagreement | `concept.property:status (ruling)` | `BONE` | deprecated<br/><span class="tl-note">Not in Chapter 2C; THO says active but flags it deprecated in 2.9. Normal rule: deprecated, which is still active.</span> | active | 30 other tables |
-| Disagreement | `title` | — | Specimen Type (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | specimenType | 411 other tables |
-| Disagreement | `title` | — | Specimen Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenType | 411 other tables |
+| Disagreement | `title` | — | Specimen Type (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | specimenType | 412 other tables |
+| Disagreement | `title` | — | Specimen Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9748,7 +9762,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Specimen Collection Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenCollectionMethod | 411 other tables |
+| Disagreement | `title` | — | Specimen Collection Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenCollectionMethod | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9778,8 +9792,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Specimen Risk<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | risks | 411 other tables |
-| Disagreement | `title` | — | Specimen Risk<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-riskCodes | 411 other tables |
+| Disagreement | `title` | — | Specimen Risk<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | risks | 412 other tables |
+| Disagreement | `title` | — | Specimen Risk<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-riskCodes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9814,7 +9828,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Specimen Reject Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenRejectReason | 411 other tables |
+| Disagreement | `title` | — | Specimen Reject Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenRejectReason | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9844,7 +9858,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Specimen Quality<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenQuality | 411 other tables |
+| Disagreement | `title` | — | Specimen Quality<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenQuality | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9876,7 +9890,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:inactive` | `??` | True<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `??` | retired<br/><span class="tl-note">A placeholder, not a code. Retired and inactive.</span> | active | 30 other tables |
-| Disagreement | `title` | — | Specimen Appropriateness<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenAppropriateness | 411 other tables |
+| Disagreement | `title` | — | Specimen Appropriateness<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenAppropriateness | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9912,7 +9926,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Specimen Condition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenCondition | 411 other tables |
+| Disagreement | `title` | — | Specimen Condition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenCondition | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9943,7 +9957,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Specimen Child Role<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenChildRole | 411 other tables |
+| Disagreement | `title` | — | Specimen Child Role<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-specimenChildRole | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -9973,7 +9987,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Body Site Modifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bodySiteModifier | 411 other tables |
+| Disagreement | `title` | — | Body Site Modifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bodySiteModifier | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10004,7 +10018,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Consent Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentType | 411 other tables |
+| Disagreement | `title` | — | Consent Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentType | 412 other tables |
 
 **Written differently, saying the same thing (4).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10038,7 +10052,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Consent Mode<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentMode | 411 other tables |
+| Disagreement | `title` | — | Consent Mode<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentMode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10068,7 +10082,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Consent Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentStatus | 411 other tables |
+| Disagreement | `title` | — | Consent Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10098,7 +10112,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Consent Bypass Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentBypassReason | 411 other tables |
+| Disagreement | `title` | — | Consent Bypass Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentBypassReason | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10128,7 +10142,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Consent Disclosure Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentDisclosureLevel | 411 other tables |
+| Disagreement | `title` | — | Consent Disclosure Level<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentDisclosureLevel | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10158,7 +10172,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Consent Non-Disclosure Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentNon-disclosureReason | 411 other tables |
+| Disagreement | `title` | — | Consent Non-Disclosure Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-consentNon-disclosureReason | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10188,7 +10202,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Non-Subject Consenter Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-non-subjectConsenterReason | 411 other tables |
+| Disagreement | `title` | — | Non-Subject Consenter Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-non-subjectConsenterReason | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10218,8 +10232,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Sequence/Results Flag<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | sequenceResultsFlag | 411 other tables |
-| Disagreement | `title` | — | Sequence/Results Flag<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sequenceResultsFlag | 411 other tables |
+| Disagreement | `title` | — | Sequence/Results Flag<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | sequenceResultsFlag | 412 other tables |
+| Disagreement | `title` | — | Sequence/Results Flag<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sequenceResultsFlag | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -10244,7 +10258,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Sequence Condition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sequenceConditionCode | 411 other tables |
+| Disagreement | `title` | — | Sequence Condition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sequenceConditionCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10282,8 +10296,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Cyclic Entry/Exit Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | cyclicEntryExitIndicator | 411 other tables |
-| Disagreement | `title` | — | Cyclic Entry/Exit Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cyclicEntryExitIndicator | 411 other tables |
+| Disagreement | `title` | — | Cyclic Entry/Exit Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | cyclicEntryExitIndicator | 412 other tables |
+| Disagreement | `title` | — | Cyclic Entry/Exit Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cyclicEntryExitIndicator | 412 other tables |
 | Added here | `concept.property` (v2-concComment) | `#` | Usage Note: Retired March 2016. Use code L instead | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `*` | Usage Note: Retired March 2016. Use code F instead | nothing | 8 other tables |
 
@@ -10314,7 +10328,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Service Request Relationship<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-serviceRequestRelationship | 411 other tables |
+| Disagreement | `title` | — | Service Request Relationship<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-serviceRequestRelationship | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10345,7 +10359,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Observation Result Handling<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-observationResultHandling | 411 other tables |
+| Disagreement | `title` | — | Observation Result Handling<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-observationResultHandling | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10375,7 +10389,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Blood Product Processing Requirements<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodProductProcessingRequirements | 411 other tables |
+| Disagreement | `title` | — | Blood Product Processing Requirements<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodProductProcessingRequirements | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10413,7 +10427,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Blood Product Dispense Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodProductDispenseStatus | 411 other tables |
+| Disagreement | `title` | — | Blood Product Dispense Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodProductDispenseStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10452,7 +10466,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | BP Observation Status Codes Interpretation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bpObservationStatusCodesInterpretation | 411 other tables |
+| Disagreement | `title` | — | BP Observation Status Codes Interpretation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bpObservationStatusCodesInterpretation | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10490,8 +10504,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Blood Product Transfusion/Disposition Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | bloodProductTransfusion-dispositionStatus | 411 other tables |
-| Disagreement | `title` | — | Blood Product Transfusion/Disposition Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodProductTransfusion-dispositionStatus | 411 other tables |
+| Disagreement | `title` | — | Blood Product Transfusion/Disposition Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | bloodProductTransfusion-dispositionStatus | 412 other tables |
+| Disagreement | `title` | — | Blood Product Transfusion/Disposition Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodProductTransfusion-dispositionStatus | 412 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10524,7 +10538,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Transfusion Adverse Reaction<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-transfusionAdverseReaction | 411 other tables |
+| Disagreement | `title` | — | Transfusion Adverse Reaction<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-transfusionAdverseReaction | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10554,7 +10568,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Error Severity<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-errorSeverity | 411 other tables |
+| Disagreement | `title` | — | Error Severity<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-errorSeverity | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10585,8 +10599,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Inform Person Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | informInstructions | 411 other tables |
-| Disagreement | `title` | — | Inform Person Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-informPersonCode | 411 other tables |
+| Disagreement | `title` | — | Inform Person Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | informInstructions | 412 other tables |
+| Disagreement | `title` | — | Inform Person Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-informPersonCode | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -10614,7 +10628,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Override Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-overrideType | 411 other tables |
+| Disagreement | `title` | — | Override Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-overrideType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10645,8 +10659,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Message Waiting Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | messageWaitingPriority | 411 other tables |
-| Disagreement | `title` | — | Message Waiting Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-messageWaitingPriority | 411 other tables |
+| Disagreement | `title` | — | Message Waiting Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | messageWaitingPriority | 412 other tables |
+| Disagreement | `title` | — | Message Waiting Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-messageWaitingPriority | 412 other tables |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -10680,7 +10694,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Computation Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-computationType | 411 other tables |
+| Disagreement | `title` | — | Computation Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-computationType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10714,7 +10728,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Calendar Alignment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-calendarAlignment | 411 other tables |
+| Disagreement | `title` | — | Calendar Alignment<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-calendarAlignment | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10745,7 +10759,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Event Related Period<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventRelatedPeriod | 411 other tables |
+| Disagreement | `title` | — | Event Related Period<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-eventRelatedPeriod | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10776,7 +10790,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Organization Agency Department<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-organization-Agency-Department | 411 other tables |
+| Disagreement | `title` | — | Organization Agency Department<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-organization-Agency-Department | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10807,8 +10821,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Expanded Yes/No Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | expandedYes-NoIndicator | 411 other tables |
-| Disagreement | `title` | — | Expanded Yes/No Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-expandedYes-NoIndicator | 411 other tables |
+| Disagreement | `title` | — | Expanded Yes/No Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | expandedYes-NoIndicator | 412 other tables |
+| Disagreement | `title` | — | Expanded Yes/No Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-expandedYes-NoIndicator | 412 other tables |
 
 **Kept from THO (24).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -10834,8 +10848,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Notify Clergy<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | clergyNotificationType | 411 other tables |
-| Disagreement | `title` | — | Notify Clergy<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-notifyClergyCode | 411 other tables |
+| Disagreement | `title` | — | Notify Clergy<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | clergyNotificationType | 412 other tables |
+| Disagreement | `title` | — | Notify Clergy<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-notifyClergyCode | 412 other tables |
 
 **Kept from THO (8).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -10864,7 +10878,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Signature Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-signatureCode | 411 other tables |
+| Disagreement | `title` | — | Signature Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-signatureCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10898,7 +10912,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Certificate Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-certificateStatus | 411 other tables |
+| Disagreement | `title` | — | Certificate Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-certificateStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10929,7 +10943,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Institution Relationship Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-institutionRelationshipType | 411 other tables |
+| Disagreement | `title` | — | Institution Relationship Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-institutionRelationshipType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -10960,8 +10974,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Inactive Reason Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | inactiveReason | 411 other tables |
-| Disagreement | `title` | — | Inactive Reason Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-inactiveReasonCode | 411 other tables |
+| Disagreement | `title` | — | Inactive Reason Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | inactiveReason | 412 other tables |
+| Disagreement | `title` | — | Inactive Reason Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-inactiveReasonCode | 412 other tables |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -10991,7 +11005,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:inactive` | `...` | True<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | — | 15 other tables |
 | Disagreement | `concept.property:status (ruling)` | `...` | retired<br/><span class="tl-note">Not in Chapter 2C. Ellipses are retired: an ellipsis is a placeholder, never a concept (project lead, 2026-11-30).</span> | deprecated | 30 other tables |
-| Disagreement | `title` | — | Container Condition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-containerCondition | 411 other tables |
+| Disagreement | `title` | — | Container Condition<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-containerCondition | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11033,7 +11047,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Jurisdictional Breadth<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-jurisdictionalBreadth | 411 other tables |
+| Disagreement | `title` | — | Jurisdictional Breadth<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-jurisdictionalBreadth | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11064,8 +11078,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Signatory's Relationship to Subject<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | signatorysRelationshipToSubject | 411 other tables |
-| Disagreement | `title` | — | Signatory's Relationship to Subject<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-signatory'sRelationshipToSubject | 411 other tables |
+| Disagreement | `title` | — | Signatory's Relationship to Subject<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | signatorysRelationshipToSubject | 412 other tables |
+| Disagreement | `title` | — | Signatory's Relationship to Subject<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-signatory'sRelationshipToSubject | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11096,7 +11110,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Body Parts<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bodyParts | 411 other tables |
+| Disagreement | `title` | — | Body Parts<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bodyParts | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11126,8 +11140,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Invoice Control Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | invoiceControl | 411 other tables |
-| Disagreement | `title` | — | Invoice Control Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-invoiceControlCode | 411 other tables |
+| Disagreement | `title` | — | Invoice Control Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | invoiceControl | 412 other tables |
+| Disagreement | `title` | — | Invoice Control Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-invoiceControlCode | 412 other tables |
 
 **Kept from THO (22).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -11156,7 +11170,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Invoice Reason Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-invoiceReasonCodes | 411 other tables |
+| Disagreement | `title` | — | Invoice Reason Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-invoiceReasonCodes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11187,7 +11201,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Invoice Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-invoiceType | 411 other tables |
+| Disagreement | `title` | — | Invoice Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-invoiceType | 412 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11219,7 +11233,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Benefit Group<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-benefitGroup | 411 other tables |
+| Disagreement | `title` | — | Benefit Group<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-benefitGroup | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11249,7 +11263,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Payee Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-payeeType | 411 other tables |
+| Disagreement | `title` | — | Payee Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-payeeType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11280,7 +11294,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Payee Relationship to Invoice<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-payeeRelationshipToInvoice | 411 other tables |
+| Disagreement | `title` | — | Payee Relationship to Invoice<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-payeeRelationshipToInvoice | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11310,8 +11324,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Product/Service Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | product-serviceStatus | 411 other tables |
-| Disagreement | `title` | — | Product/Service Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-product-serviceStatus | 411 other tables |
+| Disagreement | `title` | — | Product/Service Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | product-serviceStatus | 412 other tables |
+| Disagreement | `title` | — | Product/Service Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-product-serviceStatus | 412 other tables |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -11335,7 +11349,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Quantity Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-quantityUnits | 411 other tables |
+| Disagreement | `title` | — | Quantity Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-quantityUnits | 412 other tables |
 | Added here | `hierarchyMeaning` | — | is-a | nothing | only here |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
@@ -11373,8 +11387,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Product/Services Clarification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | product-servicesClarification | 411 other tables |
-| Disagreement | `title` | — | Product/Services Clarification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-product-servicesClarification | 411 other tables |
+| Disagreement | `title` | — | Product/Services Clarification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | product-servicesClarification | 412 other tables |
+| Disagreement | `title` | — | Product/Services Clarification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-product-servicesClarification | 412 other tables |
 
 **Kept from THO (10).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -11399,7 +11413,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Processing Consideration Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingConsiderationCodes | 411 other tables |
+| Disagreement | `title` | — | Processing Consideration Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processingConsiderationCodes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11430,7 +11444,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Adjustment Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-adjustmentCategoryCode | 411 other tables |
+| Disagreement | `title` | — | Adjustment Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-adjustmentCategoryCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11461,7 +11475,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Provider Adjustment Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-providerAdjustmentReasonCode | 411 other tables |
+| Disagreement | `title` | — | Provider Adjustment Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-providerAdjustmentReasonCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11491,7 +11505,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Blood Unit Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodUnitType | 411 other tables |
+| Disagreement | `title` | — | Blood Unit Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bloodUnitType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11518,7 +11532,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">Tables 0567 and 0568 should never have been created. Their value sets will be retired by a separate Jira ticket against THO, not by this IG, which is…</span> | http://terminology.hl7.org/ValueSet/v2-0567 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">Tables 0567 and 0568 should never have been created. Their value sets will be retired by a separate Jira ticket against THO, not by this IG, which is…</span> | http://terminology.hl7.org/ValueSet/v2-0567 | 23 other tables |
 
 **Answered by a committee.**
 
@@ -11544,7 +11558,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">Tables 0567 and 0568 should never have been created. Their value sets will be retired by a separate Jira ticket against THO, not by this IG, which is…</span> | http://terminology.hl7.org/ValueSet/v2-0568 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">Tables 0567 and 0568 should never have been created. Their value sets will be retired by a separate Jira ticket against THO, not by this IG, which is…</span> | http://terminology.hl7.org/ValueSet/v2-0568 | 23 other tables |
 
 **Answered by a committee.**
 
@@ -11573,7 +11587,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Adjustment Action<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-adjustmentAction | 411 other tables |
+| Disagreement | `title` | — | Adjustment Action<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-adjustmentAction | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11604,7 +11618,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Payment Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-paymentMethodCode | 411 other tables |
+| Disagreement | `title` | — | Payment Method<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-paymentMethodCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11635,7 +11649,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Invoice Processing Results Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-invoiceProcessingResultsStatus | 411 other tables |
+| Disagreement | `title` | — | Invoice Processing Results Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-invoiceProcessingResultsStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11667,7 +11681,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Tax Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-taxStatus | 411 other tables |
+| Disagreement | `title` | — | Tax Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-taxStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11697,7 +11711,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | User Authentication Credential Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-userAuthenticationCredentialTypeCode | 411 other tables |
+| Disagreement | `title` | — | User Authentication Credential Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-userAuthenticationCredentialTypeCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11728,7 +11742,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Address Expiration Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-addressExpirationReason | 411 other tables |
+| Disagreement | `title` | — | Address Expiration Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-addressExpirationReason | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11759,7 +11773,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Address Usage<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-addressUsage | 411 other tables |
+| Disagreement | `title` | — | Address Usage<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-addressUsage | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11790,8 +11804,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Address Protection Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | protection | 411 other tables |
-| Disagreement | `title` | — | Address Protection Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-protectionCode | 411 other tables |
+| Disagreement | `title` | — | Address Protection Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | protection | 412 other tables |
+| Disagreement | `title` | — | Address Protection Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-protectionCode | 412 other tables |
 
 **Kept from THO (3).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -11819,8 +11833,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Item Availability<br/><span class="tl-note">Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. 0625 identifies the state of an inventory item, so it is renamed; 0776 keeps ite…</span> | itemStatus | 411 other tables |
-| Disagreement | `title` | — | Item Availability<br/><span class="tl-note">Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. 0625 identifies the state of an inventory item, so it is renamed; 0776 keeps ite…</span> | hl7VS-itemStatusCodes | 411 other tables |
+| Disagreement | `title` | — | Item Availability<br/><span class="tl-note">Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. 0625 identifies the state of an inventory item, so it is renamed; 0776 keeps ite…</span> | itemStatus | 412 other tables |
+| Disagreement | `title` | — | Item Availability<br/><span class="tl-note">Chapter 2C titles the code systems of 0625 and 0776 both itemStatus. 0625 identifies the state of an inventory item, so it is renamed; 0776 keeps ite…</span> | hl7VS-itemStatusCodes | 412 other tables |
 
 **Kept from THO (6).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -11867,7 +11881,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Item Importance Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-itemImportanceCodes | 411 other tables |
+| Disagreement | `title` | — | Item Importance Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-itemImportanceCodes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11897,7 +11911,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Reorder Theory Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reorderTheoryCodes | 411 other tables |
+| Disagreement | `title` | — | Reorder Theory Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-reorderTheoryCodes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11928,7 +11942,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Labor Calculation Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-laborCalculationType | 411 other tables |
+| Disagreement | `title` | — | Labor Calculation Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-laborCalculationType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -11958,7 +11972,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Date Format<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dateFormat | 411 other tables |
+| Disagreement | `title` | — | Date Format<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-dateFormat | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12015,7 +12029,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Lot Control<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-lotControl | 411 other tables |
+| Disagreement | `title` | — | Lot Control<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-lotControl | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12045,7 +12059,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Device Data State<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-deviceDataState | 411 other tables |
+| Disagreement | `title` | — | Device Data State<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-deviceDataState | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12076,7 +12090,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Load Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-loadStatus | 411 other tables |
+| Disagreement | `title` | — | Load Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-loadStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12120,8 +12134,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Sterilization Device Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | deviceStatus | 411 other tables |
-| Disagreement | `title` | — | Sterilization Device Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-deviceStatus | 411 other tables |
+| Disagreement | `title` | — | Sterilization Device Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | deviceStatus | 412 other tables |
+| Disagreement | `title` | — | Sterilization Device Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-deviceStatus | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -12167,7 +12181,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Cycle Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cycleType | 411 other tables |
+| Disagreement | `title` | — | Cycle Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cycleType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12199,7 +12213,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.definition` | `PersLDS` | Personal policy on collection, access, use, or disclosure of information in a limited data set by the information subject. | Personal policy personal policy on collection, access, use, or disclosure of information in a limited data set by the information subject. | 4 other tables |
-| Disagreement | `title` | — | Access Restriction Value<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-accessRestrictionValue | 411 other tables |
+| Disagreement | `title` | — | Access Restriction Value<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-accessRestrictionValue | 412 other tables |
 
 **Written differently, saying the same thing (66).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12298,6 +12312,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
+- `esc-0719-content-logical-definition` — Table 0719's retired value set carries the chapter's content logical definition, not THO's — *Project lead, 2026-12-04*<br/><span class="tl-note">The chapter's CLD for 0719 is “Include codes from htp://terminology.hl7.org/CodeSystem/v3-ActCode where concept is-a _ActInformationSensitivityPolicy”. Make changes that reflect this accurately, including in the CLD of the value set.</span>
 - `esc-0719-superseded-by-v3` — Table 0719's value set is superseded by a v3 one, and this guide was republishing it as active — *V2 Management, 2026-10-15*<br/><span class="tl-note">The correct value set is `v3-ActInformationSensitivityPolicy`. The v2 value set stays retired, and the only thing to do with it is update its text to point at the v3 one.</span>
 - `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Left alone: a retired value set superseded by v3-ActInformationSensitivityPolicy.</span>
 - `esc-oid-conflicts` — Three artifacts where one OID would end up naming two things, which versioning cannot reconcile — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. 0001 publishes THO's OID, since an identifier is identity and the canonical is THO's. 0719 is retired and pointed at `v3-ActInformationSensitivityPolicy` (`esc-0719-superseded-by-v3`), and 0078 is no longer written (`esc-0078-alias-of-v3`). Which OID is registered for 0001 is a Chapter 2C question.</span>
@@ -12325,7 +12340,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">THO's ValueSet/v2-0725 is correct as it stands and is left as is. This guide includes no update to table 0725, which jettisons the chapter's code EXP.</span> | http://terminology.hl7.org/ValueSet/v2-0725 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">THO's ValueSet/v2-0725 is correct as it stands and is left as is. This guide includes no update to table 0725, which jettisons the chapter's code EXP.</span> | http://terminology.hl7.org/ValueSet/v2-0725 | 23 other tables |
 
 **Answered by a committee.**
 
@@ -12347,7 +12362,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | CCL Value<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cclValue | 411 other tables |
+| Disagreement | `title` | — | CCL Value<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cclValue | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12377,7 +12392,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | DRG Diagnosis Determination Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgDiagnosisDeterminationStatus | 411 other tables |
+| Disagreement | `title` | — | DRG Diagnosis Determination Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgDiagnosisDeterminationStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12407,7 +12422,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Grouper Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-grouperStatus | 411 other tables |
+| Disagreement | `title` | — | Grouper Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-grouperStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12437,7 +12452,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | DRG Status Patient<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-statusPatient | 411 other tables |
+| Disagreement | `title` | — | DRG Status Patient<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-statusPatient | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12471,7 +12486,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | DRG Status Financial Calculation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgStatusFinancialCalculation | 411 other tables |
+| Disagreement | `title` | — | DRG Status Financial Calculation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgStatusFinancialCalculation | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12501,7 +12516,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | DRG Grouping Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgGroupingStatus | 411 other tables |
+| Disagreement | `title` | — | DRG Grouping Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgGroupingStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12531,7 +12546,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | DRG Status Weight at Birth<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-statusWeightAtBirth | 411 other tables |
+| Disagreement | `title` | — | DRG Status Weight at Birth<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-statusWeightAtBirth | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12565,7 +12580,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | DRG Status Respiration Minutes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-statusRespirationMinutes | 411 other tables |
+| Disagreement | `title` | — | DRG Status Respiration Minutes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-statusRespirationMinutes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12599,7 +12614,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | DRG Status Admission<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-statusAdmission | 411 other tables |
+| Disagreement | `title` | — | DRG Status Admission<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-statusAdmission | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12633,7 +12648,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | DRG Procedure Determination Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgProcedureDeterminationStatus | 411 other tables |
+| Disagreement | `title` | — | DRG Procedure Determination Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgProcedureDeterminationStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12663,7 +12678,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | DRG Procedure Relevance<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgProcedureRelevance | 411 other tables |
+| Disagreement | `title` | — | DRG Procedure Relevance<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-drgProcedureRelevance | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12706,7 +12721,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Item Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-itemStatus | 411 other tables |
+| Disagreement | `title` | — | Item Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-itemStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12746,7 +12761,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Item Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-itemType | 411 other tables |
+| Disagreement | `title` | — | Item Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-itemType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12776,7 +12791,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Approving Regulatory Agency<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-approvingRegulatoryAgency | 411 other tables |
+| Disagreement | `title` | — | Approving Regulatory Agency<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-approvingRegulatoryAgency | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12806,7 +12821,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Ruling Act<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-rulingAct | 411 other tables |
+| Disagreement | `title` | — | Ruling Act<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-rulingAct | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12836,7 +12851,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Sterilization Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sterilizationType | 411 other tables |
+| Disagreement | `title` | — | Sterilization Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sterilizationType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -12866,7 +12881,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Package<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-package | 411 other tables |
+| Disagreement | `title` | — | Package<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-package | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13006,7 +13021,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `compose.include.concept.display` | `multipart` | MIME multipart package | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `text` | Text data | — | 3 other tables |
 | Disagreement | `compose.include.concept.display` | `video` | Video data | — | 3 other tables |
-| Disagreement | `title` | — | MIME Types<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-mimeTypes | 411 other tables |
+| Disagreement | `title` | — | MIME Types<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-mimeTypes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13037,7 +13052,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Telecommunication Expiration Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-telecommunicationExpirationReason | 411 other tables |
+| Disagreement | `title` | — | Telecommunication Expiration Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-telecommunicationExpirationReason | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13068,7 +13083,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Supply Risk Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-supplyRiskCodes | 411 other tables |
+| Disagreement | `title` | — | Supply Risk Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-supplyRiskCodes | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13099,7 +13114,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Role Executing Physician<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-roleExecutingPhysician | 411 other tables |
+| Disagreement | `title` | — | Role Executing Physician<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-roleExecutingPhysician | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13129,7 +13144,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Medical Role Executing Physician<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-medicalRoleExecutingPhysician | 411 other tables |
+| Disagreement | `title` | — | Medical Role Executing Physician<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-medicalRoleExecutingPhysician | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13159,7 +13174,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Side of Body<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sideOfBody | 411 other tables |
+| Disagreement | `title` | — | Side of Body<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-sideOfBody | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13188,7 +13203,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Present on Admission (POA) Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-presentOnAdmission(poa)Indicator | 411 other tables |
+| Disagreement | `title` | — | Present on Admission (POA) Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-presentOnAdmission(poa)Indicator | 412 other tables |
 
 **Answered by a committee.**
 
@@ -13212,7 +13227,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Security Check Scheme<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-securityCheckScheme | 411 other tables |
+| Disagreement | `title` | — | Security Check Scheme<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-securityCheckScheme | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13243,7 +13258,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Shipment Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-shipmentStatus | 411 other tables |
+| Disagreement | `title` | — | Shipment Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-shipmentStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13273,8 +13288,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Act Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | actpriority | 411 other tables |
-| Disagreement | `title` | — | Act Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-actpriority | 411 other tables |
+| Disagreement | `title` | — | Act Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | actpriority | 412 other tables |
+| Disagreement | `title` | — | Act Priority (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-actpriority | 412 other tables |
 
 **Written differently, saying the same thing (2).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13309,8 +13324,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Confidentiality (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | confidentiality | 411 other tables |
-| Disagreement | `title` | — | Confidentiality (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-confidentiality | 411 other tables |
+| Disagreement | `title` | — | Confidentiality (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | confidentiality | 412 other tables |
+| Disagreement | `title` | — | Confidentiality (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-confidentiality | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13356,7 +13371,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.display` | `SWTH` | Share Withhold - Withhold result regardless of reference/therapeutic ranges | Share Withhold -<p>Withhold result regardless of reference/therapeutic ranges | 14 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `SIDC` | 1 day Withhold | 1 day<p>Withhold | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `SWNL` | immediate 1 day | immediate<p>1 day | 22 other tables |
-| Disagreement | `title` | — | Patient Results Release Categorization Scheme<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientResultsReleaseCategorizationScheme | 411 other tables |
+| Disagreement | `title` | — | Patient Results Release Categorization Scheme<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-patientResultsReleaseCategorizationScheme | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13401,7 +13416,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property` (v2-concComment) | `PPH` | …d medication orders. Usage Note: Most likely to be used in ADT messages for outpatient care. | …d medication orders. | 22 other tables |
-| Disagreement | `title` | — | Participation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-participation | 411 other tables |
+| Disagreement | `title` | — | Participation<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-participation | 412 other tables |
 | Added here | `concept.property` (v2-concComment) | `VPS` | Usage Note: Use of this code is deprecated; depending on the role of the person use either PH or VP. | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `VTS` | Usage Note: Use of this code is deprecated; depending on the role of the person use either PH or VP. | nothing | 8 other tables |
 
@@ -13456,7 +13471,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Disagreement | `concept.property` (v2-concComment) | `L` | Enter (L) when LABORATORY is the reason due to: • Data Entry error • Testing/Technical error • Repeat testing causing change to test result Usage Not… | Enter (L) when LABORATORY is the reason due to:<p>• Data Entry error<p>• Testing/Technical error<p>• Repeat testing causing change to test result | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `NA` | …orrection (revision) Usage Note: Enter (NA) when NOT-APPLICABLE is the reason due to: • If no revisions performed or • unable to determine reason for… | …orrection (revision) | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `PD` | …ng order entry (i.e., Previous Biopsy Date, Clinical Information, Source, etc...) Usage Note: Enter (PD) when new or changed PLACER DATA information… | …ng order entry (i.e. Previous Biopsy Date, Clinical Information, Source, etc...) | 22 other tables |
-| Disagreement | `title` | — | Root Cause<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-rootCause | 411 other tables |
+| Disagreement | `title` | — | Root Cause<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-rootCause | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13490,8 +13505,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---|---|---|---|---|
 | Disagreement | `concept.property:v2-table-deprecated` | `FNA` | —<br/><span class="tl-note">A regular active code; THO's deprecation flag is an error and is removed.</span> | 2.9 | 1 other table |
 | Disagreement | `purpose` | — | Underlying Master Code System for V2 table 0916 (Relevant Clinicial Information) | Underlying Master Code System for V2 table 0916 (Relevant Clincial Information) | 2 other tables |
-| Disagreement | `title` | — | Relevant Clinical Information<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | relevantClincialInformation | 411 other tables |
-| Disagreement | `title` | — | Relevant Clinical Information<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relevantClincialInformation | 411 other tables |
+| Disagreement | `title` | — | Relevant Clinical Information<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | relevantClincialInformation | 412 other tables |
+| Disagreement | `title` | — | Relevant Clinical Information<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relevantClincialInformation | 412 other tables |
 
 **Kept from THO (5).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -13521,7 +13536,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Bolus Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bolusType | 411 other tables |
+| Disagreement | `title` | — | Bolus Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-bolusType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13551,7 +13566,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | PCA Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-pcaType | 411 other tables |
+| Disagreement | `title` | — | PCA Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-pcaType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13581,7 +13596,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Exclusive Test<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-exclusiveTest | 411 other tables |
+| Disagreement | `title` | — | Exclusive Test<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-exclusiveTest | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13612,8 +13627,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Preferred Specimen/Attribute Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | preferredSpecimen-AttributeStatus | 411 other tables |
-| Disagreement | `title` | — | Preferred Specimen/Attribute Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-preferredSpecimen-AttributeStatus | 411 other tables |
+| Disagreement | `title` | — | Preferred Specimen/Attribute Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | preferredSpecimen-AttributeStatus | 412 other tables |
+| Disagreement | `title` | — | Preferred Specimen/Attribute Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-preferredSpecimen-AttributeStatus | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -13638,7 +13653,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Certification Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-certificationTypeCode | 411 other tables |
+| Disagreement | `title` | — | Certification Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-certificationTypeCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13668,7 +13683,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Certification Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-certificationCategoryCode | 411 other tables |
+| Disagreement | `title` | — | Certification Category<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-certificationCategoryCode | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13698,7 +13713,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Process Interruption<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processInterruption | 411 other tables |
+| Disagreement | `title` | — | Process Interruption<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processInterruption | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13728,7 +13743,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Cumulative Dosage Limit UOM<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cumulativeDosageLimitUom | 411 other tables |
+| Disagreement | `title` | — | Cumulative Dosage Limit UOM<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-cumulativeDosageLimitUom | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13759,7 +13774,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Phlebotomy Issue<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-phlebotomyIssue | 411 other tables |
+| Disagreement | `title` | — | Phlebotomy Issue<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-phlebotomyIssue | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13790,7 +13805,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Phlebotomy Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-phlebotomyStatus | 411 other tables |
+| Disagreement | `title` | — | Phlebotomy Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-phlebotomyStatus | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13821,7 +13836,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Arm Stick<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-armStick | 411 other tables |
+| Disagreement | `title` | — | Arm Stick<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-armStick | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13850,7 +13865,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Weight Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-weightUnits | 411 other tables |
+| Disagreement | `title` | — | Weight Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-weightUnits | 412 other tables |
 
 **Answered by a committee.**
 
@@ -13879,7 +13894,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Volume Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-volumeUnits | 411 other tables |
+| Disagreement | `title` | — | Volume Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-volumeUnits | 412 other tables |
 
 **Answered by a committee.**
 
@@ -13908,7 +13923,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Temperature Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-temperatureUnits | 411 other tables |
+| Disagreement | `title` | — | Temperature Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-temperatureUnits | 412 other tables |
 
 **Answered by a committee.**
 
@@ -13931,7 +13946,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Donation Duration Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-donationDurationUnits | 411 other tables |
+| Disagreement | `title` | — | Donation Duration Units<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-donationDurationUnits | 412 other tables |
 
 **Answered by a committee.**
 
@@ -13954,7 +13969,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Intended Procedure Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-intendedProcedureType | 411 other tables |
+| Disagreement | `title` | — | Intended Procedure Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-intendedProcedureType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -13985,7 +14000,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Process Interruption Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processInterruptionReason | 411 other tables |
+| Disagreement | `title` | — | Process Interruption Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-processInterruptionReason | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -14016,7 +14031,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Observation Type (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-observationType | 411 other tables |
+| Disagreement | `title` | — | Observation Type (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-observationType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -14051,7 +14066,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Observation Subtype<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-observationSubtype | 411 other tables |
+| Disagreement | `title` | — | Observation Subtype<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-observationSubtype | 412 other tables |
 
 **Written differently, saying the same thing (6).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -14091,8 +14106,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Collection Event/Process Step Limit<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | collectionEvent | 411 other tables |
-| Disagreement | `title` | — | Collection Event/Process Step Limit<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-collectionEvent | 411 other tables |
+| Disagreement | `title` | — | Collection Event/Process Step Limit<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | collectionEvent | 412 other tables |
+| Disagreement | `title` | — | Collection Event/Process Step Limit<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-collectionEvent | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -14127,8 +14142,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Communication Location for OMC<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | communicationLocation | 411 other tables |
-| Disagreement | `title` | — | Communication Location for OMC<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-communicationLocation | 411 other tables |
+| Disagreement | `title` | — | Communication Location for OMC<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | communicationLocation | 412 other tables |
+| Disagreement | `title` | — | Communication Location for OMC<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-communicationLocation | 412 other tables |
 
 **Kept from THO (37).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -14157,8 +14172,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Limitation Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | limitationTypeCode | 411 other tables |
-| Disagreement | `title` | — | Limitation Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-limitationTypeCode | 411 other tables |
+| Disagreement | `title` | — | Limitation Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | limitationTypeCode | 412 other tables |
+| Disagreement | `title` | — | Limitation Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-VS-limitationTypeCode | 412 other tables |
 
 **Kept from THO (4).** Content THO publishes that Chapter 2C says nothing about. None of it changes the artifact relative to THO, so none of it costs a version increment.
 
@@ -14186,7 +14201,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Equipment State Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | V2 Table 0942 Version Master | 411 other tables |
+| Disagreement | `title` | — | Equipment State Indicator<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | V2 Table 0942 Version Master | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -14222,7 +14237,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Auto-Dilution Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-auto-DilutionType | 411 other tables |
+| Disagreement | `title` | — | Auto-Dilution Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-auto-DilutionType | 412 other tables |
 | Added here | `concept.property` (v2-concComment) | `D1` | Usage Note: corresponds to ^1^:^1.23 in TCD-2 | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `D2` | Usage Note: corresponds to ^1^:^1.45 in TCD-2 | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `X2` | Usage Note: corresponds to ^1^:^2 in TCD-2 | nothing | 8 other tables |
@@ -14256,7 +14271,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Supplier Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-supplierType | 411 other tables |
+| Disagreement | `title` | — | Supplier Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-supplierType | 412 other tables |
 
 **Written differently, saying the same thing (1).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -14280,8 +14295,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Relationship Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | v2CS-relationshipType | 411 other tables |
-| Disagreement | `title` | — | Relationship Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationshipType | 411 other tables |
+| Disagreement | `title` | — | Relationship Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | v2CS-relationshipType | 412 other tables |
+| Disagreement | `title` | — | Relationship Type<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-relationshipType | 412 other tables |
 
 **Written differently, saying the same thing (9).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -14319,7 +14334,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---|---|---|---|---|
 | Disagreement | `concept.property` (v2-concComment) | `ST` | Order placer may accept, cancel and replace, or choose other testing. Usage Note: Recommend testing that can use the submitted specimen type | Order placer may accept, cancel and replace, or choose other testing. | 22 other tables |
 | Disagreement | `concept.property` (v2-concComment) | `SV` | …ent subset of tests. Usage Note: Recommend a subset of ordered tests appropriate for volume | …ent subset of tests. | 22 other tables |
-| Disagreement | `title` | — | Order Control Code Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderControlCodeReason | 411 other tables |
+| Disagreement | `title` | — | Order Control Code Reason<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderControlCodeReason | 412 other tables |
 
 **Written differently, saying the same thing (5).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -14354,7 +14369,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
 | Disagreement | `concept.property` (v2-concComment) | `EOT` | …cessing will resume. Usage Note: Filler Applications: In an order replacement setting, sent in recommendation for order replacement message (OML), wh… | …cessing will resume. | 22 other tables |
-| Disagreement | `title` | — | Order Status Modifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderStatusModifier | 411 other tables |
+| Disagreement | `title` | — | Order Status Modifier<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-orderStatusModifier | 412 other tables |
 
 **Written differently, saying the same thing (3).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -14386,7 +14401,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Reason for Study<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-ReasonForStudy | 411 other tables |
+| Disagreement | `title` | — | Reason for Study<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-ReasonForStudy | 412 other tables |
 | Added here | `concept.property` (v2-concComment) | `CR` | Usage Note: Used to indicate why review is requested | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `IN` | Usage Note: Used to indicate why review is requested | nothing | 8 other tables |
 | Added here | `concept.property` (v2-concComment) | `IR` | Usage Note: Used to indicate why review is requested | nothing | 8 other tables |
@@ -14440,7 +14455,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---|---|---|---|---|
 | Disagreement | `description` | — | **This value set has been retired. The correct value set to use is [v3-Confidentiality](http://terminology.hl7.org/ValueSet/v3-Confidentiality).** Co… | Concepts drawn from the HL7 V3 Confidentiality code system . Used in Version 2 messaging in the Security Classification elements in the Message Heade… | 2 other tables |
 | Disagreement | `status` | — | retired | active | 1 other table |
-| Disagreement | `title` | — | Confidentiality Classification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | Confidentiality | 411 other tables |
+| Disagreement | `title` | — | Confidentiality Classification<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | Confidentiality | 412 other tables |
 
 **Answered by a committee.**
 
@@ -14568,7 +14583,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---|---|---|---|---|
 | Disagreement | `description` | — | **This value set has been retired. The correct value set to use is [v3-WorkClassificationODH](http://terminology.hl7.org/ValueSet/v3-WorkClassificati… | A person’s employment type as defined by compensation and sector (e.g. paid vs. unpaid, self-employed vs. not self-employed, government vs. private,… | 2 other tables |
 | Disagreement | `status` | — | retired | active | 1 other table |
-| Disagreement | `title` | — | Work Classification ODH (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | workClassificationODH | 411 other tables |
+| Disagreement | `title` | — | Work Classification ODH (v2)<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | workClassificationODH | 412 other tables |
 
 **Answered by a committee.**
 
@@ -14628,7 +14643,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Device Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | FHIRdeviceStatus | 411 other tables |
+| Disagreement | `title` | — | Device Status<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | FHIRdeviceStatus | 412 other tables |
 
 **Answered by a committee.**
 
@@ -14681,7 +14696,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Online Verification Result<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-onlineVerificationResult | 411 other tables |
+| Disagreement | `title` | — | Online Verification Result<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-onlineVerificationResult | 412 other tables |
 
 **Written differently, saying the same thing (4).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -14708,7 +14723,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Disagreement | `title` | — | Online Verification Result Error Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-onlineVerificationResultErrorCodes | 411 other tables |
+| Disagreement | `title` | — | Online Verification Result Error Codes<br/><span class="tl-note">Human-friendly title: proper capitalization and spacing, no hl7VS- prefix (project lead, 2026-12-03; docs/review_titles.md).</span> | hl7VS-onlineVerificationResultErrorCodes | 412 other tables |
 
 **Written differently, saying the same thing (5).** The two sides style the same content differently, or THO carries a V2 status letter where this guide carries the FHIR status it maps to. **Nothing here needs a decision.** Each still counts as a change for versioning, and each is listed so that nothing is hidden.
 
@@ -14743,8 +14758,12 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0012 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0012 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0012 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0012 | 23 other tables |
+
+**Future Jira tickets.**
+
+- J35 — Retire THO's CodeSystem and ValueSet for tables 0012 and 0033 — *to file*
 
 <a id="tbl-0033"></a>
 
@@ -14759,8 +14778,12 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0033 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0033 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0033 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0033 | 23 other tables |
+
+**Future Jira tickets.**
+
+- J35 — Retire THO's CodeSystem and ValueSet for tables 0012 and 0033 — *to file*
 
 <a id="tbl-0034"></a>
 
@@ -14775,8 +14798,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0034 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0034 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0034 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0034 | 23 other tables |
 
 **Answered by a committee.**
 
@@ -14795,8 +14818,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0048 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0048 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0048 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0048 | 23 other tables |
 
 <a id="tbl-0070"></a>
 
@@ -14811,8 +14834,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0070 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0070 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0070 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0070 | 23 other tables |
 
 <a id="tbl-0102"></a>
 
@@ -14827,8 +14850,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0102 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0102 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0102 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0102 | 23 other tables |
 
 <a id="tbl-0106"></a>
 
@@ -14843,8 +14866,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0106 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0106 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0106 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0106 | 23 other tables |
 
 <a id="tbl-0107"></a>
 
@@ -14859,8 +14882,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0107 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0107 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0107 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0107 | 23 other tables |
 
 <a id="tbl-0108"></a>
 
@@ -14875,8 +14898,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0108 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0108 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0108 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0108 | 23 other tables |
 
 <a id="tbl-0109"></a>
 
@@ -14891,8 +14914,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0109 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0109 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0109 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0109 | 23 other tables |
 
 <a id="tbl-0156"></a>
 
@@ -14907,8 +14930,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0156 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0156 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0156 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0156 | 23 other tables |
 
 <a id="tbl-0157"></a>
 
@@ -14923,8 +14946,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0157 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0157 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0157 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0157 | 23 other tables |
 
 <a id="tbl-0158"></a>
 
@@ -14939,8 +14962,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0158 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0158 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0158 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0158 | 23 other tables |
 
 <a id="tbl-0290"></a>
 
@@ -14955,8 +14978,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0290 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0290 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0290 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0290 | 23 other tables |
 
 <a id="tbl-0323"></a>
 
@@ -14971,8 +14994,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0323 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0323 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0323 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0323 | 23 other tables |
 
 <a id="tbl-0524"></a>
 
@@ -14987,8 +15010,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0524 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0524 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0524 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0524 | 23 other tables |
 
 <a id="tbl-0529"></a>
 
@@ -15003,8 +15026,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0529 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0529 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-0529 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-0529 | 23 other tables |
 
 <a id="tbl-4000"></a>
 
@@ -15019,8 +15042,8 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 | Difference | Element | Code | This guide publishes | THO has | Also affects |
 |---|---|---|---|---|---|
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-4000 | 25 other tables |
-| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-4000 | 25 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/CodeSystem/v2-4000 | 23 other tables |
+| Not published | `resource` | — | nothing<br/><span class="tl-note">The chapter has no section for it.</span> | http://terminology.hl7.org/ValueSet/v2-4000 | 23 other tables |
 
 ### The remaining tables
 

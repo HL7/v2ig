@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts used to specify an additional or alternate relationship between this service request and other service requests. Used in the Timing/Quantity Relationship (TQ2) segment in HL7 Version 2.x messaging."/>
   <purpose value="Underlying Master Code System for V2 table 0506 (Service Request Relationship)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0506"/>
   <hierarchyMeaning value="is-a"/>
@@ -60,7 +60,7 @@
     <definition value="Nurse prerogative"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Where a set of two or more orders exist and the Nurse, or other caregiver, has the prerogative to choose which order will be administered at a particular point in time. For example,&#10;&#9;Milk of Magnesia PO 30 ml qhs (at bedtime)&#10;&#9;Dulcolax Supp R @ hs prn&#10;&#9;Colace 100 mg capsule PO bid &#10;The nurse would be administering MOM, but may add the Colace and may also give the Dulcolax Supp as needed to promote and maintain regularity."/>
+      <valueString value="Where a set of two or more orders exist and the Nurse, or other caregiver, has the prerogative to choose which order will be administered at a particular point in time. For example,&#xA;&#x9;Milk of Magnesia PO 30 ml qhs (at bedtime)&#xA;&#x9;Dulcolax Supp R @ hs prn&#xA;&#x9;Colace 100 mg capsule PO bid &#xA;The nurse would be administering MOM, but may add the Colace and may also give the Dulcolax Supp as needed to promote and maintain regularity."/>
     </property>
     <property>
       <code value="status"/>
@@ -68,7 +68,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="Where a set of two or more orders exist and the Nurse, or other caregiver, has the prerogative to choose which order will be administered at a particular point in time.  For example,&#13;&#10;&#9;Milk of Magnesia PO 30 ml qhs (at bedtime)&#13;&#10;&#9;Dulcolax Supp R @ hs prn&#13;&#10;&#9;Colace 100 mg capsule PO bid &#13;&#10;The nurse would be administering MOM, but may add the Colace and may also give the Dulcolax Supp as needed to promote and maintain regularity."/>
+      <valueString value="Where a set of two or more orders exist and the Nurse, or other caregiver, has the prerogative to choose which order will be administered at a particular point in time.  For example,&#xD;&#xA;&#x9;Milk of Magnesia PO 30 ml qhs (at bedtime)&#xD;&#xA;&#x9;Dulcolax Supp R @ hs prn&#xD;&#xA;&#x9;Colace 100 mg capsule PO bid &#xD;&#xA;The nurse would be administering MOM, but may add the Colace and may also give the Dulcolax Supp as needed to promote and maintain regularity."/>
     </property>
   </concept>
   <concept id="5523">
@@ -94,7 +94,7 @@
     <definition value="Tapering"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="A tapering order is one in which the same drug is used, but it has a declining dosage over a number of days.&#10;For example, Decadron 0.5 mg is often ordered this way. The order would look like this:&#10;&#9;Decadron 0.5 mg qid (four times a day) for 2 days, then&#10;&#9;Decadron 0.5 mg tid (three times a day) for 2 days, then&#10;&#9;Decadron 0.5 mg bid (twice a day) for 2 days, then&#10;&#9;Decadron 0.5 mg qd (daily) for 2 days, then stop."/>
+      <valueString value="A tapering order is one in which the same drug is used, but it has a declining dosage over a number of days.&#xA;For example, Decadron 0.5 mg is often ordered this way. The order would look like this:&#xA;&#x9;Decadron 0.5 mg qid (four times a day) for 2 days, then&#xA;&#x9;Decadron 0.5 mg tid (three times a day) for 2 days, then&#xA;&#x9;Decadron 0.5 mg bid (twice a day) for 2 days, then&#xA;&#x9;Decadron 0.5 mg qd (daily) for 2 days, then stop."/>
     </property>
     <property>
       <code value="status"/>
@@ -102,7 +102,7 @@
     </property>
     <property>
       <code value="v2-concCommentAsPub"/>
-      <valueString value="A tapering order is one in which the same drug is used, but it has a declining dosage over a number of days.&#13;&#10;For example, Decadron 0.5 mg is often ordered this way.  The order would look like this:&#13;&#10;&#9;Decadron 0.5 mg qid (four times a day) for 2 days, then&#13;&#10;&#9;Decadron 0.5 mg tid (three times a day) for 2 days, then&#13;&#10;&#9;Decadron 0.5 mg bid (twice a day) for 2 days, then&#13;&#10;&#9;Decadron 0.5 mg qd (daily) for 2 days, then stop."/>
+      <valueString value="A tapering order is one in which the same drug is used, but it has a declining dosage over a number of days.&#xD;&#xA;For example, Decadron 0.5 mg is often ordered this way.  The order would look like this:&#xD;&#xA;&#x9;Decadron 0.5 mg qid (four times a day) for 2 days, then&#xD;&#xA;&#x9;Decadron 0.5 mg tid (three times a day) for 2 days, then&#xD;&#xA;&#x9;Decadron 0.5 mg bid (twice a day) for 2 days, then&#xD;&#xA;&#x9;Decadron 0.5 mg qd (daily) for 2 days, then stop."/>
     </property>
   </concept>
   <concept id="5525">

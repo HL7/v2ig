@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts declaring the general type of media data that is encoded. Used in v2.5.1 interfaces and earlier, and replaced with the full set of IANA media types as a standard coding system for this after HL7 version 2.6 (see value set 2.16.840.1.113883.21.425 hl7VS-mimeTypes for HL7 table 0834 built on MIME types). More information may be found at http://www.iana.org/assignments/media-types/media-types.xhtml"/>
   <purpose value="Underlying Master Code System for V2 table 0191 (Type of Referenced Data)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0191"/>
   <hierarchyMeaning value="is-a"/>
@@ -64,7 +64,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="sonstige (binären) Daten"/>
+      <value value="sonstige (bin&#xE4;ren) Daten"/>
     </designation>
     <property>
       <code value="status"/>
@@ -141,7 +141,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Nicht über Scanner erzeugtes Bild"/>
+      <value value="Nicht &#xFC;ber Scanner erzeugtes Bild"/>
     </designation>
     <property>
       <code value="status"/>
@@ -158,7 +158,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Über Scanner eingelesenes Dokument"/>
+      <value value="&#xDC;ber Scanner eingelesenes Dokument"/>
     </designation>
     <property>
       <code value="status"/>
@@ -175,7 +175,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Über Scanner eingelesenes Bild"/>
+      <value value="&#xDC;ber Scanner eingelesenes Bild"/>
     </designation>
     <property>
       <code value="status"/>

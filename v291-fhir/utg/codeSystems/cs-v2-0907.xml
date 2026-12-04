@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts specifying the confidentiality for the shipment. Used in HL7 Version 2.x messaging in the SHP segment."/>
   <purpose value="Underlying Master Code System for V2 table 0907 (Confidentiality)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0907"/>
   <hierarchyMeaning value="is-a"/>
@@ -45,7 +45,7 @@
   <concept id="6545">
     <code value="B"/>
     <display value="Business - Since the service class can represent knowledge structures that may be considered a trade or business secret, there is sometimes (though rarely) the need to flag those items as of business level confidentiality. However, no patient related inf"/>
-    <definition value="Business – Since the service class can represent knowledge structures that may be considered a trade or business secret, there is sometimes (though rarely) the need to flag those items as of business level confidentiality. However, no patient related information may ever be of this confidentiality level."/>
+    <definition value="Business &#x2013; Since the service class can represent knowledge structures that may be considered a trade or business secret, there is sometimes (though rarely) the need to flag those items as of business level confidentiality. However, no patient related information may ever be of this confidentiality level."/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>
@@ -153,7 +153,7 @@
   <concept id="6557">
     <code value="S"/>
     <display value="Sensitive - Information for which the patient seeks heightened confidentiality. Sensitive information is not to be shared with family members. Information reported by the patient about family members is sensitive by default. Flag can be set or cleared"/>
-    <definition value="Sensitive – Information for which the patient seeks heightened confidentiality. Sensitive information is not to be shared with family members. Information reported by the patient about family members is sensitive by default. Flag can be set or cleared on patient&#39;s request."/>
+    <definition value="Sensitive &#x2013; Information for which the patient seeks heightened confidentiality. Sensitive information is not to be shared with family members. Information reported by the patient about family members is sensitive by default. Flag can be set or cleared on patient&#39;s request."/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>

@@ -166,8 +166,8 @@ the largest class writes almost nothing.
 | Class | Tables | What it means |
 |---|---|---|
 | Own code system | 397 | The table owns its code system and publishes codes. A CodeSystem and a ValueSet are written, and the mapping below applies in full. |
-| External code system | 23 | The codes belong to somebody else — UCUM, SNOMED, ISO 3166, a v3 code system, or another v2 table. Only a ValueSet is written. Everything in the Code System Identification block except the OID therefore has no destination for these tables, even the fields marked Carried above, because there is no CodeSystem to carry them. |
-| Concept domain only | 356 | The table declares a domain and no code system. Nothing is written but a concept in the shared conceptdomains CodeSystem, so only the Concept Domain block has any destination at all. |
+| External code system | 24 | The codes belong to somebody else — UCUM, SNOMED, ISO 3166, a v3 code system, or another v2 table. Only a ValueSet is written. Everything in the Code System Identification block except the OID therefore has no destination for these tables, even the fields marked Carried above, because there is no CodeSystem to carry them. |
+| Concept domain only | 354 | The table declares a domain and no code system. Nothing is written but a concept in the shared conceptdomains CodeSystem, so only the Concept Domain block has any destination at all. |
 | Nothing declared | 2 | The chapter declares the table and no terminology of any kind. |
 | Blocked | 0 | Something about the table could not be settled mechanically, so nothing is written yet and no field has a destination. |
 
@@ -196,7 +196,7 @@ terminology. In practice the loss is much smaller than that suggests.
 
 | Of those tables… | Count |
 |---|---|
-| tables | 358 |
+| tables | 356 |
 | with a Code System block | 1 |
 | with a Value Set block | 1 |
 | with a Code System Version block | 0 |

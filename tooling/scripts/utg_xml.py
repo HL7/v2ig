@@ -17,6 +17,8 @@ The style, read off all 855 files in `input/sourceOfTruth/v2/` on 2026-08-24:
   * No `<meta>` and no `<text>` narrative anywhere -- narrative is generated
     downstream rather than stored, so it is not a source of diff noise.
   * An apostrophe inside an attribute is written `&#39;`.
+  * Non-ASCII characters are written as `&#xHH;` references (see
+    `escape_attribute`).
 
 Why a bespoke serializer rather than ElementTree: none of the standard
 serializers will do self-closing empty elements, a blank line after the
@@ -37,14 +39,16 @@ INDENT = "  "
 def escape_attribute(text):
     """Escape a string for use inside a double-quoted XML attribute.
 
-    Non-ASCII characters are left as literal UTF-8. UTG is inconsistent here --
-    it has a literal `©` in every copyright statement but `&#xE4;` in the
-    German designations -- and literal UTF-8 is both valid and easier to read
-    in a diff.
+    Non-ASCII characters are written as hexadecimal character references in
+    upper case, `&#xE4;` for `ä`, the form UTG already uses in its German
+    designations. UTG is inconsistent (it has a literal `©` in every copyright
+    statement), but the project lead ruled on 2026-12-04 that IG sources use
+    entities rather than literal UTF-8, so every non-ASCII character is
+    escaped, the copyright sign included.
 
-    Tabs and newlines are escaped numerically. XML parsers normalize raw
-    whitespace inside attributes to spaces, so a literal newline would not
-    survive a round trip.
+    Tabs and newlines are escaped numerically, in hex (`&#xA;`) as UTG
+    writes them. XML parsers normalize raw whitespace inside attributes to
+    spaces, so a literal newline would not survive a round trip.
     """
     replacements = [
         ("&", "&amp;"),   # must be first, or it would double-escape the rest
@@ -52,13 +56,14 @@ def escape_attribute(text):
         (">", "&gt;"),
         ('"', "&quot;"),
         ("'", "&#39;"),
-        ("\t", "&#9;"),
-        ("\n", "&#10;"),
-        ("\r", "&#13;"),
+        ("\t", "&#x9;"),
+        ("\n", "&#xA;"),
+        ("\r", "&#xD;"),
     ]
     for old, new in replacements:
         text = text.replace(old, new)
-    return text
+    return "".join(
+        char if ord(char) < 128 else f"&#x{ord(char):X};" for char in text)
 
 
 class Node:
@@ -128,3 +133,58 @@ def render_document(root):
     """
     root.attributes = {"xmlns": FHIR_NAMESPACE, **root.attributes}
     return "\n".join([XML_DECLARATION, ""] + root.render())
+
+
+def node_from_element(element):
+    """Convert a parsed ElementTree element back into a Node tree.
+
+    Used to rewrite a resource UTG already holds (for example to retire it)
+    without rebuilding it field by field: parse the file, change a few values,
+    and render it again in the house style. The FHIR namespace is stripped
+    from tag names because `render_document` adds it back on the root.
+
+    Only elements and attributes survive. UTG's v2 files carry no text
+    content, comments or narrative, so nothing is lost for them; the function
+    refuses an element with text content rather than drop it silently.
+    """
+    name = element.tag.split("}", 1)[-1]
+    if element.text and element.text.strip():
+        raise ValueError(f"<{name}> has text content, which Node cannot hold")
+    node = Node(name)
+    node.attributes = dict(element.attrib)
+    for child in element:
+        node.add(node_from_element(child))
+    return node
+
+
+def node_from_json(name, value):
+    """Convert a FHIR JSON resource (or element) into a Node tree.
+
+    Handles the subset of FHIR JSON that THO's terminology resources use:
+    objects, arrays of objects or primitives, strings, numbers and booleans.
+    Keys are written in the order the JSON gives them, which for a resource
+    produced by FHIR tooling is FHIR's element order. `resourceType` names the
+    root element and is not written as a child.
+
+    Refuses `_element` keys (primitive extensions) and `extension` arrays
+    rather than mis-serialize them: XML writes an extension's `url` as an
+    attribute, and nothing that uses this needs either yet.
+
+    Args:
+        name: The element name, e.g. "CodeSystem" for a root resource.
+        value: The JSON object for that element.
+    """
+    node = Node(name)
+    for key, child in value.items():
+        if key == "resourceType":
+            continue
+        if key.startswith("_") or key in ("extension", "modifierExtension"):
+            raise ValueError(f"node_from_json does not handle {key!r}")
+        for item in child if isinstance(child, list) else [child]:
+            if isinstance(item, dict):
+                node.add(node_from_json(key, item))
+            elif isinstance(item, bool):
+                node.add(Node(key, value="true" if item else "false"))
+            else:
+                node.add(Node(key, value=str(item)))
+    return node

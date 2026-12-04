@@ -1123,6 +1123,50 @@ ESCALATIONS = [
         },
     },
     {
+        "id": "esc-0719-content-logical-definition",
+        "who": "Project lead",
+        "tables": "0719",
+        "title": "Table 0719's retired value set carries the chapter's "
+                 "content logical definition, not THO's",
+        "body":
+            "Found while planning the UTG submission (UP-904). "
+            "<code>esc-0719-superseded-by-v3</code> ruled that the only "
+            "thing to do with <code>ValueSet/v2-0719</code> is update its "
+            "text to point at <code>v3-ActInformationSensitivityPolicy</code>. "
+            "But this guide also writes the chapter's content logical "
+            "definition into it, and that differs from THO's. "
+            "<b>THO's compose includes the whole of "
+            "<code>CodeSystem/v3-ActCode</code>, pinned to version "
+            "2.139.0.</b> Chapter 2C's CLD is &ldquo;Include codes from "
+            "http://terminology.hl7.org/CodeSystem/v3-ActCode where concept "
+            "is-a _ActInformationSensitivityPolicy&rdquo; (the chapter "
+            "prints the scheme as <code>htp://</code>), which this guide "
+            "writes as an <code>is-a</code> filter with no version pin. "
+            "So the published value set went further than the ruling's "
+            "wording.",
+        "ask":
+            "Answered, and nothing is outstanding.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the UTG submission plan",
+            "date": "2026-12-04",
+            "ruling": "The chapter's CLD for 0719 is &ldquo;Include codes "
+                      "from htp://terminology.hl7.org/CodeSystem/v3-ActCode "
+                      "where concept is-a "
+                      "_ActInformationSensitivityPolicy&rdquo;. Make "
+                      "changes that reflect this accurately, including in "
+                      "the CLD of the value set.",
+            "effect": "Nothing changes in the output: "
+                      "<code>ValueSet/v2-0719</code> already composes over "
+                      "<code>v3-ActCode</code> with "
+                      "<code>concept is-a _ActInformationSensitivityPolicy"
+                      "</code>, unpinned, and stays <code>retired</code> "
+                      "with the pointer to the v3 value set. This records "
+                      "that the compose change is decided rather than a "
+                      "side effect of the supersession.",
+        },
+    },
+    {
         "id": "esc-0952-0959-superseded-by-v3",
         "who": "V2 Management",
         "tables": "0952, 0959",
@@ -2781,6 +2825,52 @@ ESCALATIONS = [
         },
     },
     {
+        "id": "esc-0456-not-domain-only",
+        "who": "Project lead",
+        "tables": "0456",
+        "title": "Table 0456 is not concept domain only",
+        "body":
+            "The same shape as 0350 and 0351, found while planning the UTG "
+            "submission (UP-904). Chapter 2C flags table 0456 <i>Revenue "
+            "code</i> <code>Concept Domain Only: yes</code> and prints no "
+            "code system block, no value set block and no codes, so this "
+            "guide wrote nothing for it and left THO's "
+            "<code>ValueSet/v2-0456</code> untouched. But the chapter's own "
+            "table description cites the NUBC revenue code system by OID, "
+            "<code>2.16.840.1.113883.6.301.3</code>. THO registers that "
+            "OID in <code>NamingSystem/v2-0456</code> (responsible: NUBC) "
+            "together with the URI "
+            "<code>http://terminology.hl7.org/CodeSystem/v2-0456</code>, "
+            "and publishes <code>ValueSet/v2-0456</code> as active, "
+            "composing over that URI, with the value set OID "
+            "<code>2.16.840.1.113883.21.476</code>. "
+            "<code>CodeSystem/v2-tables</code> records a code system OID, a "
+            "value set OID and a CLD flag for the table. "
+            "<code>esc-tho-dangling-value-sets</code> had already found "
+            "that this value set composes over the right identity; it did "
+            "not ask whether the table is concept domain only.",
+        "ask":
+            "Answered, and nothing is outstanding.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the UTG submission plan",
+            "date": "2026-12-04",
+            "ruling": "0456 is not just a concept domain. It is a value set "
+                      "backed by an external code system, whose URL is "
+                      "<code>http://terminology.hl7.org/CodeSystem/"
+                      "v2-0456</code> (as weird as that seems).",
+            "effect": "Table 0456 is reclassified "
+                      "<code>value-set-only</code> over that URL in "
+                      "<code>RULED_RECLASSIFICATIONS</code>, as 0350 and "
+                      "0351 were, and this guide now publishes "
+                      "<code>ValueSet/v2-0456</code>, carrying THO's "
+                      "identity, description and compose. Its title becomes "
+                      "<i>Revenue Code</i> in the house style, which "
+                      "changes its version from 3.0.0 to 4.0.0. The concept "
+                      "domain stays in <code>CodeSystem/conceptdomains</code>.",
+        },
+    },
+    {
         "id": "esc-v2tables-domain-gaps",
         "who": "TSMG / UTG",
         "tables": "35 tables in v2-tables, none of them in Chapter 2C 2.9.1",
@@ -3040,6 +3130,44 @@ ESCALATIONS = [
                       "description now warns a reader about it. Whether "
                       "THO's pair should be retired is a TSMG question that "
                       "has not been put to them.",
+        },
+    },
+    {
+        "id": "esc-0133-retire",
+        "who": "Project lead",
+        "tables": "0133",
+        "title": "Retire THO's code system and value set for table 0133",
+        "body":
+            "<code>esc-0133-contradictory</code> (answered 2026-10-14) put a "
+            "warning at the front of table 0133's description but left "
+            "THO's <code>CodeSystem/v2-0133</code> (nine concepts, "
+            "<code>content: complete</code>) and "
+            "<code>ValueSet/v2-0133</code> active at 3.0.0, recording "
+            "whether to retire them as a question nobody had been asked. "
+            "Chapter 2C flags the table <code>Concept Domain Only: "
+            "yes</code>, publishes no codes, and says it was discontinued as "
+            "of v2.6 and replaced by table 0443. The question came up again "
+            "while planning the UTG submission (UP-904).",
+        "ask":
+            "Answered, and nothing is outstanding.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Review of the UTG submission plan",
+            "date": "2026-12-04",
+            "ruling": "0133 CS and VS get retired.",
+            "effect": "This guide now writes "
+                      "<code>CodeSystem/v2-0133</code> and "
+                      "<code>ValueSet/v2-0133</code> with <code>status: "
+                      "retired</code>, by a new mechanism, "
+                      "<code>RULED_RETIREMENTS</code> in "
+                      "<code>write_utg_xml.py</code>: THO's resources are "
+                      "taken from the UTG checkout and changed only in "
+                      "status, title (house style), version (3.0.0 to "
+                      "4.0.0) and a markdown note at the front of each "
+                      "description pointing at <code>v2-0443</code>. The "
+                      "nine concepts are left as THO has them. In the UTG "
+                      "submission both files move to <code>retired/</code>, "
+                      "where UTG keeps retired resources.",
         },
     },
     {

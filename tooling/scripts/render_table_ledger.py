@@ -84,6 +84,7 @@ ROUTE_LABEL = {
     "nothing-to-write": "nothing written",
     "suppressed-by-ruling": "withheld on a ruling",
     "superseded-by-ruling": "retired on a ruling, superseded",
+    "retired-by-ruling": "retired on a ruling",
 }
 
 # How each kind of difference is labelled in the Difference column, and the

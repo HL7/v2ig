@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of concepts specifying the trigger event for Version 2.x interface messages. Used in HL7 Version 2.x messaging in the MSH segment."/>
   <purpose value="Underlying Master Code System for V2 table 0003 (Event)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0003"/>
   <hierarchyMeaning value="is-a"/>
@@ -272,7 +272,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="unaufgeforderte Änderung anzeigeorientierter Ergebnisse"/>
+      <value value="unaufgeforderte &#xC4;nderung anzeigeorientierter Ergebnisse"/>
     </designation>
     <property>
       <code value="status"/>
@@ -340,7 +340,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="stationäre Aufnahme"/>
+      <value value="station&#xE4;re Aufnahme"/>
     </designation>
     <property>
       <code value="status"/>
@@ -391,7 +391,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Besuchsmeldung (nicht-stationär)"/>
+      <value value="Besuchsmeldung (nicht-station&#xE4;r)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -425,7 +425,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung von ambulant in stationär"/>
+      <value value="&#xC4;nderung von ambulant in station&#xE4;r"/>
     </designation>
     <property>
       <code value="status"/>
@@ -442,7 +442,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung von stationär in ambulant"/>
+      <value value="&#xC4;nderung von station&#xE4;r in ambulant"/>
     </designation>
     <property>
       <code value="status"/>
@@ -459,7 +459,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung von Patienteninformationen"/>
+      <value value="&#xC4;nderung von Patienteninformationen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -476,7 +476,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Patient verläßt Einrichtung"/>
+      <value value="Patient verl&#xE4;&#xDF;t Einrichtung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -510,7 +510,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stornierung für A01 und A04"/>
+      <value value="Stornierung f&#xFC;r A01 und A04"/>
     </designation>
     <property>
       <code value="status"/>
@@ -527,7 +527,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stornierung für A02"/>
+      <value value="Stornierung f&#xFC;r A02"/>
     </designation>
     <property>
       <code value="status"/>
@@ -544,7 +544,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stornierung für A03"/>
+      <value value="Stornierung f&#xFC;r A03"/>
     </designation>
     <property>
       <code value="status"/>
@@ -629,7 +629,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Patienteninformation zusammenführen"/>
+      <value value="Patienteninformation zusammenf&#xFC;hren"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -679,7 +679,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung des Bettenstatus"/>
+      <value value="&#xC4;nderung des Bettenstatus"/>
     </designation>
     <property>
       <code value="status"/>
@@ -730,7 +730,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Löschen eines Patientensatzes"/>
+      <value value="L&#xF6;schen eines Patientensatzes"/>
     </designation>
     <property>
       <code value="status"/>
@@ -747,7 +747,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Verknüpfen von Patientendaten"/>
+      <value value="Verkn&#xFC;pfen von Patientendaten"/>
     </designation>
     <property>
       <code value="status"/>
@@ -815,7 +815,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Personendaten hinzufügen"/>
+      <value value="Personendaten hinzuf&#xFC;gen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -832,7 +832,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Löschung von personenbezogenen Daten"/>
+      <value value="L&#xF6;schung von personenbezogenen Daten"/>
     </designation>
     <property>
       <code value="status"/>
@@ -874,7 +874,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Ändern personenbezogener Daten"/>
+      <value value="&#xC4;ndern personenbezogener Daten"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1000,7 +1000,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Auflösung einer Verknüpfung von Patientendaten"/>
+      <value value="Aufl&#xF6;sung einer Verkn&#xFC;pfung von Patientendaten"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1034,7 +1034,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Zusammenführung von Information über externe ID (veraltet)"/>
+      <value value="Zusammenf&#xFC;hrung von Information &#xFC;ber externe ID (veraltet)"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -1059,7 +1059,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Zusammenführung v. Pat-Information über ID-Liste"/>
+      <value value="Zusammenf&#xFC;hrung v. Pat-Information &#xFC;ber ID-Liste"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1076,7 +1076,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Zusammenführung von Konten über Kontonummer"/>
+      <value value="Zusammenf&#xFC;hrung von Konten &#xFC;ber Kontonummer"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1093,7 +1093,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Zusammenführung v.Fall-Information über Fallnummer"/>
+      <value value="Zusammenf&#xFC;hrung v.Fall-Information &#xFC;ber Fallnummer"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1161,7 +1161,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung der externen Pat.ID (PID-2)"/>
+      <value value="&#xC4;nderung der externen Pat.ID (PID-2)"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -1186,7 +1186,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung der internen Pat.ID (PID-3)"/>
+      <value value="&#xC4;nderung der internen Pat.ID (PID-3)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1203,7 +1203,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung der alternativen Pat.ID (PID-4)"/>
+      <value value="&#xC4;nderung der alternativen Pat.ID (PID-4)"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -1228,7 +1228,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung der Abrechungsnummer (PID-18)"/>
+      <value value="&#xC4;nderung der Abrechungsnummer (PID-18)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1245,7 +1245,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung der Fallnummer (PV1-19)"/>
+      <value value="&#xC4;nderung der Fallnummer (PV1-19)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1262,7 +1262,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung der alternativen Fallnummer (PV1-50)"/>
+      <value value="&#xC4;nderung der alternativen Fallnummer (PV1-50)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1297,7 +1297,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung des behandelnden Arztes"/>
+      <value value="&#xC4;nderung des behandelnden Arztes"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1314,7 +1314,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stornierung der Änderung des behandelnden Arztes"/>
+      <value value="Stornierung der &#xC4;nderung des behandelnden Arztes"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1455,7 +1455,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Löschung der Registrierung"/>
+      <value value="L&#xF6;schung der Registrierung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1472,7 +1472,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Korrektur/Änderung der Registrierung"/>
+      <value value="Korrektur/&#xC4;nderung der Registrierung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1523,7 +1523,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Löschung des Eintritts in eine Studienphase"/>
+      <value value="L&#xF6;schung des Eintritts in eine Studienphase"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1540,7 +1540,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Korrektur/Änderung der Angaben zur Studienphase"/>
+      <value value="Korrektur/&#xC4;nderung der Angaben zur Studienphase"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1574,7 +1574,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Festlegung des Zeitintervalls für autom. Berichte"/>
+      <value value="Festlegung des Zeitintervalls f&#xFC;r autom. Berichte"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1625,7 +1625,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Korrektur/Änderung von Anforderungen/Ergebnissen"/>
+      <value value="Korrektur/&#xC4;nderung von Anforderungen/Ergebnissen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1919,7 +1919,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="unaufgeforderte Übermittlung v. Versicherungsdaten"/>
+      <value value="unaufgeforderte &#xDC;bermittlung v. Versicherungsdaten"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1936,7 +1936,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Anforderung Kostenübernahmeerklärung"/>
+      <value value="Anforderung Kosten&#xFC;bernahmeerkl&#xE4;rung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1953,7 +1953,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Anforderg bzgl. Änderung Kostenübernahmeerklärung"/>
+      <value value="Anforderg bzgl. &#xC4;nderung Kosten&#xFC;bernahmeerkl&#xE4;rung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1970,7 +1970,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="erneute Anforderung Kostenübernahmeerklärung"/>
+      <value value="erneute Anforderung Kosten&#xFC;bernahmeerkl&#xE4;rung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -1987,7 +1987,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Anfordrg Stornierg einer Kostenübernahmeerklärung"/>
+      <value value="Anfordrg Stornierg einer Kosten&#xFC;bernahmeerkl&#xE4;rung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2004,7 +2004,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Überweisung eines Patienten"/>
+      <value value="&#xDC;berweisung eines Patienten"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2021,7 +2021,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung einer Patientenüberweisung"/>
+      <value value="&#xC4;nderung einer Patienten&#xFC;berweisung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2038,7 +2038,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stornierung einer Patientenüberweisung"/>
+      <value value="Stornierung einer Patienten&#xFC;berweisung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2055,7 +2055,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Statusabfrage bzgl. Patientenüberweisung"/>
+      <value value="Statusabfrage bzgl. Patienten&#xFC;berweisung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2277,7 +2277,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stammdatenänderung (veraltet)"/>
+      <value value="Stammdaten&#xE4;nderung (veraltet)"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -2302,7 +2302,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stammdatenänderung - Ärzte"/>
+      <value value="Stammdaten&#xE4;nderung - &#xC4;rzte"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2319,7 +2319,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stammdatenänderung - Tests / Untersuchungen"/>
+      <value value="Stammdaten&#xE4;nderung - Tests / Untersuchungen"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -2344,7 +2344,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stammdatenänderung - delayed appl ack"/>
+      <value value="Stammdaten&#xE4;nderung - delayed appl ack"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2361,7 +2361,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stammdatenänderung - Aufenthaltsorte"/>
+      <value value="Stammdaten&#xE4;nderung - Aufenthaltsorte"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2378,7 +2378,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stammdatenänderung - Abrechnungskataloge"/>
+      <value value="Stammdaten&#xE4;nderung - Abrechnungskataloge"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2395,7 +2395,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stammdatenänderung - klinische Studien ohne Phasen"/>
+      <value value="Stammdaten&#xE4;nderung - klinische Studien ohne Phasen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2412,7 +2412,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stammdatenänderung - Tests/Untersuchung mit numerischen Ergebnissen"/>
+      <value value="Stammdaten&#xE4;nderung - Tests/Untersuchung mit numerischen Ergebnissen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2429,7 +2429,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stammdatenänderung - Tests mit nicht numerischen Ergebnissen"/>
+      <value value="Stammdaten&#xE4;nderung - Tests mit nicht numerischen Ergebnissen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2446,7 +2446,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stammdatenänderung - Testprofile"/>
+      <value value="Stammdaten&#xE4;nderung - Testprofile"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2463,7 +2463,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stammdatenänderung - berechnete Ergebnisse"/>
+      <value value="Stammdaten&#xE4;nderung - berechnete Ergebnisse"/>
     </designation>
     <property>
       <code value="status"/>
@@ -2594,7 +2594,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Auftragsbestätigung"/>
+      <value value="Auftragsbest&#xE4;tigung"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -3043,8 +3043,8 @@
   </concept>
   <concept id="335">
     <code value="O51"/>
-    <display value="OSU – Order Status Update"/>
-    <definition value="OSU – Order Status Update"/>
+    <display value="OSU &#x2013; Order Status Update"/>
+    <definition value="OSU &#x2013; Order Status Update"/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>
@@ -3052,8 +3052,8 @@
   </concept>
   <concept id="336">
     <code value="O52"/>
-    <display value="OSU – Order Status Update Acknowledgement"/>
-    <definition value="OSU – Order Status Update Acknowledgement"/>
+    <display value="OSU &#x2013; Order Status Update Acknowledgement"/>
+    <definition value="OSU &#x2013; Order Status Update Acknowledgement"/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>
@@ -3070,8 +3070,8 @@
   </concept>
   <concept id="338">
     <code value="O54"/>
-    <display value="ORL - Laboratory Order Acknowledgment Message – Multiple Order Per Specimen (Patient Optional)"/>
-    <definition value="ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Specimen (Patient Optional)"/>
+    <display value="ORL - Laboratory Order Acknowledgment Message &#x2013; Multiple Order Per Specimen (Patient Optional)"/>
+    <definition value="ORL - Laboratory Order Acknowledgment Message  &#x2013; Multiple Order Per Specimen (Patient Optional)"/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>
@@ -3079,8 +3079,8 @@
   </concept>
   <concept id="339">
     <code value="O55"/>
-    <display value="ORL - Laboratory Order Acknowledgment Message – Multiple Order Per Container of Specimen (Patient Optional)"/>
-    <definition value="ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Container of Specimen (Patient Optional)"/>
+    <display value="ORL - Laboratory Order Acknowledgment Message &#x2013; Multiple Order Per Container of Specimen (Patient Optional)"/>
+    <definition value="ORL - Laboratory Order Acknowledgment Message  &#x2013; Multiple Order Per Container of Specimen (Patient Optional)"/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>
@@ -3136,7 +3136,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Eröffnung eines Patientenkontos"/>
+      <value value="Er&#xF6;ffnung eines Patientenkontos"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3153,7 +3153,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Löschen der Abrechnungsdaten eines Patientenkontos"/>
+      <value value="L&#xF6;schen der Abrechnungsdaten eines Patientenkontos"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3212,7 +3212,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung eines Patientenkontos"/>
+      <value value="&#xC4;nderung eines Patientenkontos"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3229,7 +3229,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Abschluß eines Patientenkontos"/>
+      <value value="Abschlu&#xDF; eines Patientenkontos"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3263,7 +3263,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderung individueller Produktersterfahrungsbericht"/>
+      <value value="&#xC4;nderung individueller Produktersterfahrungsbericht"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3332,7 +3332,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Problem hinzufügen"/>
+      <value value="Problem hinzuf&#xFC;gen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3349,7 +3349,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Problem ändern"/>
+      <value value="Problem &#xE4;ndern"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3366,7 +3366,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Problem löschen"/>
+      <value value="Problem l&#xF6;schen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3433,7 +3433,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Ziel hinzufügen"/>
+      <value value="Ziel hinzuf&#xFC;gen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3450,7 +3450,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Ziel ändern"/>
+      <value value="Ziel &#xE4;ndern"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3467,7 +3467,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Ziel löschen"/>
+      <value value="Ziel l&#xF6;schen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3534,7 +3534,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="(problemorientierte) Leitlinie hinzufügen"/>
+      <value value="(problemorientierte) Leitlinie hinzuf&#xFC;gen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3551,7 +3551,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="(problemorientierte) Leitlinie ändern"/>
+      <value value="(problemorientierte) Leitlinie &#xE4;ndern"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3568,7 +3568,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="(problemorientierte) Leitlinie löschen"/>
+      <value value="(problemorientierte) Leitlinie l&#xF6;schen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3635,7 +3635,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="(zielorientierte) Leitlinie hinzufügen"/>
+      <value value="(zielorientierte) Leitlinie hinzuf&#xFC;gen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3652,7 +3652,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="(zielorientierte) Leitlinie ändern"/>
+      <value value="(zielorientierte) Leitlinie &#xE4;ndern"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3669,7 +3669,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="(zielorientierte) Leitlinie löschen"/>
+      <value value="(zielorientierte) Leitlinie l&#xF6;schen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -3761,7 +3761,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Anfrage mit verzögerter Antwort"/>
+      <value value="Anfrage mit verz&#xF6;gerter Antwort"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -3786,7 +3786,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Verzögerte Antwort auf Anfrage"/>
+      <value value="Verz&#xF6;gerte Antwort auf Anfrage"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -4064,7 +4064,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="unangeforderte Übermittlung eines Befundes"/>
+      <value value="unangeforderte &#xDC;bermittlung eines Befundes"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4106,7 +4106,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Antwort auf Anfrage / Übermittlung eines angeforderten Ergebnisses"/>
+      <value value="Antwort auf Anfrage / &#xDC;bermittlung eines angeforderten Ergebnisses"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -4239,8 +4239,8 @@
   </concept>
   <concept id="419">
     <code value="R42"/>
-    <display value="ORU – Unsolicited Device Event Observation Message"/>
-    <definition value="ORU – Unsolicited Device Event Observation Message"/>
+    <display value="ORU &#x2013; Unsolicited Device Event Observation Message"/>
+    <definition value="ORU &#x2013; Unsolicited Device Event Observation Message"/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>
@@ -4248,8 +4248,8 @@
   </concept>
   <concept id="420">
     <code value="R43"/>
-    <display value="ORU – Unsolicited Patient-Device Association Observation Message"/>
-    <definition value="ORU – Unsolicited Patient-Device Association Observation Message"/>
+    <display value="ORU &#x2013; Unsolicited Patient-Device Association Observation Message"/>
+    <definition value="ORU &#x2013; Unsolicited Patient-Device Association Observation Message"/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>
@@ -4307,7 +4307,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Anforderung für Terminverschiebung"/>
+      <value value="Anforderung f&#xFC;r Terminverschiebung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4324,7 +4324,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Anforderung für inhaltliche Terminänderung"/>
+      <value value="Anforderung f&#xFC;r inhaltliche Termin&#xE4;nderung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4392,7 +4392,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Anforderung zusätzlicher Leistungen/Voraussetzungen zu einem Termin"/>
+      <value value="Anforderung zus&#xE4;tzlicher Leistungen/Voraussetzungen zu einem Termin"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4409,7 +4409,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderungsanforderung für zusätzliche Leistungen/Voraussetzungen zu einem Termin"/>
+      <value value="&#xC4;nderungsanforderung f&#xFC;r zus&#xE4;tzliche Leistungen/Voraussetzungen zu einem Termin"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4426,7 +4426,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Absage für zusätzliche Leistungen/Voraussetzungen zu einem Termin"/>
+      <value value="Absage f&#xFC;r zus&#xE4;tzliche Leistungen/Voraussetzungen zu einem Termin"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4443,7 +4443,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Aussetzung für zusätzliche Leistungen/Voraussetzungen zu einem Termin"/>
+      <value value="Aussetzung f&#xFC;r zus&#xE4;tzliche Leistungen/Voraussetzungen zu einem Termin"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4460,7 +4460,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Stornierung für zusätzliche Leistungen/Voraussetzungen zu einem Termin"/>
+      <value value="Stornierung f&#xFC;r zus&#xE4;tzliche Leistungen/Voraussetzungen zu einem Termin"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4477,7 +4477,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über Terminvergabe"/>
+      <value value="Benachrichtigung &#xFC;ber Terminvergabe"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4494,7 +4494,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung für Terminverschiebung"/>
+      <value value="Benachrichtigung f&#xFC;r Terminverschiebung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4511,7 +4511,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung für inhaltliche Terminänderung"/>
+      <value value="Benachrichtigung f&#xFC;r inhaltliche Termin&#xE4;nderung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4528,7 +4528,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über Terminabsage"/>
+      <value value="Benachrichtigung &#xFC;ber Terminabsage"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4545,7 +4545,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über Aussetzung des aktuellen oder weiterer Termine"/>
+      <value value="Benachrichtigung &#xFC;ber Aussetzung des aktuellen oder weiterer Termine"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4562,7 +4562,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über Stornierung eines Termins"/>
+      <value value="Benachrichtigung &#xFC;ber Stornierung eines Termins"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4579,7 +4579,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über  zusätzlicher Leistungen/Voraussetzungen zu einem Termin"/>
+      <value value="Benachrichtigung &#xFC;ber  zus&#xE4;tzlicher Leistungen/Voraussetzungen zu einem Termin"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4596,7 +4596,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Änderungsbenachrichtigung f.zusätzl. Leistungen/Voraussetzungen zu einem Termin"/>
+      <value value="&#xC4;nderungsbenachrichtigung f.zus&#xE4;tzl. Leistungen/Voraussetzungen zu einem Termin"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4613,7 +4613,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung f. zusätzliche Leistungen/Voraussetzungen zu einem Terminabsage"/>
+      <value value="Benachrichtigung f. zus&#xE4;tzliche Leistungen/Voraussetzungen zu einem Terminabsage"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4630,7 +4630,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über Aussetzung für zusätzliche Leistungen/Voraussetzungen"/>
+      <value value="Benachrichtigung &#xFC;ber Aussetzung f&#xFC;r zus&#xE4;tzliche Leistungen/Voraussetzungen"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4647,7 +4647,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung Stornierg.f.zusätzl.Leistungen/Voraussetzungen zu einem Termin"/>
+      <value value="Benachrichtigung Stornierg.f.zus&#xE4;tzl.Leistungen/Voraussetzungen zu einem Termin"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4664,7 +4664,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über nicht verfügbare Zeitbereiche"/>
+      <value value="Benachrichtigung &#xFC;ber nicht verf&#xFC;gbare Zeitbereiche"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4681,7 +4681,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über (wieder) verfügbare Zeitbereiche"/>
+      <value value="Benachrichtigung &#xFC;ber (wieder) verf&#xFC;gbare Zeitbereiche"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4723,7 +4723,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über Nichterscheinen eines Patienten"/>
+      <value value="Benachrichtigung &#xFC;ber Nichterscheinen eines Patienten"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4982,7 +4982,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über die Neuanlage eines Dokuments ohne Inhalt"/>
+      <value value="Benachrichtigung &#xFC;ber die Neuanlage eines Dokuments ohne Inhalt"/>
     </designation>
     <property>
       <code value="status"/>
@@ -4999,7 +4999,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über die Neuanlage eines Dokuments mit Inhaltsübermittlung"/>
+      <value value="Benachrichtigung &#xFC;ber die Neuanlage eines Dokuments mit Inhalts&#xFC;bermittlung"/>
     </designation>
     <property>
       <code value="status"/>
@@ -5016,7 +5016,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über die Statusänderung eines Dokuments (ohne Inhalt)"/>
+      <value value="Benachrichtigung &#xFC;ber die Status&#xE4;nderung eines Dokuments (ohne Inhalt)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -5033,7 +5033,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über die Statusänderung eines Dokuments (mit Inhalt)"/>
+      <value value="Benachrichtigung &#xFC;ber die Status&#xE4;nderung eines Dokuments (mit Inhalt)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -5050,7 +5050,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über die Ergänzung eines Dokuments (ohne Inhalt)"/>
+      <value value="Benachrichtigung &#xFC;ber die Erg&#xE4;nzung eines Dokuments (ohne Inhalt)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -5067,7 +5067,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über die Ergänzung eines Dokuments (mit Inhalt)"/>
+      <value value="Benachrichtigung &#xFC;ber die Erg&#xE4;nzung eines Dokuments (mit Inhalt)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -5084,7 +5084,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über die Änderung eines Dokuments (ohne Inhalt)"/>
+      <value value="Benachrichtigung &#xFC;ber die &#xC4;nderung eines Dokuments (ohne Inhalt)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -5101,7 +5101,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über die Änderung eines Dokuments (mit Inhalt)"/>
+      <value value="Benachrichtigung &#xFC;ber die &#xC4;nderung eines Dokuments (mit Inhalt)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -5118,7 +5118,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über den Austausch eines Dokuments (ohne Inhalt)"/>
+      <value value="Benachrichtigung &#xFC;ber den Austausch eines Dokuments (ohne Inhalt)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -5135,7 +5135,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über den Austausch eines Dokuments (mit Inhalt)"/>
+      <value value="Benachrichtigung &#xFC;ber den Austausch eines Dokuments (mit Inhalt)"/>
     </designation>
     <property>
       <code value="status"/>
@@ -5152,7 +5152,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="Benachrichtigung über die Löschung eines Dokuments"/>
+      <value value="Benachrichtigung &#xFC;ber die L&#xF6;schung eines Dokuments"/>
     </designation>
     <property>
       <code value="status"/>
@@ -5303,8 +5303,8 @@
   </concept>
   <concept id="499">
     <code value="U14"/>
-    <display value="INR/ACK – Automated Equipment Inventory Request"/>
-    <definition value="INR/ACK – Automated Equipment Inventory Request"/>
+    <display value="INR/ACK &#x2013; Automated Equipment Inventory Request"/>
+    <definition value="INR/ACK &#x2013; Automated Equipment Inventory Request"/>
     <property>
       <code value="status"/>
       <valueCode value="active"/>
@@ -5395,7 +5395,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="unaufgeforderte Änderung zu dem Impfstatus eines Patienten"/>
+      <value value="unaufgeforderte &#xC4;nderung zu dem Impfstatus eines Patienten"/>
     </designation>
     <property>
       <code value="status"/>
@@ -5429,7 +5429,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="unaufgeforderte Übermittlung von Signaldaten"/>
+      <value value="unaufgeforderte &#xDC;bermittlung von Signaldaten"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -5454,7 +5454,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="angeforderte Übermittlung von Signaldaten"/>
+      <value value="angeforderte &#xDC;bermittlung von Signaldaten"/>
     </designation>
     <property>
       <code value="v2-concComment"/>

@@ -29,7 +29,7 @@
   </contact>
   <description value="HL7-defined code system of types of UID (Universal Identifiers). Used in HL7 Version 2.x messaging HD and EI datatypes."/>
   <purpose value="Underlying Master Code System for V2 table 0301 (Universal ID Type)"/>
-  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/v2-0301"/>
   <hierarchyMeaning value="is-a"/>
@@ -79,7 +79,7 @@
     <definition value="Clinical Laboratory Improvement Amendments. Allows for the ability to designate organization identifier as a &quot;CLIA&quot; assigned number (for labs)"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Allows for the ability to designate organization identifier as a “CLIA” assigned number (for labs)"/>
+      <valueString value="Allows for the ability to designate organization identifier as a &#x201C;CLIA&#x201D; assigned number (for labs)"/>
     </property>
     <property>
       <code value="status"/>
@@ -92,7 +92,7 @@
     <definition value="Clinical laboratory Improvement Program. Allows for the ability to designate organization identifier as a &quot;CLIP&quot; assigned number (for labs). Used by US Department of Defense."/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Allows for the ability to designate organization identifier as a “CLIP” assigned number (for labs). Used by US Department of Defense."/>
+      <valueString value="Allows for the ability to designate organization identifier as a &#x201C;CLIP&#x201D; assigned number (for labs). Used by US Department of Defense."/>
     </property>
     <property>
       <code value="status"/>
@@ -113,7 +113,7 @@
     </designation>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="An Internet host name, in accordance with RFC 1035; or an IP address. Either in ASCII or as integers, with periods between components (“dotted” notation)."/>
+      <valueString value="An Internet host name, in accordance with RFC 1035; or an IP address. Either in ASCII or as integers, with periods between components (&#x201C;dotted&#x201D; notation)."/>
     </property>
     <property>
       <code value="status"/>
@@ -123,10 +123,10 @@
   <concept id="2981">
     <code value="EUI64"/>
     <display value="IEEE 64-bit Extended Unique Identifier"/>
-    <definition value="IEEE 64-bit Extended Unique Identifier is comprised of a 24-bit company identifier and a 40-bit instance identifier. The value shall be formatted as 16 ASCII HEX digits, for example, “AABBCC1122334455”. The 24-bit company identifier, formally known as Organizationally Unique Identifier (OUI-24), is guaranteed to be globally unique. The 40-bit extensions are assigned by manufacturers. This identifier is often used in equipment interfaces (e.g., “MAC” address format for IPv4 &amp; IPv6). [See http://standards.ieee.org/regauth/oui/tutorials/EUI64.html for a detailed explanation of the format.]"/>
+    <definition value="IEEE 64-bit Extended Unique Identifier is comprised of a 24-bit company identifier and a 40-bit instance identifier. The value shall be formatted as 16 ASCII HEX digits, for example, &#x201C;AABBCC1122334455&#x201D;. The 24-bit company identifier, formally known as Organizationally Unique Identifier (OUI-24), is guaranteed to be globally unique. The 40-bit extensions are assigned by manufacturers. This identifier is often used in equipment interfaces (e.g., &#x201C;MAC&#x201D; address format for IPv4 &amp; IPv6). [See http://standards.ieee.org/regauth/oui/tutorials/EUI64.html for a detailed explanation of the format.]"/>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="IEEE 64-bit Extended Unique Identifier is comprised of a 24-bit company identifier and a 40-bit instance identifier. The value shall be formatted as 16 ASCII HEX digits, for example, “AABBCC1122334455”. The 24-bit company identifier, formally known as Organizationally Unique Identifier (OUI-24), is guaranteed to be globally unique. The 40-bit extensions are assigned by manufacturers. This identifier is often used in equipment interfaces (e.g., “MAC” address format for IPv4 &amp; IPv6). [See http://standards.ieee.org/regauth/oui/tutorials/EUI64.htmlfor a detailed explanation of the format.]OUI-24 values are administered by the IEEE Registration Authority."/>
+      <valueString value="IEEE 64-bit Extended Unique Identifier is comprised of a 24-bit company identifier and a 40-bit instance identifier. The value shall be formatted as 16 ASCII HEX digits, for example, &#x201C;AABBCC1122334455&#x201D;. The 24-bit company identifier, formally known as Organizationally Unique Identifier (OUI-24), is guaranteed to be globally unique. The 40-bit extensions are assigned by manufacturers. This identifier is often used in equipment interfaces (e.g., &#x201C;MAC&#x201D; address format for IPv4 &amp; IPv6). [See http://standards.ieee.org/regauth/oui/tutorials/EUI64.htmlfor a detailed explanation of the format.]OUI-24 values are administered by the IEEE Registration Authority."/>
     </property>
     <property>
       <code value="status"/>
@@ -189,7 +189,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="für HL7 reserviert"/>
+      <value value="f&#xFC;r HL7 reserviert"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -235,7 +235,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="reserviert für lokale Tabellen"/>
+      <value value="reserviert f&#xFC;r lokale Tabellen"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -256,7 +256,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="reserviert für lokale Tabellen"/>
+      <value value="reserviert f&#xFC;r lokale Tabellen"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -281,7 +281,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="reserviert für lokale Tabellen"/>
+      <value value="reserviert f&#xFC;r lokale Tabellen"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -302,7 +302,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="reserviert für lokale Tabellen"/>
+      <value value="reserviert f&#xFC;r lokale Tabellen"/>
     </designation>
     <property>
       <code value="v2-concComment"/>
@@ -329,7 +329,7 @@
   <concept id="2991">
     <code value="Random"/>
     <display value="Random"/>
-    <definition value="Usually a base64 encoded string of random bits.&#10;Note: Random IDs are typically used for instance identifiers, rather than an identifier of an Assigning Authority that issues instance identifiers"/>
+    <definition value="Usually a base64 encoded string of random bits.&#xA;Note: Random IDs are typically used for instance identifiers, rather than an identifier of an Assigning Authority that issues instance identifiers"/>
     <designation>
       <language value="de"/>
       <use>
@@ -340,7 +340,7 @@
     </designation>
     <property>
       <code value="v2-concComment"/>
-      <valueString value="Usually a base64 encoded string of random bits. Retained for backward compatibility only as of v2.7; equivalent to a locally defined entity identifier scheme; use L. M, or N instead. Note: Random IDs are typically used for instance identifiers, rather than an identifier of an Assigning Authority that issues instance identifiers&#10;&#10;Usage Note: Retained for backward compatibility only as of v2.7; equivalent to a locally defined entity identifier scheme; use L. M, or N instead."/>
+      <valueString value="Usually a base64 encoded string of random bits. Retained for backward compatibility only as of v2.7; equivalent to a locally defined entity identifier scheme; use L. M, or N instead. Note: Random IDs are typically used for instance identifiers, rather than an identifier of an Assigning Authority that issues instance identifiers&#xA;&#xA;Usage Note: Retained for backward compatibility only as of v2.7; equivalent to a locally defined entity identifier scheme; use L. M, or N instead."/>
     </property>
     <property>
       <code value="status"/>
@@ -424,7 +424,7 @@
         <system value="http://terminology.hl7.org/CodeSystem/hl7TermMaintInfra"/>
         <code value="preferredForLanguage"/>
       </use>
-      <value value="X.500 Verzeichnis­name"/>
+      <value value="X.500 Verzeichnis&#xAD;name"/>
     </designation>
     <property>
       <code value="status"/>
