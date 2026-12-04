@@ -470,6 +470,19 @@ TICKETS = [
         "only tables Chapter 2C carries.",
         tables=["0012", "0033"],
         source="Project lead, 2026-12-04"),
+    _ticket(
+        "J36",
+        "Fix THO's ValueSet/v2-0005, which is active over a retired code "
+        "system",
+        "THO's `CodeSystem/v2-0005` (Race) is retired and kept in "
+        "`retired/codeSystems/`, but `ValueSet/v2-0005` (4.0.0, title "
+        "`PHVS_Race_HL7_2x`) is still active in `v2/valueSets/`, "
+        "enumerating CDC Race and Ethnicity codes over "
+        "`urn:oid:2.16.840.1.113883.6.238`. Decide what it should be "
+        "(retired, or corrected) and fix it. This IG leaves it alone: "
+        "Chapter 2C makes table 0005 concept domain only.",
+        tables=["0005"],
+        source="Project lead, 2026-12-04"),
 ]
 
 
