@@ -46,14 +46,14 @@ from field_mapping_spec import (  # noqa: E402
 # Re-deriving it here would let the document and the output disagree, which is
 # the one thing this document exists to prevent.
 from write_utg_xml import (  # noqa: E402
-    load_published_value_set_urls, value_set_identity,
+    DEFAULT_UTG_REPO, UTG_V2_SUBPATH, load_published_value_set_urls,
+    value_set_identity,
 )
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 VOCAB_DIR = PROJECT_ROOT / "v291-extracted" / "vocabulary"
 THO_DIR = PROJECT_ROOT / "tho-r5"
-UTG_VALUE_SETS = (PROJECT_ROOT / "UTG" / "input" / "sourceOfTruth" / "v2"
-                  / "valueSets")
+UTG_VALUE_SETS = DEFAULT_UTG_REPO / UTG_V2_SUBPATH / "valueSets"
 WRITER_REPORT = PROJECT_ROOT / "v291-fhir" / "utg-write-report.json"
 DEFAULT_HTML = PROJECT_ROOT / "v291-extracted" / "vocabulary-field-mapping.html"
 DEFAULT_MD = PROJECT_ROOT / "v291-extracted" / "vocabulary-field-mapping.md"

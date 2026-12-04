@@ -20,7 +20,7 @@ The **Type** column is how Chapter 2C itself types the table. `undefined` is the
 
 ### What "in THO" means here
 
-Every claim on this page about what THO holds is checked against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0** (published 2026-07-27), not against a live server. Inside that package the `conceptdomains` code system is at **3.0.0** and `v2-tables` is at **7.0.0** — resource versions move independently of the package version.
+Every claim on this page about what THO holds is checked against a local snapshot of the **`hl7.terminology.r5` package, version 7.5.0** (published 2026-10-27), not against a live server. Inside that package the `conceptdomains` code system is at **3.0.0** and `v2-tables` is at **7.0.0** — resource versions move independently of the package version.
 
 Those are **artifact** versions, which move per resource and are not the version of the THO release that carries them. `conceptdomains` is at 3.0.0 in THO; this guide changes it, so its artifact version increments to **4.0.0**. That says nothing about which THO release would publish it, and no row on this page names a version for an individual concept.
 

@@ -3,7 +3,7 @@ One section per table: **everything this guide publishes that differs from what 
 
 [What this guide keeps from THO](tho-merge.html) reports the same merge by *class* — what kinds of thing happened and how often. This page is the other axis. Use that page to understand the merge; use this one to check a table.
 
-Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 9,270 observations across 440 tables.
+Measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.5.0**, not against a live server. 9,270 observations across 440 tables.
 
 ### How to read a section
 

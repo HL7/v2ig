@@ -139,6 +139,8 @@ SHADE_LABEL = {
 THO_V2_TABLES = THO_SNAPSHOT / "CodeSystem-v2-tables.json"
 THO_CONCEPT_DOMAINS = THO_SNAPSHOT / "CodeSystem-conceptdomains.json"
 THO_PACKAGE = THO_SNAPSHOT / "ImplementationGuide-hl7.terminology.json"
+# The npm manifest, whose `date` (YYYYMMDDhhmmss) is the package's publication date.
+THO_PACKAGE_MANIFEST = THO_SNAPSHOT / "package.json"
 
 
 def _walk(concepts):
@@ -249,9 +251,10 @@ def snapshot_provenance():
 
     Stated once, in the page prose, rather than on each of 799 rows. Three
     different version numbers are in play and conflating them would mislead:
-    the package `hl7.terminology.r5` is at 7.3.0, the `conceptdomains`
-    resource inside it is at 3.0.0, and `v2-tables` is at 7.0.0. Resource
-    versions move independently of the package.
+    the package `hl7.terminology.r5` (7.5.0 as of 2026-12-04), the
+    `conceptdomains` resource inside it (3.0.0), and `v2-tables` (7.0.0).
+    Resource versions move independently of the package. All of them, and the
+    package's publication date, are read from the snapshot, never hand-stated.
 
     Artifact versions are not release versions: `conceptdomains` increments
     from THO's 3.0.0 to 4.0.0 because this guide changes that artifact, which
@@ -266,7 +269,21 @@ def snapshot_provenance():
         "package": version(THO_PACKAGE),
         "conceptdomains": version(THO_CONCEPT_DOMAINS),
         "v2tables": version(THO_V2_TABLES),
+        "date": package_date(THO_PACKAGE_MANIFEST),
     }
+
+
+def package_date(path=THO_PACKAGE_MANIFEST):
+    """Return the package's publication date as YYYY-MM-DD, or "?" if unknown.
+
+    The npm manifest stores it as `YYYYMMDDhhmmss` (e.g. `20261027072542`).
+    """
+    if not path.is_file():
+        return "?"
+    stamp = str(json.loads(path.read_text(encoding="utf-8")).get("date", ""))
+    if len(stamp) < 8 or not stamp[:8].isdigit():
+        return "?"
+    return f"{stamp[0:4]}-{stamp[4:6]}-{stamp[6:8]}"
 
 
 def load_tho_concept_domain_codes(path=THO_CONCEPT_DOMAINS):
@@ -707,7 +724,6 @@ def render_jump_links(rows):
 
 def render_page(rows):
     prov = snapshot_provenance()
-    prov["date"] = "2026-07-27"
     counts = Counter(row["exception"] for row in rows if row["exception"])
     exceptions = [row for row in rows if row["exception"]]
     ledger_linked = sum(1 for row in rows if row.get("ledgerAnchor"))

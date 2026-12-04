@@ -36,8 +36,10 @@ __pycache__/
 # Both spellings: the workspace is mounted from a case-insensitive filesystem,
 # so /utg and /UTG are one directory here but would be two on Linux.
 /UTG
-# THO published package (hl7.terminology.r5 v7.3.0), downloaded reference copy
+# THO published package (hl7.terminology.r5 v7.5.0, the UP-904 branch base), downloaded reference copy
 /tho-r5/
+# The previous 7.3.0 snapshot, kept for comparison
+/tho-r5-7.3.0/
 
 # Template package staged for extraction to its own HL7/ig-template-v2plus repo #
 ##################################################################################

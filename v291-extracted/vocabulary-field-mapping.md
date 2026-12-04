@@ -165,11 +165,11 @@ the largest class writes almost nothing.
 
 | Class | Tables | What it means |
 |---|---|---|
-| Own code system | 398 | The table owns its code system and publishes codes. A CodeSystem and a ValueSet are written, and the mapping below applies in full. |
-| External code system | 24 | The codes belong to somebody else — UCUM, SNOMED, ISO 3166, a v3 code system, or another v2 table. Only a ValueSet is written. Everything in the Code System Identification block except the OID therefore has no destination for these tables, even the fields marked Carried above, because there is no CodeSystem to carry them. |
-| Concept domain only | 360 | The table declares a domain and no code system. Nothing is written but a concept in the shared conceptdomains CodeSystem, so only the Concept Domain block has any destination at all. |
-| Nothing declared | 3 | The chapter declares the table and no terminology of any kind. |
-| Blocked | 14 | Something about the table could not be settled mechanically, so nothing is written yet and no field has a destination. |
+| Own code system | 397 | The table owns its code system and publishes codes. A CodeSystem and a ValueSet are written, and the mapping below applies in full. |
+| External code system | 23 | The codes belong to somebody else — UCUM, SNOMED, ISO 3166, a v3 code system, or another v2 table. Only a ValueSet is written. Everything in the Code System Identification block except the OID therefore has no destination for these tables, even the fields marked Carried above, because there is no CodeSystem to carry them. |
+| Concept domain only | 356 | The table declares a domain and no code system. Nothing is written but a concept in the shared conceptdomains CodeSystem, so only the Concept Domain block has any destination at all. |
+| Nothing declared | 2 | The chapter declares the table and no terminology of any kind. |
+| Blocked | 0 | Something about the table could not be settled mechanically, so nothing is written yet and no field has a destination. |
 
 The external code system class is the one the original question
 pointed at. For those 24 tables Chapter 2C still publishes a complete Code
@@ -196,13 +196,13 @@ terminology. In practice the loss is much smaller than that suggests.
 
 | Of those tables… | Count |
 |---|---|
-| tables | 363 |
-| with a Code System block | 2 |
-| with a Value Set block | 2 |
+| tables | 358 |
+| with a Code System block | 1 |
+| with a Value Set block | 1 |
 | with a Code System Version block | 0 |
-| with a Binding block | 3 |
-| with codes | 4 |
-| coded rows | 11 |
+| with a Binding block | 2 |
+| with codes | 3 |
+| coded rows | 6 |
 
 So the picture for concept-domain-only tables is not that 360 tables
 lose six blocks of content each. Nearly all of them carry the Concept Domain
@@ -261,20 +261,20 @@ These are a different problem and are not fixed:
 
 | Table | Name | Chapter prints | Published? | We generate | Published? | Status |
 |---|---|---|---|---|---|---|
-| 0347 | State/Province | http://terminology.hl7.org/ValueSet-v2-notAllCodes-0347.html | no | http://terminology.hl7.org/ValueSet/v2-notAllCodes-0347 | yes | value-set-only |
-| 0567 | Weight Units | http://terminology.hl7.org/ValueSet/v2-0929 | yes | http://terminology.hl7.org/ValueSet/v2-0567 | yes | value-set-only |
-| 0568 | Volume Units | http://terminology.hl7.org/ValueSet/v2-0930 | yes | http://terminology.hl7.org/ValueSet/v2-0568 | yes | value-set-only |
-| 0719 | Access Restriction Reason Code | http://terminology.hl7.org/ValueSet-v3-ActInformationSensitivityPolicy.html | no | http://terminology.hl7.org/ValueSet/v2-0719 | yes | value-set-only |
-| 0824 | Recorded Sex or Gender Type | www.hl7.org/permalink/?ValueSetRecordedSexOrGenderType | no | http://terminology.hl7.org/ValueSet/v2-0824 | no | needs-decision |
-| 0827 | Source Document Jurisdiction for Recorded Sex or  Gender | http://hl7.org/fhir/ValueSet/jurisdiction | no | http://terminology.hl7.org/ValueSet/v2-0827 | no | needs-decision |
-| 0828 | Sex Parameter for Clinical Use | https://terminology.hl7.org/ValueSet-sex-parameter-for-clinical-use.html | no | http://terminology.hl7.org/ValueSet/v2-0828 | no | needs-decision |
-| 0953 | Security Label Handling Instructions | http://terminology.hl7.org/ValueSet-v3-SecurityControlObservationValue.html | no | http://terminology.hl7.org/ValueSet/v2-0953 | no | needs-decision |
-| 0954 | Work Schedule ODH | http://terminology.hl7.org/ValueSet-v3-WorkScheduleODH.html | no | http://terminology.hl7.org/ValueSet/v2-0954 | no | value-set-only |
+| 0347 | State/Province | http://terminology.hl7.org/ValueSet-v2-notAllCodes-0347.html | no | http://terminology.hl7.org/ValueSet/v2-0347 | no | value-set-only |
+| 0567 | Weight Units | http://terminology.hl7.org/ValueSet/v2-0929 | yes | http://terminology.hl7.org/ValueSet/v2-0567 | yes | suppressed-by-ruling |
+| 0568 | Volume Units | http://terminology.hl7.org/ValueSet/v2-0930 | yes | http://terminology.hl7.org/ValueSet/v2-0568 | yes | suppressed-by-ruling |
+| 0719 | Access Restriction Reason Code | http://terminology.hl7.org/ValueSet-v3-ActInformationSensitivityPolicy.html | no | http://terminology.hl7.org/ValueSet/v2-0719 | yes | superseded-by-ruling |
+| 0824 | Recorded Sex or Gender Type | www.hl7.org/permalink/?ValueSetRecordedSexOrGenderType | no | http://terminology.hl7.org/ValueSet/v2-0824 | no | suppressed-by-ruling |
+| 0827 | Source Document Jurisdiction for Recorded Sex or  Gender | http://hl7.org/fhir/ValueSet/jurisdiction | no | http://terminology.hl7.org/ValueSet/v2-0827 | no | suppressed-by-ruling |
+| 0828 | Sex Parameter for Clinical Use | https://terminology.hl7.org/ValueSet-sex-parameter-for-clinical-use.html | no | http://terminology.hl7.org/ValueSet/v2-0828 | no | suppressed-by-ruling |
+| 0953 | Security Label Handling Instructions | http://terminology.hl7.org/ValueSet-v3-SecurityControlObservationValue.html | no | http://terminology.hl7.org/ValueSet/v2-0953 | no | suppressed-by-ruling |
+| 0954 | Work Schedule ODH | http://terminology.hl7.org/ValueSet-v3-WorkScheduleODH.html | no | http://terminology.hl7.org/ValueSet/v2-0954 | no | suppressed-by-ruling |
 | 0955 | Industry | https://phinvads.cdc.gov/vads/ViewValueSet.action?oid=2.16.840.1.114222.4.11.7187 | no | http://terminology.hl7.org/ValueSet/v2-0955 | no | value-set-only |
-| 0957 | Employment Status (ODH) | http://terminology.hl7.org/ValueSet-v3-employmentStatusODH.html | no | http://terminology.hl7.org/ValueSet/v2-0957 | no | value-set-only |
+| 0957 | Employment Status (ODH) | http://terminology.hl7.org/ValueSet-v3-employmentStatusODH.html | no | http://terminology.hl7.org/ValueSet/v2-0957 | no | suppressed-by-ruling |
 | 0958 | Occupation | https://phinvads.cdc.gov/vads/ViewValueSet.action?id=1445D71C-F37F-4504-8B6C-BA48C5A3F4CA | no | http://terminology.hl7.org/ValueSet/v2-0958 | no | value-set-only |
-| 0960 | Data Absent Reason | http://hl7.org/fhir/ValueSet/data-absent-reason | no | http://terminology.hl7.org/ValueSet/v2-0960 | no | value-set-only |
-| 0963 | Device Safety | http://hl7.org/fhir/ValueSet/device-safety | no | http://terminology.hl7.org/ValueSet/v2-0963 | no | needs-decision |
+| 0960 | Data Absent Reason | http://hl7.org/fhir/ValueSet/data-absent-reason | no | http://terminology.hl7.org/ValueSet/v2-0960 | no | suppressed-by-ruling |
+| 0963 | Device Safety | http://hl7.org/fhir/ValueSet/device-safety | no | http://terminology.hl7.org/ValueSet/v2-0963 | no | suppressed-by-ruling |
 
 Two of the fourteen are cosmetic and already resolved in substance. 0347
 and 0719 print a link to a rendered page where a canonical belongs —
@@ -314,4 +314,4 @@ field in the mapping that no longer appears in the corpus.
 
 Every field in the corpus is accounted for.
 
-_Generated 2026-09-16 by `tooling/scripts/render_field_mapping.py` from `tooling/scripts/field_mapping_spec.py`. Edit the spec module, not this file._
+_Generated 2026-12-04 by `tooling/scripts/render_field_mapping.py` from `tooling/scripts/field_mapping_spec.py`. Edit the spec module, not this file._

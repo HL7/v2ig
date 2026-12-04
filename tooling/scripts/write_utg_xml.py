@@ -148,7 +148,12 @@ THO_DIR = PROJECT_ROOT / "tho-r5"
 # not depend on what the IG Publisher last downloaded. See the directory's
 # README and `code_system_directories` below.
 FHIR_CORE_DIR = PROJECT_ROOT / "fhir-r5-core"
-DEFAULT_UTG_REPO = PROJECT_ROOT / "UTG"
+# The UTG clone the writer reads THO's source XML from: the user's own
+# checkout, mounted beside this repo, on the branch the submission goes to
+# (UP-904, based on THO 7.5.0). It used to be a gitignored clone inside
+# this repo (`v2ig/UTG`, master as of 2026-08-04); the user repointed the
+# build here on 2026-12-04 so that the baseline matches the branch.
+DEFAULT_UTG_REPO = PROJECT_ROOT.parent / "UTG"
 OUTPUT_DIR = PROJECT_ROOT / "v291-fhir" / "utg"
 REPORT_PATH = PROJECT_ROOT / "v291-fhir" / "utg-write-report.json"
 FILL_REPORT_PATH = PROJECT_ROOT / "v291-fhir" / "tho-fill-report.json"

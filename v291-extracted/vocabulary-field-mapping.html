@@ -137,7 +137,7 @@ span.no { color: #bc4c00; font-weight: 700; }
 </nav>
 <main id='main'>
 <h1>Chapter 2C field mapping</h1>
-<p class='sub'>What the chapter publishes about each table, and how much of it reaches the FHIR resources &middot; 2026-09-16</p>
+<p class='sub'>What the chapter publishes about each table, and how much of it reaches the FHIR resources &middot; 2026-12-04</p>
 
 <p class='lede'>Chapter 2C publishes far more about each code table than a
 CodeSystem and a ValueSet have room for. This document sets out, field by
@@ -290,11 +290,11 @@ which of these classes a table falls into, and the counts are lopsided &mdash;
 the largest class writes almost nothing.</p>
 
 <table><tr><th>Class</th><th class='num'>Tables</th><th>What it means for the mapping</th></tr>
-<tr><td class='nowrap'><b>Own code system</b><br><code>code-system-and-value-set</code></td><td class='num'>398</td><td>The table owns its code system and publishes codes. A CodeSystem and a ValueSet are written, and the mapping below applies in full.</td></tr>
-<tr><td class='nowrap'><b>External code system</b><br><code>value-set-only</code></td><td class='num'>24</td><td>The codes belong to somebody else &mdash; UCUM, SNOMED, ISO 3166, a v3 code system, or another v2 table. Only a ValueSet is written. <b>Everything in the Code System Identification block except the OID therefore has no destination for these tables</b>, even the fields marked Carried above, because there is no CodeSystem to carry them.</td></tr>
-<tr><td class='nowrap'><b>Concept domain only</b><br><code>concept-domain-only</code></td><td class='num'>360</td><td>The table declares a domain and no code system. Nothing is written but a concept in the shared <code>conceptdomains</code> CodeSystem, so only the Concept Domain block has any destination at all.</td></tr>
-<tr><td class='nowrap'><b>Nothing declared</b><br><code>nothing-to-write</code></td><td class='num'>3</td><td>The chapter declares the table and no terminology of any kind.</td></tr>
-<tr><td class='nowrap'><b>Blocked</b><br><code>needs-decision</code></td><td class='num'>14</td><td>Something about the table could not be settled mechanically, so nothing is written yet and no field has a destination.</td></tr>
+<tr><td class='nowrap'><b>Own code system</b><br><code>code-system-and-value-set</code></td><td class='num'>397</td><td>The table owns its code system and publishes codes. A CodeSystem and a ValueSet are written, and the mapping below applies in full.</td></tr>
+<tr><td class='nowrap'><b>External code system</b><br><code>value-set-only</code></td><td class='num'>23</td><td>The codes belong to somebody else &mdash; UCUM, SNOMED, ISO 3166, a v3 code system, or another v2 table. Only a ValueSet is written. <b>Everything in the Code System Identification block except the OID therefore has no destination for these tables</b>, even the fields marked Carried above, because there is no CodeSystem to carry them.</td></tr>
+<tr><td class='nowrap'><b>Concept domain only</b><br><code>concept-domain-only</code></td><td class='num'>356</td><td>The table declares a domain and no code system. Nothing is written but a concept in the shared <code>conceptdomains</code> CodeSystem, so only the Concept Domain block has any destination at all.</td></tr>
+<tr><td class='nowrap'><b>Nothing declared</b><br><code>nothing-to-write</code></td><td class='num'>2</td><td>The chapter declares the table and no terminology of any kind.</td></tr>
+<tr><td class='nowrap'><b>Blocked</b><br><code>needs-decision</code></td><td class='num'>0</td><td>Something about the table could not be settled mechanically, so nothing is written yet and no field has a destination.</td></tr>
 </table>
 
 <p>The <b>external code system</b> class is the one the original question
@@ -321,13 +321,13 @@ because every block except Concept Domain is written for a table that has
 terminology. In practice the loss is much smaller than that suggests.</p>
 
 <table class='narrow'><tr><th>Of those tables&hellip;</th><th class='num'>Count</th></tr>
-<tr><td>tables</td><td class='num'>363</td></tr>
-<tr><td>with a Code System block</td><td class='num'>2</td></tr>
-<tr><td>with a Value Set block</td><td class='num'>2</td></tr>
+<tr><td>tables</td><td class='num'>358</td></tr>
+<tr><td>with a Code System block</td><td class='num'>1</td></tr>
+<tr><td>with a Value Set block</td><td class='num'>1</td></tr>
 <tr><td>with a Code System Version block</td><td class='num'>0</td></tr>
-<tr><td>with a Binding block</td><td class='num'>3</td></tr>
-<tr><td>with codes</td><td class='num'>4</td></tr>
-<tr><td>coded rows</td><td class='num'>11</td></tr>
+<tr><td>with a Binding block</td><td class='num'>2</td></tr>
+<tr><td>with codes</td><td class='num'>3</td></tr>
+<tr><td>coded rows</td><td class='num'>6</td></tr>
 </table>
 
 <p>So the picture for concept-domain-only tables is <b>not</b> that 360 tables
@@ -387,20 +387,20 @@ These are a different problem and are not fixed:</p>
 
 <p>&ldquo;Published?&rdquo; means THO or UTG has a ValueSet at that exact URL.</p>
 <table><tr><th>Table</th><th>Name</th><th>Chapter prints</th><th>Published?</th><th>We generate</th><th>Published?</th><th>Status</th></tr>
-<tr><td class='nowrap'>0347</td><td>State/Province</td><td class='small'>http://terminology.hl7.org/ValueSet-v2-notAllCodes-0347.html</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-notAllCodes-0347</td><td class='nowrap'><span class='yes'>yes</span></td><td class='nowrap small'>value-set-only</td></tr>
-<tr><td class='nowrap'>0567</td><td>Weight Units</td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0929</td><td class='nowrap'><span class='yes'>yes</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0567</td><td class='nowrap'><span class='yes'>yes</span></td><td class='nowrap small'>value-set-only</td></tr>
-<tr><td class='nowrap'>0568</td><td>Volume Units</td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0930</td><td class='nowrap'><span class='yes'>yes</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0568</td><td class='nowrap'><span class='yes'>yes</span></td><td class='nowrap small'>value-set-only</td></tr>
-<tr><td class='nowrap'>0719</td><td>Access Restriction Reason Code</td><td class='small'>http://terminology.hl7.org/ValueSet-v3-ActInformationSensitivityPolicy.html</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0719</td><td class='nowrap'><span class='yes'>yes</span></td><td class='nowrap small'>value-set-only</td></tr>
-<tr><td class='nowrap'>0824</td><td>Recorded Sex or Gender Type</td><td class='small'>www.hl7.org/permalink/?ValueSetRecordedSexOrGenderType</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0824</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>needs-decision</td></tr>
-<tr><td class='nowrap'>0827</td><td>Source Document Jurisdiction for Recorded Sex or  Gender</td><td class='small'>http://hl7.org/fhir/ValueSet/jurisdiction</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0827</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>needs-decision</td></tr>
-<tr><td class='nowrap'>0828</td><td>Sex Parameter for Clinical Use</td><td class='small'>https://terminology.hl7.org/ValueSet-sex-parameter-for-clinical-use.html</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0828</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>needs-decision</td></tr>
-<tr><td class='nowrap'>0953</td><td>Security Label Handling Instructions</td><td class='small'>http://terminology.hl7.org/ValueSet-v3-SecurityControlObservationValue.html</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0953</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>needs-decision</td></tr>
-<tr><td class='nowrap'>0954</td><td>Work Schedule ODH</td><td class='small'>http://terminology.hl7.org/ValueSet-v3-WorkScheduleODH.html</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0954</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>value-set-only</td></tr>
+<tr><td class='nowrap'>0347</td><td>State/Province</td><td class='small'>http://terminology.hl7.org/ValueSet-v2-notAllCodes-0347.html</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0347</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>value-set-only</td></tr>
+<tr><td class='nowrap'>0567</td><td>Weight Units</td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0929</td><td class='nowrap'><span class='yes'>yes</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0567</td><td class='nowrap'><span class='yes'>yes</span></td><td class='nowrap small'>suppressed-by-ruling</td></tr>
+<tr><td class='nowrap'>0568</td><td>Volume Units</td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0930</td><td class='nowrap'><span class='yes'>yes</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0568</td><td class='nowrap'><span class='yes'>yes</span></td><td class='nowrap small'>suppressed-by-ruling</td></tr>
+<tr><td class='nowrap'>0719</td><td>Access Restriction Reason Code</td><td class='small'>http://terminology.hl7.org/ValueSet-v3-ActInformationSensitivityPolicy.html</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0719</td><td class='nowrap'><span class='yes'>yes</span></td><td class='nowrap small'>superseded-by-ruling</td></tr>
+<tr><td class='nowrap'>0824</td><td>Recorded Sex or Gender Type</td><td class='small'>www.hl7.org/permalink/?ValueSetRecordedSexOrGenderType</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0824</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>suppressed-by-ruling</td></tr>
+<tr><td class='nowrap'>0827</td><td>Source Document Jurisdiction for Recorded Sex or  Gender</td><td class='small'>http://hl7.org/fhir/ValueSet/jurisdiction</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0827</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>suppressed-by-ruling</td></tr>
+<tr><td class='nowrap'>0828</td><td>Sex Parameter for Clinical Use</td><td class='small'>https://terminology.hl7.org/ValueSet-sex-parameter-for-clinical-use.html</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0828</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>suppressed-by-ruling</td></tr>
+<tr><td class='nowrap'>0953</td><td>Security Label Handling Instructions</td><td class='small'>http://terminology.hl7.org/ValueSet-v3-SecurityControlObservationValue.html</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0953</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>suppressed-by-ruling</td></tr>
+<tr><td class='nowrap'>0954</td><td>Work Schedule ODH</td><td class='small'>http://terminology.hl7.org/ValueSet-v3-WorkScheduleODH.html</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0954</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>suppressed-by-ruling</td></tr>
 <tr><td class='nowrap'>0955</td><td>Industry</td><td class='small'>https://phinvads.cdc.gov/vads/ViewValueSet.action?oid=2.16.840.1.114222.4.11.7187</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0955</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>value-set-only</td></tr>
-<tr><td class='nowrap'>0957</td><td>Employment Status (ODH)</td><td class='small'>http://terminology.hl7.org/ValueSet-v3-employmentStatusODH.html</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0957</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>value-set-only</td></tr>
+<tr><td class='nowrap'>0957</td><td>Employment Status (ODH)</td><td class='small'>http://terminology.hl7.org/ValueSet-v3-employmentStatusODH.html</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0957</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>suppressed-by-ruling</td></tr>
 <tr><td class='nowrap'>0958</td><td>Occupation</td><td class='small'>https://phinvads.cdc.gov/vads/ViewValueSet.action?id=1445D71C-F37F-4504-8B6C-BA48C5A3F4CA</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0958</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>value-set-only</td></tr>
-<tr><td class='nowrap'>0960</td><td>Data Absent Reason</td><td class='small'>http://hl7.org/fhir/ValueSet/data-absent-reason</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0960</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>value-set-only</td></tr>
-<tr><td class='nowrap'>0963</td><td>Device Safety</td><td class='small'>http://hl7.org/fhir/ValueSet/device-safety</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0963</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>needs-decision</td></tr>
+<tr><td class='nowrap'>0960</td><td>Data Absent Reason</td><td class='small'>http://hl7.org/fhir/ValueSet/data-absent-reason</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0960</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>suppressed-by-ruling</td></tr>
+<tr><td class='nowrap'>0963</td><td>Device Safety</td><td class='small'>http://hl7.org/fhir/ValueSet/device-safety</td><td class='nowrap'><span class='no'>no</span></td><td class='small'>http://terminology.hl7.org/ValueSet/v2-0963</td><td class='nowrap'><span class='no'>no</span></td><td class='nowrap small'>suppressed-by-ruling</td></tr>
 </table>
 
 <p>Two of the fourteen are cosmetic and already resolved in substance. <b>0347
@@ -440,5 +440,5 @@ in an extracted table and not in the mapping is reported here, and so is any
 field in the mapping that no longer appears in the corpus.</p>
 
 <div class='settled'><b>Every field in the corpus is accounted for</b>, and every field in the mapping still exists in the corpus. Nothing to do.</div>
-<p class='faint'>Generated 2026-09-16 by <code>tooling/scripts/render_field_mapping.py</code> from <code>tooling/scripts/field_mapping_spec.py</code>. Edit the spec module, not this file.</p>
+<p class='faint'>Generated 2026-12-04 by <code>tooling/scripts/render_field_mapping.py</code> from <code>tooling/scripts/field_mapping_spec.py</code>. Edit the spec module, not this file.</p>
 </main></body></html>

@@ -7,7 +7,7 @@ The rule this guide follows, and what this page reports on:
 
 > Where THO has content and Chapter 2C has no opinion, **THO's content survives**. Where both have something and they differ, the **chapter wins** and the disagreement is recorded.
 
-Everything below is measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.3.0**, not against a live server. 9,270 observations in total.
+Everything below is measured against a local snapshot of the **`hl7.terminology.r5` package, version 7.5.0**, not against a live server. 9,270 observations in total.
 
 ### Kept from THO
 
