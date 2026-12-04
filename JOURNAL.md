@@ -26,10 +26,9 @@ Everything else relevant to picking up work — paths, build commands, architect
   `hl7.terminology.r5#7.5.0`; the old 7.3.0 copy is `tho-r5-7.3.0/`,
   gitignored). The build reads UTG from **`/workspace/UTG`** (the user's clone,
   `DEFAULT_UTG_REPO = PROJECT_ROOT.parent / "UTG"`). `v2ig/UTG` was deleted.
-- **Commits.** v2ig `dev/v291-vocabulary-ig`: `bf740f63` (pushed), `c8064ca7`
-  (NOT pushed). v2vocabIG `main`: `f46fb61` (pushed), `c36c8f3` (NOT pushed).
-  **Ask before pushing.** J36 and this journal are in the handoff commit
-  after `c8064ca7` (also not pushed).
+- **Commits, all pushed 2026-12-04:** v2ig `dev/v291-vocabulary-ig` up to
+  `3e74a462` (handoff); v2vocabIG `main` at `c36c8f3`. The only thing after
+  that is this note's own small commit, which is local until the next push.
 - **UTG checkout (`/workspace/UTG`, branch UP-904): sync applied, NOT
   committed** (~833 paths: 811 overwritten, 9 new VS, 4 moved to `retired/`,
   manifests). Re-run `python3 tooling/scripts/sync_utg_branch.py` after any
