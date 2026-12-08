@@ -26,16 +26,16 @@ Everything else relevant to picking up work — paths, build commands, architect
   `hl7.terminology.r5#7.5.0`; the old 7.3.0 copy is `tho-r5-7.3.0/`,
   gitignored). The build reads UTG from **`/workspace/UTG`** (the user's clone,
   `DEFAULT_UTG_REPO = PROJECT_ROOT.parent / "UTG"`). `v2ig/UTG` was deleted.
-- **Pushed:** v2ig up to `3e74a462`; `6403aeeb` is local. v2vocabIG `main` at
-  `c36c8f3`. **Session 18's work is NOT committed** in v2ig (generator, sync,
-  chain step, register item, J26/J37, pages) or v2vocabIG (evidence.md,
-  table-ledger.md).
-- **UTG checkout (`/workspace/UTG`, branch UP-904): sync applied, NOT
-  committed** (~834 paths now, including `v2/v2-tables.xml`). **The user
-  pushes to gitlab.hl7.org**; the container has no credentials. Commit on
-  UP-904 only when asked. `/workspace/UTG/JOURNAL.md` is the user's own
-  untracked file; leave it.
-- Tests: 691 pass, 1 skip.
+- **Committed, not pushed:** v2ig `1ec348e6` (+ this journal note), v2vocabIG
+  `36cedef`. Push to GitHub only when the user says so.
+- **UTG UP-904 pushed 2026-12-08 at `3b7cf4b1e`** (author Michael Faughn,
+  identity set repo-locally in `/workspace/UTG`). **The container CAN push to
+  gitlab.hl7.org** (the old note saying it couldn't was wrong). No merge
+  request opened yet. After any further rebuild, re-run `sync_utg_branch.py`
+  (`--check` first) and commit on UP-904. The baseline pin stays `828b71365`,
+  because UP-904's HEAD now holds our own output.
+  `/workspace/UTG/JOURNAL.md` is the user's own untracked file; leave it.
+- Tests: 696 pass, 1 skip.
 
 ### Done in session 18: `v2-tables.xml`
 
