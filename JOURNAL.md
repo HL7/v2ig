@@ -18,82 +18,55 @@ Everything else relevant to picking up work — paths, build commands, architect
 
 ---
 
-## ACTIVE — 2026-12-07 (session 18: v2-tables written; UTG baseline is circular)
+## ACTIVE — 2026-12-08 (session 18 done: v2-tables pushed in UP-904; next is extensions)
 
 ### Where things are
 
-- **Baseline is THO 7.5.0**, which is what the UP-904 branch is (`tho-r5/` is
-  `hl7.terminology.r5#7.5.0`; the old 7.3.0 copy is `tho-r5-7.3.0/`,
-  gitignored). The build reads UTG from **`/workspace/UTG`** (the user's clone,
-  `DEFAULT_UTG_REPO = PROJECT_ROOT.parent / "UTG"`). `v2ig/UTG` was deleted.
-- **All pushed 2026-12-08:** v2ig `dev/v291-vocabulary-ig` (through the
-  journal notes after `1ec348e6`), v2vocabIG `main` at `36cedef`, UTG UP-904
-  at `3b7cf4b1e`.
-- **UTG UP-904 pushed 2026-12-08 at `3b7cf4b1e`** (author Michael Faughn,
-  identity set repo-locally in `/workspace/UTG`). **The container CAN push to
-  gitlab.hl7.org** (the old note saying it couldn't was wrong). No merge
-  request opened yet. After any further rebuild, re-run `sync_utg_branch.py`
-  (`--check` first) and commit on UP-904. The baseline pin stays `828b71365`,
-  because UP-904's HEAD now holds our own output.
-  `/workspace/UTG/JOURNAL.md` is the user's own untracked file; leave it.
+- **Everything is pushed (2026-12-08):** v2ig `dev/v291-vocabulary-ig`,
+  v2vocabIG `main` at `36cedef`, UTG UP-904 at `3b7cf4b1e` (author Michael
+  Faughn; identity set repo-locally in `/workspace/UTG`). **The container can
+  push to gitlab.hl7.org.** No merge request opened for UP-904 yet.
+- **Baseline is THO 7.5.0.** `tho-r5/` is `hl7.terminology.r5#7.5.0`.
+  `write_utg_xml` reads UTG at the pinned commit `828b71365` (UP-904's base),
+  exported to `.cache/utg-baseline/<sha>/`; never the working tree. Keep the
+  pin: UP-904's HEAD now holds our own output.
+- After any rebuild: `sync_utg_branch.py --check`, then the sync, then commit
+  on UP-904 (the user has authorized pushes there for this work, but ask
+  before each push). `/workspace/UTG/JOURNAL.md` is the user's file; leave it.
 - Tests: 696 pass, 1 skip.
 
-### Done in session 18: `v2-tables.xml`
+### The first move: design the v2-tables extensions
 
-`tooling/scripts/write_v2_tables.py` (+ `test_write_v2_tables.py`, chain step
-after `write_utg_xml`, register item `esc-v2tables-utg-rewrite`). Its docstring
-lists every rule. Input is the THO 7.5.0 snapshot JSON, not UTG's XML (the sync
-overwrites UTG's copy, so reading it would be circular; content was identical).
-Writes `v291-fhir/v2-tables.xml` plus `v2-tables-changes.json`, a per-row diff
-for review. Decisions made while building, to confirm with the user:
-- `v2-cs-uri`/`v2-vs-uri` stay `code`, NOT hyperlinks (user, 2026-12-08):
-  as `string` the publisher links them, but shows a resolved resource's title
-  instead of the URL, and the URL must show.
-- vocab-domain gaps: user, 2026-12-08, fine as they are: the property is
-  typed string, so values outside conceptdomains are technically OK. Drop it.
-- vocab-domain: THO's value stays when it resolves; the chapter fills only
-  missing or unresolved values (0003: the chapter's "Event" is a different
-  domain from THO's `EventType`). Result: only 0133 filled; 35 gaps remain.
-- Retired tables and 0657 keep THO's display (their VS titles are bare names).
-- Steward PH → `pher` (user confirmed 2026-12-07). New rows get no `v2-cs-oid`.
-- **User, 2026-12-07:** 0458 is externally defined, Chapter 2C's "User" is
-  wrong → `TABLE_TYPE_OVERRIDES`. v2-cld numbers mean: 0=no expansion, 1=all
-  codes, 2=enumerated, 3=V3 VS definition, 4=unique intensional definition,
-  5=non-HL7 VS definition, 6=FHIR VS definition. Now in the property
-  description; new rows: 0820/0823 = 2, 0955/0958 = 1 (from IG compose).
-- **Next after v2-tables (user):** move v2-tables' information onto each
-  table's CS and/or VS, probably as extensions. Review existing extensions
-  first; some may need crafting.
-- `date` left at 2025-02-24; stale description not changed (flag to user).
+The user wants v2-tables' information (table OID, type, steward, binding
+realm, where-used, CLD, concept domain, versions introduced, comment) carried
+on each table's own resources, as **new** extensions: THO's whitelist of
+allowed extensions has nothing that fits (user, 2026-12-08). Then
+`v2-tables` can be retired (long-term proposal, user to decide).
 
-### UTG baseline: pinned commit (decided 2026-12-08)
+Start by asking the user two open questions:
+1. **ValueSet, CodeSystem or both?** The user's first guess is ValueSet.
+   For: every table with content has a VS, but 24 tables have no CS of ours
+   (their codes are SNOMED, LOINC etc., which we can't extend), and most
+   facts describe the table, not the codes. CS identity (url, OID) is
+   already native.
+2. **Where do the 354 concept-domain-only tables' facts go?** They have no
+   VS or CS. Options: properties on their `conceptdomains` concept, or keep
+   `v2-tables` for those rows.
 
-`write_utg_xml` used to read the UTG *working tree*, which the sync writes
-into, so rebuilds read their own output (crash on the moved 0133 files, then
-drifting versions and concept ids). It now reads `UTG_BASELINE_COMMIT`
-(`828b71365`, UP-904's base, THO 7.5.0), exported once into
-`.cache/utg-baseline/<sha>/` (gitignored); `--utg-repo` still overrides.
-Change the pin only on purpose (e.g. UP-904 rebased onto newer THO). The sync
-still writes into `/workspace/UTG`. `render_field_mapping.py` also reads the
-UTG working tree (not in the chain; not changed).
+Then: list the fields, propose an extension shape (one complex extension
+with sub-extensions vs. one per field), and present options with a
+recommendation; the user makes the call.
 
-### The next workstream (user, 2026-12-07/08)
+### Also open
 
-Move v2-tables' information onto each table's resources as NEW extensions
-(THO's whitelisted extensions don't fit). Open question: ValueSet, CodeSystem
-or both; the user's first guess is ValueSet.
-
-### Then
-
-- Re-run the build, `sync_vocab_ig_repo.py` and `sync_utg_branch.py`; run
-  the tests; ask about pushing; commit on UP-904 when the user says so.
-- Open for Marc Duteau (UTG technical curator, who handles Provenance,
-  `utg.xml` version and `Changes.xml`): why 0350, 0351, 0456 and 0895 are in
-  `v2-Rendering` but not `v2-Publishing`. The 9 new VS were added to both.
-- **Long-term (proposal for the user to decide):** retire `v2-tables`. Move
-  its 15 properties onto the CS/VS resources themselves (extensions; some may
-  not exist yet), readable on each page, and/or write a standalone page on v2
-  terminology and the table → CS/VS transformation.
+- For Marc Duteau (UTG technical curator; handles Provenance, `utg.xml`,
+  `Changes.xml`): why 0350, 0351, 0456 and 0895 are in `v2-Rendering` but not
+  `v2-Publishing`; and the v2-tables `date` (left at 2025-02-24) and its stale
+  description ("URIs do not resolve").
+- The IG Publisher has not been run on UTG with UP-904; THO's CI may raise
+  warnings needing `ignoreWarnings.txt` entries.
+- `render_field_mapping.py` still reads the UTG working tree (not in the
+  build chain; unchanged).
 
 ### Standing reminder: ASK EVERY SESSION
 
@@ -123,14 +96,6 @@ untracked files). Also: Jira grouping when filing; OK to read Jira
 createmeta. `docs/Franks_HL7v2_vocabulary_changes_20250806.xlsx` appeared
 untracked on 12-04 and is not ours; don't stage it.
 
-### Where the corpus is
-
-| | |
-|---|---|
-| CodeSystems / ValueSets (IG) | 398 / 425, + conceptdomains 4.0.0, + 2 imported |
-| Routes | 397 CS+VS, 354 domain only, 24 VS only, 17 withheld, 3 superseded, 1 retired (0133), 2 nothing |
-| Jira items | J1-J36 (J35: retire 0012/0033; J36: fix VS 0005) |
-
 ### The stance, and things that will bite
 
 Unchanged from session 16 (see Session History / the archive): THO content,
@@ -147,17 +112,87 @@ forum, date, ruling, effect); restate decisions in full. New this session:
 - Hand-stated counts guarded by tests also live in
   `render_v2mgmt_briefing.py` (artifact count, THO-only values, kept
   versions) and on index.md line 2 (CS/VS totals).
-- The build now needs `/workspace/UTG` present.
+- The build now needs `/workspace/UTG` present (for the pinned baseline export).
+
+### Where the corpus is
+
+| | |
+|---|---|
+| CodeSystems / ValueSets (IG) | 398 / 425, + conceptdomains 4.0.0, + 2 imported |
+| Routes | 397 CS+VS, 354 domain only, 24 VS only, 17 withheld, 3 superseded, 1 retired (0133), 2 nothing |
+| Jira items | J1-J37 (J36: fix VS 0005; J37: table numbers in conceptdomains displays) |
 
 ### Build
 
 ```
-python3 tooling/scripts/build_vocab_ig.py            # ~25 s
+python3 tooling/scripts/build_vocab_ig.py            # ~30 s; reads the pinned UTG baseline
 python3 tooling/scripts/sync_vocab_ig_repo.py --skip-build
 python3 tooling/scripts/sync_utg_branch.py [--check]
 ```
 
 ## Session History
+
+## Session Handoff — 2026-12-08 18:40 (Session 18: v2-tables written, UP-904 pushed)
+
+### Completed This Session
+- **`write_v2_tables.py`** (+ `test_write_v2_tables.py`, a build-chain step
+  after `write_utg_xml`) rewrites THO's `CodeSystem/v2-tables` 7.0.0 → 8.0.0
+  from the THO 7.5.0 snapshot. Every field rule is in its docstring and in
+  register item `esc-v2tables-utg-rewrite`. 632 rows (4 added: 0820, 0823,
+  0955, 0958). `sync_utg_branch.py` copies it to `v2/v2-tables.xml`.
+  Commit `1ec348e6`.
+- **Pinned UTG baseline** for `write_utg_xml` (`UTG_BASELINE_COMMIT`), same
+  commit. Jira J37 added (table numbers in conceptdomains displays); J26 now
+  states the name-uniqueness policy.
+- **UTG UP-904 committed and pushed**: `3b7cf4b1e`, 829 files (811 updated,
+  9 new VS, 0133 pair and 0952/0959 VS moved to `retired/`, manifests,
+  conceptdomains, v2-tables). v2vocabIG `36cedef` (synced pages). Journal
+  commits `6aa84d66`, `6005b679`. All pushed.
+
+### Current State
+- Branch: `dev/v291-vocabulary-ig`, in sync with origin.
+- Left uncommitted on purpose: untracked files that are not this
+  workstream's (Frank's xlsx, the structural workstream's render scripts and
+  HTML reports; decision E6).
+- Verification: 696 tests pass, 1 skip (`pytest tooling/scripts`). A plain
+  `build_vocab_ig.py` run, with synced output sitting in UTG's working tree,
+  reproduced the committed resources byte for byte (`git status` showed no
+  changes under `v291-fhir/utg`). All 829 changed UTG files parse as XML.
+  The IG Publisher was NOT run (neither vocab IG nor UTG).
+
+### Next Steps
+1. Ask the user the two extension questions in ACTIVE ("The first move"),
+   then propose extension designs.
+
+### Open Questions / Blockers
+- No blockers. Open: extension placement; where concept-domain-only tables'
+  facts go; Marc's manifest question; v2-tables `date`.
+
+### Things Worth Not Rediscovering
+- **The publisher will not show a URL as link text.** In the R5
+  `CodeSystemRenderer`, a concept property of type `string` holding an
+  absolute URL is linked, but if the publisher knows the resource the link
+  text is its title. Checked in the source on GitHub (hapifhir
+  org.hl7.fhir.core, `CodeSystemRenderer.java`), not in a build. Type `code`
+  renders plain text. The user chose plain URLs.
+- **Reading the UTG working tree is circular.** The sync writes our output
+  there; a rebuild then crashed on the moved 0133 files, and a fallback
+  showed drift (0133 reported "unchanged"; a new 0201 concept id 55006 →
+  55044). A `git archive` export of the pinned commit reproduced the outputs
+  exactly. Hence the pin.
+- **Chapter 2C's domain name can be a different domain:** for 0003 the
+  chapter says `Event`, but THO's `EventType` is the "Event Type (0003)"
+  domain. THO's value wins when it resolves.
+- **Some IG value set titles are bare names** (`InformationSensitivityPolicy`
+  for 0719, `hl7VS-deviceType` for 0657), so those rows keep THO's display.
+- **User rulings this session:** 0458 is externally defined, Chapter 2C's
+  "User" is wrong. v2-cld: 0=no expansion, 1=all codes, 2=enumerated, 3=V3 VS
+  definition, 4=unique intensional, 5=non-HL7 VS definition, 6=FHIR VS
+  definition. Steward PH = `pher`. vocab-domain values outside conceptdomains
+  are fine (the property is a string). 0823 CLD is 2 (enumerated, even though
+  the codes are external).
+- Python here is 3.11.2: `tarfile` has no `filter=`, so the baseline export
+  pipes `git archive` into system `tar`.
 
 ## 2026-12-04 — Session 17: re-merged on 7.5.0, rulings for the UTG plan, branch sync
 
@@ -180,7 +215,6 @@ python3 tooling/scripts/sync_utg_branch.py [--check]
   `/workspace/UTG`, not committed.
 - **v2-tables decisions** were made at the end, with no time left to
   implement them: see ACTIVE. The handoff was forced by context size.
-
 
 ## 2026-12-04 — Session 16: V2 Management ruled on all three open items
 
@@ -211,317 +245,3 @@ moved the stale briefing's hand-stated defect-class count from 2 to 0.
 The user then created the UTG branch for UP-904. The container cannot
 authenticate to gitlab.hl7.org, so the user pushes there and is mounting their
 own UTG clone in a new mosh session rather than cloning into v2ig.
-
-## 2026-11-30 → 2026-12-03 — Session 15: standalone repo, CI fixed, human-friendly titles
-
-**The split.** The user chose the publishable-only shape: v2vocabIG holds
-`ig.ini` + `input/`, regenerated by `sync_vocab_ig_repo.py`; tooling stays in
-v2ig. The first CI build failed in 5 s: `fhir.base.template` is untrusted
-since HL7's March 2026 security notice (a malicious npm package was published
-under that name). Moved to `fhir2.base.template`; upgraded the local publisher
-to 3.0.8 so CI could be reproduced. New 3.x QA checks then surfaced: menu
-dropdown `href="#"` (the suggested `menu.html` doesn't exist, so dropdowns
-point at their first child page), generated narratives, and duplicate titles.
-
-**Duplicate titles became a title review.** Six pairs of tables share a
-code system or value set title. The user retitled one of each (tentative,
-emailed to V2 Management). Names were changed too, then reverted: `name` is
-only changed to fix a known problem, because FSH and other tools can
-reference by name; duplicate names became Jira J26 and a TSMG question. The
-user then asked for human-friendly titles throughout; the review
-(`docs/review_titles.md`) and their decisions
-(`docs/review_titles_decisions.md`) drove `vocabulary_titles.py`. The
-template's duplicate check turned out to compare across types and to be
-suppressed in THO's own build; the user accepts code system/value set pairs
-sharing a title.
-
-**Also:** a session that had read the journal before the user's 11-30
-"drop the narrative fix" ruling fixed it anyway; the user later approved
-letting the publisher generate it. V2-0524 is the first THO resource this IG
-republishes without a Chapter 2C table. Jira J26-J31 added (J27: table 0396
-should list every THO code system, with the HL7nnnn and ISO families broken
-out).
-
-## 2026-11-24 → 2026-11-30 — Session 14: two deprecation reviews applied, the open items closed, and a move to a new repo
-
-**The deprecation question was settled code by code.** The user reviewed the
-225 concepts THO flags `v2-table-deprecated` 2.9 in two rounds
-(`docs/issue_resolutions.md` for 2026-11-24, `docs/review_deprecation_status.md`
-for 2026-11-30). That needed a per-concept mechanism, because every existing
-ruling mechanism acts on whole tables: `RULED_CONCEPT_STATUSES`. Evidence the
-user asked for: all 22 of 0396's `N` codes had been turned into deprecations in
-THO, consistent with a bulk conversion error; those are now active with the
-flag removed. Nine tables' absent codes went to V2 Management by email (not yet
-sent) with an interim status; most of the rest follow the "normal rule"
-(THO active, not in Ch2C -> deprecated). 0207, 0354 and 0440 are left alone
-pending Jira tickets.
-
-**Two corrections from the user along the way, both worth remembering.** The
-ellipsis rule was first written as "always retired" and reached 0418's and
-0466's `...`, which Chapter 2C itself lists as deprecated; the user corrected it
-to apply only to ellipses Chapter 2C does not list. And a question restated
-the interim rule by reference ("the tentative rule"); the user asked that
-decisions always be restated in full.
-
-**The open-items page went from 14 items to 2.** 20 register items and 5
-general questions the 2026-11-20 audit had found settled, Ch2C-only or out of
-scope were closed with resolutions; 0292 was confirmed (tentative override ->
-ruled reclassification, output unchanged); 0956 was deferred and is withheld by
-ruling; ruled groups stopped appearing under "Decide".
-
-**Future Jira tickets became data** (`future_jira_tickets.py`), so they can be
-created through the Jira REST API once the IG is done. The user was explicit:
-make the records now, file nothing yet.
-
-**Repo split.** The user wants the vocab IG built by HL7's auto-IG builder,
-which needs `ig.ini` at a repo root, so it moves to its own repo and a new
-mosh-pit. Checked against the auto-ig-builder source: CI resources (19 GB heap,
-10 h) are enough. The catch is that the IG is generated from ~760 MB of
-gitignored local inputs; see ACTIVE.
-
-Also: rebuild run 9 (0 broken links, errors unchanged), `inactive` property
-declared with THO's own wording, index.md's ValueSet count corrected to 423,
-`apptainer/remote-build.sh` marked unusable. Commits `1221812e`, `c99e3732`,
-`88c05735`, `40dc7207`.
-
-## 2026-11-13 → 2026-11-20 — Session 13: the build is fixed, the open items were audited, and the tooling group's decisions are applied
-
-**The clean build worked** (run 6, after the user resized the container to
-32 GB): 15 min, 0 broken links (from 56,515), `qa.html` 7.2 MB. The
-comparison-page suppression is confirmed. A test reading the broken-link
-count was fixed: it had taken `info = 89,` as the count. The int-overflow
-report's blank was filled; both upstream reports are on hold. Remote builds
-were dropped.
-
-**The open-items page was wrong, and the user caught it** before a V2+
-tooling-group meeting: 0821 and the UCUM full name showed as open when their
-THO outcome had been settled for weeks. Root cause: items were deliberately
-kept open "against the chapter" after the THO side was applied, and the
-2026-10-08 policy ruling had never been recorded (fixed first, `a8d6a773`).
-**A five-agent audit** checked all 33 register items and 16 other questions
-against the published resources: 4 needed a fix, 5 a decision, 4 were waiting,
-the rest were settled, Ch2C-only or out of scope. **It found a defect nobody
-had registered:** the "all codes" rule widened 0931, 0932 and 0347 to their
-entire external code system where THO enumerates. Also 0725's EXP.
-
-**The meeting's decisions** (in `docs/issue_resolutions.md`) were applied the
-same day; see ACTIVE for the table. Worth knowing about two of them:
-- UCUM's `canonical` filter (documented on THO's UCUM page) defines a value
-  set by dimension; it cannot be expanded, and the publisher says so politely.
-- The "191 deprecated but active" item turned out to be **167 concepts Chapter
-  2C does not list at all**, carried in from THO with its 2.9 deprecation flag,
-  plus 24 it does list. The user asked to see them before deciding; that review
-  page is the open thread.
-
-The review page was built by a throwaway script (`/tmp/build_review.py`): for
-each `cs-v2-*.xml`, concepts with a `v2-table-deprecated` property, split by
-whether the code appears in `v291-extracted/vocabulary/NNNN.json`
-`codedContent`.
-
-## 2026-11-12 — Session 12: the container was too small to build, and now the build says so
-
-Short session. Pushed session 11's two stranded commits (`954eb934`,
-`e02d4091`): the token that had returned 401 returned 200 again, so nothing
-was needed but the push. The handoff's "`470b7b38` is unpushed" named a hash
-that does not exist; the handoff was actually `954eb934`, with `e02d4091`
-committed after it.
-
-Started run 5, the clean `--publish` session 11 prepared for. It died
-1.2 minutes in, `Publisher exited -9`, during package install — nowhere near
-the scan it was meant to measure. Cause: the container had been recreated
-with 1,939 MB RAM and no swap, against `-Xmx12g`; `memory.events` showed
-`oom_kill 1`. Earlier runs had evidently had far more. Lowering `-Xmx` was
-rejected — 8g already ran out in September.
-
-**Why the check exists:** a SIGKILL gives no Java error, so the only trace
-of the real cause was a counter in the cgroup. The build now compares
-available memory to the heap before the chain runs (`check_publisher_memory`,
-`read_available_memory_bytes`, constant `PUBLISHER_HEAP_GB` shared with
-`-Xmx`), refuses with exit 3 and a message naming the cause, and takes
-`--skip-memory-check` for deliberate attempts on 7–12GB machines. An
-unreadable figure lets the build through rather than blocking on a guess.
-9 tests; suite 612 pass, 4 skip. Commit `9aff1242`.
-
-The user is resizing the container; the clean run is the next session's
-first move.
-
-**Remote builds discussed, and scheduled.** Running the publisher on
-postproc-g would remove the local RAM requirement, and
-`remote-build.sh vocab` already exists. But it is two months behind the
-local build: it runs one step of seven, would inherit stale `temp/` past
-rsync's excludes, fetches to the wrong place, and has never been shown to
-reach a terminology server. The clean run stays local, so that it tests one
-change with no new unknowns. The user decided to update the remote mode
-**next, after the clean run**, not only if local builds fail. Details are in
-ACTIVE.
-
-## 2026-11-10 — Session 11: the regression was never ours, and three records were wrong
-
-Nine commits, `b5e56206` through `8d53b78f`, all pushed along with the
-76-commit backlog that had accumulated unpushed. No ruling implemented, no
-artifact moved: a tooling session and a record-correction session.
-
-### The regression
-
-The build had not finished since 2026-09-23. **Nothing in this repository
-caused it and the publisher was never upgraded** — the jar is core 2.1.1,
-built 2026-02-19, unchanged since February. THO released 7.4.0 and 7.5.0,
-they landed in `~/.fhir/packages` on 2026-11-05, and because this IG's
-canonical is under `terminology.hl7.org` the publisher generates one
-comparison directory per THO release. One became three.
-
-September's build survived on disk in `vocab-ig/output-snapshot/`, which made
-it the control case: 6.9 MB `qa.html`, zero broken links, one comparison
-directory, against a gigabyte-scale page and 56,515 broken links in November.
-
-Suppressed with `version-comparison` = `n/a`, found by disassembling the jar
-and independently confirmed against the official parameter registry. The
-semantics are a trap worth remembering: **an empty list suppresses, a null
-list triggers a `{last}` default**, so deleting the parameter restores the
-breakage.
-
-### What the pages actually cost
-
-Two real bugs in `org.hl7.fhir.r5.comparison`, verified in our own jar:
-`refCell` emits `<td><a href="…">` with no `</a>` on the per-row common path,
-and `PlaceHolderComparison` carries a literal `Failed<a></td>` typo. ~4,300
-unclosed anchors per page.
-
-The stack overflow was the loud symptom; the expensive one is that
-`XhtmlNode.allText` recurses per nesting level and re-concatenates every
-descendant's text as it unwinds. **Fifty stack samples during Run 4's scan
-were in that recursion fifty times out of fifty**, innermost frames all
-string copying. That is where Run 3's 95-minute scan went, and `-Xss16m`
-never made it cheap — only survivable.
-
-### `temp/` is cumulative
-
-Run 4 ran with the fix and three comparison directories appeared in
-`output/` anyway. They were not generated — the publisher's own comparison
-step took **one millisecond** — they were *copied* from `vocab-ig/temp/pages/`,
-where September's run had left them. Nothing ever removed them; files dated
-2026-09-14 were still being copied into `output/` on 2026-11-10.
-
-Same class of defect as the `~/.fhir/packages` finding (A3), and worse in one
-way: it silently reintroduces artifacts a parameter was set specifically to
-prevent, so checking `output/` to see whether the fix worked gives the wrong
-answer. Fixed with `clear_stale_temp()` and three tests, one of which asserts
-the clear happens *before* the publisher runs and was verified to fail when
-that ordering is broken.
-
-### Three wrong records, and the pattern behind them
-
-**Every comparison page is malformed**, not just 7.5.0's. The readiness
-document said 7.3.0 and 7.4.0 were well-formed with precise-sounding counts;
-7.3.0 has 4,294 unclosed anchors and is from the build that *succeeded*. The
-document had been right earlier and a later "correction" overturned it.
-
-**B5 was answered on 2026-10-08** and the readiness list still called it
-blocking and "open since August" — for a month, in the document whose only
-job is to say what blocks submission. V2 Management ruled there is no
-one-size-fits-all reproduce-or-correct rule; `defect-review.md` already
-existed as the replacement. What survives is three findings needing a ballot.
-
-**"Checking Output HTML took 3.5 seconds"** was an announce line, not a
-duration. Run 3 announced it in 3.466s and then scanned for 1h34m55s. It was
-reported as the headline evidence the fix worked, and retracted.
-
-All three survived because a number was read off a document instead of
-re-measured, and in two the correct value had been recorded earlier and was
-overwritten. Also corrected: `output/` directory mtimes are copy times, not
-generation times, and `jstack` truncates at 1,024 frames so a "~1,020 deep"
-reading means "deeper than the tool reports".
-
-### Left open deliberately
-
-Run 4 was still scanning at 1h31m when the session ended, measuring a
-configuration already superseded — it inherited the deep pages from `temp/`
-before the fix existed. Killing and restarting clean was recommended and not
-actioned without a decision. **The clean run is the next session's first
-move**, and it is the only thing standing between here and two filed bug
-reports.
-
-
-## 2026-11-05/10 — Session 10: eleven rulings, four OCE realignments, and a publisher that will not finish
-
-Three commits: `f22cc08f`, `8e97e72f`, `767dc963`. The needs-decision list
-went from **14 tables to 2**, the lowest since the project began, and both
-survivors wait on people outside the project.
-
-### What the rulings did
-
-**Seven tables are served by a value set THO already publishes** and now
-write nothing: 0399, 0821, 0822, 0824, 0827, 0828, 0953. In six of the seven
-the chapter's own value set OID *is* the identifier on the THO artifact, so
-identity was proved rather than asserted. Nothing is retired — nothing
-existed at a v2 canonical to retire, which is the distinction the reviewer
-made sharply: *"there's nothing we're using it instead of."*
-
-**0820 moved** to `ValueSet/gender-harmony-attributes`, keeping Chapter 2C's
-OID, which needed a fifth mechanism (`RULED_CANONICALS`, ADR-0015) and a
-prune for the file left at the old canonical. **0823 publishes over three
-code systems.** **0458, 0459, 0460 and 0467 were realigned as CMS I/OCE
-content**, which withdrew `CodeSystem/v2-0460` — the last canonical this
-guide minted anywhere.
-
-### Two findings of mine that were wrong
-
-**0823.** I had reported it blocked because "which code system the value set
-draws from is not stated". A value set may draw on as many code systems as
-it likes, and the chapter *does* state it — in each concept's own comment
-(`SCT`, `DAR`, `NULLFL`). The information I called absent was in the grid the
-writer had already read. The reviewer's correction was blunt and correct.
-
-**0953.** The ruling as written named `v3-WorkScheduleODH`, which is table
-0954's value set. The OIDs caught it before implementation. **The cause is
-our own ledger**: the 0953 entry sits between the 0952/0959 supersession note
-and the 0954 ruling, with `v3-WorkScheduleODH` about fifteen lines from the
-0953 anchor, every entry styled identically. Recorded in
-`vocabulary-future-corrections.md`, because a ruling misattributed in the
-ledger is a ruling nothing downstream would catch — a ruling is authority,
-not evidence.
-
-### The finding that outlives the session
-
-**Table 0962 unblocked itself between two builds, and nobody decided that.**
-It published correctly — identical to THO's — because `load_oid_index` reads
-the FHIR R5 core package from `~/.fhir/packages`, the publisher downloaded
-that package mid-session, and the OID then resolved through an identifier
-FHIR marks `use: "old"`.
-
-Every other input is pinned and recorded; this one is neither. **A fresh
-checkout produces a different IG** — different table count, different route
-distribution, a `needs-decision` entry nobody could account for. The output
-was correct both times, which is exactly what makes it dangerous: there was
-no error to notice. Raised as `esc-0962-already-in-tho`, about the
-dependency rather than the table.
-
-### The publisher
-
-Two full runs, two different failures, no `qa.html` either time.
-
-**Run 1, 18.5 min: `StackOverflowError`.** Traced to the publisher's *own*
-comparison pages — generated because this IG's canonical is under
-`terminology.hl7.org`, so it finds THO's package-list. `comparison-v7.5.0/
-index.html` carries **3,491 unclosed `<a>` tags** against 814 closed; its
-parser nests ~4,300 deep where every other output file is under 20. **7.5.0's
-release is what pushed it over** — each THO release adds a page. Fixed with
-`-Xss16m`.
-
-**Run 2, 112 min: `OutOfMemoryError`** in `genQAHtml`, building the QA page
-after everything else finished. Not fixed; next step is raising `-Xmx`.
-
-Both crashes happen *after* a complete IG is written. Validation itself ran
-and passed, 822 resources in 30 seconds. The reported "56,515 broken links
-(8%)" decomposes into 4,936 links to the `qa.html` the crash prevented
-writing, 7,323 stylesheet references the publisher never copies into its own
-comparison directories, and 25 correct references to artifacts we suppressed.
-**None originate in this guide's pages.**
-
-### Guards added, because authored prose drifted a fourth time
-
-`known-issues.md` still claimed fourteen blocked tables including one
-published a session earlier. Both it and `index.md`'s route table now have
-tests covering the numbers *and* the shape, verified to fail on drift in both
-directions — and they immediately earned it by catching the 0962 change
-nobody made.
