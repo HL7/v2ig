@@ -26,8 +26,9 @@ Everything else relevant to picking up work — paths, build commands, architect
   `hl7.terminology.r5#7.5.0`; the old 7.3.0 copy is `tho-r5-7.3.0/`,
   gitignored). The build reads UTG from **`/workspace/UTG`** (the user's clone,
   `DEFAULT_UTG_REPO = PROJECT_ROOT.parent / "UTG"`). `v2ig/UTG` was deleted.
-- **Committed, not pushed:** v2ig `1ec348e6` (+ this journal note), v2vocabIG
-  `36cedef`. Push to GitHub only when the user says so.
+- **All pushed 2026-12-08:** v2ig `dev/v291-vocabulary-ig` (through the
+  journal notes after `1ec348e6`), v2vocabIG `main` at `36cedef`, UTG UP-904
+  at `3b7cf4b1e`.
 - **UTG UP-904 pushed 2026-12-08 at `3b7cf4b1e`** (author Michael Faughn,
   identity set repo-locally in `/workspace/UTG`). **The container CAN push to
   gitlab.hl7.org** (the old note saying it couldn't was wrong). No merge
