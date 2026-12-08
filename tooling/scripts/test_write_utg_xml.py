@@ -1754,3 +1754,33 @@ def test_no_title_matches_another_tho_resource_of_the_same_type():
         if key in theirs and key not in ACCEPTED_THO_TITLE_MATCHES:
             clashes[name] = (title, theirs[key])
     assert not clashes, clashes
+
+
+def test_export_utg_baseline_reads_the_commit_not_the_working_tree(tmp_path):
+    """The baseline is the pinned commit, whatever the working tree holds."""
+    import subprocess
+    repo = tmp_path / "UTG"
+    target = repo / "input" / "sourceOfTruth" / "v2" / "a.xml"
+    target.parent.mkdir(parents=True)
+    target.write_text("committed", encoding="utf-8")
+    git = ["git", "-C", str(repo), "-c", "user.name=t", "-c", "user.email=t@t"]
+    subprocess.run(["git", "init", "-q", str(repo)], check=True)
+    subprocess.run(git + ["add", "."], check=True)
+    subprocess.run(git + ["commit", "-qm", "base"], check=True)
+    commit = subprocess.run(git + ["rev-parse", "HEAD"], check=True,
+                            capture_output=True, text=True).stdout.strip()
+    target.write_text("synced over", encoding="utf-8")
+
+    root = writer.export_utg_baseline(repo, commit, tmp_path / "cache")
+    exported = root / "input" / "sourceOfTruth" / "v2" / "a.xml"
+    assert exported.read_text(encoding="utf-8") == "committed"
+    # A second call reuses the export.
+    assert writer.export_utg_baseline(repo, commit, tmp_path / "cache") == root
+
+
+def test_export_utg_baseline_refuses_an_unknown_commit(tmp_path):
+    import subprocess
+    repo = tmp_path / "UTG"
+    subprocess.run(["git", "init", "-q", str(repo)], check=True)
+    with pytest.raises(subprocess.CalledProcessError):
+        writer.export_utg_baseline(repo, "0" * 40, tmp_path / "cache")

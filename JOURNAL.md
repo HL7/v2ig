@@ -18,7 +18,7 @@ Everything else relevant to picking up work — paths, build commands, architect
 
 ---
 
-## ACTIVE — 2026-12-04 (session 17: UTG submission under way; next is v2-tables.xml)
+## ACTIVE — 2026-12-07 (session 18: v2-tables written; UTG baseline is circular)
 
 ### Where things are
 
@@ -26,74 +26,61 @@ Everything else relevant to picking up work — paths, build commands, architect
   `hl7.terminology.r5#7.5.0`; the old 7.3.0 copy is `tho-r5-7.3.0/`,
   gitignored). The build reads UTG from **`/workspace/UTG`** (the user's clone,
   `DEFAULT_UTG_REPO = PROJECT_ROOT.parent / "UTG"`). `v2ig/UTG` was deleted.
-- **Commits, all pushed 2026-12-04:** v2ig `dev/v291-vocabulary-ig` up to
-  `3e74a462` (handoff); v2vocabIG `main` at `c36c8f3`. The only thing after
-  that is this note's own small commit, which is local until the next push.
+- **Pushed:** v2ig up to `3e74a462`; `6403aeeb` is local. v2vocabIG `main` at
+  `c36c8f3`. **Session 18's work is NOT committed** in v2ig (generator, sync,
+  chain step, register item, J26/J37, pages) or v2vocabIG (evidence.md,
+  table-ledger.md).
 - **UTG checkout (`/workspace/UTG`, branch UP-904): sync applied, NOT
-  committed** (~833 paths: 811 overwritten, 9 new VS, 4 moved to `retired/`,
-  manifests). Re-run `python3 tooling/scripts/sync_utg_branch.py` after any
-  rebuild; `--check` first. **The user pushes to gitlab.hl7.org**; the
-  container has no credentials. Commit on UP-904 only when asked.
-  `/workspace/UTG/JOURNAL.md` is the user's own untracked file; leave it.
-- Tests: 666 pass, 1 skip (before J36; the J36 tests pass).
+  committed** (~834 paths now, including `v2/v2-tables.xml`). **The user
+  pushes to gitlab.hl7.org**; the container has no credentials. Commit on
+  UP-904 only when asked. `/workspace/UTG/JOURNAL.md` is the user's own
+  untracked file; leave it.
+- Tests: 691 pass, 1 skip.
 
-### The first move: write `v2-tables.xml` (user's decisions, 2026-12-04, in full)
+### Done in session 18: `v2-tables.xml`
 
-Build a generator (suggest `write_v2_tables.py` + tests + a register item
-recording these decisions + a build-chain step after `write_utg_xml`). It
-should read UTG's `v2/v2-tables.xml` via `utg_xml.node_from_element`,
-change the following, write it to `v291-fhir/`, and have
-`sync_utg_branch.py` copy it to `v2/v2-tables.xml`. Bump the CodeSystem
-version 7.0.0 → 8.0.0. The vocab IG still does not publish v2-tables.
+`tooling/scripts/write_v2_tables.py` (+ `test_write_v2_tables.py`, chain step
+after `write_utg_xml`, register item `esc-v2tables-utg-rewrite`). Its docstring
+lists every rule. Input is the THO 7.5.0 snapshot JSON, not UTG's XML (the sync
+overwrites UTG's copy, so reading it would be circular; content was identical).
+Writes `v291-fhir/v2-tables.xml` plus `v2-tables-changes.json`, a per-row diff
+for review. Decisions made while building, to confirm with the user:
+- `v2-cs-uri`/`v2-vs-uri` stay `code`, NOT hyperlinks (user, 2026-12-08):
+  as `string` the publisher links them, but shows a resolved resource's title
+  instead of the URL, and the URL must show.
+- vocab-domain gaps: user, 2026-12-08, fine as they are: the property is
+  typed string, so values outside conceptdomains are technically OK. Drop it.
+- vocab-domain: THO's value stays when it resolves; the chapter fills only
+  missing or unresolved values (0003: the chapter's "Event" is a different
+  domain from THO's `EventType`). Result: only 0133 filled; 35 gaps remain.
+- Retired tables and 0657 keep THO's display (their VS titles are bare names).
+- Steward PH → `pher` (user confirmed 2026-12-07). New rows get no `v2-cs-oid`.
+- **User, 2026-12-07:** 0458 is externally defined, Chapter 2C's "User" is
+  wrong → `TABLE_TYPE_OVERRIDES`. v2-cld numbers mean: 0=no expansion, 1=all
+  codes, 2=enumerated, 3=V3 VS definition, 4=unique intensional definition,
+  5=non-HL7 VS definition, 6=FHIR VS definition. Now in the property
+  description; new rows: 0820/0823 = 2, 0955/0958 = 1 (from IG compose).
+- **Next after v2-tables (user):** move v2-tables' information onto each
+  table's CS and/or VS, probably as extensions. Review existing extensions
+  first; some may need crafting.
+- `date` left at 2025-02-24; stale description not changed (flag to user).
 
-1. **Retired tables (0133, 0719, 0952, 0959):** add a `status` concept
-   property (declare it with `http://hl7.org/fhir/concept-properties#status`,
-   type code) = `retired`, **and** say so in `v2-codes-table-comment`. (Our
-   code systems also pair `retired` with `inactive = true`; the user asked
-   only for status, so ask before adding inactive.) The user is "not fussed".
-2. **Superseded tables:** `v2-vs-uri` points at the retired v2 value set,
-   *as long as it resolves to a page that says retired*. Checked: the THO
-   canonical `http://terminology.hl7.org/ValueSet/v2-0719` resolves to
-   `/7.5.0/en/ValueSet-v2-0719.html`, which shows "Retired as of
-   2019-12-01". 0133, 0952 and 0959 will render the same way once published
-   (they are in `retired-Rendering.xml`). The comment must name the
-   replacement and its URL (0719: v3-ActInformationSensitivityPolicy;
-   0952: v3-Confidentiality; 0959: v3-WorkClassificationODH; 0133: v2-0443).
-3. **Add entries for 0820, 0823, 0955 and 0958**, which have published value
-   sets but no row, filled from Chapter 2C and the IG. Add nothing for
-   concept-domain-only tables (209 Ch2C tables have no row, 196 of them
-   domain-only).
-4. **Field sources** ("Neither THO nor Ch2C is the definitive source of truth
-   for all entries; fix typos and whatever needs fixing"):
-   - **OIDs and URLs** come from the IG's resource where the IG writes one,
-     else from THO. Value-set-only tables: `v2-cs-uri` = the system the VS
-     composes over (0347 → `urn:iso:std:iso:3166:-2`, 0458/0459/0460 → the
-     `oce-*` URLs, 0895 → the CMS URL, 0961 → SNOMED). Expected identity
-     changes: 0347, 0458, 0459, 0460, 0467, 0895, 0961, plus the retired and
-     new tables.
-   - **Display** comes from `ValueSet.title` (IG). Proposed, not yet agreed:
-     strip the " (v2)" suffix, and keep the existing display where the IG
-     writes no VS. That fixes typos like 0232 "- Insurance Company Contact
-     Reason".
-   - **vocab-domain** = the display of the matching concept in
-     `conceptdomains` (e.g. "Administrative Sex (0001)"). Proposed: match on
-     the display's trailing "(NNNN)" and strip that suffix. 35 rows name
-     domains not in conceptdomains (`esc-v2tables-domain-gaps`); leave those.
-   - **v2-table-type:** Chapter 2C is the source of truth ("External", not
-     "Externally defined"). Only 0133 is Ch2C "undefined"; keep THO's value
-     there.
-   - **steward:** keep THO's.
-   - **v2-binding:** write what Chapter 2C says (its `bindings[].Realm`)
-     instead of a code. Inferred code meanings, agreeing across 400+ tables:
-     0 unspecified (or none), 1 example, 2 representative, 3 universal,
-     4 US realm. Use these for rows Ch2C doesn't cover. Change the property
-     description from "V2 Binding Code" accordingly; keep the code
-     `v2-binding`.
-   - **v2-where-used:** known to hold many wrong values; out of scope, leave.
-   - **v2-cs-version:** **remove the property** declaration and every value
-     (it is 10 on 625 rows and meaningless).
-   - Flag to the user rather than fixing: the CodeSystem description still
-     says the "URIs do not resolve" (stale).
+### UTG baseline: pinned commit (decided 2026-12-08)
+
+`write_utg_xml` used to read the UTG *working tree*, which the sync writes
+into, so rebuilds read their own output (crash on the moved 0133 files, then
+drifting versions and concept ids). It now reads `UTG_BASELINE_COMMIT`
+(`828b71365`, UP-904's base, THO 7.5.0), exported once into
+`.cache/utg-baseline/<sha>/` (gitignored); `--utg-repo` still overrides.
+Change the pin only on purpose (e.g. UP-904 rebased onto newer THO). The sync
+still writes into `/workspace/UTG`. `render_field_mapping.py` also reads the
+UTG working tree (not in the chain; not changed).
+
+### The next workstream (user, 2026-12-07/08)
+
+Move v2-tables' information onto each table's resources as NEW extensions
+(THO's whitelisted extensions don't fit). Open question: ValueSet, CodeSystem
+or both; the user's first guess is ValueSet.
 
 ### Then
 
@@ -109,18 +96,23 @@ version 7.0.0 → 8.0.0. The vocab IG still does not publish v2-tables.
 
 ### Standing reminder: ASK EVERY SESSION
 
-1. **Has the user raised terminology name uniqueness at TSMG?** (Jira J26.)
-   Not answered on 12-04.
+1. **Name uniqueness (J26): settled, stop asking.** User, 2026-12-04: names
+   must be unique, at least among resources of the same type, even though
+   THO's XSLT doesn't enforce it, because FSH can reference resources by
+   name and duplicates are potentially bad.
 2. **Don't bring up** the 0567, 0568, 0725 and notAllCodes-0399 rulings again
    until this IG is done (user, 2026-12-04: they are correct).
 
-### Waiting on others
+### Deferred to future Jira tickets (NOT blockers, user 2026-12-04)
 
-| From | What | Where |
-|---|---|---|
-| Recipient of the user's v2-4000 email | What THO's v2-4000 is | Jira J28 |
-| Frank | Full text of 15 truncated VS descriptions | J1 |
-| TSMG | OIDs (J2); PHIN VADS homes (J6, J24); name uniqueness (J26) | Jira items |
+A known problem doesn't block this IG. Leave it as it is and record it as
+a Jira item for later. None of these items gate finishing the IG:
+
+- J28 v2-4000: already decided. 0465 is retitled and v2-4000 is left alone.
+  The email reply only affects the future ticket.
+- J1 truncated VS descriptions: stay exactly as they are.
+- J2, J6, J24 (TSMG: OIDs, PHIN VADS homes): deferred.
+- J26 name uniqueness: settled, see above.
 
 ### Decisions still with the user
 

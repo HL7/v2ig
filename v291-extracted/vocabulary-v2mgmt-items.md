@@ -877,3 +877,16 @@ The Code Systems versioning policy qualifies exactly one element: `CodeSystem.de
 **Effect here:** None beyond those rulings.
 
 Of the description differences between this project's output and THO, all but two are punctuation. These two are not, and in both THO's text carries something the chapter's does not. **`ValueSet/v2-0227`:** THO's description ends with a link to the code system on PHIN VADS. The chapter's stops before it, so publishing the chapter's drops a working source reference for a code system HL7 does not itself maintain. **`ValueSet/v2-0719`:** THO's description ends “Note that this resource was created in THO in error due to an oversight in the import processing.” That is THO documenting its own mistake in the artifact's description. It is not something Chapter 2C should inherit, but it does say the artifact needs attention rather than a redraft — and 0719 is also one of the two artifacts with an OID conflict. This project publishes the chapter's description in both cases and increments the version. The merge fills an absent value from THO but never splices two pieces of prose together, because concatenating them would publish text neither source wrote.
+
+<a id="esc-v2tables-utg-rewrite"></a>
+
+### Rewrite `CodeSystem/v2-tables` for the UTG submission so it agrees with this guide
+
+**Tables:** v2-tables, all 628 entries plus 0820, 0823, 0955, 0958  
+**Answered by:** Project lead — Working session, 2026-12-07
+
+**Ruling:** Display is the guide's ValueSet title without “ (v2)”. OIDs and URLs come from the guide's resource where it writes one, else THO. `v2-table-type` follows Chapter 2C (“External”). `v2-binding` holds the chapter's binding realm in words. `vocab-domain` holds the conceptdomains _code_, not its display. `v2-cs-version` is removed. Steward stays THO's; `v2-where-used` is out of scope. Retired tables get `status = retired` and a comment naming the replacement, and no `inactive` value. Entries are added for 0820, 0823, 0955 and 0958, and none for concept-domain-only tables. 0458 is External whatever Chapter 2C says. The URL properties stay `code`, not hyperlinks: as links the publisher would show titles instead of the URLs. Version 7.0.0 becomes 8.0.0.
+
+**Effect here:** `write_v2_tables.py` implements this; its docstring lists every rule. The table numbers in conceptdomains displays are a separate future Jira item (J37).
+
+This guide changes facts that THO's `v2-tables` index repeats: canonical URLs, OIDs, retired and superseded tables, titles. Earlier v2-tables items were closed as out of scope because the guide does not publish the index. It still does not, but the UTG submission (UP-904) has to carry a corrected copy, written by `write_v2_tables.py` and copied to `v2/v2-tables.xml` by `sync_utg_branch.py`. Neither THO nor Chapter 2C is the definitive source for every entry, so each field needs its own source.

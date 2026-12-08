@@ -105,6 +105,7 @@ Usage:
 import argparse
 import json
 import re
+import subprocess
 import sys
 from collections import Counter, defaultdict, namedtuple
 from pathlib import Path
@@ -154,6 +155,16 @@ FHIR_CORE_DIR = PROJECT_ROOT / "fhir-r5-core"
 # this repo (`v2ig/UTG`, master as of 2026-08-04); the user repointed the
 # build here on 2026-12-04 so that the baseline matches the branch.
 DEFAULT_UTG_REPO = PROJECT_ROOT.parent / "UTG"
+
+# The writer must not read the checkout's working tree: sync_utg_branch.py
+# writes this IG's output into it, so a rebuild would read its own previous
+# result (session 18: a crash on the moved 0133 files, then drifting versions
+# and concept ids). It reads a pinned commit instead, exported once into
+# UTG_BASELINE_CACHE. 828b71365 is UP-904's base, the THO 7.5.0 release
+# (project lead, 2026-12-08). Change it only on purpose, e.g. after UP-904 is
+# rebased onto a newer THO.
+UTG_BASELINE_COMMIT = "828b7136548bc82559a4fff34bc4a47f62197ed5"
+UTG_BASELINE_CACHE = PROJECT_ROOT / ".cache" / "utg-baseline"
 OUTPUT_DIR = PROJECT_ROOT / "v291-fhir" / "utg"
 REPORT_PATH = PROJECT_ROOT / "v291-fhir" / "utg-write-report.json"
 FILL_REPORT_PATH = PROJECT_ROOT / "v291-fhir" / "tho-fill-report.json"
@@ -3741,6 +3752,32 @@ def build_fill_report(observe, snapshot, report):
     }
 
 
+def export_utg_baseline(repo=DEFAULT_UTG_REPO, commit=UTG_BASELINE_COMMIT,
+                        cache=UTG_BASELINE_CACHE):
+    """Export UTG's `input/sourceOfTruth` at *commit* and return its root.
+
+    The export goes to ``cache/<commit>`` and is reused if it is already
+    there, so only the first build after a pin change pays for it. It is a
+    plain directory tree, not a checkout, so nothing can write into it by
+    accident through git. Raises if *repo* does not have *commit*.
+    """
+    target = Path(cache) / commit
+    marker = target / ".complete"
+    if marker.exists():
+        return target
+    subprocess.run(["git", "-C", str(repo), "cat-file", "-e",
+                    f"{commit}^{{commit}}"], check=True)
+    archive = subprocess.run(
+        ["git", "-C", str(repo), "archive", "--format=tar", commit,
+         "input/sourceOfTruth"],
+        check=True, capture_output=True).stdout
+    target.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["tar", "-x", "-C", str(target)], input=archive,
+                   check=True)
+    marker.write_text(commit, encoding="utf-8")
+    return target
+
+
 def main():
     parser = argparse.ArgumentParser(
         description=__doc__,
@@ -3751,9 +3788,10 @@ def main():
     parser.add_argument("--table", action="append", default=None,
                         metavar="NNNN",
                         help="Limit to one table; repeatable")
-    parser.add_argument("--utg-repo", default=str(DEFAULT_UTG_REPO),
-                        help="A UTG checkout to inherit version, date, work "
-                             "group and concept element ids from")
+    parser.add_argument("--utg-repo", default=None,
+                        help="A UTG tree to inherit version, date, work "
+                             "group and concept element ids from (default: "
+                             "UTG_BASELINE_COMMIT exported from ../UTG)")
     parser.add_argument("--output-dir", default=str(OUTPUT_DIR),
                         help="Where to write the XML tree")
     parser.add_argument("--no-tho-merge", action="store_true",
@@ -3778,7 +3816,8 @@ def main():
               f"{record.get('tableName', '')} -- "
               f"{EXCLUDED_SECTIONS[record['tableNumber']]}")
 
-    utg = UtgRepo(args.utg_repo)
+    utg_root = args.utg_repo or export_utg_baseline()
+    utg = UtgRepo(utg_root)
     oid_index = load_oid_index()
     published_urls = load_published_value_set_urls()
     snapshot = None if args.no_tho_merge else tho_merge.ThoSnapshot()
@@ -3789,6 +3828,7 @@ def main():
     observe = tho_merge.Observations()
 
     print(f"Tables read            : {len(records)}")
+    print(f"UTG baseline           : {utg_root}")
     print(f"UTG checkout           : "
           f"{'yes, ' + str(len(utg.code_systems)) + ' code systems' if utg.available else 'not found -- using defaults'}")
     print(f"THO OID index          : {len(oid_index)} OIDs")

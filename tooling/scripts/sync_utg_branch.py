@@ -24,6 +24,9 @@ by where UTG already holds the same canonical URL, not by its name:
 `unified/codeSystems/conceptdomains.xml`, without `date` (UTG's source file
 has none; the publisher stamps it).
 
+`v2-tables` (THO's index of V2 tables, rewritten by `write_v2_tables.py`) is
+copied as it is to `v2/v2-tables.xml`. Its manifest entries do not change.
+
 Control manifests
 -----------------
 
@@ -61,10 +64,12 @@ from write_utg_xml import DEFAULT_UTG_REPO  # noqa: E402
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 GENERATED_DIR = PROJECT_ROOT / "v291-fhir" / "utg"
 CONCEPT_DOMAINS_JSON = PROJECT_ROOT / "v291-fhir" / "CodeSystem-conceptdomains.json"
+V2_TABLES_XML = PROJECT_ROOT / "v291-fhir" / "v2-tables.xml"
 WRITE_REPORT = PROJECT_ROOT / "v291-fhir" / "utg-write-report.json"
 
 SOURCE_OF_TRUTH = Path("input") / "sourceOfTruth"
 CONCEPT_DOMAINS_TARGET = Path("unified") / "codeSystems" / "conceptdomains.xml"
+V2_TABLES_TARGET = Path("v2") / "v2-tables.xml"
 MANIFEST_DIR = Path("control-manifests")
 
 # Folders under sourceOfTruth that hold no resources to match URLs against.
@@ -309,7 +314,8 @@ def concept_domains_xml(json_path=CONCEPT_DOMAINS_JSON):
 
 
 def sync(utg_root, check=False, generated_dir=GENERATED_DIR,
-         report_path=WRITE_REPORT, concept_domains=CONCEPT_DOMAINS_JSON):
+         report_path=WRITE_REPORT, concept_domains=CONCEPT_DOMAINS_JSON,
+         v2_tables=V2_TABLES_XML):
     """Plan and (unless *check*) apply the sync. Returns a summary dict."""
     source_of_truth = Path(utg_root) / SOURCE_OF_TRUTH
     if not source_of_truth.is_dir():
@@ -344,6 +350,12 @@ def sync(utg_root, check=False, generated_dir=GENERATED_DIR,
     if concept_target.read_text(encoding="utf-8") != concept_document:
         writes[concept_target] = concept_document
         summary["overwritten"].append(str(CONCEPT_DOMAINS_TARGET))
+
+    v2_tables_target = source_of_truth / V2_TABLES_TARGET
+    v2_tables_document = Path(v2_tables).read_text(encoding="utf-8")
+    if v2_tables_target.read_text(encoding="utf-8") != v2_tables_document:
+        writes[v2_tables_target] = v2_tables_document
+        summary["overwritten"].append(str(V2_TABLES_TARGET))
 
     if not check:
         for target, document in writes.items():

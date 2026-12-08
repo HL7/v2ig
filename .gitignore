@@ -197,3 +197,6 @@ vocab-ig/output-snapshot/
 
 # Written by IG Publisher 3.x at the IG root on every build
 vocab-ig/Requirements-fromNarrative.json
+
+# Exported UTG baseline (write_utg_xml.UTG_BASELINE_COMMIT) #
+/.cache/

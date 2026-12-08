@@ -3960,6 +3960,54 @@ ESCALATIONS = [
             "effect": "None beyond those rulings.",
         },
     },
+    {
+        "id": "esc-v2tables-utg-rewrite",
+        "who": "Project lead",
+        "tables": "v2-tables, all 628 entries plus 0820, 0823, 0955, 0958",
+        "title": "Rewrite <code>CodeSystem/v2-tables</code> for the UTG "
+                 "submission so it agrees with this guide",
+        "body":
+            "This guide changes facts that THO's <code>v2-tables</code> index "
+            "repeats: canonical URLs, OIDs, retired and superseded tables, "
+            "titles. Earlier v2-tables items were closed as out of scope "
+            "because the guide does not publish the index. It still does not, "
+            "but the UTG submission (UP-904) has to carry a corrected copy, "
+            "written by <code>write_v2_tables.py</code> and copied to "
+            "<code>v2/v2-tables.xml</code> by <code>sync_utg_branch.py</code>. "
+            "Neither THO nor Chapter 2C is the definitive source for every "
+            "entry, so each field needs its own source.",
+        "ask":
+            "Decide the source of each field, what to do with retired tables, "
+            "and which tables get new entries.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Working session",
+            "date": "2026-12-07",
+            "ruling": "Display is the guide's ValueSet title without "
+                      "&ldquo; (v2)&rdquo;. OIDs and URLs come from the "
+                      "guide's resource where it writes one, else THO. "
+                      "<code>v2-table-type</code> follows Chapter 2C "
+                      "(&ldquo;External&rdquo;). <code>v2-binding</code> "
+                      "holds the chapter's binding realm in words. "
+                      "<code>vocab-domain</code> holds the conceptdomains "
+                      "<i>code</i>, not its display. "
+                      "<code>v2-cs-version</code> is removed. Steward stays "
+                      "THO's; <code>v2-where-used</code> is out of scope. "
+                      "Retired tables get <code>status = retired</code> and a "
+                      "comment naming the replacement, and no "
+                      "<code>inactive</code> value. Entries are added for "
+                      "0820, 0823, 0955 and 0958, and none for "
+                      "concept-domain-only tables. 0458 is External whatever "
+                      "Chapter 2C says. The URL properties stay "
+                      "<code>code</code>, not hyperlinks: as links the "
+                      "publisher would show titles instead of the URLs. "
+                      "Version 7.0.0 becomes 8.0.0.",
+            "effect": "<code>write_v2_tables.py</code> implements this; its "
+                      "docstring lists every rule. The table numbers in "
+                      "conceptdomains displays are a separate future Jira "
+                      "item (J37).",
+        },
+    },
 ]
 
 

@@ -20,7 +20,7 @@
 .ri-answered p { margin: 0.35rem 0; }
 </style>
 
-Every finding this guide has already settled, and everything disclosed for completeness: **2,149 values** across **98 groups**. Nothing on this page is asking for anything. What is still open is on [what needs an answer](open-items.html).
+Every finding this guide has already settled, and everything disclosed for completeness: **2,150 values** across **98 groups**. Nothing on this page is asking for anything. What is still open is on [what needs an answer](open-items.html).
 
 This page exists so that any claim the guide makes about the chapter can be checked against the thing that was observed, without reading the pipeline. It is long by design and is meant to be searched rather than read.
 
@@ -403,7 +403,7 @@ artifacts published for it.
 
 ---
 
-### Decided <span class="ri-count">&mdash; 80 groups, 1,604 values</span>
+### Decided <span class="ri-count">&mdash; 80 groups, 1,605 values</span>
 
 A judgement was made and applied. The reasoning is recorded with each group.
 
@@ -1938,7 +1938,7 @@ A judgement was made and applied. The reasoning is recorded with each group.
   <div class="ri-who">LLM: <div class="cell"><span class="empty">(empty)</span></div></div>
 </div>
 
-#### For V2 Management / TSMG &mdash; Answered <span class="ri-count">&mdash; 65 items</span>
+#### For V2 Management / TSMG &mdash; Answered <span class="ri-count">&mdash; 66 items</span>
 
 <div class="ri-blurb">Register items a committee has ruled on. The original finding and ask are kept alongside the ruling, so that the record shows what was asked as well as what came back.</div>
 
@@ -2266,6 +2266,11 @@ A judgement was made and applied. The reasoning is recorded with each group.
   <div class="ri-key">0227, 0719</div>
   <p><b>Two THO descriptions carry text the chapter's do not, including THO documenting its own error</b></p><p>Of the description differences between this project's output and THO, all but two are punctuation. These two are not, and in both THO's text carries something the chapter's does not. <b><code>ValueSet/v2-0227</code>:</b> THO's description ends with a link to the code system on PHIN VADS. The chapter's stops before it, so publishing the chapter's drops a working source reference for a code system HL7 does not itself maintain. <b><code>ValueSet/v2-0719</code>:</b> THO's description ends &ldquo;Note that this resource was created in THO in error due to an oversight in the import processing.&rdquo; That is THO documenting its own mistake in the artifact's description. It is not something Chapter 2C should inherit, but it does say the artifact needs attention rather than a redraft &mdash; and 0719 is also one of the two artifacts with an OID conflict. This project publishes the chapter's description in both cases and increments the version. The merge fills an absent value from THO but never splices two pieces of prose together, because concatenating them would publish text neither source wrote.</p><p class="ask"><b>The ask:</b> For 0227, decide whether the source reference should be carried into the chapter's description or dropped. For 0719, decide what should happen to a THO artifact whose own description says it was created in error &mdash; and settle that together with its OID conflict, since the two are likely the same story.</p>
   <div class="ri-who">Ruling: <p><b>Project lead</b> &mdash; Review of the open-items list, 2026-11-24.</p><p><b>Ruling:</b> Closed: settled. 0227 publishes THO 4.0.0's full description. 0719 is retired and points at <code>v3-ActInformationSensitivityPolicy</code> (<code>esc-0719-superseded-by-v3</code>).</p><p><b>Effect here:</b> None beyond those rulings.</p></div>
+</div>
+<div class="ri-item ri-resolved">
+  <div class="ri-key">v2-tables, all 628 entries plus 0820, 0823, 0955, 0958</div>
+  <p><b>Rewrite <code>CodeSystem/v2-tables</code> for the UTG submission so it agrees with this guide</b></p><p>This guide changes facts that THO's <code>v2-tables</code> index repeats: canonical URLs, OIDs, retired and superseded tables, titles. Earlier v2-tables items were closed as out of scope because the guide does not publish the index. It still does not, but the UTG submission (UP-904) has to carry a corrected copy, written by <code>write_v2_tables.py</code> and copied to <code>v2/v2-tables.xml</code> by <code>sync_utg_branch.py</code>. Neither THO nor Chapter 2C is the definitive source for every entry, so each field needs its own source.</p><p class="ask"><b>The ask:</b> Decide the source of each field, what to do with retired tables, and which tables get new entries.</p>
+  <div class="ri-who">Ruling: <p><b>Project lead</b> &mdash; Working session, 2026-12-07.</p><p><b>Ruling:</b> Display is the guide's ValueSet title without &ldquo; (v2)&rdquo;. OIDs and URLs come from the guide's resource where it writes one, else THO. <code>v2-table-type</code> follows Chapter 2C (&ldquo;External&rdquo;). <code>v2-binding</code> holds the chapter's binding realm in words. <code>vocab-domain</code> holds the conceptdomains <i>code</i>, not its display. <code>v2-cs-version</code> is removed. Steward stays THO's; <code>v2-where-used</code> is out of scope. Retired tables get <code>status = retired</code> and a comment naming the replacement, and no <code>inactive</code> value. Entries are added for 0820, 0823, 0955 and 0958, and none for concept-domain-only tables. 0458 is External whatever Chapter 2C says. The URL properties stay <code>code</code>, not hyperlinks: as links the publisher would show titles instead of the URLs. Version 7.0.0 becomes 8.0.0.</p><p><b>Effect here:</b> <code>write_v2_tables.py</code> implements this; its docstring lists every rule. The table numbers in conceptdomains displays are a separate future Jira item (J37).</p></div>
 </div>
 
 #### For the editor &mdash; Publication metadata Chapter 2C does not carry <span class="ri-count">&mdash; 5 items</span>

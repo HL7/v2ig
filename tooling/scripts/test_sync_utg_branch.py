@@ -45,6 +45,7 @@ def world(tmp_path):
             "ValueSet", "v2-0719", "retired"),
         "unified/codeSystems/conceptdomains.xml": resource(
             "CodeSystem", "conceptdomains"),
+        "v2/v2-tables.xml": resource("CodeSystem", "v2-tables"),
     }
     for relative, text in files.items():
         (sot / relative).parent.mkdir(parents=True, exist_ok=True)
@@ -91,9 +92,14 @@ def world(tmp_path):
         "version": "4.0.0", "date": "2026-10-27", "status": "active",
         "caseSensitive": True}), encoding="utf-8")
 
+    v2_tables = tmp_path / "v2-tables.xml"
+    v2_tables.write_text(resource("CodeSystem", "v2-tables", title="New"),
+                         encoding="utf-8")
+
     def run(check=False):
         return sync.sync(utg, check=check, generated_dir=generated,
-                         report_path=report, concept_domains=concept)
+                         report_path=report, concept_domains=concept,
+                         v2_tables=v2_tables)
     return {"sot": sot, "run": run}
 
 
@@ -166,6 +172,13 @@ def test_conceptdomains_is_written_as_xml_without_date(world):
     assert '<version value="4.0.0"/>' in text
     assert "<date" not in text
     assert '<caseSensitive value="true"/>' in text
+
+
+def test_v2_tables_is_copied_in_place(world):
+    summary = world["run"]()
+    text = (world["sot"] / "v2/v2-tables.xml").read_text()
+    assert '<title value="New"/>' in text
+    assert "v2/v2-tables.xml" in summary["overwritten"]
 
 
 def test_un_retiring_is_refused(world):

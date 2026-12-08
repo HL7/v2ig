@@ -82,6 +82,14 @@ STEPS = [
                "every later page is built from.",
     },
     {
+        "name": "write_v2_tables",
+        "produces": {"v2-tables"},
+        "consumes": {"resources", "write-report", "concept-domains"},
+        "why": "Rewrites THO's v2-tables index from the resources just "
+               "written. For UTG only (sync_utg_branch.py copies it); the "
+               "vocab IG does not publish it.",
+    },
+    {
         "name": "import_tho_resources",
         "produces": {"imported"},
         "consumes": set(),

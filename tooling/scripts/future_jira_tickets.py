@@ -350,9 +350,11 @@ TICKETS = [
         "CompositeMeasureScoring (v3-CompositeMeasureScoring, "
         "composite-measure-scoring), ContainerCap, DischargeDisposition "
         "(encounter-discharge-disposition, v3-DischargeDisposition).\n\n"
-        "Also consider whether UTG needs a policy that terminology resource "
-        "names be unique, and whether within each resource type or globally. "
-        "The project lead intends to raise this at TSMG.",
+        "Policy (project lead, 2026-12-04): names must be unique, at least "
+        "among resources of the same type, even though THO's XSLT does not "
+        "enforce it, because FSH can reference resources by name. Rename the "
+        "duplicates above, and consider adding a uniqueness check to the "
+        "UTG build.",
         tables=["0002", "0065", "0091", "0161", "0162", "0179", "0207", "0209",
                 "0220", "0279", "0286", "0287", "0366", "0394", "0395", "0397",
                 "0406", "0443", "0465", "0473", "0474", "0478", "0487", "0504",
@@ -483,6 +485,18 @@ TICKETS = [
         "Chapter 2C makes table 0005 concept domain only.",
         tables=["0005"],
         source="Project lead, 2026-12-04"),
+    _ticket(
+        "J37",
+        "Remove the v2 table numbers from concept domain displays in "
+        "CodeSystem/conceptdomains",
+        "586 concept displays in THO's `CodeSystem/conceptdomains` end in "
+        "the v2 table number in parentheses, e.g. `Administrative Sex "
+        "(0001)` for code `AdministrativeSex`. A concept domain is "
+        "independent of any v2 table, so the number does not belong in its "
+        "display. Remove it. (The V2.9.1 vocabulary IG's rewrite of "
+        "`v2-tables` uses the domain code in `vocab-domain`, so it does not "
+        "depend on these displays.)",
+        source="Project lead, 2026-12-07"),
 ]
 
 
