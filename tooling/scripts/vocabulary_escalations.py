@@ -4068,7 +4068,9 @@ ESCALATIONS = [
                       "because the guide keeps THO's version of it (J29). 20 "
                       "value sets get no work group, because neither Chapter "
                       "2C nor THO names a steward for them (all 20 have an "
-                      "HL7 code system, which has no work group either). "
+                      "HL7 code system, which has no work group either); "
+                      "Jira J40 (12 HL7-defined) and J41 (7 user-defined; "
+                      "0133 is retired) cover them. "
                       "The two vocabularies are stewarded by V2 Management "
                       "(work group <code>v2</code>; project lead, "
                       "2026-12-10). HL7-EXT is described as HL7 defined but "
@@ -4082,8 +4084,8 @@ ESCALATIONS = [
         "id": "esc-0012-value-set-description",
         "who": "Project lead",
         "tables": "0012",
-        "title": "Say in <code>ValueSet/v2-0012</code>'s description that "
-                 "table 0012 was not used after V2.2",
+        "title": "Retire table 0012, which is not in Chapter 2C and was "
+                 "not used after V2.2",
         "body":
             "Table 0012 (Stock Location) is not in Chapter 2C. THO's "
             "<code>CodeSystem/v2-0012</code> says it is &ldquo;not used "
@@ -4098,16 +4100,19 @@ ESCALATIONS = [
             "who": "Project lead",
             "forum": "Working session",
             "date": "2026-12-09",
-            "ruling": "Leave it active for now, and copy the code system's "
-                      "note into the value set's description, because a "
-                      "value set is the closer stand-in for a table. The "
-                      "project lead has asked V2 Management to confirm "
-                      "retirement.",
+            "ruling": "On 2026-12-09: copy the code system's note into the "
+                      "value set's description, because a value set is the "
+                      "closer stand-in for a table, and ask V2 Management "
+                      "about retirement. On 2026-12-10, after V2 "
+                      "Management's feedback: retire both the code system "
+                      "and the value set.",
             "effect": "The only change this guide makes to a table outside "
                       "Chapter 2C, and in the UTG submission only "
                       "(<code>v291-fhir/utg-only/</code>; the guide itself "
-                      "does not publish 0012). The description change moves "
-                      "the value set from 3.0.0 to 4.0.0.",
+                      "does not publish 0012). Both resources go from 3.0.0 "
+                      "to 4.0.0 and move to <code>retired/</code>, and the "
+                      "<code>v2-tables</code> row is marked retired. Jira "
+                      "J35 now covers 0033 only.",
         },
     },
 ]

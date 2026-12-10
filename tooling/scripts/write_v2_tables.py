@@ -54,7 +54,9 @@ field has its own source:
   definition
   retired tables     Get a `status` property of `retired`, and a comment
                      saying so and naming the replacement. No `inactive`
-                     property is added (project lead, 2026-12-07).
+                     property is added (project lead, 2026-12-07). The
+                     same goes for tables outside Chapter 2C that the UTG
+                     submission retires (OUTSIDE_CHAPTER_RETIREMENTS).
   new rows           0820, 0823, 0955 and 0958 have published value sets but
                      no row in THO; they get one, filled from Chapter 2C and
                      the IG. Concept-domain-only tables get no row.
@@ -138,6 +140,15 @@ TABLE_TYPE_OVERRIDES = {
                          "externally defined; Chapter 2C's \"User\" is wrong."),
 }
 COMMENT_PROPERTY = "v2-codes-table-comment"
+
+# Tables outside Chapter 2C whose THO CodeSystem and ValueSet the UTG
+# submission retires, with the comment their row gets. The IG does not
+# publish these tables; write_table_extensions.py writes the retired UTG
+# files. 0012: project lead, 2026-12-10, after V2 Management feedback.
+OUTSIDE_CHAPTER_RETIREMENTS = {
+    "0012": "Retired. Not used after version 2.2 of the Standard, and not "
+            "in Chapter 2C (V2.9.1).",
+}
 
 # Tables whose IG ValueSet.title is not usable as a display, so THO's stays.
 # Retired tables keep THO's display too (see update_row): a retired value
@@ -383,6 +394,10 @@ def update_row(table, concept, ig, chapter, domain_codes):
         comment = retirement_comment(table, ig, chapter)
         existing = values.get(COMMENT_PROPERTY, [])
         values[COMMENT_PROPERTY] = [comment] + existing
+        values["status"] = ["retired"]
+    elif table in OUTSIDE_CHAPTER_RETIREMENTS:
+        existing = values.get(COMMENT_PROPERTY, [])
+        values[COMMENT_PROPERTY] = [OUTSIDE_CHAPTER_RETIREMENTS[table]] + existing
         values["status"] = ["retired"]
 
     display = concept.get("display")

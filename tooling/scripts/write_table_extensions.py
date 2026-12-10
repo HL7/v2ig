@@ -16,8 +16,9 @@ This step runs after `write_v2_tables` and does four things:
 2. Adds the extensions to every ValueSet the IG writes in
    `v291-fhir/utg/valueSets/`, reading the values from the `v2-tables` rows
    `write_v2_tables` just produced. That keeps one set of field rules.
-3. Writes the UTG-only edit to `ValueSet/v2-0012` (a table outside Chapter
-   2C) into `v291-fhir/utg-only/`.
+3. Retires the CodeSystem and ValueSet of tables outside Chapter 2C that the
+   UTG submission retires (only 0012), writing them into
+   `v291-fhir/utg-only/`.
 4. Writes `v291-fhir/table-extensions-report.json`: what each ValueSet got,
    what was left off and why, and the CodeSystems that could carry the table
    OID later (Jira J38).
@@ -68,7 +69,8 @@ from utg_xml import Node, node_from_element, render_document  # noqa: E402
 from write_utg_xml import (  # noqa: E402
     CONTACT_EMAIL, CONTACT_URL, COPYRIGHT, PUBLISHER, UTG_BASELINE_COMMIT,
     UTG_V2_SUBPATH, export_utg_baseline)
-from write_v2_tables import load_chapter, load_domain_codes, steward_code  # noqa: E402
+from write_v2_tables import (  # noqa: E402
+    OUTSIDE_CHAPTER_RETIREMENTS, load_chapter, load_domain_codes, steward_code)
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 FHIR_DIR = PROJECT_ROOT / "v291-fhir"
@@ -661,37 +663,52 @@ def with_extensions(document_text, nodes):
 
 
 # --------------------------------------------------------------------------
-# ValueSet/v2-0012: the one UTG-only edit
+# Tables outside Chapter 2C that the UTG submission retires
 # --------------------------------------------------------------------------
+#
+# The IG does not publish these tables, so their files are THO's own (from
+# the pinned UTG baseline), changed only as stated here and written to
+# `v291-fhir/utg-only/` for the sync. Which tables: OUTSIDE_CHAPTER_RETIREMENTS
+# in write_v2_tables.py, which also marks their v2-tables rows retired.
+#
+# 0012 (project lead): on 2026-12-09 its ValueSet's description gained the
+# CodeSystem's "not used after version 2.2" note, because a ValueSet is the
+# closer stand-in for a table; on 2026-12-10, after V2 Management feedback,
+# both resources are retired.
+RETIRED_DESCRIPTIONS = {
+    ("ValueSet", "0012"): (
+        "Value Set of codes that specify a stock location for older Version "
+        "2 messaging systems; not used after version 2.2 of the Standard."),
+}
+FILE_PREFIX = {"CodeSystem": "cs", "ValueSet": "vs"}
+FOLDER = {"CodeSystem": "codeSystems", "ValueSet": "valueSets"}
 
-# Project lead, 2026-12-09: table 0012 is not in Chapter 2C and is probably
-# for retiring (Jira J35; the project lead has asked V2 Management). Until
-# then the ValueSet says what the CodeSystem already says, because a
-# ValueSet is the closer stand-in for a table.
-V2_0012_FILE = "vs-v2-0012.xml"
-V2_0012_DESCRIPTION = (
-    "Value Set of codes that specify a stock location for older Version 2 "
-    "messaging systems; not used after version 2.2 of the Standard.")
 
+def retired_document(baseline_root, resource_type, table):
+    """THO's resource for *table*, retired. Returns ``(document, version, changed)``.
 
-def v2_0012_document(baseline_root):
-    """THO's ValueSet/v2-0012 with the CodeSystem's note in its description.
-
-    Returns ``(document, version)``. The description change is a version
-    increment under THO policy.
+    Status becomes `retired`, and the description changes where
+    RETIRED_DESCRIPTIONS says so. Each is a version increment under THO
+    policy, and one release increments once however many elements changed.
     """
-    path = Path(baseline_root) / "v2" / "valueSets" / V2_0012_FILE
+    path = (Path(baseline_root) / "v2" / FOLDER[resource_type]
+            / f"{FILE_PREFIX[resource_type]}-v2-{table}.xml")
     root = node_from_element(ET.parse(path).getroot())
     root.attributes.pop("xmlns", None)
-    version = None
-    for child in root.children:
-        if child.name == "version":
-            version = next_version("ValueSet", child.attributes["value"],
-                                   ["description"])["version"]
-            child.attributes["value"] = version
-        elif child.name == "description":
-            child.attributes["value"] = V2_0012_DESCRIPTION
-    return render_document(root), version
+    children = {child.name: child for child in root.children}
+    changed = []
+    if children["status"].attributes["value"] != "retired":
+        children["status"].attributes["value"] = "retired"
+        changed.append("status")
+    description = RETIRED_DESCRIPTIONS.get((resource_type, table))
+    if description and children["description"].attributes["value"] != description:
+        children["description"].attributes["value"] = description
+        changed.append("description")
+    version = next_version(resource_type,
+                           children["version"].attributes["value"],
+                           changed)["version"]
+    children["version"].attributes["value"] = version
+    return render_document(root), version, changed
 
 
 # --------------------------------------------------------------------------
@@ -741,18 +758,22 @@ def generate(generated_dir=GENERATED_DIR, report_path=WRITE_REPORT,
 
     baseline_root = baseline_root or (
         export_utg_baseline() / UTG_V2_SUBPATH.parent)
-    document, version = v2_0012_document(baseline_root)
-    writes[UTG_ONLY_DIR / "valueSets" / V2_0012_FILE] = document
-    report["utgOnly"] = [{"file": f"valueSets/{V2_0012_FILE}",
-                          "version": version,
-                          "change": "description gains the CodeSystem's "
-                                    "\"not used after version 2.2\" note",
-                          "baselineCommit": UTG_BASELINE_COMMIT}]
+    report["utgOnly"] = []
+    for table in OUTSIDE_CHAPTER_RETIREMENTS:
+        for resource_type in ("CodeSystem", "ValueSet"):
+            document, version, changed = retired_document(
+                baseline_root, resource_type, table)
+            relative = (f"{FOLDER[resource_type]}/"
+                        f"{FILE_PREFIX[resource_type]}-v2-{table}.xml")
+            writes[UTG_ONLY_DIR / relative] = document
+            report["utgOnly"].append({
+                "file": relative, "version": version, "changed": changed,
+                "baselineCommit": UTG_BASELINE_COMMIT})
     return writes, report
 
 
 def main():
-    """Write the definitions, the extended ValueSets, 0012 and the report."""
+    """Write the definitions, the extended ValueSets, the retirements, the report."""
     writes, report = generate()
     for path, document in writes.items():
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -765,7 +786,8 @@ def main():
     print(f"Left alone: {', '.join(e['table'] for e in report['leftAlone'])}")
     print(f"Wrote {len(definition_documents())} definitions to "
           f"{EXTENSIONS_DIR.relative_to(PROJECT_ROOT)}/ and "
-          f"{V2_0012_FILE} to {UTG_ONLY_DIR.relative_to(PROJECT_ROOT)}/.")
+          f"{len(report['utgOnly'])} retired resources to "
+          f"{UTG_ONLY_DIR.relative_to(PROJECT_ROOT)}/.")
 
 
 if __name__ == "__main__":

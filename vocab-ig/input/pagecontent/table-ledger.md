@@ -51,7 +51,7 @@ Each of these tables has its section heading shaded below, so the same informati
 
 <p class="tl-jump">Open register item: <a href="#tbl-0001">0001</a> <a href="#tbl-0002">0002</a> <a href="#tbl-0003">0003</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0006">0006</a> <a href="#tbl-0008">0008</a> <a href="#tbl-0010">0010</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0034">0034</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0066">0066</a> <a href="#tbl-0074">0074</a> <a href="#tbl-0076">0076</a> <a href="#tbl-0078">0078</a> <a href="#tbl-0085">0085</a> <a href="#tbl-0091">0091</a> <a href="#tbl-0093">0093</a> <a href="#tbl-0100">0100</a> <a href="#tbl-0103">0103</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0123">0123</a> <a href="#tbl-0125">0125</a> <a href="#tbl-0127">0127</a> <a href="#tbl-0130">0130</a> <a href="#tbl-0131">0131</a> <a href="#tbl-0133">0133</a> <a href="#tbl-0148">0148</a> <a href="#tbl-0150">0150</a> <a href="#tbl-0159">0159</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0162">0162</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0177">0177</a> <a href="#tbl-0178">0178</a> <a href="#tbl-0179">0179</a> <a href="#tbl-0180">0180</a> <a href="#tbl-0181">0181</a> <a href="#tbl-0185">0185</a> <a href="#tbl-0188">0188</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0203">0203</a> <a href="#tbl-0206">0206</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0209">0209</a> <a href="#tbl-0211">0211</a> <a href="#tbl-0215">0215</a> <a href="#tbl-0220">0220</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0242">0242</a> <a href="#tbl-0247">0247</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0255">0255</a> <a href="#tbl-0270">0270</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0292">0292</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0298">0298</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0324">0324</a> <a href="#tbl-0325">0325</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0332">0332</a> <a href="#tbl-0334">0334</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0339">0339</a> <a href="#tbl-0340">0340</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0350">0350</a> <a href="#tbl-0351">0351</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0357">0357</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0365">0365</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0367">0367</a> <a href="#tbl-0369">0369</a> <a href="#tbl-0376">0376</a> <a href="#tbl-0377">0377</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0391">0391</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0394">0394</a> <a href="#tbl-0395">0395</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0397">0397</a> <a href="#tbl-0399">0399</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0411">0411</a> <a href="#tbl-0415">0415</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0422">0422</a> <a href="#tbl-0425">0425</a> <a href="#tbl-0430">0430</a> <a href="#tbl-0431">0431</a> <a href="#tbl-0433">0433</a> <a href="#tbl-0437">0437</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0442">0442</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0451">0451</a> <a href="#tbl-0456">0456</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0489">0489</a> <a href="#tbl-0492">0492</a> <a href="#tbl-0504">0504</a> <a href="#tbl-0505">0505</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0517">0517</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0523">0523</a> <a href="#tbl-0534">0534</a> <a href="#tbl-0535">0535</a> <a href="#tbl-0540">0540</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0553">0553</a> <a href="#tbl-0560">0560</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0618">0618</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0626">0626</a> <a href="#tbl-0657">0657</a> <a href="#tbl-0675">0675</a> <a href="#tbl-0682">0682</a> <a href="#tbl-0685">0685</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0725">0725</a> <a href="#tbl-0739">0739</a> <a href="#tbl-0755">0755</a> <a href="#tbl-0757">0757</a> <a href="#tbl-0759">0759</a> <a href="#tbl-0767">0767</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0820">0820</a> <a href="#tbl-0821">0821</a> <a href="#tbl-0822">0822</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0824">0824</a> <a href="#tbl-0827">0827</a> <a href="#tbl-0828">0828</a> <a href="#tbl-0895">0895</a> <a href="#tbl-0906">0906</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0910">0910</a> <a href="#tbl-0916">0916</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0931">0931</a> <a href="#tbl-0932">0932</a> <a href="#tbl-0936">0936</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0939">0939</a> <a href="#tbl-0940">0940</a> <a href="#tbl-0942">0942</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0953">0953</a> <a href="#tbl-0954">0954</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0957">0957</a> <a href="#tbl-0958">0958</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0960">0960</a> <a href="#tbl-0961">0961</a> <a href="#tbl-0962">0962</a> <a href="#tbl-0963">0963</a> <a href="#tbl-0967">0967</a></p>
 
-<p class="tl-jump">Future Jira ticket queued: <a href="#tbl-0002">0002</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0012">0012</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0091">0091</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0162">0162</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0179">0179</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0209">0209</a> <a href="#tbl-0220">0220</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0394">0394</a> <a href="#tbl-0395">0395</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0397">0397</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0504">0504</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0657">0657</a> <a href="#tbl-0682">0682</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0962">0962</a></p>
+<p class="tl-jump">Future Jira ticket queued: <a href="#tbl-0002">0002</a> <a href="#tbl-0005">0005</a> <a href="#tbl-0033">0033</a> <a href="#tbl-0038">0038</a> <a href="#tbl-0065">0065</a> <a href="#tbl-0091">0091</a> <a href="#tbl-0092">0092</a> <a href="#tbl-0104">0104</a> <a href="#tbl-0119">0119</a> <a href="#tbl-0121">0121</a> <a href="#tbl-0161">0161</a> <a href="#tbl-0162">0162</a> <a href="#tbl-0163">0163</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0175">0175</a> <a href="#tbl-0179">0179</a> <a href="#tbl-0191">0191</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0207">0207</a> <a href="#tbl-0209">0209</a> <a href="#tbl-0220">0220</a> <a href="#tbl-0223">0223</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0272">0272</a> <a href="#tbl-0276">0276</a> <a href="#tbl-0277">0277</a> <a href="#tbl-0278">0278</a> <a href="#tbl-0279">0279</a> <a href="#tbl-0281">0281</a> <a href="#tbl-0286">0286</a> <a href="#tbl-0287">0287</a> <a href="#tbl-0291">0291</a> <a href="#tbl-0294">0294</a> <a href="#tbl-0299">0299</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0354">0354</a> <a href="#tbl-0359">0359</a> <a href="#tbl-0366">0366</a> <a href="#tbl-0384">0384</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0394">0394</a> <a href="#tbl-0395">0395</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0397">0397</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0418">0418</a> <a href="#tbl-0440">0440</a> <a href="#tbl-0443">0443</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0473">0473</a> <a href="#tbl-0474">0474</a> <a href="#tbl-0478">0478</a> <a href="#tbl-0487">0487</a> <a href="#tbl-0504">0504</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0567">0567</a> <a href="#tbl-0568">0568</a> <a href="#tbl-0625">0625</a> <a href="#tbl-0657">0657</a> <a href="#tbl-0682">0682</a> <a href="#tbl-0719">0719</a> <a href="#tbl-0776">0776</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0907">0907</a> <a href="#tbl-0929">0929</a> <a href="#tbl-0930">0930</a> <a href="#tbl-0936">0936</a> <a href="#tbl-0937">0937</a> <a href="#tbl-0938">0938</a> <a href="#tbl-0939">0939</a> <a href="#tbl-0940">0940</a> <a href="#tbl-0942">0942</a> <a href="#tbl-0948">0948</a> <a href="#tbl-0952">0952</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a> <a href="#tbl-0959">0959</a> <a href="#tbl-0962">0962</a></p>
 
 <p class="tl-jump">Waiting on someone outside this IG: <a href="#tbl-0038">0038</a> <a href="#tbl-0170">0170</a> <a href="#tbl-0200">0200</a> <a href="#tbl-0227">0227</a> <a href="#tbl-0254">0254</a> <a href="#tbl-0315">0315</a> <a href="#tbl-0326">0326</a> <a href="#tbl-0335">0335</a> <a href="#tbl-0347">0347</a> <a href="#tbl-0389">0389</a> <a href="#tbl-0392">0392</a> <a href="#tbl-0396">0396</a> <a href="#tbl-0406">0406</a> <a href="#tbl-0458">0458</a> <a href="#tbl-0459">0459</a> <a href="#tbl-0460">0460</a> <a href="#tbl-0465">0465</a> <a href="#tbl-0466">0466</a> <a href="#tbl-0467">0467</a> <a href="#tbl-0468">0468</a> <a href="#tbl-0469">0469</a> <a href="#tbl-0470">0470</a> <a href="#tbl-0508">0508</a> <a href="#tbl-0510">0510</a> <a href="#tbl-0511">0511</a> <a href="#tbl-0513">0513</a> <a href="#tbl-0520">0520</a> <a href="#tbl-0544">0544</a> <a href="#tbl-0823">0823</a> <a href="#tbl-0955">0955</a> <a href="#tbl-0956">0956</a> <a href="#tbl-0958">0958</a></p>
 
@@ -1088,6 +1088,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 1 |
 | Translations kept from THO | 1 |
 
+**Future Jira tickets.**
+
+- J41 — Decide stewardship of 7 user-defined V2 tables that have no steward work group — *to file*
+
 <a id="tbl-0093"></a>
 
 #### 0093 — Release Information
@@ -1359,6 +1363,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Translations kept from THO | 38 |
 | Usage notes kept from THO | 14 |
 
+**Future Jira tickets.**
+
+- J40 — Assign a steward work group to 12 HL7-defined V2 tables that have none — *to file*
+
 <a id="tbl-0121"></a>
 
 #### 0121 — Response Flag
@@ -1389,6 +1397,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Translations kept from THO | 5 |
 | Concept definitions kept from THO | 2 |
+
+**Future Jira tickets.**
+
+- J40 — Assign a steward work group to 12 HL7-defined V2 tables that have none — *to file*
 
 <a id="tbl-0122"></a>
 
@@ -5087,6 +5099,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 5 |
 
+**Future Jira tickets.**
+
+- J41 — Decide stewardship of 7 user-defined V2 tables that have no steward work group — *to file*
+
 <a id="tbl-0277"></a>
 
 #### 0277 — Appointment Type Codes
@@ -5128,6 +5144,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Future Jira tickets.**
 
 - J15 — Review the upper-case duplicate codes in table 0277 — *to file*
+- J41 — Decide stewardship of 7 user-defined V2 tables that have no steward work group — *to file*
 
 <a id="tbl-0278"></a>
 
@@ -5189,6 +5206,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Future Jira tickets.**
 
 - J16 — Review the upper-case duplicate codes in table 0278 — *to file*
+- J41 — Decide stewardship of 7 user-defined V2 tables that have no steward work group — *to file*
 
 <a id="tbl-0279"></a>
 
@@ -5229,6 +5247,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - J17 — Review the upper-case duplicate codes in table 0279 — *to file*
 - J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+- J41 — Decide stewardship of 7 user-defined V2 tables that have no steward work group — *to file*
 
 <a id="tbl-0280"></a>
 
@@ -5532,6 +5551,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 - `esc-deprecation-review-remaining-tables` — Codes not in Chapter 2C in the remaining tables, and ellipsis codes — *Project lead, 2026-11-30*<br/><span class="tl-note">Both ellipsis codes are retired and inactive.</span>
 - `esc-punctuation-codes` — Twenty-three concepts have a code that is nothing but punctuation — *Project lead, 2026-11-24*<br/><span class="tl-note">Closed: settled. THO's status for these codes is published, and the ellipsis placeholders are deprecated there. Where a placeholder was reviewed code by code (0066 and 0200 `...`), the outcome is recorded on `esc-deprecation-flag-contradicts-status` and `esc-concepts-absent-from-chapter`. Any further retirement is for a later Jira ticket.</span>
 
+**Future Jira tickets.**
+
+- J40 — Assign a steward work group to 12 HL7-defined V2 tables that have none — *to file*
+
 <a id="tbl-0292"></a>
 
 #### 0292 — Vaccines Administered
@@ -5689,6 +5712,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 | Concept definitions kept from THO | 2 |
 | Translations kept from THO | 1 |
 | Comments-as-published kept from THO | 1 |
+
+**Future Jira tickets.**
+
+- J40 — Assign a steward work group to 12 HL7-defined V2 tables that have none — *to file*
 
 <a id="tbl-0301"></a>
 
@@ -6770,6 +6797,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Future Jira tickets.**
 
 - J11 — Retire "2 ..." in table 0359 — *to file*
+- J41 — Decide stewardship of 7 user-defined V2 tables that have no steward work group — *to file*
 
 <a id="tbl-0360"></a>
 
@@ -7298,6 +7326,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 |---|---:|
 | Concept definitions kept from THO | 12 |
 | Comments-as-published kept from THO | 2 |
+
+**Future Jira tickets.**
+
+- J40 — Assign a steward work group to 12 HL7-defined V2 tables that have none — *to file*
 
 <a id="tbl-0387"></a>
 
@@ -9749,6 +9781,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Future Jira tickets.**
 
 - J26 — Duplicate CodeSystem.name and ValueSet.name values across THO: review, and consider a uniqueness policy — *to file*
+- J40 — Assign a steward work group to 12 HL7-defined V2 tables that have none — *to file*
 
 <a id="tbl-0488"></a>
 
@@ -14057,6 +14090,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
+**Future Jira tickets.**
+
+- J40 — Assign a steward work group to 12 HL7-defined V2 tables that have none — *to file*
+
 <a id="tbl-0937"></a>
 
 #### 0937 — Observation Sub-Type
@@ -14097,6 +14134,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
+**Future Jira tickets.**
+
+- J40 — Assign a steward work group to 12 HL7-defined V2 tables that have none — *to file*
+
 <a id="tbl-0938"></a>
 
 #### 0938 — Collection Event/Process Step Limit
@@ -14133,6 +14174,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
+**Future Jira tickets.**
+
+- J40 — Assign a steward work group to 12 HL7-defined V2 tables that have none — *to file*
+
 <a id="tbl-0939"></a>
 
 #### 0939 — Communication Location
@@ -14163,6 +14208,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 - `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
 
+**Future Jira tickets.**
+
+- J40 — Assign a steward work group to 12 HL7-defined V2 tables that have none — *to file*
+
 <a id="tbl-0940"></a>
 
 #### 0940 — Limitation Type Codes
@@ -14191,6 +14240,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J40 — Assign a steward work group to 12 HL7-defined V2 tables that have none — *to file*
 
 <a id="tbl-0942"></a>
 
@@ -14227,6 +14280,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J40 — Assign a steward work group to 12 HL7-defined V2 tables that have none — *to file*
 
 <a id="tbl-0945"></a>
 
@@ -14322,6 +14379,10 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 **Answered by a committee.**
 
 - `esc-human-friendly-titles` — Human-friendly titles for every code system and value set — *Project lead, 2026-12-03*<br/><span class="tl-note">Every title gets proper capitalization and spacing, regardless of Chapter 2C, and value set titles drop the `hl7VS-` prefix. `name` never changes. A code system and value set may share a title; same-type collisions with non-v2 resources get a “(v2)” suffix. Twelve tables end in “Codes”, thirty-three drop “Code”; individual titles were chosen where the table name and symbolic name disagree. CodeSystem and ValueSet 0657 and ValueSet 0719 are left alone. THO's v2-0524, not in Chapter 2C, is republished as Order Sequence Condition so that 0504 can be Sequence Condition. Every changed title is a version change.</span>
+
+**Future Jira tickets.**
+
+- J41 — Decide stewardship of 7 user-defined V2 tables that have no steward work group — *to file*
 
 <a id="tbl-0949"></a>
 
@@ -14772,11 +14833,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Answered by a committee.**
 
-- `esc-0012-value-set-description` — Say in `ValueSet/v2-0012`'s description that table 0012 was not used after V2.2 — *Project lead, 2026-12-09*<br/><span class="tl-note">Leave it active for now, and copy the code system's note into the value set's description, because a value set is the closer stand-in for a table. The project lead has asked V2 Management to confirm retirement.</span>
-
-**Future Jira tickets.**
-
-- J35 — Retire THO's CodeSystem and ValueSet for tables 0012 and 0033 — *to file*
+- `esc-0012-value-set-description` — Retire table 0012, which is not in Chapter 2C and was not used after V2.2 — *Project lead, 2026-12-09*<br/><span class="tl-note">On 2026-12-09: copy the code system's note into the value set's description, because a value set is the closer stand-in for a table, and ask V2 Management about retirement. On 2026-12-10, after V2 Management's feedback: retire both the code system and the value set.</span>
 
 <a id="tbl-0033"></a>
 
@@ -14796,7 +14853,7 @@ blockquote.tl-callout { border-left: 7px solid #94241a;
 
 **Future Jira tickets.**
 
-- J35 — Retire THO's CodeSystem and ValueSet for tables 0012 and 0033 — *to file*
+- J35 — Retire THO's CodeSystem and ValueSet for table 0033 — *to file*
 
 <a id="tbl-0034"></a>
 

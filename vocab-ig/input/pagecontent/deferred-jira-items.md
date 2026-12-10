@@ -12,7 +12,7 @@ reconstruct the whole issue without the history of this guide. An item is not
 necessarily one Jira ticket: related items may be filed together, and the
 grouping is decided when they are filed.
 
-**39 items**, 37 still to file.
+**41 items**, 39 still to file.
 
 ### J1: Recover the full text of 15 truncated ValueSet descriptions
 
@@ -227,11 +227,11 @@ Craig Newman: "Again, these two are virtually identical (different codes but exa
 
 **Status:** to file<br/>**Tables:** 0625, 0776<br/>**Register item:** `esc-duplicate-resource-titles`<br/>**Raised by:** V2 Management, 2026-12-04
 
-### J35: Retire THO's CodeSystem and ValueSet for tables 0012 and 0033
+### J35: Retire THO's CodeSystem and ValueSet for table 0033
 
-Neither table is in Chapter 2C (V2.9.1), and both left the standard long ago: V2.2 marks table 0012 (Stock Location) "NO LONGER USED", and table 0033 (Route) was replaced by another table. THO still publishes all four resources as active: `CodeSystem/v2-0012` and `ValueSet/v2-0012` (3.0.0, two codes), `CodeSystem/v2-0033` and `ValueSet/v2-0033` (3.0.0, 28 codes). Retire them. This IG publishes neither table, because it publishes only tables Chapter 2C carries. Its UTG submission (UP-904) makes one interim change: `ValueSet/v2-0012`'s description now says, as the CodeSystem's already does, that the table was not used after V2.2 (project lead, 2026-12-09). The project lead has asked V2 Management to confirm that 0012 should be retired.
+Table 0033 (Route) is not in Chapter 2C (V2.9.1): it left the standard long ago, replaced by another table. THO still publishes `CodeSystem/v2-0033` and `ValueSet/v2-0033` (3.0.0, 28 codes) as active. Retire them. The V2.9.1 vocabulary IG does not publish table 0033, because it publishes only tables Chapter 2C carries. Table 0012 (Stock Location) was in this item too; after feedback from V2 Management, the IG's UTG submission (UP-904) retires its CodeSystem and ValueSet itself (project lead, 2026-12-10).
 
-**Status:** to file<br/>**Tables:** 0012, 0033<br/>**Raised by:** Project lead, 2026-12-04
+**Status:** to file<br/>**Tables:** 0033<br/>**Raised by:** Project lead, 2026-12-04; 0012 removed 2026-12-10
 
 ### J36: Fix THO's ValueSet/v2-0005, which is active over a retired code system
 
@@ -253,6 +253,18 @@ Every HL7 Version 2 (V2) table has an OID of its own, for example 2.16.840.1.113
 
 ### J39: Add the V2 table metadata extensions to the value sets of tables that are not in Chapter 2C, before CodeSystem/v2-tables is retired
 
-THO's `CodeSystem/v2-tables` is an index with one concept per HL7 Version 2 (V2) table, carrying facts about the table as concept properties: table OID, table type, binding realm, version introduced, steward and concept domain. The V2.9.1 vocabulary IG (UTG ticket UP-904) copies those facts onto each table's own ValueSet as extensions (`ext-v2-table-oid`, `ext-v2-table-type`, `ext-v2-binding-realm`, `ext-v2-version-introduced`, `ext-concept-domain`, and the core `structuredefinition-wg` for the steward), so that `v2-tables` can later be retired. It does that only for the tables in Chapter 2C of V2.9.1, because those are the only tables it publishes. THO still holds active value sets for tables that are not in Chapter 2C (0033 Route, for example), and their facts exist only in `v2-tables`. Retiring `v2-tables` before they are copied would lose them. Add the extensions to those value sets too, from their `v2-tables` rows. One complication: 35 `v2-tables` rows name a concept domain that does not exist in `CodeSystem/conceptdomains` (for example `ROUTE` for 0033, and `SiteAdminstered`, misspelt, for 0034), and 17 of those tables have an active value set. The project lead does not want concept domains added that Chapter 2C does not specify, so for those tables either leave `ext-concept-domain` off or decide the domain separately. Tables that will be retired anyway (0012 and 0033, J35) need not be done.
+THO's `CodeSystem/v2-tables` is an index with one concept per HL7 Version 2 (V2) table, carrying facts about the table as concept properties: table OID, table type, binding realm, version introduced, steward and concept domain. The V2.9.1 vocabulary IG (UTG ticket UP-904) copies those facts onto each table's own ValueSet as extensions (`ext-v2-table-oid`, `ext-v2-table-type`, `ext-v2-binding-realm`, `ext-v2-version-introduced`, `ext-concept-domain`, and the core `structuredefinition-wg` for the steward), so that `v2-tables` can later be retired. It does that only for the tables in Chapter 2C of V2.9.1, because those are the only tables it publishes. THO still holds active value sets for tables that are not in Chapter 2C (0033 Route, for example), and their facts exist only in `v2-tables`. Retiring `v2-tables` before they are copied would lose them. Add the extensions to those value sets too, from their `v2-tables` rows. One complication: 35 `v2-tables` rows name a concept domain that does not exist in `CodeSystem/conceptdomains` (for example `ROUTE` for 0033, and `SiteAdminstered`, misspelt, for 0034), and 17 of those tables have an active value set. The project lead does not want concept domains added that Chapter 2C does not specify, so for those tables either leave `ext-concept-domain` off or decide the domain separately. Tables that are retired, or will be, need not be done: 0012 is retired by UP-904, and J35 retires 0033.
 
 **Status:** to file<br/>**Raised by:** Project lead, 2026-12-09
+
+### J40: Assign a steward work group to 12 HL7-defined V2 tables that have none
+
+An HL7 Version 2 (V2) table's steward is the HL7 work group responsible for it. THO records it with the core `structuredefinition-wg` extension on the table's CodeSystem and, from the V2.9.1 vocabulary IG (UTG ticket UP-904) on, on its ValueSet too. For the tables in this item, neither Chapter 2C of V2.9.1 nor THO (the CodeSystem, or the `steward` property of `CodeSystem/v2-tables`) names a steward, so both resources are published without a work group. Chapter 2C calls each of these an HL7 table (HL7 defines and maintains the values; binding realm universal), so each clearly needs a steward. Decide the work group for each and add it to the CodeSystem and the ValueSet. The user-defined tables with the same gap are a separate item (J41), because their future is less certain. Table 0133 has no steward either, but it is retired.
+
+**Status:** to file<br/>**Tables:** 0119, 0121, 0291, 0299, 0384, 0487, 0936, 0937, 0938, 0939, 0940, 0942<br/>**Raised by:** Project lead, 2026-12-10
+
+### J41: Decide stewardship of 7 user-defined V2 tables that have no steward work group
+
+An HL7 Version 2 (V2) table's steward is the HL7 work group responsible for it. THO records it with the core `structuredefinition-wg` extension on the table's CodeSystem and, from the V2.9.1 vocabulary IG (UTG ticket UP-904) on, on its ValueSet too. For the tables in this item, neither Chapter 2C of V2.9.1 nor THO (the CodeSystem, or the `steward` property of `CodeSystem/v2-tables`) names a steward, so both resources are published without a work group. Chapter 2C calls each of these a user-defined table (HL7 may suggest values, but a site may use its own). 0276 has an example binding, 0359 an unspecified one, and the other five are representative. They are kept apart from the HL7-defined tables with the same gap (J40) because the ultimate fate of user-defined tables is uncertain: some may turn out to be HL7-defined, and others may not need HL7 vocabulary at all. For example, table 0092 (Re-Admission Indicator) is user-defined with a representative binding and has exactly one code. Decide, together with the fate of each table, whether it needs a steward and which.
+
+**Status:** to file<br/>**Tables:** 0092, 0276, 0277, 0278, 0279, 0359, 0948<br/>**Raised by:** Project lead, 2026-12-10

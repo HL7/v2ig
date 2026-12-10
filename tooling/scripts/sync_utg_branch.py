@@ -36,7 +36,8 @@ copied as it is to `v2/v2-tables.xml`. Its manifest entries do not change.
     `v2-binding-realm`, a CodeSystem and a ValueSet each) are placed like
     any other resource. Being new, they go under `v2/`, and their manifest
     entries are appended at the end, since they are not tables.
-  * The UTG-only edit to `ValueSet/v2-0012` overwrites UTG's file in place.
+  * The UTG-only retirements (0012's CodeSystem and ValueSet) move to
+    `retired/`, like any other retired resource.
 
 Control manifests
 -----------------
@@ -79,7 +80,7 @@ CONCEPT_DOMAINS_JSON = PROJECT_ROOT / "v291-fhir" / "CodeSystem-conceptdomains.j
 V2_TABLES_XML = PROJECT_ROOT / "v291-fhir" / "v2-tables.xml"
 WRITE_REPORT = PROJECT_ROOT / "v291-fhir" / "utg-write-report.json"
 # Written by write_table_extensions.py: extension definitions and their two
-# vocabularies, and the UTG-only edit to ValueSet/v2-0012.
+# vocabularies, and the UTG-only retirements (0012).
 EXTENSIONS_DIR = PROJECT_ROOT / "v291-fhir" / "extensions"
 UTG_ONLY_DIR = PROJECT_ROOT / "v291-fhir" / "utg-only"
 STRUCTURE_DEFINITIONS_TARGET = Path("input") / "resources"
@@ -343,7 +344,7 @@ def extra_resource_paths(extensions_dir=EXTENSIONS_DIR,
     """The CodeSystems and ValueSets synced besides the IG's own corpus.
 
     These are the two vocabularies the table-metadata extensions are bound
-    to, and the UTG-only edits (ValueSet/v2-0012). They are placed exactly
+    to, and the UTG-only retirements of tables outside Chapter 2C (0012). They are placed exactly
     like the corpus: overwritten where UTG holds them, else under `v2/`.
     """
     paths = []

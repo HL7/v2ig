@@ -266,12 +266,15 @@ def test_every_chapter_table_resolves_type_realm_version_and_domain(output):
         assert set(value_set["skipped"]) <= allowed, value_set
 
 
-def test_0012_says_it_is_not_used_after_2_2(output):
+def test_0012_is_retired_in_utg_only(output):
     writes, report = output
-    document = writes[wte.UTG_ONLY_DIR / "valueSets" / wte.V2_0012_FILE]
-    assert "not used after version 2.2" in document
-    assert report["utgOnly"][0]["version"] == "4.0.0"
-    assert "ext-v2-" not in document   # outside Chapter 2C: no extensions
+    for folder, prefix in (("codeSystems", "cs"), ("valueSets", "vs")):
+        document = writes[wte.UTG_ONLY_DIR / folder / f"{prefix}-v2-0012.xml"]
+        assert '<status value="retired"/>' in document
+        assert "ext-v2-" not in document   # outside Chapter 2C: no extensions
+    value_set = writes[wte.UTG_ONLY_DIR / "valueSets" / "vs-v2-0012.xml"]
+    assert "not used after version 2.2" in value_set
+    assert {e["version"] for e in report["utgOnly"]} == {"4.0.0"}
 
 
 def test_vocabularies_are_stewarded_by_v2_management(documents):
