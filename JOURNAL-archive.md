@@ -2,7 +2,7 @@
 
 Older session entries, moved out of `JOURNAL.md` to keep session-start context lean. Append-only; read on demand only — not loaded at session start.
 
-The split moves as `JOURNAL.md` grows past ~600 lines. It last moved on **2026-12-08**, when Sessions 10 to 15 came across (appended at the bottom in date order, after Session 9, as the previous moves did). The active `JOURNAL.md` now keeps the three newest sessions (16 to 18).
+The split moves as `JOURNAL.md` grows past ~600 lines. It last moved on **2026-12-10**, when Session 16 came across (appended at the bottom in date order, as the previous moves did). The active `JOURNAL.md` now keeps the three newest sessions (17 to 19).
 
 ---
 
@@ -4052,3 +4052,35 @@ letting the publisher generate it. V2-0524 is the first THO resource this IG
 republishes without a Chapter 2C table. Jira J26-J31 added (J27: table 0396
 should list every THO code system, with the HL7nnnn and ISO families broken
 out).
+
+---
+
+## 2026-12-04 — Session 16: V2 Management ruled on all three open items
+
+The user brought the V2 Management call's outcomes (the agenda was
+`v291-extracted/vocabulary-v2mgmt-items.md`, the same register as the IG's
+Open items page; the "executive briefing" is stale and was not used).
+
+- **Codes Chapter 2C omits** (0065, 0066, 0074, 0076, 0131, 0175, 0191,
+  0211, 0223): the general rule applies (THO active -> deprecated, THO
+  deprecated -> retired). The interim rulings became settled
+  (`_absent_from_chapter` in `write_utg_xml.py`); nothing published changed.
+  J30 (retire 0191 whole) kept; J32 retires 0223 D.
+- **Duplicate titles:** the user's retitlings accepted, except 0161/0279,
+  where V2 Management chose `allowMedicationSubstitution` and
+  `allowResourceSubstition` (read as a typo for Substitution; published in
+  the house style as Allow Medication / Allow Resource Substitution; the
+  user was told of both readings and has not objected). J33: 0473/0478 code
+  systems are identical, retire one. J34: review 0625/0776 (Craig Newman's
+  comment, quoted in the item).
+- **GP2 (0466, 0468-0470):** no FM WG reply, so conservative: everything
+  stays; J25 now waits on the Pro Forma work.
+- **Jira items are not one ticket each**; noted in auto-memory, the
+  `future_jira_tickets.py` docstring and `vocabulary-future-corrections.md`.
+
+`render_defect_review.CLASSIFICATION` is now empty (no open items), which
+moved the stale briefing's hand-stated defect-class count from 2 to 0.
+
+The user then created the UTG branch for UP-904. The container cannot
+authenticate to gitlab.hl7.org, so the user pushes there and is mounting their
+own UTG clone in a new mosh session rather than cloning into v2ig.

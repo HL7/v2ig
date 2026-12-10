@@ -18,119 +18,188 @@ Everything else relevant to picking up work — paths, build commands, architect
 
 ---
 
-## ACTIVE — 2026-12-08 (session 18 done: v2-tables pushed in UP-904; next is extensions)
+## ACTIVE — 2026-12-10 (session 19 done: table-metadata extensions and 0012 retirement pushed in UP-904)
 
 ### Where things are
 
-- **Everything is pushed (2026-12-08):** v2ig `dev/v291-vocabulary-ig`,
-  v2vocabIG `main` at `36cedef`, UTG UP-904 at `3b7cf4b1e` (author Michael
-  Faughn; identity set repo-locally in `/workspace/UTG`). **The container can
-  push to gitlab.hl7.org.** No merge request opened for UP-904 yet.
-- **Baseline is THO 7.5.0.** `tho-r5/` is `hl7.terminology.r5#7.5.0`.
-  `write_utg_xml` reads UTG at the pinned commit `828b71365` (UP-904's base),
-  exported to `.cache/utg-baseline/<sha>/`; never the working tree. Keep the
-  pin: UP-904's HEAD now holds our own output.
-- After any rebuild: `sync_utg_branch.py --check`, then the sync, then commit
-  on UP-904 (the user has authorized pushes there for this work, but ask
-  before each push). `/workspace/UTG/JOURNAL.md` is the user's file; leave it.
-- Tests: 696 pass, 1 skip.
+- **Pushed (2026-12-10):** v2ig `dev/v291-vocabulary-ig` at `eb8b4296`; UTG
+  UP-904 at `fe7d3583b` (three commits on the branch now: `3b7cf4b1e`,
+  `375e9e745`, `fe7d3583b`). No merge request opened for UP-904 yet.
+- **v2vocabIG `main`:** `5a55c82` is committed but NOT pushed (the project
+  lead said not to push the IG or trigger auto-IG yet). The latest sync
+  (3 pages: deferred-jira-items, evidence, table-ledger) is NOT committed
+  either. Commit and push both together when the project lead says so.
+- **Baseline is THO 7.5.0.** `write_utg_xml` reads UTG at the pinned commit
+  `828b71365`, exported to `.cache/utg-baseline/<sha>/`; never the working
+  tree.
+- After any rebuild: `sync_utg_branch.py --check`, then the sync, then
+  commit on UP-904. Ask before each push. `/workspace/UTG/JOURNAL.md` is the
+  user's file; leave it untracked.
+- Tests: 724 pass, 1 skip (`pytest tooling/scripts`, ~2 min).
 
-### The first move: design the v2-tables extensions
+### The first move
 
-The user wants v2-tables' information (table OID, type, steward, binding
-realm, where-used, CLD, concept domain, versions introduced, comment) carried
-on each table's own resources, as **new** extensions: THO's whitelist of
-allowed extensions has nothing that fits (user, 2026-12-08). Then
-`v2-tables` can be retired (long-term proposal, user to decide).
-
-Start by asking the user two open questions:
-1. **ValueSet, CodeSystem or both?** The user's first guess is ValueSet.
-   For: every table with content has a VS, but 24 tables have no CS of ours
-   (their codes are SNOMED, LOINC etc., which we can't extend), and most
-   facts describe the table, not the codes. CS identity (url, OID) is
-   already native.
-2. **Where do the 354 concept-domain-only tables' facts go?** They have no
-   VS or CS. Options: properties on their `conceptdomains` concept, or keep
-   `v2-tables` for those rows.
-
-Then: list the fields, propose an extension shape (one complex extension
-with sub-extensions vs. one per field), and present options with a
-recommendation; the user makes the call.
+Ask the project lead what they want next. Candidates:
+1. **Push v2vocabIG** (and so run auto-IG) once they say the tranche is
+   complete.
+2. **Jess/Marc's answer** on adding the six new extensions to THO's list of
+   allowed extensions (asked 2026-12-10; expected the same day).
+3. **Review of the table-type and binding-realm definitions** in
+   `write_table_extensions.py` (`TABLE_TYPE`, `BINDING_REALM`). Deliberately
+   left open by the project lead. The binding-realm definitions are my own
+   reading of the words; Chapter 2C's introduction, which defines both, is
+   not in any local repo.
+4. **User-defined tables vs example bindings** (0657 question). Review aid:
+   `v291-extracted/user-defined-table-bindings.md`. The project lead leans
+   towards calling 0657 HL7-defined with an example binding; nothing changed
+   yet, and 0657 is untouched by this IG anyway (J29).
+5. Open the merge request for UP-904.
 
 ### Also open
 
-- For Marc Duteau (UTG technical curator; handles Provenance, `utg.xml`,
-  `Changes.xml`): why 0350, 0351, 0456 and 0895 are in `v2-Rendering` but not
-  `v2-Publishing`; and the v2-tables `date` (left at 2025-02-24) and its stale
-  description ("URIs do not resolve").
-- The IG Publisher has not been run on UTG with UP-904; THO's CI may raise
-  warnings needing `ignoreWarnings.txt` entries.
+- For Marc Duteau (UTG technical curator): why 0350, 0351, 0456 and 0895
+  are in `v2-Rendering` but not `v2-Publishing`; the v2-tables `date`
+  (2025-02-24) and stale description; whitelisting the six extensions.
+- The IG Publisher / FHIR validator has never been run on the new extension
+  definitions (no Java in the container). Offered, not done.
 - `render_field_mapping.py` still reads the UTG working tree (not in the
-  build chain; unchanged).
+  build chain).
 
-### Standing reminder: ASK EVERY SESSION
+### Standing reminders
 
-1. **Name uniqueness (J26): settled, stop asking.** User, 2026-12-04: names
-   must be unique, at least among resources of the same type, even though
-   THO's XSLT doesn't enforce it, because FSH can reference resources by
-   name and duplicates are potentially bad.
-2. **Don't bring up** the 0567, 0568, 0725 and notAllCodes-0399 rulings again
-   until this IG is done (user, 2026-12-04: they are correct).
-
-### Deferred to future Jira tickets (NOT blockers, user 2026-12-04)
-
-A known problem doesn't block this IG. Leave it as it is and record it as
-a Jira item for later. None of these items gate finishing the IG:
-
-- J28 v2-4000: already decided. 0465 is retitled and v2-4000 is left alone.
-  The email reply only affects the future ticket.
-- J1 truncated VS descriptions: stay exactly as they are.
-- J2, J6, J24 (TSMG: OIDs, PHIN VADS homes): deferred.
-- J26 name uniqueness: settled, see above.
+1. **Name uniqueness (J26): settled, stop asking.**
+2. **Don't bring up** the 0567, 0568, 0725 and notAllCodes-0399 rulings
+   again until this IG is done.
+3. **Known problems are not blockers:** record them as Jira items in
+   `future_jira_tickets.py` (now J1-J41; rendered to the IG page "Deferred
+   to Jira" and to `vocabulary-future-corrections.md` by
+   `render_future_jira_tickets.py`, which is a build step). Write each item
+   so a reader can reconstruct the whole issue without this project's
+   history (project lead, 2026-12-09).
 
 ### Decisions still with the user
 
-E2 (stale V2 Management briefing; its counts were updated on 12-04 to keep
-its tests passing), E4 (upstream reports), E6 (structural workstream's
-untracked files). Also: Jira grouping when filing; OK to read Jira
-createmeta. `docs/Franks_HL7v2_vocabulary_changes_20250806.xlsx` appeared
-untracked on 12-04 and is not ours; don't stage it.
+E2 (stale V2 Management briefing), E4 (upstream reports), E6 (structural
+workstream's untracked files: Frank's xlsx, the render scripts and HTML
+reports; don't stage them). Jira grouping when filing.
 
 ### The stance, and things that will bite
 
-Unchanged from session 16 (see Session History / the archive): THO content,
-not Chapter 2C as a document; never drop THO content; deprecated is not
-inactive; record every decision as a register item (`resolution` with who,
-forum, date, ruling, effect); restate decisions in full. New this session:
-- **UTG XML writes every non-ASCII character and every CR/LF/tab as a hex
-  character reference** (`&#xA9;`, `&#xA;`), per the user.
-- **UTG keeps retired resources only under `retired/`** and in
-  `retired-Rendering.xml`; `sync_utg_branch.py` moves them there.
-- **New route `retired-by-ruling`** (`RULED_RETIREMENTS`): any page that maps
-  route names needs an entry (`generate_table_index`, `render_table_ledger`,
-  `render_defect_review`, `test_build_vocab_ig`, the index.md route table).
-- Hand-stated counts guarded by tests also live in
-  `render_v2mgmt_briefing.py` (artifact count, THO-only values, kept
-  versions) and on index.md line 2 (CS/VS totals).
-- The build now needs `/workspace/UTG` present (for the pinned baseline export).
+Unchanged from sessions 16-18: THO content, not Chapter 2C as a document;
+never drop THO content; deprecated is not inactive; record every decision
+as a register item; UTG XML writes non-ASCII and CR/LF/tab as hex
+references; retired resources live only under `retired/`. New this session:
+- `write_table_extensions.py` (after `write_v2_tables`) **rewrites the
+  generated ValueSet files in place**, adding the extensions. It strips its
+  own extensions first, so re-running is safe. It must run before staging.
+- Tables outside Chapter 2C that UP-904 retires are listed once, in
+  `write_v2_tables.OUTSIDE_CHAPTER_RETIREMENTS` (0012 only). That marks the
+  v2-tables row retired; `write_table_extensions` writes the retired UTG
+  files to `v291-fhir/utg-only/`. Adding 0033 later is one line (but J35
+  is its Jira item today).
+- `v291-fhir/extensions/`, `v291-fhir/utg-only/` and
+  `v291-fhir/table-extensions-report.json` are gitignored like
+  `v2-tables.xml`; the build regenerates them and the UTG copies are the
+  deliverable.
 
 ### Where the corpus is
 
 | | |
 |---|---|
-| CodeSystems / ValueSets (IG) | 398 / 425, + conceptdomains 4.0.0, + 2 imported |
-| Routes | 397 CS+VS, 354 domain only, 24 VS only, 17 withheld, 3 superseded, 1 retired (0133), 2 nothing |
-| Jira items | J1-J37 (J36: fix VS 0005; J37: table numbers in conceptdomains displays) |
+| CodeSystems / ValueSets (IG) | 398 / 425, + conceptdomains 4.0.0, + 2 imported, + 10 extension artifacts (6 StructureDefinitions, 2 CS, 2 VS) |
+| Extended ValueSets | 424 (all but 0657); 20 have no work group (J40/J41) |
+| Jira items | J1-J41 |
 
 ### Build
 
 ```
-python3 tooling/scripts/build_vocab_ig.py            # ~30 s; reads the pinned UTG baseline
+python3 tooling/scripts/build_vocab_ig.py            # ~30 s, 11 steps
 python3 tooling/scripts/sync_vocab_ig_repo.py --skip-build
 python3 tooling/scripts/sync_utg_branch.py [--check]
 ```
 
 ## Session History
+
+## Session Handoff — 2026-12-10 17:28 (Session 19: v2-tables facts move onto ValueSets; 0012 retired)
+
+### Completed This Session
+- **Table-metadata extensions** (v2ig `64e3fd36`, UTG `375e9e745`). The
+  project lead mapped every `v2-tables` property (register item
+  `esc-table-metadata-extensions` has the full ruling). New build step
+  `write_table_extensions.py` writes six extension definitions,
+  `ext-v2-table-oid`, `ext-v2-table-type`, `ext-v2-binding-realm`,
+  `ext-v2-version-introduced`, `ext-concept-domain` (repeatable, ValueSet
+  only) and `ext-v2-where-used` (defined, not populated), plus two
+  vocabularies, `v2-table-type` and `v2-binding-realm` (CodeSystem +
+  ValueSet each, work group `v2`, V2 Management). It adds them, and the core
+  `structuredefinition-wg`, to 424 ValueSets, reading values from the
+  generated v2-tables rows. 0657 is skipped (the IG keeps THO's version of it,
+  so a change would need a version bump). Dropped: `v2-cs-version`,
+  `v2-version-csvs-introduced`, `v2-cld`. `v2-binding` kept.
+- **Where-used shape:** one extension instance per V2 version, with a
+  `version` (code from 0104) and 1..* `location`, each with one
+  `identifier` (PID-8, MSH-9.2, CX.3) and optional `link` (url of a V2+
+  page; a location only in a PDF has none).
+- **Sync and staging:** definitions go to UTG `input/resources/`;
+  vocabularies to `v2/` with manifest entries appended at the end of the v2
+  manifests; vocab IG stages them into `input/resources/extensions`.
+- **IG page "Deferred to Jira"** (menu: For review) lists every Jira item,
+  generated by `render_future_jira_tickets.py`, now a build step.
+- **0012 retired** (v2ig `eb8b4296`, UTG `fe7d3583b`). On 12-09 the
+  ValueSet's description gained the CodeSystem's "not used after version
+  2.2" note; on 12-10, after V2 Management feedback, both resources are
+  retired (3.0.0 -> 4.0.0, moved to `retired/`), and the v2-tables row is
+  marked retired. J35 now covers 0033 only.
+- **Jira items:** J38 (table OID on CodeSystems too, not yet), J39
+  (extensions for tables outside Chapter 2C before retiring v2-tables), J40
+  (12 HL7-defined tables with no steward: 0119, 0121, 0291, 0299, 0384,
+  0487, 0936-0940, 0942), J41 (7 user-defined: 0092, 0276-0279, 0359,
+  0948). 0133 also lacks a steward but is retired.
+- **Review aid:** `render_user_table_bindings.py` writes
+  `v291-extracted/user-defined-table-bindings.md`: user-defined tables
+  grouped by binding realm, concept-domain-only tables excluded (135
+  example, 90 representative, 14 unspecified, 1 US realm, 3 none stated),
+  plus the 8 HL7/HL7-EXT tables with an example binding.
+
+### Current State
+- Branch `dev/v291-vocabulary-ig`, last work commit `eb8b4296`, pushed.
+  UTG UP-904 at `fe7d3583b`, pushed.
+- Left uncommitted: v2vocabIG's latest sync (not to be pushed yet; see
+  ACTIVE); the structural workstream's untracked files (decision E6).
+- Verification: 724 tests pass, 1 skip. A fresh build followed by
+  `sync_utg_branch.py --check` reports 0 changes, so UTG matches the build
+  byte for byte. All changed UTG XML parses. The FHIR validator / IG
+  Publisher was NOT run.
+
+### Next Steps
+1. Ask the project lead which of the ACTIVE "first move" items to take.
+
+### Open Questions / Blockers
+- No blockers. Open: Jess/Marc on the extensions; definitions review;
+  0657 / user-defined question; v2vocabIG push timing.
+
+### Things Worth Not Rediscovering
+- **Steward on ValueSets:** none of THO's v2 ValueSets had a work group
+  before this; 378 of 415 CodeSystems do. The ValueSet now copies its
+  CodeSystem's work group, else Chapter 2C's steward. The 20 left without one
+  have no steward in Chapter 2C, in THO's CodeSystem or in v2-tables, and
+  all 20 do have an HL7 CodeSystem (checked against the write report).
+- **The 35 unresolved concept domains are all tables outside Chapter 2C**
+  (register item `esc-v2tables-domain-gaps`); 17 have an active THO ValueSet
+  (not 18; I miscounted once). Fixing the `SiteAdminstered` typo would not
+  resolve it: neither spelling is in conceptdomains.
+- **Only 0657 kept THO's ValueSet version** (every other IG ValueSet was
+  already incremented in UP-904), which is why adding extensions caused no
+  extra version bumps. THO policy treats an element it does not list as an
+  increment (`tho_versioning_policy.disposition`).
+- **THO's "allowed extensions" list is not a file in UTG**; it's a TSMG
+  matter (asked of Jess and Marc).
+- **HL7 work group code for V2 Management is `v2`** (THO `hl7-work-group`).
+- **Differential order:** in a complex extension, a slice's sub-extensions
+  must come before its own `url` and `value[x]`; there's a test for it.
+- **Chapter 2C table types vs binding realms:** user-defined does not imply
+  an example binding (only 135 of 243 non-domain-only user tables are
+  example), and 8 HL7/HL7-EXT tables do have example bindings.
 
 ## Session Handoff — 2026-12-08 18:40 (Session 18: v2-tables written, UP-904 pushed)
 
@@ -215,33 +284,3 @@ python3 tooling/scripts/sync_utg_branch.py [--check]
   `/workspace/UTG`, not committed.
 - **v2-tables decisions** were made at the end, with no time left to
   implement them: see ACTIVE. The handoff was forced by context size.
-
-## 2026-12-04 — Session 16: V2 Management ruled on all three open items
-
-The user brought the V2 Management call's outcomes (the agenda was
-`v291-extracted/vocabulary-v2mgmt-items.md`, the same register as the IG's
-Open items page; the "executive briefing" is stale and was not used).
-
-- **Codes Chapter 2C omits** (0065, 0066, 0074, 0076, 0131, 0175, 0191,
-  0211, 0223): the general rule applies (THO active -> deprecated, THO
-  deprecated -> retired). The interim rulings became settled
-  (`_absent_from_chapter` in `write_utg_xml.py`); nothing published changed.
-  J30 (retire 0191 whole) kept; J32 retires 0223 D.
-- **Duplicate titles:** the user's retitlings accepted, except 0161/0279,
-  where V2 Management chose `allowMedicationSubstitution` and
-  `allowResourceSubstition` (read as a typo for Substitution; published in
-  the house style as Allow Medication / Allow Resource Substitution; the
-  user was told of both readings and has not objected). J33: 0473/0478 code
-  systems are identical, retire one. J34: review 0625/0776 (Craig Newman's
-  comment, quoted in the item).
-- **GP2 (0466, 0468-0470):** no FM WG reply, so conservative: everything
-  stays; J25 now waits on the Pro Forma work.
-- **Jira items are not one ticket each**; noted in auto-memory, the
-  `future_jira_tickets.py` docstring and `vocabulary-future-corrections.md`.
-
-`render_defect_review.CLASSIFICATION` is now empty (no open items), which
-moved the stale briefing's hand-stated defect-class count from 2 to 0.
-
-The user then created the UTG branch for UP-904. The container cannot
-authenticate to gitlab.hl7.org, so the user pushes there and is mounting their
-own UTG clone in a new mosh session rather than cloning into v2ig.
