@@ -27,11 +27,23 @@ has none; the publisher stamps it).
 `v2-tables` (THO's index of V2 tables, rewritten by `write_v2_tables.py`) is
 copied as it is to `v2/v2-tables.xml`. Its manifest entries do not change.
 
+`write_table_extensions.py` writes three more kinds of file, synced too:
+
+  * The extension definitions (StructureDefinitions) go to UTG's
+    `input/resources/`, beside THO's other extension definitions. No
+    control manifest lists those.
+  * The two vocabularies the extensions are bound to (`v2-table-type`,
+    `v2-binding-realm`, a CodeSystem and a ValueSet each) are placed like
+    any other resource. Being new, they go under `v2/`, and their manifest
+    entries are appended at the end, since they are not tables.
+  * The UTG-only edit to `ValueSet/v2-0012` overwrites UTG's file in place.
+
 Control manifests
 -----------------
 
   * A resource new to UTG is added to `v2-Rendering.xml`, `v2-Publishing.xml`
-    and `allHL7-Rendering.xml`, in the order each file keeps.
+    and `allHL7-Rendering.xml`, in the order each file keeps (a resource
+    that is not a table goes at the end of the two v2 manifests).
   * A resource that becomes retired is removed from those three and appended
     to `retired-Rendering.xml`.
 
@@ -66,6 +78,11 @@ GENERATED_DIR = PROJECT_ROOT / "v291-fhir" / "utg"
 CONCEPT_DOMAINS_JSON = PROJECT_ROOT / "v291-fhir" / "CodeSystem-conceptdomains.json"
 V2_TABLES_XML = PROJECT_ROOT / "v291-fhir" / "v2-tables.xml"
 WRITE_REPORT = PROJECT_ROOT / "v291-fhir" / "utg-write-report.json"
+# Written by write_table_extensions.py: extension definitions and their two
+# vocabularies, and the UTG-only edit to ValueSet/v2-0012.
+EXTENSIONS_DIR = PROJECT_ROOT / "v291-fhir" / "extensions"
+UTG_ONLY_DIR = PROJECT_ROOT / "v291-fhir" / "utg-only"
+STRUCTURE_DEFINITIONS_TARGET = Path("input") / "resources"
 
 SOURCE_OF_TRUTH = Path("input") / "sourceOfTruth"
 CONCEPT_DOMAINS_TARGET = Path("unified") / "codeSystems" / "conceptdomains.xml"
@@ -146,8 +163,10 @@ def table_numbers(report_path=WRITE_REPORT):
 # Planning
 # --------------------------------------------------------------------------
 
-def plan_resources(generated_dir, utg_index, numbers):
+def plan_resources(generated_dir, utg_index, numbers, paths=None):
     """Decide where each generated file goes.
+
+    The files are every `*/*.xml` under *generated_dir*, or *paths* if given.
 
     Returns a list of dicts, one per file, with:
         source     the generated file
@@ -158,7 +177,9 @@ def plan_resources(generated_dir, utg_index, numbers):
         retired    whether the resource is retired
     """
     plans = []
-    for path in sorted(generated_dir.glob("*/*.xml")):
+    if paths is None:
+        paths = sorted(generated_dir.glob("*/*.xml"))
+    for path in paths:
         resource_type, url, status = resource_facts(
             path.read_text(encoding="utf-8"))
         held = utg_index.get(url, [])
@@ -273,6 +294,10 @@ def update_manifests(manifests, plans):
                         return existing if existing.startswith(prefix) else None
                     manifests[name] = insert_entry(before, reference, key_of,
                                                    reference)
+                elif plan["table"] is None:
+                    # A resource that is not a table (the vocabularies the
+                    # table-metadata extensions use) goes at the end.
+                    manifests[name] = append_entry(before, reference)
                 else:
                     def key_of(existing):
                         # Entries whose table cannot be read from the name
@@ -313,16 +338,36 @@ def concept_domains_xml(json_path=CONCEPT_DOMAINS_JSON):
     return render_document(node_from_json(resource["resourceType"], resource))
 
 
+def extra_resource_paths(extensions_dir=EXTENSIONS_DIR,
+                         utg_only_dir=UTG_ONLY_DIR):
+    """The CodeSystems and ValueSets synced besides the IG's own corpus.
+
+    These are the two vocabularies the table-metadata extensions are bound
+    to, and the UTG-only edits (ValueSet/v2-0012). They are placed exactly
+    like the corpus: overwritten where UTG holds them, else under `v2/`.
+    """
+    paths = []
+    for directory in (extensions_dir, utg_only_dir):
+        for folder in ("codeSystems", "valueSets"):
+            paths.extend(sorted(Path(directory).glob(f"{folder}/*.xml")))
+    return paths
+
+
 def sync(utg_root, check=False, generated_dir=GENERATED_DIR,
          report_path=WRITE_REPORT, concept_domains=CONCEPT_DOMAINS_JSON,
-         v2_tables=V2_TABLES_XML):
+         v2_tables=V2_TABLES_XML, extensions_dir=EXTENSIONS_DIR,
+         utg_only_dir=UTG_ONLY_DIR):
     """Plan and (unless *check*) apply the sync. Returns a summary dict."""
     source_of_truth = Path(utg_root) / SOURCE_OF_TRUTH
     if not source_of_truth.is_dir():
         raise FileNotFoundError(f"{source_of_truth} is not a UTG checkout")
 
-    plans = plan_resources(generated_dir, index_utg(source_of_truth),
-                           table_numbers(report_path))
+    utg_index = index_utg(source_of_truth)
+    numbers = table_numbers(report_path)
+    plans = plan_resources(generated_dir, utg_index, numbers)
+    plans += plan_resources(None, utg_index, numbers,
+                            paths=extra_resource_paths(extensions_dir,
+                                                       utg_only_dir))
     manifest_dir = source_of_truth / MANIFEST_DIR
     manifests = {name: (manifest_dir / name).read_text(encoding="utf-8")
                  for name in LIVE_MANIFESTS + (RETIRED_MANIFEST,)}
@@ -356,6 +401,21 @@ def sync(utg_root, check=False, generated_dir=GENERATED_DIR,
     if v2_tables_target.read_text(encoding="utf-8") != v2_tables_document:
         writes[v2_tables_target] = v2_tables_document
         summary["overwritten"].append(str(V2_TABLES_TARGET))
+
+    # Extension definitions live outside sourceOfTruth, in input/resources/,
+    # with THO's other StructureDefinitions. No manifest lists them.
+    for path in sorted(Path(extensions_dir).glob("structureDefinitions/*.xml")):
+        relative = STRUCTURE_DEFINITIONS_TARGET / path.name
+        target = Path(utg_root) / relative
+        document = path.read_text(encoding="utf-8")
+        if not target.exists():
+            summary["added"].append(str(relative))
+        elif target.read_text(encoding="utf-8") == document:
+            summary["unchanged"].append(str(relative))
+            continue
+        else:
+            summary["overwritten"].append(str(relative))
+        writes[target] = document
 
     if not check:
         for target, document in writes.items():

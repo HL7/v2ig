@@ -80,3 +80,16 @@ def test_the_markdown_table_is_up_to_date():
     end = text.index(render.END) + len(render.END)
     assert text[start:end] == "\n".join(render.markdown_table()), (
         "run tooling/scripts/render_future_jira_tickets.py")
+
+
+def test_the_ig_page_is_up_to_date():
+    """The IG page is generated too; re-render after editing a ticket."""
+    assert render.IG_PAGE.read_text(encoding="utf-8") == \
+        render.page_markdown(), (
+        "run tooling/scripts/render_future_jira_tickets.py")
+
+
+def test_the_ig_page_has_a_section_per_item():
+    page = render.page_markdown()
+    for ticket in jira.TICKETS:
+        assert f"### {ticket['id']}: " in page

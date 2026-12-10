@@ -2,6 +2,27 @@
 
 <ValueSet xmlns="http://hl7.org/fhir">
   <id value="v2-0514"/>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-wg">
+    <valueCode value="oo"/>
+  </extension>
+  <extension url="http://terminology.hl7.org/StructureDefinition/ext-v2-table-oid">
+    <valueOid value="urn:oid:2.16.840.1.113883.12.514"/>
+  </extension>
+  <extension url="http://terminology.hl7.org/StructureDefinition/ext-v2-table-type">
+    <valueCode value="user"/>
+  </extension>
+  <extension url="http://terminology.hl7.org/StructureDefinition/ext-v2-binding-realm">
+    <valueCode value="example"/>
+  </extension>
+  <extension url="http://terminology.hl7.org/StructureDefinition/ext-v2-version-introduced">
+    <valueCode value="2.5"/>
+  </extension>
+  <extension url="http://terminology.hl7.org/StructureDefinition/ext-concept-domain">
+    <valueCoding>
+      <system value="http://terminology.hl7.org/CodeSystem/conceptdomains"/>
+      <code value="TransfusionAdverseReaction"/>
+    </valueCoding>
+  </extension>
   <url value="http://terminology.hl7.org/ValueSet/v2-0514"/>
   <identifier>
     <system value="urn:ietf:rfc:3986"/>

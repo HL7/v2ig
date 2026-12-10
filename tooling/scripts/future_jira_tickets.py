@@ -468,8 +468,12 @@ TICKETS = [
         "still publishes all four resources as active: "
         "`CodeSystem/v2-0012` and `ValueSet/v2-0012` (3.0.0, two codes), "
         "`CodeSystem/v2-0033` and `ValueSet/v2-0033` (3.0.0, 28 codes). "
-        "Retire them. This IG does not touch them, because it publishes "
-        "only tables Chapter 2C carries.",
+        "Retire them. This IG publishes neither table, because it publishes "
+        "only tables Chapter 2C carries. Its UTG submission (UP-904) makes "
+        "one interim change: `ValueSet/v2-0012`'s description now says, as "
+        "the CodeSystem's already does, that the table was not used after "
+        "V2.2 (project lead, 2026-12-09). The project lead has asked V2 "
+        "Management to confirm that 0012 should be retired.",
         tables=["0012", "0033"],
         source="Project lead, 2026-12-04"),
     _ticket(
@@ -497,6 +501,59 @@ TICKETS = [
         "`v2-tables` uses the domain code in `vocab-domain`, so it does not "
         "depend on these displays.)",
         source="Project lead, 2026-12-07"),
+    _ticket(
+        "J38",
+        "Consider carrying the V2 table OID on HL7 V2 code systems as well "
+        "as on value sets",
+        "Every HL7 Version 2 (V2) table has an OID of its own, for example "
+        "2.16.840.1.113883.12.1 for table 0001 (Administrative Sex). It is "
+        "different from the OIDs of the table's code system and value set. "
+        "Until now THO held it in only one place: the `v2-table-oid` "
+        "property of `CodeSystem/v2-tables`, THO's index of V2 tables. The "
+        "V2.9.1 vocabulary IG (UTG ticket UP-904) moves it onto each table's "
+        "ValueSet, with a new extension, "
+        "`http://terminology.hl7.org/StructureDefinition/ext-v2-table-oid`, "
+        "because a value set is the closer stand-in for a table and every "
+        "table with content has one. A code system could carry the same "
+        "OID with the same extension, but the project lead chose not to do "
+        "that yet (2026-12-08). The code systems that could take it are the "
+        "HL7-maintained V2 code systems the IG publishes, "
+        "`CodeSystem/v2-NNNN` (397 of them when the IG was built; the IG's "
+        "`table-extensions-report.json` lists them under "
+        "`tableOidCandidates`). Code systems maintained by others, such as "
+        "SNOMED CT or LOINC, cannot be extended by HL7 and are not "
+        "candidates. Decide whether code systems should carry the table OID "
+        "too. If they should, the extension's context must be widened from "
+        "ValueSet to CodeSystem as well.",
+        source="Project lead, 2026-12-08"),
+    _ticket(
+        "J39",
+        "Add the V2 table metadata extensions to the value sets of tables "
+        "that are not in Chapter 2C, before CodeSystem/v2-tables is retired",
+        "THO's `CodeSystem/v2-tables` is an index with one concept per HL7 "
+        "Version 2 (V2) table, carrying facts about the table as concept "
+        "properties: table OID, table type, binding realm, version "
+        "introduced, steward and concept domain. The V2.9.1 vocabulary IG "
+        "(UTG ticket UP-904) copies those facts onto each table's own "
+        "ValueSet as extensions (`ext-v2-table-oid`, `ext-v2-table-type`, "
+        "`ext-v2-binding-realm`, `ext-v2-version-introduced`, "
+        "`ext-concept-domain`, and the core `structuredefinition-wg` for the "
+        "steward), so that `v2-tables` can later be retired. It does that "
+        "only for the tables in Chapter 2C of V2.9.1, because those are the "
+        "only tables it publishes. THO still holds active value sets for "
+        "tables that are not in Chapter 2C (0033 Route, for example), and "
+        "their facts exist only in `v2-tables`. Retiring `v2-tables` before "
+        "they are copied would lose them. Add the extensions to those value "
+        "sets too, from their `v2-tables` rows. One complication: 35 "
+        "`v2-tables` rows name a concept domain that does not exist in "
+        "`CodeSystem/conceptdomains` (for example `ROUTE` for 0033, and "
+        "`SiteAdminstered`, misspelt, for 0034), and 17 of those tables have "
+        "an active value set. The project lead does not want concept "
+        "domains added that Chapter 2C does not specify, so for those "
+        "tables either leave `ext-concept-domain` off or decide the domain "
+        "separately. Tables that will be retired anyway (0012 and 0033, "
+        "J35) need not be done.",
+        source="Project lead, 2026-12-09"),
 ]
 
 

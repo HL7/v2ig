@@ -95,6 +95,8 @@ Thumbs.db
 # CH02C fidelity ledger: every divergence from the published text (reviewable)
 !/v291-extracted/vocabulary-deviations.json
 !/v291-extracted/vocabulary-review-report.html
+# Review aid for the project lead: user-defined tables whose binding is not example
+!/v291-extracted/user-defined-table-bindings.md
 # Authored record of every change made to the published text -- not regenerable
 !/v291-extracted/vocabulary-changelog.md
 # Authored backlog for the pass after the fidelity load -- not regenerable

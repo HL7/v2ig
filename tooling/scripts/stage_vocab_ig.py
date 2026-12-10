@@ -13,11 +13,13 @@ The publisher's `path-resource` parameter is not recursive and every file in a
 named directory is treated as a resource, so neither location can be handed to
 it directly: `v291-fhir/` would feed it `utg-write-report.json` and
 `conceptdomains-divergences.json` and fail. This script copies the corpus into
-three clean leaf directories that `vocab-ig/input/vocabulary.xml` names:
+clean leaf directories that `vocab-ig/input/vocabulary.xml` names:
 
     vocab-ig/input/resources/codeSystems/
     vocab-ig/input/resources/valueSets/
     vocab-ig/input/resources/conceptdomains/
+    vocab-ig/input/resources/imported/
+    vocab-ig/input/resources/extensions/
 
 The staged tree is a build artifact — gitignored, and safe to delete. Run this
 after any regeneration and before any build.
@@ -41,6 +43,9 @@ SOURCE_CONCEPT_DOMAINS = PROJECT_ROOT / "v291-fhir" / "CodeSystem-conceptdomains
 # THO resources republished without a Chapter 2C table; see
 # import_tho_resources.py. JSON, unlike the corpus.
 SOURCE_IMPORTED = PROJECT_ROOT / "v291-fhir" / "imported"
+# The table-metadata extension definitions and their two vocabularies; see
+# write_table_extensions.py. Three subdirectories, staged into one leaf.
+SOURCE_EXTENSIONS = PROJECT_ROOT / "v291-fhir" / "extensions"
 STAGE_ROOT = PROJECT_ROOT / "vocab-ig" / "input" / "resources"
 INDEX_PAGE = PROJECT_ROOT / "vocab-ig" / "input" / "pagecontent" / "index.md"
 
@@ -95,6 +100,29 @@ def stage_imported(check_only: bool) -> int:
     if check_only:
         return len(files)
     target = STAGE_ROOT / "imported"
+    if target.exists():
+        shutil.rmtree(target)
+    target.mkdir(parents=True)
+    for path in files:
+        shutil.copy2(path, target / path.name)
+    return len(files)
+
+
+def stage_extensions(check_only: bool) -> int:
+    """Copy the extension definitions and their vocabularies into one leaf.
+
+    The source keeps StructureDefinitions, CodeSystems and ValueSets in
+    separate subdirectories, laid out the way UTG files them. The publisher
+    needs a single leaf directory, and the file names do not collide.
+    Returns the number of files staged.
+    """
+    files = sorted(SOURCE_EXTENSIONS.glob("*/*.xml"))
+    if not files:
+        sys.exit(f"ERROR: no extension definitions in {SOURCE_EXTENSIONS}; "
+                 "run write_table_extensions.py")
+    if check_only:
+        return len(files)
+    target = STAGE_ROOT / "extensions"
     if target.exists():
         shutil.rmtree(target)
     target.mkdir(parents=True)
@@ -163,7 +191,10 @@ def main() -> None:
     imported = stage_imported(args.check)
     print(f"  {'imported':16} {imported}   — THO resources without a Chapter 2C table")
 
-    total = sum(counts.values()) + 1 + imported
+    extensions = stage_extensions(args.check)
+    print(f"  {'extensions':16} {extensions}  — table-metadata extensions and their vocabularies")
+
+    total = sum(counts.values()) + 1 + imported + extensions
     print(f"  {'total':16} {total}")
 
     check_index_page_counts(

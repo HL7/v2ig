@@ -2,6 +2,24 @@
 
 <ValueSet xmlns="http://hl7.org/fhir">
   <id value="v2-0938"/>
+  <extension url="http://terminology.hl7.org/StructureDefinition/ext-v2-table-oid">
+    <valueOid value="urn:oid:2.16.840.1.113883.12.938"/>
+  </extension>
+  <extension url="http://terminology.hl7.org/StructureDefinition/ext-v2-table-type">
+    <valueCode value="hl7"/>
+  </extension>
+  <extension url="http://terminology.hl7.org/StructureDefinition/ext-v2-binding-realm">
+    <valueCode value="universal"/>
+  </extension>
+  <extension url="http://terminology.hl7.org/StructureDefinition/ext-v2-version-introduced">
+    <valueCode value="2.8.2"/>
+  </extension>
+  <extension url="http://terminology.hl7.org/StructureDefinition/ext-concept-domain">
+    <valueCoding>
+      <system value="http://terminology.hl7.org/CodeSystem/conceptdomains"/>
+      <code value="CollectionEvent_ProcessStepLimit"/>
+    </valueCoding>
+  </extension>
   <url value="http://terminology.hl7.org/ValueSet/v2-0938"/>
   <identifier>
     <system value="urn:ietf:rfc:3986"/>

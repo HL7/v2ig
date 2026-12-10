@@ -81,6 +81,12 @@
         <title value="Known issues in this build"/>
         <generation value="markdown"/>
       </page>
+      <page>
+        <sourceUrl value="deferred-jira-items.html"/>
+        <name value="deferred-jira-items.html"/>
+        <title value="Deferred to Jira, after THO incorporation"/>
+        <generation value="markdown"/>
+      </page>
     </page>
     <parameter>
       <code>
@@ -146,6 +152,13 @@
         <code value="path-resource"/>
       </code>
       <value value="input/resources/imported"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/resources/extensions"/>
     </parameter>
     <parameter>
       <code>

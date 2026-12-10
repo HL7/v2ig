@@ -90,6 +90,16 @@ STEPS = [
                "vocab IG does not publish it.",
     },
     {
+        "name": "write_table_extensions",
+        "produces": {"table-extensions"},
+        "consumes": {"resources", "write-report", "v2-tables",
+                     "concept-domains"},
+        "why": "Adds the table-metadata extensions to the ValueSets just "
+               "written, reading the v2-tables rows, and writes the "
+               "extension definitions and their two vocabularies. Rewrites "
+               "ValueSet files in place, so it must run before staging.",
+    },
+    {
         "name": "import_tho_resources",
         "produces": {"imported"},
         "consumes": set(),
@@ -126,9 +136,17 @@ STEPS = [
                "the writer report.",
     },
     {
+        "name": "render_future_jira_tickets",
+        "produces": {"page-deferred-jira"},
+        "consumes": set(),
+        "why": "Renders the deferred Jira items (future_jira_tickets.py) as "
+               "an IG page and a markdown table. Reads only that module.",
+    },
+    {
         "name": "stage_vocab_ig",
         "produces": {"staged-ig"},
-        "consumes": {"resources", "concept-domains", "imported"},
+        "consumes": {"resources", "concept-domains", "imported",
+                     "table-extensions"},
         "why": "Copies resources into vocab-ig/input and self-checks the "
                "counts on index.md. Last, so index.md counts what is really "
                "there.",

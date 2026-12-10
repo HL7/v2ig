@@ -96,11 +96,28 @@ def world(tmp_path):
     v2_tables.write_text(resource("CodeSystem", "v2-tables", title="New"),
                          encoding="utf-8")
 
+    # What write_table_extensions.py writes: an extension definition, one
+    # of its vocabularies, and a UTG-only edit to a table UTG already holds.
+    extensions = tmp_path / "extensions"
+    utg_only = tmp_path / "utg-only"
+    extra = {
+        extensions / "structureDefinitions" / "StructureDefinition-ext-x.xml":
+            "<StructureDefinition/>",
+        extensions / "codeSystems" / "cs-v2-table-type.xml":
+            resource("CodeSystem", "v2-table-type"),
+        utg_only / "valueSets" / "vs-v2-0999.xml":
+            resource("ValueSet", "v2-0999", title="Edited"),
+    }
+    for path, text in extra.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+
     def run(check=False):
         return sync.sync(utg, check=check, generated_dir=generated,
                          report_path=report, concept_domains=concept,
-                         v2_tables=v2_tables)
-    return {"sot": sot, "run": run}
+                         v2_tables=v2_tables, extensions_dir=extensions,
+                         utg_only_dir=utg_only)
+    return {"sot": sot, "utg": utg, "run": run}
 
 
 def refs(path):
@@ -158,7 +175,8 @@ def test_new_resources_go_to_v2_in_table_order(world):
     order = refs(sot / sync.MANIFEST_DIR / "v2-Rendering.xml")
     assert order == ["CodeSystem/v2-tables", "CodeSystem/v2-0001",
                      "ValueSet/v2-0001", "ValueSet/v2-0500",
-                     "ValueSet/gender-harmony-attributes", "ValueSet/v2-0999"]
+                     "ValueSet/gender-harmony-attributes", "ValueSet/v2-0999",
+                     "CodeSystem/v2-table-type"]
 
 
 def test_resources_utg_holds_and_we_do_not_write_are_kept(world):
@@ -197,3 +215,31 @@ def test_running_twice_changes_nothing_more(world):
     after = {p: p.read_bytes() for p in sot.rglob("*") if p.is_file()}
     assert before == after
     assert not summary["manifests"]
+
+
+def test_extension_definitions_go_to_input_resources(world):
+    summary = world["run"]()
+    target = world["utg"] / "input" / "resources" / "StructureDefinition-ext-x.xml"
+    assert target.read_text(encoding="utf-8") == "<StructureDefinition/>"
+    assert "input/resources/StructureDefinition-ext-x.xml" in summary["added"]
+    for name in sync.LIVE_MANIFESTS:
+        manifest_refs = refs(world["sot"] / sync.MANIFEST_DIR / name)
+        assert not any("ext-x" in r for r in manifest_refs)
+
+
+def test_a_new_vocabulary_goes_to_v2_and_the_end_of_the_manifests(world):
+    world["run"]()
+    assert (world["sot"] / "v2/codeSystems/cs-v2-table-type.xml").exists()
+    for name in ("v2-Rendering.xml", "v2-Publishing.xml"):
+        assert refs(world["sot"] / sync.MANIFEST_DIR / name)[-1] == \
+            "CodeSystem/v2-table-type"
+    assert "CodeSystem/v2-table-type" in refs(
+        world["sot"] / sync.MANIFEST_DIR / "allHL7-Rendering.xml")
+
+
+def test_a_utg_only_edit_overwrites_in_place(world):
+    summary = world["run"]()
+    text = (world["sot"] / "v2/valueSets/vs-v2-0999.xml").read_text(
+        encoding="utf-8")
+    assert 'title value="Edited"' in text
+    assert "v2/valueSets/vs-v2-0999.xml" in summary["overwritten"]

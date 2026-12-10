@@ -20,7 +20,7 @@
 .ri-answered p { margin: 0.35rem 0; }
 </style>
 
-Every finding this guide has already settled, and everything disclosed for completeness: **2,150 values** across **98 groups**. Nothing on this page is asking for anything. What is still open is on [what needs an answer](open-items.html).
+Every finding this guide has already settled, and everything disclosed for completeness: **2,152 values** across **98 groups**. Nothing on this page is asking for anything. What is still open is on [what needs an answer](open-items.html).
 
 This page exists so that any claim the guide makes about the chapter can be checked against the thing that was observed, without reading the pipeline. It is long by design and is meant to be searched rather than read.
 
@@ -403,7 +403,7 @@ artifacts published for it.
 
 ---
 
-### Decided <span class="ri-count">&mdash; 80 groups, 1,605 values</span>
+### Decided <span class="ri-count">&mdash; 80 groups, 1,607 values</span>
 
 A judgement was made and applied. The reasoning is recorded with each group.
 
@@ -1938,7 +1938,7 @@ A judgement was made and applied. The reasoning is recorded with each group.
   <div class="ri-who">LLM: <div class="cell"><span class="empty">(empty)</span></div></div>
 </div>
 
-#### For V2 Management / TSMG &mdash; Answered <span class="ri-count">&mdash; 66 items</span>
+#### For V2 Management / TSMG &mdash; Answered <span class="ri-count">&mdash; 68 items</span>
 
 <div class="ri-blurb">Register items a committee has ruled on. The original finding and ask are kept alongside the ruling, so that the record shows what was asked as well as what came back.</div>
 
@@ -2271,6 +2271,16 @@ A judgement was made and applied. The reasoning is recorded with each group.
   <div class="ri-key">v2-tables, all 628 entries plus 0820, 0823, 0955, 0958</div>
   <p><b>Rewrite <code>CodeSystem/v2-tables</code> for the UTG submission so it agrees with this guide</b></p><p>This guide changes facts that THO's <code>v2-tables</code> index repeats: canonical URLs, OIDs, retired and superseded tables, titles. Earlier v2-tables items were closed as out of scope because the guide does not publish the index. It still does not, but the UTG submission (UP-904) has to carry a corrected copy, written by <code>write_v2_tables.py</code> and copied to <code>v2/v2-tables.xml</code> by <code>sync_utg_branch.py</code>. Neither THO nor Chapter 2C is the definitive source for every entry, so each field needs its own source.</p><p class="ask"><b>The ask:</b> Decide the source of each field, what to do with retired tables, and which tables get new entries.</p>
   <div class="ri-who">Ruling: <p><b>Project lead</b> &mdash; Working session, 2026-12-07.</p><p><b>Ruling:</b> Display is the guide's ValueSet title without &ldquo; (v2)&rdquo;. OIDs and URLs come from the guide's resource where it writes one, else THO. <code>v2-table-type</code> follows Chapter 2C (&ldquo;External&rdquo;). <code>v2-binding</code> holds the chapter's binding realm in words. <code>vocab-domain</code> holds the conceptdomains <i>code</i>, not its display. <code>v2-cs-version</code> is removed. Steward stays THO's; <code>v2-where-used</code> is out of scope. Retired tables get <code>status = retired</code> and a comment naming the replacement, and no <code>inactive</code> value. Entries are added for 0820, 0823, 0955 and 0958, and none for concept-domain-only tables. 0458 is External whatever Chapter 2C says. The URL properties stay <code>code</code>, not hyperlinks: as links the publisher would show titles instead of the URLs. Version 7.0.0 becomes 8.0.0.</p><p><b>Effect here:</b> <code>write_v2_tables.py</code> implements this; its docstring lists every rule. The table numbers in conceptdomains displays are a separate future Jira item (J37).</p></div>
+</div>
+<div class="ri-item ri-resolved">
+  <div class="ri-key">every table this guide writes a value set for, except 0657</div>
+  <p><b>Carry each table's <code>v2-tables</code> facts on its own value set, as new THO extensions</b></p><p>THO's <code>CodeSystem/v2-tables</code> holds facts about every V2 table as concept properties of one index: table OID, type, steward, binding realm, version introduced, concept domain, where used, CLD, comments. The project lead wants them on each table's own resources, so that <code>v2-tables</code> can eventually be retired. THO's list of allowed extensions has nothing that fits, so new extensions are needed. A value set is the closer stand-in for a table than a code system: every table with content has one, and 26 tables have no code system of ours. A code system is also the wrong home for a concept domain: its codes can belong to several domains, or only some of them to one, and a value set can draw on several code systems.</p><p class="ask"><b>The ask:</b> Decide where each <code>v2-tables</code> property goes, and the shape of the new extensions.</p>
+  <div class="ri-who">Ruling: <p><b>Project lead</b> &mdash; Working session, 2026-12-09.</p><p><b>Ruling:</b> One extension per field, all on the ValueSet: <code>ext-v2-table-oid</code> (valueOid), <code>ext-v2-table-type</code> and <code>ext-v2-binding-realm</code> (codes from two new THO vocabularies, <code>v2-table-type</code> and <code>v2-binding-realm</code>), <code>ext-v2-version-introduced</code> (a code from table 0104), <code>ext-concept-domain</code> (a Coding from conceptdomains, repeatable, on the value set only), and <code>ext-v2-where-used</code>, defined but not populated because the current values are wrong. Where-used repeats once per V2 version, with a <code>version</code> and one or more <code>location</code>s, each an <code>identifier</code> (PID-8, MSH-9.2, CX.3) and an optional <code>link</code> to its V2+ page. The steward goes in the core <code>structuredefinition-wg</code> extension, as on the code systems. <code>v2-binding</code> is kept. Dropped: <code>v2-cs-version</code>, <code>v2-version-csvs-introduced</code>, <code>v2-cld</code>. The OID and URL properties are already native. A type of &ldquo;no longer used&rdquo; gets no table-type extension. Table comments are handled by hand, not by an extension. Tables outside Chapter 2C get no extensions (Jira J39), and code systems do not carry the table OID yet (Jira J38).</p><p><b>Effect here:</b> <code>write_table_extensions.py</code> writes the six definitions and the two vocabularies, and adds the extensions to 424 value sets. 0657 is left alone because the guide keeps THO's version of it (J29). 20 value sets get no work group, because neither Chapter 2C nor THO names a steward for them (all 20 have an HL7 code system, which has no work group either). The two vocabularies are stewarded by V2 Management (work group <code>v2</code>; project lead, 2026-12-10). HL7-EXT is described as HL7 defined but not originating in the V2 standard, no different from HL7 in governance (2026-12-10). The vocabulary definitions were drafted from Chapter 2's change rules; their review stays open.</p></div>
+</div>
+<div class="ri-item ri-resolved">
+  <div class="ri-key">0012</div>
+  <p><b>Say in <code>ValueSet/v2-0012</code>'s description that table 0012 was not used after V2.2</b></p><p>Table 0012 (Stock Location) is not in Chapter 2C. THO's <code>CodeSystem/v2-0012</code> says it is &ldquo;not used after version 2.2 of the Standard&rdquo;, but <code>ValueSet/v2-0012</code> says nothing of the kind, and both are active. Its absence from Chapter 2C reflects an intentional removal from the standard, so there is a good case for retiring it (Jira J35).</p><p class="ask"><b>The ask:</b> Retire 0012 now, or change it in the meantime?</p>
+  <div class="ri-who">Ruling: <p><b>Project lead</b> &mdash; Working session, 2026-12-09.</p><p><b>Ruling:</b> Leave it active for now, and copy the code system's note into the value set's description, because a value set is the closer stand-in for a table. The project lead has asked V2 Management to confirm retirement.</p><p><b>Effect here:</b> The only change this guide makes to a table outside Chapter 2C, and in the UTG submission only (<code>v291-fhir/utg-only/</code>; the guide itself does not publish 0012). The description change moves the value set from 3.0.0 to 4.0.0.</p></div>
 </div>
 
 #### For the editor &mdash; Publication metadata Chapter 2C does not carry <span class="ri-count">&mdash; 5 items</span>

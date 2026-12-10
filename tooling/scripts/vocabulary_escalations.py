@@ -4008,6 +4008,108 @@ ESCALATIONS = [
                       "item (J37).",
         },
     },
+    {
+        "id": "esc-table-metadata-extensions",
+        "who": "Project lead",
+        "tables": "every table this guide writes a value set for, except 0657",
+        "title": "Carry each table's <code>v2-tables</code> facts on its own "
+                 "value set, as new THO extensions",
+        "body":
+            "THO's <code>CodeSystem/v2-tables</code> holds facts about every "
+            "V2 table as concept properties of one index: table OID, type, "
+            "steward, binding realm, version introduced, concept domain, "
+            "where used, CLD, comments. The project lead wants them on each "
+            "table's own resources, so that <code>v2-tables</code> can "
+            "eventually be retired. THO's list of allowed extensions has "
+            "nothing that fits, so new extensions are needed. A value set is "
+            "the closer stand-in for a table than a code system: every table "
+            "with content has one, and 26 tables have no code system of ours. "
+            "A code system is also the wrong home for a concept domain: its "
+            "codes can belong to several domains, or only some of them to "
+            "one, and a value set can draw on several code systems.",
+        "ask":
+            "Decide where each <code>v2-tables</code> property goes, and the "
+            "shape of the new extensions.",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Working session",
+            "date": "2026-12-09",
+            "ruling": "One extension per field, all on the ValueSet: "
+                      "<code>ext-v2-table-oid</code> (valueOid), "
+                      "<code>ext-v2-table-type</code> and "
+                      "<code>ext-v2-binding-realm</code> (codes from two new "
+                      "THO vocabularies, <code>v2-table-type</code> and "
+                      "<code>v2-binding-realm</code>), "
+                      "<code>ext-v2-version-introduced</code> (a code from "
+                      "table 0104), <code>ext-concept-domain</code> (a "
+                      "Coding from conceptdomains, repeatable, on the value "
+                      "set only), and <code>ext-v2-where-used</code>, defined "
+                      "but not populated because the current values are "
+                      "wrong. Where-used repeats once per V2 version, with a "
+                      "<code>version</code> and one or more "
+                      "<code>location</code>s, each an "
+                      "<code>identifier</code> (PID-8, MSH-9.2, CX.3) and an "
+                      "optional <code>link</code> to its V2+ page. The "
+                      "steward goes in the core "
+                      "<code>structuredefinition-wg</code> extension, as on "
+                      "the code systems. <code>v2-binding</code> is kept. "
+                      "Dropped: <code>v2-cs-version</code>, "
+                      "<code>v2-version-csvs-introduced</code>, "
+                      "<code>v2-cld</code>. The OID and URL properties are "
+                      "already native. A type of &ldquo;no longer "
+                      "used&rdquo; gets no table-type extension. Table "
+                      "comments are handled by hand, not by an extension. "
+                      "Tables outside Chapter 2C get no extensions (Jira "
+                      "J39), and code systems do not carry the table OID yet "
+                      "(Jira J38).",
+            "effect": "<code>write_table_extensions.py</code> writes the six "
+                      "definitions and the two vocabularies, and adds the "
+                      "extensions to 424 value sets. 0657 is left alone "
+                      "because the guide keeps THO's version of it (J29). 20 "
+                      "value sets get no work group, because neither Chapter "
+                      "2C nor THO names a steward for them (all 20 have an "
+                      "HL7 code system, which has no work group either). "
+                      "The two vocabularies are stewarded by V2 Management "
+                      "(work group <code>v2</code>; project lead, "
+                      "2026-12-10). HL7-EXT is described as HL7 defined but "
+                      "not originating in the V2 standard, no different "
+                      "from HL7 in governance (2026-12-10). The vocabulary "
+                      "definitions were drafted from Chapter 2's change "
+                      "rules; their review stays open.",
+        },
+    },
+    {
+        "id": "esc-0012-value-set-description",
+        "who": "Project lead",
+        "tables": "0012",
+        "title": "Say in <code>ValueSet/v2-0012</code>'s description that "
+                 "table 0012 was not used after V2.2",
+        "body":
+            "Table 0012 (Stock Location) is not in Chapter 2C. THO's "
+            "<code>CodeSystem/v2-0012</code> says it is &ldquo;not used "
+            "after version 2.2 of the Standard&rdquo;, but "
+            "<code>ValueSet/v2-0012</code> says nothing of the kind, and "
+            "both are active. Its absence from Chapter 2C reflects an "
+            "intentional removal from the standard, so there is a good case "
+            "for retiring it (Jira J35).",
+        "ask":
+            "Retire 0012 now, or change it in the meantime?",
+        "resolution": {
+            "who": "Project lead",
+            "forum": "Working session",
+            "date": "2026-12-09",
+            "ruling": "Leave it active for now, and copy the code system's "
+                      "note into the value set's description, because a "
+                      "value set is the closer stand-in for a table. The "
+                      "project lead has asked V2 Management to confirm "
+                      "retirement.",
+            "effect": "The only change this guide makes to a table outside "
+                      "Chapter 2C, and in the UTG submission only "
+                      "(<code>v291-fhir/utg-only/</code>; the guide itself "
+                      "does not publish 0012). The description change moves "
+                      "the value set from 3.0.0 to 4.0.0.",
+        },
+    },
 ]
 
 
