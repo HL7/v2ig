@@ -2,7 +2,7 @@
 
 Older session entries, moved out of `JOURNAL.md` to keep session-start context lean. Append-only; read on demand only — not loaded at session start.
 
-The split moves as `JOURNAL.md` grows past ~600 lines. It last moved on **2026-12-10**, when Session 16 came across (appended at the bottom in date order, as the previous moves did). The active `JOURNAL.md` now keeps the three newest sessions (17 to 19).
+The split moves as `JOURNAL.md` grows past ~600 lines. It last moved on **2026-12-11**, when Session 17 came across (appended at the bottom in date order, as the previous moves did). The active `JOURNAL.md` now keeps the three newest sessions (18 to 20).
 
 ---
 
@@ -4084,3 +4084,27 @@ moved the stale briefing's hand-stated defect-class count from 2 to 0.
 The user then created the UTG branch for UP-904. The container cannot
 authenticate to gitlab.hl7.org, so the user pushes there and is mounting their
 own UTG clone in a new mosh session rather than cloning into v2ig.
+
+---
+
+## 2026-12-04 — Session 17: re-merged on 7.5.0, rulings for the UTG plan, branch sync
+
+- **E3 done:** the UP-904 branch is THO 7.5.0. Swapped `tho-r5` to 7.5.0 and
+  pointed the build at `/workspace/UTG`. The merge was unchanged: between
+  7.3.0 and 7.5.0 the v2 resources differ only in narrative, and UTG's
+  `sourceOfTruth/v2` was byte-identical. Pushed (`bf740f63`); deleted
+  `v2ig/UTG` at the user's request.
+- **Plan review (user's rulings, each now a register item):** 0456 is a VS
+  over the external `CodeSystem/v2-0456` (`esc-0456-not-domain-only`); 0133's
+  CS and VS are retired (`esc-0133-retire`, new `RULED_RETIREMENTS`, which
+  rewrites THO's files from the UTG checkout: status, title, version, note);
+  0719 keeps Ch2C's is-a CLD (`esc-0719-content-logical-definition`). J35
+  (retire 0012/0033) and J36 (VS 0005) queued. notAllCodes-0347 was already
+  J3/UP-901. No Provenance, `utg.xml` version or `Changes.xml` from us: Marc
+  Duteau, the UTG curator, does those. Entities instead of UTF-8.
+- **`sync_utg_branch.py`** (with tests) places files by where UTG holds each
+  canonical (retired → `retired/`, new → `v2/`), writes conceptdomains as
+  XML without `date`, and edits the v2/allHL7/retired manifests. Applied to
+  `/workspace/UTG`, not committed.
+- **v2-tables decisions** were made at the end, with no time left to
+  implement them: see ACTIVE. The handoff was forced by context size.

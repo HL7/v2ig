@@ -18,17 +18,15 @@ Everything else relevant to picking up work — paths, build commands, architect
 
 ---
 
-## ACTIVE — 2026-12-10 (session 19 done: table-metadata extensions and 0012 retirement pushed in UP-904)
+## ACTIVE — 2026-12-11 (session 20 done; next: is UP-904 ready for review?)
 
 ### Where things are
 
-- **Pushed (2026-12-10):** v2ig `dev/v291-vocabulary-ig` at `eb8b4296`; UTG
+- **Pushed (2026-12-11):** v2ig `dev/v291-vocabulary-ig` at `1361abeb`; UTG
   UP-904 at `fe7d3583b` (three commits on the branch now: `3b7cf4b1e`,
   `375e9e745`, `fe7d3583b`). No merge request opened for UP-904 yet.
-- **v2vocabIG `main`:** `5a55c82` is committed but NOT pushed (the project
-  lead said not to push the IG or trigger auto-IG yet). The latest sync
-  (3 pages: deferred-jira-items, evidence, table-ledger) is NOT committed
-  either. Commit and push both together when the project lead says so.
+- **v2vocabIG `main`:** `d344c92`, pushed 2026-12-11 (auto-IG runs on
+  push).
 - **Baseline is THO 7.5.0.** `write_utg_xml` reads UTG at the pinned commit
   `828b71365`, exported to `.cache/utg-baseline/<sha>/`; never the working
   tree.
@@ -37,33 +35,58 @@ Everything else relevant to picking up work — paths, build commands, architect
   user's file; leave it untracked.
 - Tests: 724 pass, 1 skip (`pytest tooling/scripts`, ~2 min).
 
-### The first move
+### The first move: is UP-904 ready to go out for review?
 
-Ask the project lead what they want next. Candidates:
-1. **Push v2vocabIG** (and so run auto-IG) once they say the tranche is
-   complete.
-2. ~~Jess/Marc on the extensions~~: **TSMG formally accepted** the six
-   extensions and two vocabularies for THO (2026-12-11; recorded in register
-   item `esc-table-metadata-extensions`).
-3. **Review of the table-type and binding-realm definitions** in
-   `write_table_extensions.py` (`TABLE_TYPE`, `BINDING_REALM`). Deliberately
-   left open by the project lead. The binding-realm definitions are my own
-   reading of the words; Chapter 2C's introduction, which defines both, is
-   not in any local repo.
-4. **User-defined tables vs example bindings** (0657 question). Review aid:
-   `v291-extracted/user-defined-table-bindings.md`. The project lead leans
-   towards calling 0657 HL7-defined with an example binding; nothing changed
-   yet, and 0657 is untouched by this IG anyway (J29).
-5. Open the merge request for UP-904.
+The project lead's next question (2026-12-11): **is the UP-904 branch ready
+to submit to others for review, and ultimately for incorporation into THO,
+or is there more work to do first?** Do a readiness review and answer it
+with a list of what (if anything) still needs doing. Suggested checks:
+
+- **Validation never run.** Neither the IG Publisher nor the FHIR validator
+  has been run on UTG with UP-904, or on the six new extension definitions
+  (no Java in the container). THO's CI may raise errors or warnings that
+  need fixing or `ignoreWarnings.txt` entries. Probably the biggest gap;
+  ask before installing Java and downloading the publisher.
+- **Branch contents** (`git log 828b71365..UP-904`): three commits,
+  `3b7cf4b1e` (V2.9.1 alignment, 829 files), `375e9e745` (extensions and
+  vocabularies), `fe7d3583b` (0012 retired). Check the manifests, the
+  `retired/` moves and that nothing UTG holds was dropped.
+- **Things the UTG curator maintains, not us** (`utg.xml`, `Changes.xml`,
+  history bundles, Provenance): confirm with Marc what a submitter must
+  provide, and whether a release note or change summary is expected.
+- **Open decisions that touch the branch:** the table-type and
+  binding-realm definitions (`TABLE_TYPE`, `BINDING_REALM` in
+  `write_table_extensions.py`), which the project lead left open and which
+  ship in UP-904; the 0657 / user-defined question (0657 is untouched by
+  this IG, J29, so it does not block).
+- **Merge request** for UP-904 not opened yet.
+- **v2vocabIG was pushed** (`d344c92`, 2026-12-11), which triggers auto-IG;
+  check that build's QA once it has run.
+
+Settled since session 19: TSMG formally accepted the six extensions and two
+vocabularies for THO (2026-12-11; register item
+`esc-table-metadata-extensions`).
 
 ### Also open
 
 - For Marc Duteau (UTG technical curator): why 0350, 0351, 0456 and 0895
   are in `v2-Rendering` but not `v2-Publishing`; the v2-tables `date`
-  (2025-02-24) and stale description. Note that tables 0350, 0351, 0456 and
-  0895 lost their external CodeSystem records in UTG commit `d18d8d1fb4`
-  (2025-10-31); the THO proxy now redirects those canonicals to the 6.5.0
-  pages (the project lead is filing that behaviour as a ticket).
+  (2025-02-24) and stale description.
+- **Why 0350, 0351, 0456 and 0895 have no CodeSystem (project lead,
+  2026-12-11).** Their CodeSystems were removed in UTG commit `d18d8d1fb4`
+  (2025-10-31) on purpose: they should never have existed, because they
+  represented code systems that are really external. External code system
+  records now identify those code systems by the same URLs the removed
+  CodeSystems used. The project lead calls this "not a great situation"
+  that perhaps shouldn't have been done that way, and a different fix may
+  be needed. It also explains a THO proxy behaviour the project lead is
+  filing a ticket about: a canonical URL for a removed artifact (for
+  example http://terminology.hl7.org/CodeSystem/v2-0350) redirects to the
+  last release that had it (`.../6.5.0/CodeSystem-v2-0350.html`), while the
+  7.5.0 page returns 404. Current pages show such a URL as plain text, not a
+  link, so the redirect comes from the proxy, not the IG Publisher.
+  Verified with curl on 2026-12-10 for v2-0350, v2-0351, v2-0456, v2-0895,
+  v3-nuccProviderCodes and v3-PeriodicIntervalOfTimeAbbreviation.
 - The IG Publisher / FHIR validator has never been run on the new extension
   definitions (no Java in the container). Offered, not done.
 - `render_field_mapping.py` still reads the UTG working tree (not in the
@@ -123,6 +146,52 @@ python3 tooling/scripts/sync_utg_branch.py [--check]
 ```
 
 ## Session History
+
+## Session Handoff — 2026-12-11 15:28 (Session 20: J42, TSMG acceptance, THO dead-link examples)
+
+### Completed This Session
+- **J42** (v2ig `1361abeb`): retire two codes that Chapter 2C says are no
+  longer in use but gives no status, and that THO has active: 0532 `NP`
+  ("Obsolete as of v 2.7.") and 0355 `CE` ("Withdrawn as of v2.6 - CE has
+  been replaced by CNE and CWE"). Found by scanning every Chapter 2C code
+  comment for obsolete/withdrawn/retired wording with an empty status; the
+  other hits were false positives (0200 NOUSE, 0356, 0914).
+- **TSMG formally accepted** the six table-metadata extensions and the two
+  vocabularies for THO (reported 2026-12-11). Recorded in register item
+  `esc-table-metadata-extensions`. No artifact changed, so UTG had nothing
+  to commit.
+- **v2vocabIG pushed** (`5a55c82`, `d344c92`), which triggers auto-IG.
+- **THO dead-link examples** for a ticket the project lead is filing: six
+  canonicals of artifacts removed in UTG `d18d8d1fb4` redirect through the
+  THO proxy to their 6.5.0 pages, while the 7.5.0 pages return 404. The
+  reason those four v2 CodeSystems were removed is in ACTIVE ("Also open").
+
+### Current State
+- v2ig `dev/v291-vocabulary-ig`: last work commit `1361abeb`, pushed.
+  UTG UP-904 at `fe7d3583b`, pushed, clean (apart from the user's own
+  untracked `JOURNAL.md`). v2vocabIG `main` at `d344c92`, pushed.
+- Left uncommitted: the structural workstream's untracked files (E6).
+- Verification: 724 tests pass, 1 skip; a fresh build plus
+  `sync_utg_branch.py --check` reports 0 changes against UTG.
+
+### Next Steps
+1. Readiness review of UP-904 for submission to reviewers and then THO:
+   see ACTIVE, "The first move".
+
+### Open Questions / Blockers
+- No blockers. Open: definitions review (ships in UP-904); 0657 question;
+  what the UTG curator expects from a submitter.
+
+### Things Worth Not Rediscovering
+- **THO pages are language-redirect stubs.** `https://terminology.hl7.org/X.html`
+  is a 674-byte page that redirects with JavaScript; the real content is at
+  `https://terminology.hl7.org/en/X.html`. Fetch the `/en/` page when
+  scraping.
+- **Most THO references to missing `terminology.hl7.org` canonicals are not
+  removed artifacts:** of 611 found in the 7.5.0 package, most are external
+  code system URIs inside NamingSystems that never had a THO page. To find
+  truly removed ones, cross-check against deleted files in UTG's git history
+  (`git log --diff-filter=D`).
 
 ## Session Handoff — 2026-12-10 17:28 (Session 19: v2-tables facts move onto ValueSets; 0012 retired)
 
@@ -266,25 +335,3 @@ python3 tooling/scripts/sync_utg_branch.py [--check]
   the codes are external).
 - Python here is 3.11.2: `tarfile` has no `filter=`, so the baseline export
   pipes `git archive` into system `tar`.
-
-## 2026-12-04 — Session 17: re-merged on 7.5.0, rulings for the UTG plan, branch sync
-
-- **E3 done:** the UP-904 branch is THO 7.5.0. Swapped `tho-r5` to 7.5.0 and
-  pointed the build at `/workspace/UTG`. The merge was unchanged: between
-  7.3.0 and 7.5.0 the v2 resources differ only in narrative, and UTG's
-  `sourceOfTruth/v2` was byte-identical. Pushed (`bf740f63`); deleted
-  `v2ig/UTG` at the user's request.
-- **Plan review (user's rulings, each now a register item):** 0456 is a VS
-  over the external `CodeSystem/v2-0456` (`esc-0456-not-domain-only`); 0133's
-  CS and VS are retired (`esc-0133-retire`, new `RULED_RETIREMENTS`, which
-  rewrites THO's files from the UTG checkout: status, title, version, note);
-  0719 keeps Ch2C's is-a CLD (`esc-0719-content-logical-definition`). J35
-  (retire 0012/0033) and J36 (VS 0005) queued. notAllCodes-0347 was already
-  J3/UP-901. No Provenance, `utg.xml` version or `Changes.xml` from us: Marc
-  Duteau, the UTG curator, does those. Entities instead of UTF-8.
-- **`sync_utg_branch.py`** (with tests) places files by where UTG holds each
-  canonical (retired → `retired/`, new → `v2/`), writes conceptdomains as
-  XML without `date`, and edits the v2/allHL7/retired manifests. Applied to
-  `/workspace/UTG`, not committed.
-- **v2-tables decisions** were made at the end, with no time left to
-  implement them: see ACTIVE. The handoff was forced by context size.
