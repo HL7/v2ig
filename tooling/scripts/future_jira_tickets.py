@@ -591,6 +591,29 @@ TICKETS = [
         "of each table, whether it needs a steward and which.",
         tables=["0092", "0276", "0277", "0278", "0279", "0359", "0948"],
         source="Project lead, 2026-12-10"),
+    _ticket(
+        "J42",
+        "Retire two V2 codes that Chapter 2C says are obsolete or withdrawn "
+        "but leaves active: 0532 NP and 0355 CE",
+        "In Chapter 2C of V2.9.1, each of these codes has a comment saying "
+        "it is no longer in use, but its status column is empty, so the "
+        "chapter never actually marks it deprecated or retired. THO 7.5.0 "
+        "has the same gap: each code holds the comment in its "
+        "`v2-concComment` property and has `status` = active. (1) Table "
+        "0532 (Expanded Yes/no Indicator; HL7-defined, steward InM, binding "
+        "universal), `CodeSystem/v2-0532` 3.0.0: code `NP` (\"not "
+        "present\"), comment \"Obsolete as of v 2.7.\" (2) Table 0355 "
+        "(Primary Key Value Type), `CodeSystem/v2-0355` 3.0.0: code `CE` (\"Coded "
+        "element\"), comment \"Withdrawn as of v2.6 - CE has been replaced "
+        "by CNE and CWE\". The V2.9.1 vocabulary IG publishes both codes as "
+        "it found them (active, comment kept), because it changes concept "
+        "status only on a ruling. A code that left the standard at V2.6 or "
+        "V2.7 should not be active. Decide each code's status (retired, or "
+        "deprecated first if THO's deprecation rules require that) and "
+        "apply it in THO, with a note saying since when.",
+        codes=[("0532", "NP"), ("0355", "CE")],
+        tables=["0532", "0355"],
+        source="Project lead, 2026-12-10"),
 ]
 
 

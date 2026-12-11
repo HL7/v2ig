@@ -4077,7 +4077,10 @@ ESCALATIONS = [
                       "not originating in the V2 standard, no different "
                       "from HL7 in governance (2026-12-10). The vocabulary "
                       "definitions were drafted from Chapter 2's change "
-                      "rules; their review stays open.",
+                      "rules; their review stays open. TSMG formally "
+                      "accepted the six extensions and their two "
+                      "vocabularies for inclusion in THO (reported by the "
+                      "project lead, 2026-12-11).",
         },
     },
     {

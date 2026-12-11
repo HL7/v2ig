@@ -42,8 +42,9 @@ Everything else relevant to picking up work — paths, build commands, architect
 Ask the project lead what they want next. Candidates:
 1. **Push v2vocabIG** (and so run auto-IG) once they say the tranche is
    complete.
-2. **Jess/Marc's answer** on adding the six new extensions to THO's list of
-   allowed extensions (asked 2026-12-10; expected the same day).
+2. ~~Jess/Marc on the extensions~~: **TSMG formally accepted** the six
+   extensions and two vocabularies for THO (2026-12-11; recorded in register
+   item `esc-table-metadata-extensions`).
 3. **Review of the table-type and binding-realm definitions** in
    `write_table_extensions.py` (`TABLE_TYPE`, `BINDING_REALM`). Deliberately
    left open by the project lead. The binding-realm definitions are my own
@@ -59,7 +60,10 @@ Ask the project lead what they want next. Candidates:
 
 - For Marc Duteau (UTG technical curator): why 0350, 0351, 0456 and 0895
   are in `v2-Rendering` but not `v2-Publishing`; the v2-tables `date`
-  (2025-02-24) and stale description; whitelisting the six extensions.
+  (2025-02-24) and stale description. Note that tables 0350, 0351, 0456 and
+  0895 lost their external CodeSystem records in UTG commit `d18d8d1fb4`
+  (2025-10-31); the THO proxy now redirects those canonicals to the 6.5.0
+  pages (the project lead is filing that behaviour as a ticket).
 - The IG Publisher / FHIR validator has never been run on the new extension
   definitions (no Java in the container). Offered, not done.
 - `render_field_mapping.py` still reads the UTG working tree (not in the
@@ -71,7 +75,7 @@ Ask the project lead what they want next. Candidates:
 2. **Don't bring up** the 0567, 0568, 0725 and notAllCodes-0399 rulings
    again until this IG is done.
 3. **Known problems are not blockers:** record them as Jira items in
-   `future_jira_tickets.py` (now J1-J41; rendered to the IG page "Deferred
+   `future_jira_tickets.py` (now J1-J42; rendered to the IG page "Deferred
    to Jira" and to `vocabulary-future-corrections.md` by
    `render_future_jira_tickets.py`, which is a build step). Write each item
    so a reader can reconstruct the whole issue without this project's
@@ -108,7 +112,7 @@ references; retired resources live only under `retired/`. New this session:
 |---|---|
 | CodeSystems / ValueSets (IG) | 398 / 425, + conceptdomains 4.0.0, + 2 imported, + 10 extension artifacts (6 StructureDefinitions, 2 CS, 2 VS) |
 | Extended ValueSets | 424 (all but 0657); 20 have no work group (J40/J41) |
-| Jira items | J1-J41 |
+| Jira items | J1-J42 (J42: retire 0532 NP and 0355 CE) |
 
 ### Build
 

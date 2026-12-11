@@ -12,7 +12,7 @@ reconstruct the whole issue without the history of this guide. An item is not
 necessarily one Jira ticket: related items may be filed together, and the
 grouping is decided when they are filed.
 
-**41 items**, 39 still to file.
+**42 items**, 40 still to file.
 
 ### J1: Recover the full text of 15 truncated ValueSet descriptions
 
@@ -268,3 +268,9 @@ An HL7 Version 2 (V2) table's steward is the HL7 work group responsible for it. 
 An HL7 Version 2 (V2) table's steward is the HL7 work group responsible for it. THO records it with the core `structuredefinition-wg` extension on the table's CodeSystem and, from the V2.9.1 vocabulary IG (UTG ticket UP-904) on, on its ValueSet too. For the tables in this item, neither Chapter 2C of V2.9.1 nor THO (the CodeSystem, or the `steward` property of `CodeSystem/v2-tables`) names a steward, so both resources are published without a work group. Chapter 2C calls each of these a user-defined table (HL7 may suggest values, but a site may use its own). 0276 has an example binding, 0359 an unspecified one, and the other five are representative. They are kept apart from the HL7-defined tables with the same gap (J40) because the ultimate fate of user-defined tables is uncertain: some may turn out to be HL7-defined, and others may not need HL7 vocabulary at all. For example, table 0092 (Re-Admission Indicator) is user-defined with a representative binding and has exactly one code. Decide, together with the fate of each table, whether it needs a steward and which.
 
 **Status:** to file<br/>**Tables:** 0092, 0276, 0277, 0278, 0279, 0359, 0948<br/>**Raised by:** Project lead, 2026-12-10
+
+### J42: Retire two V2 codes that Chapter 2C says are obsolete or withdrawn but leaves active: 0532 NP and 0355 CE
+
+In Chapter 2C of V2.9.1, each of these codes has a comment saying it is no longer in use, but its status column is empty, so the chapter never actually marks it deprecated or retired. THO 7.5.0 has the same gap: each code holds the comment in its `v2-concComment` property and has `status` = active. (1) Table 0532 (Expanded Yes/no Indicator; HL7-defined, steward InM, binding universal), `CodeSystem/v2-0532` 3.0.0: code `NP` ("not present"), comment "Obsolete as of v 2.7." (2) Table 0355 (Primary Key Value Type), `CodeSystem/v2-0355` 3.0.0: code `CE` ("Coded element"), comment "Withdrawn as of v2.6 - CE has been replaced by CNE and CWE". The V2.9.1 vocabulary IG publishes both codes as it found them (active, comment kept), because it changes concept status only on a ruling. A code that left the standard at V2.6 or V2.7 should not be active. Decide each code's status (retired, or deprecated first if THO's deprecation rules require that) and apply it in THO, with a note saying since when.
+
+**Status:** to file<br/>**Tables:** 0532, 0355<br/>**Codes:** 0532 `NP`, 0355 `CE`<br/>**Raised by:** Project lead, 2026-12-10
