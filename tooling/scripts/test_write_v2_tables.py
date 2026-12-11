@@ -214,6 +214,10 @@ def test_version_is_bumped(output):
     assert output["root"].find("f:version", NS).get("value") == "8.0.0"
 
 
+def test_date_is_updated(output):
+    assert output["root"].find("f:date", NS).get("value") == "2026-12-11"
+
+
 def test_new_rows_are_added_in_order(output):
     codes = list(output["rows"])
     assert codes == sorted(codes)

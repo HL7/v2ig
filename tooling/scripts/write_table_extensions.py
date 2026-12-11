@@ -100,10 +100,9 @@ OWNING_WORK_GROUP = "v2"
 # The two vocabularies the extensions are bound to
 # --------------------------------------------------------------------------
 #
-# The definitions are drafted from Chapter 2's rules for changing and
-# deprecating tables (2.7.2 f, 2.7.3 i and k, 2.7.6 c, 2.10.6 a). Chapter
-# 2C's own introduction, which defines these terms, was not available when
-# they were written; the project lead reviews them.
+# The definitions were drafted from Chapter 2's rules for changing and
+# deprecating tables, then reviewed and edited by the project lead
+# (2026-12-11).
 
 TABLE_TYPE = {
     "id": "v2-table-type",
@@ -120,38 +119,30 @@ TABLE_TYPE = {
     # (code, display, definition, the word v2-tables and Chapter 2C use)
     "concepts": [
         ("hl7", "HL7 defined",
-         "HL7 defines and maintains the values, and publishes them in "
-         "Chapter 2C of the V2 standard. An implementation uses these "
-         "values. HL7 may deprecate individual values (Chapter 2, "
-         "2.7.3 j).",
+         "HL7 defines and maintains the values, and published them as part "
+         "of the V2 standard. An implementation uses these values. HL7 may "
+         "deprecate individual values.",
          "HL7"),
         ("hl7-ext", "HL7 defined, not in the V2 standard",
          "The table is defined by HL7, but its values did not originate in "
-         "the V2 standard and Chapter 2C does not print them: they are HL7 "
-         "terminology from elsewhere, for example a code system or value "
-         "set that another HL7 product family maintains in HL7 Terminology "
-         "(THO). For governance and ownership such a table is no different "
-         "from an HL7 defined table: HL7 defines and maintains its values. "
-         "The \"-EXT\" says only that they come from outside the V2 "
-         "standard. Chapter 2 allows an HL7 defined table to become one of "
-         "these (2.7.2 f 3).",
+         "the V2 standard: they are HL7 terminology from elsewhere, e.g., "
+         "HL7 FHIR or HL7 v3. For governance and ownership such a table is "
+         "no different from an HL7 defined table: HL7 defines and maintains "
+         "its values.",
          "HL7-EXT"),
         ("user", "User-defined",
          "HL7 may publish suggested values, but a site may redefine them and "
-         "use its own local values (Chapter 2, 2.10.6 a). Some user-defined "
-         "tables have no suggested values at all.",
+         "use its own local values. Some user-defined tables have no "
+         "suggested values at all.",
          "User"),
         ("external", "Externally defined",
          "An organization other than HL7 defines and maintains the values. "
-         "The V2 standard refers to that organization's code system rather "
-         "than publishing the values itself (Chapter 2, 2.7.3 i: "
-         "\"reference to external tables\").",
+         "The v2 standard refers to that organization's code system rather "
+         "than publishing the values itself.",
          "External"),
         ("imported", "Imported external",
-         "An organization other than HL7 defines the values, and the V2 "
-         "standard prints a copy of them in Chapter 2C. HL7 does not "
-         "deprecate entries in such a table (Chapter 2, 2.7.3 k); correcting "
-         "a transcription error in it is a technical correction (2.7.6 c).",
+         "An organization other than HL7 defines, publishes, and owns the "
+         "values and the v2 standard has included a copy of them.",
          "Imported"),
     ],
 }
@@ -172,9 +163,8 @@ BINDING_REALM = {
          "The published values apply in every realm.",
          "universal"),
         ("representative", "Representative",
-         "The published values are representative of what is used. A realm "
-         "or an implementation may use other values that serve the same "
-         "purpose.",
+         "For those sets of codes that experience has shown to be widely "
+         "implemented and generally suitable for use as published.",
          "representative"),
         ("example", "Example",
          "The published values are examples only. They show the kind of "
@@ -185,7 +175,7 @@ BINDING_REALM = {
          "The published values apply in the United States realm.",
          "US realm"),
         ("unspecified", "Unspecified",
-         "Chapter 2C states no binding realm for the table.",
+         "HL7 v2 specifies no binding realm for the table.",
          "unspecified"),
     ],
 }

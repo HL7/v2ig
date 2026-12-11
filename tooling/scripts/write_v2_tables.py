@@ -66,8 +66,9 @@ undeclared property code `v2cs-uri`; it becomes `v2-cs-uri`. The steward
 property declaration had its extension after `code`, which FHIR XML does not
 allow; elements are written in FHIR order.
 
-The CodeSystem's version goes from 7.0.0 to 8.0.0. Its `date` and its stale
-description ("the URIs do not resolve") are left alone for the UTG curator.
+The CodeSystem's version goes from 7.0.0 to 8.0.0 and its `date` becomes
+NEW_DATE (project lead, 2026-12-11). Its stale description ("the URIs do not
+resolve") is left alone.
 
 Usage:
     python3 tooling/scripts/write_v2_tables.py
@@ -94,6 +95,7 @@ OUTPUT_PATH = PROJECT_ROOT / "v291-fhir" / "v2-tables.xml"
 CHANGES_PATH = PROJECT_ROOT / "v291-fhir" / "v2-tables-changes.json"
 
 NEW_VERSION = "8.0.0"
+NEW_DATE = "2026-12-11"
 
 # Tables with a published value set but no row in THO's v2-tables.
 NEW_ROWS = ("0820", "0823", "0955", "0958")
@@ -498,7 +500,12 @@ def build(tho, rows, declarations):
     """The whole CodeSystem as a Node tree."""
     root = Node("CodeSystem")
     for field in HEADER_FIELDS:
-        value = NEW_VERSION if field == "version" else tho.get(field)
+        if field == "version":
+            value = NEW_VERSION
+        elif field == "date":
+            value = NEW_DATE
+        else:
+            value = tho.get(field)
         if isinstance(value, bool):
             value = "true" if value else "false"
         root.add_value(field, value)
